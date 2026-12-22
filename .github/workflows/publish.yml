@@ -14,6 +14,8 @@ on:
         description: Number of the Produce run that made the reviewed files (publish only)
       draft_release:
         description: Or the tag of a draft release holding the reviewed files, for a voice that is kept off GitHub
+      only:
+        description: Add just this Short, such as s4, to an episode already published. It goes public at publish_at
       publish_at:
         description: When the long video goes public, such as 2027-01-07T15:00:00Z (publish only)
 permissions:
@@ -56,9 +58,10 @@ jobs:
         env:
           EPISODE: ${{ inputs.episode }}
           PUBLISH_AT: ${{ inputs.publish_at }}
+          ONLY: ${{ inputs.only }}
         run: |
           [[ "$EPISODE" =~ ^[0-9]{3}-[a-z0-9-]+$ ]] || { echo "bad episode name"; exit 1; }
-          python -m channel publish "episodes/$EPISODE" --build build/out --at "$PUBLISH_AT"
+          python -m channel publish "episodes/$EPISODE" --build build/out --at "$PUBLISH_AT" --only "$ONLY"
       - if: inputs.task == 'publish'
         uses: actions/upload-artifact@v4
         with:

@@ -1,6 +1,6 @@
 # Load Path
 
-Pipeline for Load Path, a YouTube channel that explains engineering failures from official investigation reports: one long video a week and three Shorts made from it.
+Pipeline for Load Path, a YouTube channel that explains engineering failures from official investigation reports: one long video a week and four Shorts made from it, the last being the host's made-up story.
 
 ## Episode files
 

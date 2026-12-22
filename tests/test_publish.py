@@ -177,6 +177,28 @@ def test_a_dropped_upload_continues_where_it_stopped(ready, fake, youtube, held)
     assert fake.files[published["long"]["youtube_id"]] == (ready[1] / "long.mp4").read_bytes()
 
 
+@pytest.mark.parametrize("lag, confirmed", [(2, True), (99, False)])
+def test_a_schedule_that_shows_late_is_waited_for(ready, fake, youtube, monkeypatch, lag, confirmed):
+    real, seen = youtube.call, []
+
+    def late(method, resource, *args, **query):
+        answer = real(method, resource, *args, **query)
+        if (method, resource, query.get("part")) == ("GET", "videos", "status"):
+            seen.append(1)
+            if len(seen) <= lag:
+                for item in answer["items"]:
+                    item["status"].pop("publishAt", None)
+        return answer
+
+    monkeypatch.setattr(youtube, "call", late)
+    if confirmed:
+        publishing.publish(*ready, FIRST, youtube)
+        assert (ready[0] / "published.json").exists()
+    else:
+        with pytest.raises(client.YouTubeError, match="did not confirm"):
+            publishing.publish(*ready, FIRST, youtube)
+
+
 def test_a_public_video_is_never_changed(ready, fake, youtube):
     published = publishing.publish(*ready, FIRST, youtube)
     fake.videos[published["long"]["youtube_id"]]["status"] = {"privacyStatus": "public"}
@@ -184,6 +206,45 @@ def test_a_public_video_is_never_changed(ready, fake, youtube):
     with pytest.raises(client.YouTubeError, match="already public"):
         publishing.publish(*ready, FIRST, youtube)
     assert json.dumps(fake.videos) == before
+
+
+def test_a_late_short_is_added_without_touching_the_rest(ready, fake, youtube):
+    episode, build = ready
+    first = publishing.publish(episode, build, FIRST, youtube)
+    assert main(["advance", str(episode)]) == 0 and status(episode) == "scheduled"
+    for video in fake.videos.values():
+        video["status"] = {"privacyStatus": "public"}
+    before = json.dumps(fake.videos)
+    with pytest.raises(client.YouTubeError, match="not the one Short"):
+        publishing.publish(episode, build, FIRST, youtube, only="s3")
+    assert json.dumps(fake.videos) == before
+
+    script, qc = json.loads((episode / "script.json").read_text()), json.loads((episode / "qc.json").read_text())
+    script["shorts"].append(script["shorts"][0] | {"id": "s4", "title": "The story"})
+    (build / "s4.mp4").write_bytes(b"story" * 5000)
+    (build / "s4.srt").write_text((build / "s1.srt").read_text())
+    qc["shorts"].append(qc["shorts"][0] | {"sha256": hashlib.sha256((build / "s4.mp4").read_bytes()).hexdigest()})
+    (episode / "script.json").write_text(json.dumps(script))
+    (episode / "qc.json").write_text(json.dumps(qc))
+    add_review(episode, "script")
+    add_review(episode, "video")
+    later = FIRST + timedelta(days=4)
+    published = publishing.publish(episode, build, later, youtube, only="s4")
+    assert published["shorts"][:3] == first["shorts"] and published["long"] == first["long"]
+    added = fake.videos.pop(published["shorts"][3]["youtube_id"])
+    assert datetime.fromisoformat(added["status"]["publishAt"]) == later
+    assert json.dumps(fake.videos) == before
+    assert check_episode(episode, "scheduled") == []
+
+
+def test_a_short_with_a_story_says_the_story_is_made_up(ready):
+    episode, build = ready
+    script = json.loads((episode / "script.json").read_text())
+    used = script["shorts"][0]["line_ids"][0]
+    next(line for line in script["lines"] if line["id"] == used).update(kind="story")
+    (episode / "script.json").write_text(json.dumps(script))
+    items = publishing.plan(episode, build, FIRST)
+    assert publishing.STORY_NOTICE in items[1]["description"]
 
 
 def test_a_file_that_was_not_reviewed_is_refused(ready, fake, youtube):

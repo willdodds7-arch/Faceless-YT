@@ -1,16 +1,16 @@
 {
  "stage": "video",
  "attempt": 1,
- "reviewed_at": "2026-12-22T15:14:25+00:00",
- "content_hash": "0b47c493cc43d0a62f5521bcdac56ec86eb10e3351fa4ea3e1ee2984ab18d827",
+ "reviewed_at": "2026-12-22T21:20:48+00:00",
+ "content_hash": "f54952ca9d143397cc1c147b663722d0f22de5f9c99db05443e9255b07d04a9a",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The captions match the reviewed script word for word (2,018 words). The heights, dates, quote cards and figures on screen match their claims, and the drawings show the sunlight push, the blind spot and the early loss of signal as the report does."
+   "reason": "The captions match the reviewed script word for word (2,018 words). The heights, dates, quote cards and figures on screen match their claims, and the drawings show the sunlight push, the blind spot and the early loss of signal as the report does. The fourth Short states nothing about the real case."
   },
   "rights": {
    "pass": true,
-   "reason": "Every photo carries its NASA credit on screen. The workers in the launch photos are covered or turned away, as at the script review."
+   "reason": "Every photo carries its NASA credit on screen. The workers in the launch photos are covered or turned away, as at the script review. The new thumbnail uses a2, already cleared here. The technicians in it are hooded, masked or turned away. NASA, Lockheed Martin and JPL logos are visible because they are on the real spacecraft, and the description says NASA does not endorse the channel."
   },
   "advertiser_safety": {
    "pass": true,
@@ -18,15 +18,15 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The thumbnail says NOT JUST THE UNITS. The video grants at 36 seconds that the units were the root cause, then gives NASA's own view that the failure to detect the error was the problem. Each Short delivers its title."
+   "reason": "The thumbnail says NOT JUST THE UNITS. The video grants at 36 seconds that the units were the root cause, then gives NASA's own view that the failure to detect the error was the problem. Each Short delivers its title. Renewed for the new thumbnail; only metadata.json changed. It shows the real Mars Climate Orbiter before launch (a2), circled as a whole, with the words NOT JUST THE UNITS. An earlier version circled only the dish, which would have blamed a part the report does not. The videos, captions and qc.json are unchanged. Renewed for the new fourth Short, \"Five hours at the wrong wedding\": it is what the title says and makes sense without the episode. It opens on the wedding and the drive, so nothing from the episode is needed, and ends on the Christmas card."
   },
   "disclosure": {
    "pass": true,
-   "reason": "There are no realistic AI-made scenes. The closing card says Tommy is made up and the orbiter is not, and the description says the voice is computer generated and modelled on a real person with permission."
+   "reason": "There are no realistic AI-made scenes. The closing card says Tommy is made up and the orbiter is not, and the description says the voice is computer generated and modelled on a real person with permission. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
   },
   "sound_and_picture": {
    "pass": true,
-   "reason": "I looked at a frame every two seconds of the long video and the Shorts, and the pictures match the words. All hashes match qc.json and my own measurements agree: 602.85 seconds, -14.5 LUFS, Shorts -14.3 to -14.5, no clipping, and no overlapping captions. One recogniser heard \"did notice\" at 47 seconds as \"didn't notice\", which would reverse the meaning, but two larger ones heard \"did\" in all six cuts I tried. \"23rd\" is heard correctly both times. The picture area stays empty for about six seconds at 409 seconds and in Short 2, which is dull but not wrong. I checked the sound by measurement and recognition, not by ear."
+   "reason": "I looked at a frame every two seconds of the long video and the Shorts, and the pictures match the words. All hashes match qc.json and my own measurements agree: 602.85 seconds, -14.5 LUFS, Shorts -14.3 to -14.5, no clipping, and no overlapping captions. One recogniser heard \"did notice\" at 47 seconds as \"didn't notice\", which would reverse the meaning, but two larger ones heard \"did\" in all six cuts I tried. \"23rd\" is heard correctly both times. The picture area stays empty for about six seconds at 409 seconds and in Short 2, which is dull but not wrong. I checked the sound by measurement and recognition, not by ear. Fourth Short: 49.8 seconds, -14.4 LUFS, no clipping, no overlapping captions, captions equal to the script, a second speech recogniser heard the story correctly apart from names and small slips, and I viewed it every two seconds. The other videos are the files already passed."
   }
  }
 }

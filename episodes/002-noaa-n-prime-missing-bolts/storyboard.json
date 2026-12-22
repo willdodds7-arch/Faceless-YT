@@ -1946,6 +1946,60 @@
        "gesture": "pointUp"
       }
      ]
+    },
+    "tall": {
+     "items": [
+      {
+       "kind": "prop",
+       "name": "checklist",
+       "x": 960,
+       "y": 560,
+       "s": 1.2,
+       "title": "MY LIST",
+       "lines": [
+        "snags",
+        "straps",
+        "ice"
+       ]
+      },
+      {
+       "kind": "note",
+       "text": "a very good list",
+       "x": 960,
+       "y": 150,
+       "at": "l40:very",
+       "size": 72,
+       "rot": 0.03,
+       "until": "l41"
+      },
+      {
+       "kind": "stamp",
+       "text": "WRONG SATURDAY",
+       "x": 960,
+       "y": 890,
+       "at": "l40:different",
+       "size": 100,
+       "until": "l41"
+      },
+      {
+       "kind": "note",
+       "text": "the bolts were in  ✓",
+       "x": 1500,
+       "y": 320,
+       "at": "l41:bolts",
+       "size": 62,
+       "rot": 0.02
+      },
+      {
+       "kind": "note",
+       "text": "they still are  ?",
+       "x": 1500,
+       "y": 520,
+       "at": "l41:cant",
+       "size": 62,
+       "rot": -0.02
+      }
+     ]
     }
    }
   },

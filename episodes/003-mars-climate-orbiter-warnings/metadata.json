@@ -13,5 +13,30 @@
  "thumbnail_text": "NOT JUST THE UNITS",
  "thumbnail_scene": "sc11",
  "contains_realistic_ai_scenes": false,
- "narration_notice": "The host is a computer generated voice, not a real person speaking live."
+ "narration_notice": "The host is a computer generated voice, not a real person speaking live.",
+ "thumbnail_photo": {
+  "asset": "a2",
+  "crop": [
+   0.06,
+   0.1,
+   0.88,
+   0.8
+  ],
+  "marks": [
+   {
+    "kind": "circle",
+    "x": 0.51,
+    "y": 0.54,
+    "rx": 0.44,
+    "ry": 0.4
+   },
+   {
+    "kind": "arrow",
+    "x1": 0.07,
+    "y1": 0.05,
+    "x2": 0.18,
+    "y2": 0.18
+   }
+  ]
+ }
 }

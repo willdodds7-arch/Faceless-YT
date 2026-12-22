@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T13:26:44+00:00",
- "content_hash": "adb99db1fd4a13a717d1bfa0e0bba20a4950257d48856c5afdc63b09bc206211",
+ "reviewed_at": "2026-12-22T21:20:48+00:00",
+ "content_hash": "e1530b481a387608d6673b6e188b46032ea0048ac9b9ad89708cbc8dfa216959",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "Every src1 quote was matched with the downloaded report, and the src2 to src4 quotes were confirmed on their pages. The faults I found at 6bea2ae are fixed: the clip captioned NASA animation now starts at 33.2 s, after the real footage ends, and I checked frames at its start, middle and end. sc19 now says that work on the cart began on 27 August, as the report does. l23, l53 and l56 keep the report's own caution. Since that review only sc13 was split: l20 moved to the new cutaway sc60, whose picture and source line match the claim it cites. The script, claims and assets are unchanged. After the first video review, sc45 was corrected so that the plate lies on the floor with the satellite, and sc16, sc37 and sc42 were filled in. I drew all four scenes at six moments each and they match the words and the report."
+   "reason": "Every src1 quote was matched with the downloaded report, and the src2 to src4 quotes were confirmed on their pages. The faults I found at 6bea2ae are fixed: the clip captioned NASA animation now starts at 33.2 s, after the real footage ends, and I checked frames at its start, middle and end. sc19 now says that work on the cart began on 27 August, as the report does. l23, l53 and l56 keep the report's own caution. Since that review only sc13 was split: l20 moved to the new cutaway sc60, whose picture and source line match the claim it cites. The script, claims and assets are unchanged. After the first video review, sc45 was corrected so that the plate lies on the floor with the satellite, and sc16, sc37 and sc42 were filled in. I drew all four scenes at six moments each and they match the words and the report. The fourth Short reuses story lines already reviewed and states nothing about the real case."
   },
   "original_value": {
    "pass": true,
@@ -18,7 +18,7 @@
   },
   "rights": {
    "pass": true,
-   "reason": "I opened NASA's record for each picture and viewed each with its crop. The recognisable faces in a1, a3, a4 and a7 are cropped out, and so is the NASA logo burned into a5. People left in a8 and a9 wear goggles or masks. All are credited NASA with no third-party notice. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it."
+   "reason": "I opened NASA's record for each picture and viewed each with its crop. The recognisable faces in a1, a3, a4 and a7 are cropped out, and so is the NASA logo burned into a5. People left in a8 and a9 wear goggles or masks. All are credited NASA with no third-party notice. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail photo (a11) is credited to NASA/Bill Ingalls. Wikimedia Commons lists it as public domain because NASA made it, and NASA's own report prints it as Figure 3-1. The credit is in the description and nobody is in the picture. The thumbnail was made from the smaller copy in that report; I could not download the larger listed file to compare them, because Wikimedia was limiting requests."
   },
   "advertiser_safety": {
    "pass": true,
@@ -26,11 +26,11 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The title promises a signed-off satellite with missing bolts, and the thumbnail says 24. l5 says both at word 99, about 40 seconds at 150 words a minute, and l7 names the checklist and inspector. The thumbnail now uses sc60 and shows the ring with all 24 holes empty, which agrees with its words; before, it showed a cart with its bolts in."
+   "reason": "Renewed for the new thumbnail; only metadata.json and assets.json changed. It shows the real satellite on the floor (Figure 3-1 of NASA's report), with 24 BOLTS MISSING and a red circle on the plate that those bolts should have held to the cart (c6). The first 32 seconds say all of this, and the title's promise follows by 44 seconds. Renewed for the new fourth Short, \"Wombat was still in the toilet\": it is what the title says and makes sense without the episode. It opens on the toilet, explains the trailer job and the old tick, and ends on the list for a different Saturday."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
+   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
   }
  }
 }

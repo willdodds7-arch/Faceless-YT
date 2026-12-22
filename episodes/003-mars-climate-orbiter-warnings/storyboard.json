@@ -2170,6 +2170,43 @@
        "gesture": "shrug"
       }
      ]
+    },
+    "tall": {
+     "items": [
+      {
+       "kind": "prop",
+       "name": "lake",
+       "x": 960,
+       "y": 760,
+       "s": 1.0
+      },
+      {
+       "kind": "prop",
+       "name": "carpool",
+       "x": 960,
+       "y": 820,
+       "s": 1.2
+      },
+      {
+       "kind": "note",
+       "text": "should the sea be there?",
+       "x": 960,
+       "y": 190,
+       "at": "l42:sea",
+       "size": 78,
+       "rot": 0.02,
+       "until": "l42:big"
+      },
+      {
+       "kind": "note",
+       "text": "got anything on paper?",
+       "x": 960,
+       "y": 190,
+       "at": "l42:paper",
+       "size": 78,
+       "rot": -0.02
+      }
+     ]
     }
    }
   },

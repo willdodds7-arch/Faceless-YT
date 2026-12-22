@@ -4,7 +4,7 @@ import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .checks import check_episode
+from .checks import ORDER, STORY_NOTICE, check_episode
 from .youtube import UPLOAD, YouTubeError
 
 EDUCATION = "27"
@@ -23,15 +23,23 @@ def _tags(tags):
     return tags
 
 
-def plan(episode, build, first):
-    """What will be uploaded: the long video at `first`, then one Short a day at the same time."""
+def plan(episode, build, first, only=None):
+    """What will be uploaded: the long video at `first`, then one Short a day at the same time. Or `only` one Short, at `first`."""
     episode, build = Path(episode), Path(build)
     metadata, script, measured = _read(episode, "metadata"), _read(episode, "script"), _read(episode, "qc")
     number = episode.name[:3]
     items = [{"name": "long", "title": metadata["title"], "description": metadata["description"], "sha256": measured["long"]["sha256"]}]
+    stories = {line["id"] for line in script["lines"] if line["kind"] == "story"}
     for short, facts in zip(script["shorts"], measured["shorts"], strict=True):
-        text = f"From the full episode on this channel: {metadata['title']}\n\nSources are listed under that video.\n\n{metadata['narration_notice']}"
+        text = f"From the full episode on this channel: {metadata['title']}\n\nSources are listed under that video.\n\n"
+        if stories & set(short["line_ids"]):
+            text += f"{STORY_NOTICE} "
+        text += metadata["narration_notice"]
         items.append({"name": short["id"], "title": short["title"], "description": text, "sha256": facts["sha256"]})
+    if only:
+        items = [item for item in items[1:] if item["name"] == only]
+        if not items:
+            raise YouTubeError(f"the episode has no Short called {only}")
     for day, item in enumerate(items):
         path = build / f"{item['name']}.mp4"
         if not path.is_file():
@@ -48,20 +56,27 @@ def plan(episode, build, first):
     return items
 
 
-def publish(episode, build, first, youtube, now=None):
-    """Safe to run again: a video already uploaded is found by its marker tag and not sent twice."""
+def publish(episode, build, first, youtube, now=None, only=None):
+    """Safe to run again: a video already uploaded is found by its marker tag and not sent twice.
+
+    `only` adds one Short to an episode that is already scheduled or public, and touches nothing else.
+    """
     episode, build = Path(episode), Path(build)
     if first.tzinfo is None:
         raise YouTubeError("the publish time needs a time zone, such as 2027-01-07T15:00:00Z")
     if first < (now or datetime.now(timezone.utc)) + timedelta(hours=2):
         raise YouTubeError("the publish time must be at least two hours away")
-    if _read(episode, "state")["status"] != "video_passed":
+    if _read(episode, "state")["status"] not in (ORDER[3:] if only else ["video_passed"]):
         raise YouTubeError("only an episode whose status is video_passed can be published")
     problems = check_episode(episode)
     if problems:
         raise YouTubeError("the episode does not pass its checks\n" + "\n".join(problems))
 
-    items = plan(episode, build, first)
+    if only:
+        published, names = _read(episode, "published"), [short["id"] for short in _read(episode, "script")["shorts"]]
+        if names[len(published["shorts"]):] != [only]:
+            raise YouTubeError(f"{only} is not the one Short still missing from published.json")
+    items = plan(episode, build, first, only)
     held = {tag: video for video in youtube.recent_uploads() for tag in video["snippet"].get("tags", [])}
     for item in items:
         found = held.get(item["marker"])
@@ -78,21 +93,21 @@ def publish(episode, build, first, youtube, now=None):
         captions = youtube.call("GET", "captions", part="snippet", videoId=item["id"])["items"]
         if not any(c["snippet"]["trackKind"].lower() != "asr" for c in captions):
             _captions(youtube, item["id"], build / f"{item['name']}.srt")
-    youtube.call("POST", "thumbnails/set", (build / "thumbnail.jpg").read_bytes(), base=UPLOAD,
-                 content_type="image/jpeg", videoId=items[0]["id"])
+    if not only:
+        youtube.call("POST", "thumbnails/set", (build / "thumbnail.jpg").read_bytes(), base=UPLOAD,
+                     content_type="image/jpeg", videoId=items[0]["id"])
 
     # Last, so that nothing can go public with a part missing.
     for item in items:
         youtube.call("PUT", "videos", {"id": item["id"], "status": item["status"] | {"publishAt": item["publish_at"]}}, part="status")
-    ids = ",".join(item["id"] for item in items)
-    now_held = {video["id"]: video["status"].get("publishAt") for video in youtube.call("GET", "videos", part="status", id=ids)["items"]}
     for item in items:
-        seen = now_held.get(item["id"])
-        if not seen or datetime.fromisoformat(seen) != datetime.fromisoformat(item["publish_at"]):
-            raise YouTubeError(f"YouTube did not confirm the schedule for {item['name']}: {seen}")
+        youtube.wait_until_scheduled(item["id"], item["publish_at"])
 
     record = [{"youtube_id": item["id"], "publish_at": item["publish_at"]} for item in items]
-    published = {"long": record[0], "shorts": record[1:]}
+    if only:
+        published["shorts"] += record
+    else:
+        published = {"long": record[0], "shorts": record[1:]}
     (episode / "published.json").write_text(json.dumps(published, indent=2) + "\n", encoding="utf-8")
     return published
 

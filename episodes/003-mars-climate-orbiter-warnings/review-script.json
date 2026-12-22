@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T13:34:18+00:00",
- "content_hash": "cf26f1be3615092c4f567e903db2e49882a7e4ce9ba17ae6f24a3f40a3e8809c",
+ "reviewed_at": "2026-12-22T21:20:48+00:00",
+ "content_hash": "d0f3506a057ee91ac11440845ab93c288dd78e197bb6b6d4d87abbfef0f8fc6e",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause. Since that review only sc19 changed: its recipe card appears a few words earlier. I drew all 54 scenes with estimated word times and they match the words and the sources. Later l78, l79 and l80 were added. They are invented Tommy stories marked as story lines, they state nothing about the mission, and their drawings (sc55, sc41, sc45) match the words. Last, cues in sc3, sc11, sc17 and sc50 were retimed. I drew them again and they match the words."
+   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause. Since that review only sc19 changed: its recipe card appears a few words earlier. I drew all 54 scenes with estimated word times and they match the words and the sources. Later l78, l79 and l80 were added. They are invented Tommy stories marked as story lines, they state nothing about the mission, and their drawings (sc55, sc41, sc45) match the words. Last, cues in sc3, sc11, sc17 and sc50 were retimed. I drew them again and they match the words. The fourth Short reuses story lines already reviewed and states nothing about the real case."
   },
   "original_value": {
    "pass": true,
@@ -18,7 +18,7 @@
   },
   "rights": {
    "pass": true,
-   "reason": "I opened NASA's record for each picture. The workers in a1, a2 and a5 are masked, turned away or too small to recognise. The logos in a1 and a2 are on the spacecraft, in editorial use, and must not go in the thumbnail or promotion. The JPL-Caltech, MSSS and STScI credits match. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it."
+   "reason": "I opened NASA's record for each picture. The workers in a1, a2 and a5 are masked, turned away or too small to recognise. The logos in a1 and a2 are on the spacecraft, in editorial use, and must not go in the thumbnail or promotion. The JPL-Caltech, MSSS and STScI credits match. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail uses a2, already cleared here. The technicians in it are hooded, masked or turned away. NASA, Lockheed Martin and JPL logos are visible because they are on the real spacecraft, and the description says NASA does not endorse the channel."
   },
   "advertiser_safety": {
    "pass": true,
@@ -26,11 +26,11 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The title says that the units were not the worst mistake. That is a strong claim, but it is NASA's own science chief's view, given in l7 at word 128, about 51 seconds at 150 words a minute, next to the statement that the units were the root cause."
+   "reason": "The title says that the units were not the worst mistake. That is a strong claim, but it is NASA's own science chief's view, given in l7 at word 128, about 51 seconds at 150 words a minute, next to the statement that the units were the root cause. Renewed for the new thumbnail; only metadata.json changed. It shows the real Mars Climate Orbiter before launch (a2), circled as a whole, with the words NOT JUST THE UNITS. An earlier version circled only the dish, which would have blamed a part the report does not. Renewed for the new fourth Short, \"Five hours at the wrong wedding\": it is what the title says and makes sense without the episode. It opens on the wedding and the drive, so nothing from the episode is needed, and ends on the Christmas card."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
+   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
   }
  }
 }

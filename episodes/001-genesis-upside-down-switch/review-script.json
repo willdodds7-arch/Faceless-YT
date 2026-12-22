@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 2,
- "reviewed_at": "2026-12-22T20:23:22+00:00",
- "content_hash": "c8c8069c651520af725f1706954208184e239263604f38496397f14de76879b6",
+ "reviewed_at": "2026-12-22T21:20:48+00:00",
+ "content_hash": "f88046b179a295c77eb1e255535c7434d6ef4fa838a482e520bd412c6c4bf3f7",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "This reviews the rebuilt script. Every fault from my pass at 23eab13 is fixed: the animation in sc10 and sc14 is labelled, sc12 is captioned as collecting, sc56 says the foil is being cut before launch, l115 no longer carries case facts in a story line, and l58 is marked as analysis. claims.json has not changed since I compared it with the sources. l6, l73 and l87 say no more than c13, c16 and c1 to c3 do. The new Stardust shots match NASA's captions: PIA03668 is its re-entry and PIA03669 is the landed capsule."
+   "reason": "This reviews the rebuilt script. Every fault from my pass at 23eab13 is fixed: the animation in sc10 and sc14 is labelled, sc12 is captioned as collecting, sc56 says the foil is being cut before launch, l115 no longer carries case facts in a story line, and l58 is marked as analysis. claims.json has not changed since I compared it with the sources. l6, l73 and l87 say no more than c13, c16 and c1 to c3 do. The new Stardust shots match NASA's captions: PIA03668 is its re-entry and PIA03669 is the landed capsule. The fourth Short reuses story lines already reviewed and states nothing about the real case."
   },
   "original_value": {
    "pass": true,
@@ -26,11 +26,11 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "Renewed for the new thumbnail; only metadata.json changed. The thumbnail now shows NASA's photo of the crashed capsule (a1), circled in red, with the words DRAWN UPSIDE DOWN. The capsule is what the upside-down switches brought down, and they were inside it. With the title, it promises an approved part that was drawn upside down, and l7 says so within the first minute."
+   "reason": "Renewed for the new thumbnail; only metadata.json changed. The thumbnail now shows NASA's photo of the crashed capsule (a1), circled in red, with the words DRAWN UPSIDE DOWN. The capsule is what the upside-down switches brought down, and they were inside it. With the title, it promises an approved part that was drawn upside down, and l7 says so within the first minute. Renewed for the new fourth Short, \"Wombat and the frozen turkey\": it is what the title says and makes sense without the episode. It starts by introducing Wombat, sets up the bet, and ends on the pillow line."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
+   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
   }
  }
 }

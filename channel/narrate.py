@@ -12,7 +12,7 @@ import soundfile as sf
 from num2words import num2words
 
 from . import models, pitch
-from .words import align, fill_gaps, normalise
+from .words import align, fill_gaps, normalise, share_times
 
 # The host's own voice is private. This names a folder outside the repository holding recording.wav and recording.txt (its words).
 PRIVATE = os.environ.get("HOST_VOICE_DIR")
@@ -232,7 +232,7 @@ def narrate(episode, build):
         heard = json.loads(stem.with_suffix(".json").read_text(encoding="utf-8"))
         length = len(audio) / RATE
         words, good, size = align(line["text"], heard)
-        fill_gaps(words, 0.0, length)
+        share_times(fill_gaps(words, 0.0, length))
         matched, total = matched + good, total + size
         lines.append({
             "id": line["id"], "start": round(clock, 3), "end": round(clock + length, 3),

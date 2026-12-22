@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T16:19:39+00:00",
- "content_hash": "d0e986ad664718911adf56b74c7579da5166eac37acd3319d2a49ee98c8ecf6e",
+ "reviewed_at": "2026-12-22T21:20:48+00:00",
+ "content_hash": "babd4ee84e775c4a8fecc33bab732ff34c41ccfae654517399316f7274709940",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The src1 and src3 quotes were matched with downloaded text, and src2 and src4 were confirmed on their pages. The faults I found at 6bea2ae are fixed: the NASA history pages on screen and in claims.json are now right (373, 374, 375 and 376), and sc47 and sc48 name the source that supports them. The lemon remark in l4 comes before the June announcement, as the history says. l52 says that the report only touches on the point. Since that review only three scenes changed: two notes were added (\"hello\" in sc8, \"the clock\" in sc23) and the flea in sc37 appears sooner. I drew all 58 scenes with estimated word times and they match the words and the sources. Later l80 and l81 were added. They are invented Tommy stories marked as story lines, they state nothing about Hubble, and their drawings (sc59, sc50) match the words. The test nobody did in sc44 is now an empty box, which is right. Last, cues in sc12 and sc13 were retimed. I drew them again and they match the words. Last, Short 3 gained l68 and l81, which follow its other lines in the full video, so its meaning is unchanged."
+   "reason": "The src1 and src3 quotes were matched with downloaded text, and src2 and src4 were confirmed on their pages. The faults I found at 6bea2ae are fixed: the NASA history pages on screen and in claims.json are now right (373, 374, 375 and 376), and sc47 and sc48 name the source that supports them. The lemon remark in l4 comes before the June announcement, as the history says. l52 says that the report only touches on the point. Since that review only three scenes changed: two notes were added (\"hello\" in sc8, \"the clock\" in sc23) and the flea in sc37 appears sooner. I drew all 58 scenes with estimated word times and they match the words and the sources. Later l80 and l81 were added. They are invented Tommy stories marked as story lines, they state nothing about Hubble, and their drawings (sc59, sc50) match the words. The test nobody did in sc44 is now an empty box, which is right. Last, cues in sc12 and sc13 were retimed. I drew them again and they match the words. Last, Short 3 gained l68 and l81, which follow its other lines in the full video, so its meaning is unchanged. The fourth Short reuses story lines already reviewed and states nothing about the real case."
   },
   "original_value": {
    "pass": true,
@@ -18,7 +18,7 @@
   },
   "rights": {
    "pass": true,
-   "reason": "The IMAX picture, which NASA credits to NASA, the Smithsonian Institution and Lockheed, is replaced by S31-76-026, a crew photo with no third-party credit in its NASA record. I viewed every picture with its crop: people are masked, in helmets or out of frame. The STScI credit is given. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it."
+   "reason": "The IMAX picture, which NASA credits to NASA, the Smithsonian Institution and Lockheed, is replaced by S31-76-026, a crew photo with no third-party credit in its NASA record. I viewed every picture with its crop: people are masked, in helmets or out of frame. The STScI credit is given. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail uses a4, already cleared here: the engineers' faces are cropped out and the NASA credit is in the description."
   },
   "advertiser_safety": {
    "pass": true,
@@ -26,11 +26,11 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The title and thumbnail promise a mirror polished perfectly to the wrong shape. l1 and l2 deliver that by word 62, about 25 seconds at 150 words a minute."
+   "reason": "Renewed for the new thumbnail; only metadata.json changed. It shows Hubble's primary mirror at Perkin-Elmer, as NASA's caption says (a4), with PERFECTLY WRONG and a red circle at the edge. The first 17 seconds say the mirror passed a test that was wrong in the same way, and by 58 seconds the script says it was too flat near the edge. Renewed for the new fourth Short, \"The most precise wrong clock in Australia\": it is what the title says and makes sense without the episode. It explains the clock before the joke turns on it. Sharelle and Wombat are not introduced, but the lines work without knowing them."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
+   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
   }
  }
 }

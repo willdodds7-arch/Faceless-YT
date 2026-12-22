@@ -25,12 +25,20 @@
       "transcript_match": 1.0
     },
     {
-      "sha256": "6ab13995106ab59ec0d70882f34ea018d75ad6c51c83e1c6d5d652dad766543f",
+      "sha256": "a65d721cddf0a21108f7b6e340e3bed31403e7c97e381272d805aebf3ae6e961",
       "duration_seconds": 35.27,
       "loudness_lufs": -14.6,
       "longest_silence_seconds": 0.35,
       "black_or_frozen_seconds": 0,
       "transcript_match": 1.0
+    },
+    {
+      "sha256": "61337eb9b881adde96d4323bf924d0f18a5cb8dd1ba65ecd284c0fd85760f594",
+      "duration_seconds": 45.16,
+      "loudness_lufs": -14.5,
+      "longest_silence_seconds": 0.35,
+      "black_or_frozen_seconds": 0,
+      "transcript_match": 0.9937
     }
   ]
 }

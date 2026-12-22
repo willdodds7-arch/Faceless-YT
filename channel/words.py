@@ -97,3 +97,19 @@ def fill_gaps(words, start, end):
             words[offset]["end"] = left + step * (offset - index + 1)
         index = stop
     return words
+
+
+def share_times(words):
+    """Speech recognition can hear several words as one, such as "$223 million". Give each its part, by length."""
+    index = 0
+    while index < len(words):
+        start, end = words[index]["start"], words[index]["end"]
+        stop = index + 1
+        while stop < len(words) and (words[stop]["start"], words[stop]["end"]) == (start, end):
+            stop += 1
+        sizes = [len("".join(normalise(word["word"]))) or 1 for word in words[index:stop]]
+        for offset in range(index, stop):
+            words[offset]["start"] = start + (end - start) * sum(sizes[: offset - index]) / sum(sizes)
+            words[offset]["end"] = start + (end - start) * sum(sizes[: offset - index + 1]) / sum(sizes)
+        index = stop
+    return words
