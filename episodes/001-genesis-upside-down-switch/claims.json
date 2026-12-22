@@ -205,7 +205,7 @@
   },
   {
    "id": "c30",
-   "statement": "The independent Red Team had three days to review data products.",
+   "statement": "The Red Team had three days to review data products.",
    "source_id": "src1",
    "page": "Section 5.2, Root Cause 3.3",
    "quote": "gave the Red Team only 3 days to review data products"
@@ -226,10 +226,10 @@
   },
   {
    "id": "c33",
-   "statement": "The board recommended that heritage hardware get the same review as new designs.",
+   "statement": "The board recommended giving heritage hardware the same level of review as new designs.",
    "source_id": "src1",
-   "page": "Section 6.3",
-   "quote": "is given less scrutiny than new hardware"
+   "page": "Section 6.3, Recommendation 9",
+   "quote": "the same level of review as new designs"
   },
   {
    "id": "c34",
@@ -321,6 +321,34 @@
    "source_id": "src8",
    "page": "Article body",
    "quote": "under parachute in the desert salt flats"
+  },
+  {
+   "id": "c47",
+   "statement": "A lip on the case shows which way round the switch is.",
+   "source_id": "src1",
+   "page": "Section 1.0(e)",
+   "quote": "The closure lip provides a good orientation reference"
+  },
+  {
+   "id": "c48",
+   "statement": "Two helicopters were assigned to catch the capsule.",
+   "source_id": "src2",
+   "page": "Press release body",
+   "quote": "The flight crews for the two helicopters assigned for Genesis capture and return"
+  },
+  {
+   "id": "c49",
+   "statement": "Tracking picked up the capsule at about 300,000 feet.",
+   "source_id": "src1",
+   "page": "Section 2.0",
+   "quote": "Entry-phase tracking systems acquired the SRC over Oregon at an altitude of about 300,000 ft"
+  },
+  {
+   "id": "c50",
+   "statement": "With no parachute, the capsule began to tumble.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "the sample return capsule began to tumble"
   }
  ]
 }

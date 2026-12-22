@@ -1,0 +1,56 @@
+# Uploads a reviewed episode to YouTube as private videos and schedules them. Runs only when started from main.
+name: Publish
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Test the YouTube access, or publish an episode
+        type: choice
+        options: [test access, publish]
+        default: test access
+      episode:
+        description: Episode folder name (publish only)
+      produce_run:
+        description: Number of the Produce run that made the reviewed files (publish only)
+      publish_at:
+        description: When the long video goes public, such as 2027-01-07T15:00:00Z (publish only)
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: publish
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && vars.PUBLISHING_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e .
+      - run: python -m channel account
+      - if: inputs.task == 'publish'
+        uses: actions/download-artifact@v4
+        with:
+          name: episode
+          path: build/out
+          run-id: ${{ inputs.produce_run }}
+          github-token: ${{ github.token }}
+      - if: inputs.task == 'publish'
+        env:
+          EPISODE: ${{ inputs.episode }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+        run: |
+          [[ "$EPISODE" =~ ^[0-9]{3}-[a-z0-9-]+$ ]] || { echo "bad episode name"; exit 1; }
+          python -m channel publish "episodes/$EPISODE" --build build/out --at "$PUBLISH_AT"
+      - if: inputs.task == 'publish'
+        uses: actions/upload-artifact@v4
+        with:
+          name: published
+          path: episodes/${{ inputs.episode }}/published.json

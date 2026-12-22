@@ -12,7 +12,7 @@ permissions:
   contents: read
 concurrency:
   group: produce-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false  # A render takes most of an hour, so let it finish.
 jobs:
   produce:
     runs-on: ubuntu-latest

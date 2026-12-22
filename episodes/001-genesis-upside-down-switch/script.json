@@ -6,7 +6,8 @@
    "kind": "fact",
    "claim_ids": [
     "c6",
-    "c8"
+    "c8",
+    "c48"
    ]
   },
   {
@@ -37,12 +38,11 @@
   },
   {
    "id": "l5",
-   "text": "Nothing in the capsule had broken. The battery was fine. The explosive charges were fine.",
+   "text": "Investigators looked for something that had broken. A flat battery? A faulty explosive charge? They ruled each one unlikely, or not credible.",
    "kind": "analysis",
    "claim_ids": [
     "c20",
-    "c21",
-    "c16"
+    "c21"
    ]
   },
   {
@@ -250,7 +250,8 @@
    "text": "On the morning of the landing, tracking picked up the capsule at around 300,000 feet. Everything looked normal.",
    "kind": "fact",
    "claim_ids": [
-    "c5"
+    "c5",
+    "c49"
    ]
   },
   {
@@ -275,7 +276,8 @@
    "text": "With nothing to steady it, it began to tumble. And it kept falling, all the way down.",
    "kind": "fact",
    "claim_ids": [
-    "c3"
+    "c3",
+    "c50"
    ]
   },
   {
@@ -358,11 +360,10 @@
   },
   {
    "id": "l43",
-   "text": "Side by side, a good one and a bad one would look almost the same. You would have to know which end was which.",
+   "text": "The clue was a small lip at one end of the case. To use it, you had to know which end it belonged on.",
    "kind": "analysis",
    "claim_ids": [
-    "c19",
-    "c12"
+    "c47"
    ]
   },
   {
@@ -521,7 +522,7 @@
   },
   {
    "id": "l62",
-   "text": "An independent review team had three days to look through the data.",
+   "text": "A review group called the Red Team had three days to look through the data.",
    "kind": "fact",
    "claim_ids": [
     "c30"
@@ -555,7 +556,7 @@
   },
   {
    "id": "l66",
-   "text": "When the reserve is that thin, an extra test starts to look like a luxury. The centrifuge was only worth paying for if you suspected something. And as far as the report shows, nobody did.",
+   "text": "When the reserve is that thin, every extra test has to earn its place. The report does not say that money ended the centrifuge test. But as far as it shows, nobody thought there was a fault to find.",
    "kind": "analysis",
    "claim_ids": [
     "c43",
@@ -658,12 +659,13 @@
    "kind": "fact",
    "claim_ids": [
     "c36",
-    "c37"
+    "c37",
+    "c40"
    ]
   },
   {
    "id": "l78",
-   "text": "In 2011, those samples gave us the first measurements of the oxygen and nitrogen in the Sun. They are not the same mix we have here on Earth.",
+   "text": "In 2011, those samples gave us the first measurements of the oxygen and nitrogen isotopes in the Sun. Isotopes are lighter and heavier forms of the same element. And the mix is not the one we have here on Earth.",
    "kind": "fact",
    "claim_ids": [
     "c38"
