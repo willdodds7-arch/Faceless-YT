@@ -125,3 +125,10 @@ def test_numbers_written_differently_still_agree_but_wrong_ones_do_not():
     assert missed("about 223 million dollars on it.", "about $233 million on it.") > 0
     assert missed("By 7:28, it fell.", "By 7.38, it fell.") > 0
     assert missed("It was 7.28 metres.", "It was 7:28 metres.") > 0
+
+
+def test_dates_are_spelled_out_for_the_voice():
+    from channel.narrate import spoken_text
+
+    assert spoken_text("On the 23rd, at 7:28, 193 went.", {}) == "On the twenty-third, at seven twenty-eight, one hundred and ninety-three went."
+    assert spoken_text("The 1st and the 30th.", {}) == "The first and the thirtieth."

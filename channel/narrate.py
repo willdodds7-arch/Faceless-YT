@@ -33,13 +33,15 @@ def spoken_text(text, pronunciations):
     """Swap words the voice gets wrong for respellings, longest first."""
     for word in sorted(pronunciations, key=len, reverse=True):
         text = re.sub(rf"(?<!\w){re.escape(word)}(?!\w)", lambda _: pronunciations[word], text)
-    return re.sub(r"(\d{1,2}):(\d\d)|\d[\d,]*(?:\.\d+)?", _number_words, text)
+    return re.sub(r"(\d{1,2}):(\d\d)|(\d+)(?:st|nd|rd|th)\b|\d[\d,]*(?:\.\d+)?", _number_words, text)
 
 
 def _number_words(match):
     """The voice drops digits, so write numbers out: 193 becomes one hundred and ninety-three."""
     if match[1]:
         return f"{num2words(int(match[1]))} {num2words(int(match[2]))}"
+    if match[3]:
+        return num2words(int(match[3]), to="ordinal")
     raw = match[0].rstrip(",")
     tail = match[0][len(raw):]
     plain = raw.replace(",", "")
