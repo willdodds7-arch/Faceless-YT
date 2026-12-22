@@ -1,12 +1,12 @@
 {
  "stage": "video",
  "attempt": 2,
- "reviewed_at": "2026-12-22T20:41:19+00:00",
- "content_hash": "63ba6f232852619f7375269543a105636dbe68b57a3ed65887c3df484e6790e9",
+ "reviewed_at": "2026-12-22T21:20:48+00:00",
+ "content_hash": "e582b095b76cbedabd3b79c17cc2af1787e01e68b9688d9258320a835d17cb73",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The captions match the reviewed script word for word (2,078 words). The dates, figures and quotes on screen match their claims, and the drawings show the null corrector, the chipped cap, the spacers and the flat edge as the report does."
+   "reason": "The captions match the reviewed script word for word (2,078 words). The dates, figures and quotes on screen match their claims, and the drawings show the null corrector, the chipped cap, the spacers and the flat edge as the report does. The fourth Short states nothing about the real case."
   },
   "rights": {
    "pass": true,
@@ -18,15 +18,15 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "Renewed for the new thumbnail; only metadata.json changed. It shows Hubble's primary mirror at Perkin-Elmer, as NASA's caption says (a4), with PERFECTLY WRONG and a red circle at the edge. The first 17 seconds say the mirror passed a test that was wrong in the same way, and by 58 seconds the script says it was too flat near the edge. The videos, captions and qc.json are unchanged. Each Short delivers its title."
+   "reason": "Renewed for the new thumbnail; only metadata.json changed. It shows Hubble's primary mirror at Perkin-Elmer, as NASA's caption says (a4), with PERFECTLY WRONG and a red circle at the edge. The first 17 seconds say the mirror passed a test that was wrong in the same way, and by 58 seconds the script says it was too flat near the edge. The videos, captions and qc.json are unchanged. Each Short delivers its title. Renewed for the new fourth Short, \"The most precise wrong clock in Australia\": it is what the title says and makes sense without the episode. It explains the clock before the joke turns on it. Sharelle and Wombat are not introduced, but the lines work without knowing them."
   },
   "disclosure": {
    "pass": true,
-   "reason": "There are no realistic AI-made scenes. The closing card says Tommy is made up and Hubble is not, and the description says the voice is computer generated."
+   "reason": "There are no realistic AI-made scenes. The closing card says Tommy is made up and Hubble is not, and the description says the voice is computer generated. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
   },
   "sound_and_picture": {
    "pass": true,
-   "reason": "\"Shed\" at 412.5 seconds is now clear: three speech recognisers were given five cuts each of the finished video and heard \"shed\" all 15 times. I could not check it by ear. Only that line was recorded again. The picture and voice before it match the first version, what follows is the same but 0.8 seconds earlier, and the Shorts and their captions are identical files. Hashes match qc.json, and my own measurements agree (600.9 seconds, -14.4 LUFS, no clipping, no overlapping captions). \"Hadn't set it\" is still usually heard as \"said it\", but the stamp and caption carry the meaning."
+   "reason": "\"Shed\" at 412.5 seconds is now clear: three speech recognisers were given five cuts each of the finished video and heard \"shed\" all 15 times. I could not check it by ear. Only that line was recorded again. The picture and voice before it match the first version, what follows is the same but 0.8 seconds earlier, and the Shorts and their captions are identical files. Hashes match qc.json, and my own measurements agree (600.9 seconds, -14.4 LUFS, no clipping, no overlapping captions). \"Hadn't set it\" is still usually heard as \"said it\", but the stamp and caption carry the meaning. Fourth Short: 51.9 seconds, -14.4 LUFS, no clipping, no overlapping captions, captions equal to the script, a second speech recogniser heard the story correctly apart from names and small slips, and I viewed it every two seconds. The other videos are the files already passed. \"Hadn't set it\", which the joke turns on, was heard correctly here and is also stamped on screen. The barbecue at 34 to 44 seconds is dark on a dark sky and hard to see, which is a small fault."
   }
  }
 }

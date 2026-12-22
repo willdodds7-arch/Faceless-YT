@@ -1,12 +1,12 @@
 {
  "stage": "video",
  "attempt": 1,
- "reviewed_at": "2026-12-22T20:23:22+00:00",
- "content_hash": "be2fa53191d056c01e86bee284121d05d29c630cf3d3a14bd4e49445bddf2ee9",
+ "reviewed_at": "2026-12-22T21:20:48+00:00",
+ "content_hash": "4affd7ce9e14d53ab13733bee2503b8399268f662fd5e2c19bbbf1779ecc8a6e",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The captions match the reviewed script word for word (2,371 words). I compared frames every 2.5 seconds, and closer around the mechanism, with the words over them. The g-switch is drawn correctly both ways: upright, the weight presses the spring onto the contact and the lamp lights, then goes out as the weight springs back; upside down, the weight lies at the bottom and never reaches the contact. The quote cards match their claims."
+   "reason": "The captions match the reviewed script word for word (2,371 words). I compared frames every 2.5 seconds, and closer around the mechanism, with the words over them. The g-switch is drawn correctly both ways: upright, the weight presses the spring onto the contact and the lamp lights, then goes out as the weight springs back; upside down, the weight lies at the bottom and never reaches the contact. The quote cards match their claims. The fourth Short states nothing about the real case."
   },
   "rights": {
    "pass": true,
@@ -18,15 +18,15 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "Renewed for the new thumbnail; the videos, captions and qc.json are unchanged. The thumbnail now shows NASA's photo of the crashed capsule (a1), circled in red, with the words DRAWN UPSIDE DOWN. The capsule is what the upside-down switches brought down, and they were inside it. The crash is shown and told in the first 25 seconds, the drawing error comes by 43.3 seconds, and the title's promise about checks by 51.9 seconds. The words and the capsule still read at 320 pixels wide. Each Short shows what its title says."
+   "reason": "Renewed for the new thumbnail; the videos, captions and qc.json are unchanged. The thumbnail now shows NASA's photo of the crashed capsule (a1), circled in red, with the words DRAWN UPSIDE DOWN. The capsule is what the upside-down switches brought down, and they were inside it. The crash is shown and told in the first 25 seconds, the drawing error comes by 43.3 seconds, and the title's promise about checks by 51.9 seconds. The words and the capsule still read at 320 pixels wide. Each Short shows what its title says. Renewed for the new fourth Short, \"Wombat and the frozen turkey\": it is what the title says and makes sense without the episode. It starts by introducing Wombat, sets up the bet, and ends on the pillow line."
   },
   "disclosure": {
    "pass": true,
-   "reason": "The animation, artist's concepts and practice catch are labelled on screen, and there are no realistic AI-made scenes. The closing line and card say Tommy is made up. The description says the voice is computer generated and modelled on a real person with permission. YouTube's help page exempts cloning one's own voice and does not mention a consenting other person's, so declaring it would be the cautious choice if the voice is not the channel owner's."
+   "reason": "The animation, artist's concepts and practice catch are labelled on screen, and there are no realistic AI-made scenes. The closing line and card say Tommy is made up. The description says the voice is computer generated and modelled on a real person with permission. YouTube's help page exempts cloning one's own voice and does not mention a consenting other person's, so declaring it would be the cautious choice if the voice is not the channel owner's. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
   },
   "sound_and_picture": {
    "pass": true,
-   "reason": "The files match the hashes in qc.json, and my own measurements agree: 717.3 seconds, -14.4 LUFS, Shorts -14.3 to -14.6, no clipping. A second speech recogniser heard the script with only small mishearings; it writes Sharelle as Cheryl or Sheryl, which is a matter of spelling a rare name. I checked the sound by measurement and recognition, not by ear. The caption overlaps I noted before are fixed: none are left in the full video, and its captions still equal the script. One small fault does not block: Short 3 has an empty picture area for about four seconds as its last joke starts."
+   "reason": "The files match the hashes in qc.json, and my own measurements agree: 717.3 seconds, -14.4 LUFS, Shorts -14.3 to -14.6, no clipping. A second speech recogniser heard the script with only small mishearings; it writes Sharelle as Cheryl or Sheryl, which is a matter of spelling a rare name. I checked the sound by measurement and recognition, not by ear. The caption overlaps I noted before are fixed: none are left in the full video, and its captions still equal the script. One small fault does not block: Short 3 has an empty picture area for about four seconds as its last joke starts. Fourth Short: 37.4 seconds, -14.3 LUFS, no clipping, no overlapping captions, captions equal to the script, a second speech recogniser heard the story correctly apart from names and small slips, and I viewed it every two seconds. The other videos are the files already passed."
   }
  }
 }
