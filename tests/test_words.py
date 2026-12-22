@@ -4,7 +4,7 @@ import pytest
 
 from channel.narrate import best_take
 from channel.show import build_long, build_short, captions
-from channel.words import align, fill_gaps, normalise
+from channel.words import align, fill_gaps, normalise, share_times
 
 
 @pytest.mark.parametrize("written, heard", [
@@ -132,3 +132,11 @@ def test_dates_are_spelled_out_for_the_voice():
 
     assert spoken_text("On the 23rd, at 7:28, 193 went.", {}) == "On the twenty-third, at seven twenty-eight, one hundred and ninety-three went."
     assert spoken_text("The 1st and the 30th.", {}) == "The first and the thirtieth."
+
+
+def test_words_heard_as_one_share_its_time():
+    words = [{"word": w, "start": a, "end": b} for w, a, b in [("about", 0, 1), ("223", 1, 3), ("million", 1, 3), ("dollars", 1, 3), ("on", 3, 4)]]
+    share_times(words)
+    assert (words[0]["end"], words[1]["start"], words[3]["end"], words[4]["start"]) == (1, 1, 3, 3)
+    assert all(a["end"] == b["start"] for a, b in zip(words, words[1:]))
+    assert words[1]["end"] - words[1]["start"] > words[2]["end"] - words[2]["start"]

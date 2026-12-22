@@ -211,6 +211,7 @@ def test_a_public_video_is_never_changed(ready, fake, youtube):
 def test_a_late_short_is_added_without_touching_the_rest(ready, fake, youtube):
     episode, build = ready
     first = publishing.publish(episode, build, FIRST, youtube)
+    assert main(["advance", str(episode)]) == 0 and status(episode) == "scheduled"
     for video in fake.videos.values():
         video["status"] = {"privacyStatus": "public"}
     before = json.dumps(fake.videos)

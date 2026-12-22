@@ -4,7 +4,7 @@ import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .checks import STORY_NOTICE, check_episode
+from .checks import ORDER, STORY_NOTICE, check_episode
 from .youtube import UPLOAD, YouTubeError
 
 EDUCATION = "27"
@@ -66,7 +66,7 @@ def publish(episode, build, first, youtube, now=None, only=None):
         raise YouTubeError("the publish time needs a time zone, such as 2027-01-07T15:00:00Z")
     if first < (now or datetime.now(timezone.utc)) + timedelta(hours=2):
         raise YouTubeError("the publish time must be at least two hours away")
-    if _read(episode, "state")["status"] != "video_passed":
+    if _read(episode, "state")["status"] not in (ORDER[3:] if only else ["video_passed"]):
         raise YouTubeError("only an episode whose status is video_passed can be published")
     problems = check_episode(episode)
     if problems:
