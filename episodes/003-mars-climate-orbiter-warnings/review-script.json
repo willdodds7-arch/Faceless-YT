@@ -1,0 +1,36 @@
+{
+ "stage": "script",
+ "attempt": 1,
+ "reviewed_at": "2026-12-22T10:13:59+00:00",
+ "content_hash": "177f1db5eeae1de0c8be025c100f57fa2c004d9234af648185771b9abe434356",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause."
+  },
+  "original_value": {
+   "pass": true,
+   "reason": "The board lists causes. The episode's own points are to watch the direction of the numbers and not each number (l50, l51, sc35), and that the same evidence gives the opposite answer when the question is turned round (l55, l56, sc39)."
+  },
+  "not_a_template": {
+   "pass": true,
+   "reason": "Compared with 001, 002 and 004. It opens on four falling numbers, starts from an answer viewers may already know, and has a different middle story (the wrong wedding). The closing callback to Glenn is shared and should vary in later episodes."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "I opened NASA's record for each picture. The workers in a1, a2 and a5 are masked, turned away or too small to recognise. The logos in a1 and a2 are on the spacecraft, in editorial use, and must not go in the thumbnail or promotion. The JPL-Caltech, MSSS and STScI credits match. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "No one was hurt, no one is blamed by name, and l60 explains the overstretched team fairly."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The title says that the units were not the worst mistake. That is a strong claim, but it is NASA's own science chief's view, given in l7 at word 128, about 51 seconds at 150 words a minute, next to the statement that the units were the root cause."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
+  }
+ }
+}

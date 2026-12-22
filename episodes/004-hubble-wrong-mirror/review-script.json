@@ -1,0 +1,36 @@
+{
+ "stage": "script",
+ "attempt": 1,
+ "reviewed_at": "2026-12-22T10:13:59+00:00",
+ "content_hash": "86da9de30a2d21c6ec58ebfff072e91114feed873ea93dc74129258942f1dd2f",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "The src1 and src3 quotes were matched with downloaded text, and src2 and src4 were confirmed on their pages. The faults I found at 6bea2ae are fixed: the NASA history pages on screen and in claims.json are now right (373, 374, 375 and 376), and sc47 and sc48 name the source that supports them. The lemon remark in l4 comes before the June announcement, as the history says. l52 says that the report only touches on the point."
+  },
+  "original_value": {
+   "pass": true,
+   "reason": "The report treats the rejected tests one at a time. The episode's own points are that two differently built rough tests agreeing is strong evidence (l52, marked as its own reading in sc38), and that a coarse tool is enough for a large error (l51, sc37)."
+  },
+  "not_a_template": {
+   "pass": true,
+   "reason": "Compared with 001, 002 and 003. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The closing callback to Glenn is shared and should vary in later episodes."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "The IMAX picture, which NASA credits to NASA, the Smithsonian Institution and Lockheed, is replaced by S31-76-026, a crew photo with no third-party credit in its NASA record. I viewed every picture with its crop: people are masked, in helmets or out of frame. The STScI credit is given. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "No one was hurt. The official who stuttered and the senators are unnamed and treated kindly, and the fault is put on the reliance on one device."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The title and thumbnail promise a mirror polished perfectly to the wrong shape. l1 and l2 deliver that by word 62, about 25 seconds at 150 words a minute."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
+  }
+ }
+}
