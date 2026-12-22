@@ -566,6 +566,16 @@
       "at": "l11:parrot",
       "size": 76,
       "rot": 0.03
+     },
+     {
+      "kind": "note",
+      "text": "hello",
+      "x": 1000,
+      "y": 300,
+      "at": "l11:tommy",
+      "size": 110,
+      "rot": -0.03,
+      "until": "l11:strangers"
      }
     ],
     "full": true,
@@ -1602,6 +1612,16 @@
       "width": 9
      },
      {
+      "kind": "note",
+      "text": "the clock",
+      "x": 1220,
+      "y": 240,
+      "at": "l33:tell",
+      "size": 100,
+      "rot": -0.02,
+      "until": "l34:laboratory"
+     },
+     {
       "kind": "prop",
       "name": "labclock",
       "x": 1180,
@@ -2532,14 +2552,14 @@
       "y": 560,
       "r": 7,
       "fill": "ink",
-      "at": "l51:flea"
+      "at": "l51:hunting"
      },
      {
       "kind": "label",
       "text": "a flea",
       "x": 900,
       "y": 480,
-      "at": "l51:flea",
+      "at": "l51:hunting",
       "note": true,
       "size": 66,
       "lx": 900,
