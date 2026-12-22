@@ -50,6 +50,111 @@
       "type": "string",
       "pattern": "^sc[0-9]+$",
       "description": "The cutaway scene whose drawing appears on the thumbnail."
+    },
+    "thumbnail_photo": {
+      "type": "object",
+      "description": "A real picture from assets.json to show on the thumbnail in place of the drawing, with red marks. Numbers are shares of the picture, from 0 to 1.",
+      "additionalProperties": false,
+      "required": [
+        "asset",
+        "marks"
+      ],
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "crop": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "description": "Left, top, right and bottom of the part to keep."
+        },
+        "marks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "x",
+                  "y",
+                  "rx",
+                  "ry"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "circle"
+                  },
+                  "x": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "rx": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "ry": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "x1",
+                  "y1",
+                  "x2",
+                  "y2"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "arrow"
+                  },
+                  "x1": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y1": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "x2": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y2": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
     }
   }
 }

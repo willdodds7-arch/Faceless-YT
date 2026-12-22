@@ -13,5 +13,30 @@
  "thumbnail_text": "DRAWN UPSIDE DOWN",
  "thumbnail_scene": "sc31",
  "contains_realistic_ai_scenes": false,
- "narration_notice": "The host is a computer generated voice, not a real person speaking live."
+ "narration_notice": "The host is a computer generated voice, not a real person speaking live.",
+ "thumbnail_photo": {
+  "asset": "a1",
+  "crop": [
+   0.34,
+   0.05,
+   0.96,
+   0.87
+  ],
+  "marks": [
+   {
+    "kind": "circle",
+    "x": 0.35,
+    "y": 0.68,
+    "rx": 0.32,
+    "ry": 0.19
+   },
+   {
+    "kind": "arrow",
+    "x1": 0.08,
+    "y1": 0.2,
+    "x2": 0.22,
+    "y2": 0.47
+   }
+  ]
+ }
 }
