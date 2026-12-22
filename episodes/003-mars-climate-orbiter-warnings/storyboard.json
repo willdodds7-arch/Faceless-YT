@@ -2248,6 +2248,102 @@
    }
   },
   {
+   "id": "sc55",
+   "type": "sketch",
+   "line_ids": [
+    "l78"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "tent",
+      "x": 1250,
+      "y": 950,
+      "s": 1.35
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 900,
+      "y": 958,
+      "who": "darryl",
+      "s": 1.05,
+      "gesture": "shrug",
+      "at": "l78:darryl",
+      "until": "l78:danced"
+     },
+     {
+      "kind": "note",
+      "text": "don't be rude",
+      "x": 1080,
+      "y": 260,
+      "at": "l78:rude",
+      "size": 80,
+      "rot": 0.03,
+      "until": "l78:danced"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1000,
+      "y": 958,
+      "who": "bev",
+      "s": 1.1,
+      "gesture": "wave",
+      "mouth": "grin",
+      "at": "l78:danced"
+     },
+     {
+      "kind": "note",
+      "text": "Bev",
+      "x": 1000,
+      "y": 300,
+      "at": "l78:bev",
+      "size": 100,
+      "rot": -0.03,
+      "until": "l78:anything"
+     },
+     {
+      "kind": "note",
+      "text": "anything on paper?",
+      "x": 1330,
+      "y": 260,
+      "at": "l78:anything",
+      "size": 84,
+      "rot": 0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l78:danced",
+       "gesture": "clap"
+      },
+      {
+       "at": "l78:sorry",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "sc32",
    "type": "sketch",
    "line_ids": [
@@ -3023,7 +3119,8 @@
    "type": "sketch",
    "line_ids": [
     "l58",
-    "l59"
+    "l59",
+    "l79"
    ],
    "asset_ids": [],
    "data": {
@@ -3064,6 +3161,15 @@
       "width": 20,
       "head": 52,
       "at": "l59:milk"
+     },
+     {
+      "kind": "note",
+      "text": "I mean it, Tommy",
+      "x": 1610,
+      "y": 420,
+      "at": "l79:mean",
+      "size": 84,
+      "rot": 0.04
      }
     ],
     "full": true,
@@ -3082,6 +3188,10 @@
       {
        "at": "l59",
        "gesture": "shrug"
+      },
+      {
+       "at": "l79:thought",
+       "gesture": "think"
       }
      ]
     }
@@ -3246,7 +3356,8 @@
    "id": "sc45",
    "type": "sketch",
    "line_ids": [
-    "l63"
+    "l63",
+    "l80"
    ],
    "asset_ids": [],
    "data": {
@@ -3290,6 +3401,15 @@
       "y": 230,
       "at": "l63:routine",
       "size": 130
+     },
+     {
+      "kind": "note",
+      "text": "letterbox: retired",
+      "x": 860,
+      "y": 420,
+      "at": "l80:letterbox",
+      "size": 80,
+      "rot": -0.03
      }
     ],
     "full": true,

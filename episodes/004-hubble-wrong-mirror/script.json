@@ -313,6 +313,12 @@
    "claim_ids": []
   },
   {
+   "id": "l80",
+   "text": "I knocked on my neighbour's door, and told him that his rooster was broken. He said, Tommy, it's three in the morning. I said, mate, that's exactly what the rooster said.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
    "id": "l40",
    "text": "On the Saturday, I went to a barbecue at the bowls club. I got there at two in the morning. And Wombat was there.",
    "kind": "story",
@@ -558,6 +564,12 @@
    "kind": "story",
    "claim_ids": [],
    "beat": true
+  },
+  {
+   "id": "l81",
+   "text": "And I worked that out quite slowly.",
+   "kind": "story",
+   "claim_ids": []
   },
   {
    "id": "l69",
