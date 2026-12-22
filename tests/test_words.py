@@ -1,3 +1,4 @@
+import re
 import numpy as np
 import pytest
 
@@ -106,3 +107,9 @@ def test_private_voice_speaks_poor_lines_again(tmp_path, monkeypatch):
     narrate.record_private(jobs, speak, lambda audio, rate: heard(words[float(audio[0])]))
     assert calls == [["Nobody looked.", "It fell eighty feet."], ["It fell eighty feet."]]
     assert "80" in (tmp_path / "a.json").read_text()
+
+
+def test_captions_never_overlap():
+    words = [{"word": w, "start": i * 0.3, "end": i * 0.3 + 0.3} for i, w in enumerate(["seven"] * 60)]
+    times = re.findall(r"(\S+) --> (\S+)", captions([{"words": words[:30]}, {"words": words[30:]}]))
+    assert len(times) > 2 and all(end <= start for (_, end), (start, _) in zip(times, times[1:]))

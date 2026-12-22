@@ -122,5 +122,8 @@ def captions(cues, limit=42):
         if len(text) > limit:
             split = min(range(1, len(words)), key=lambda i: abs(len(" ".join(words[:i])) - len(text) / 2))
             text = " ".join(words[:split]) + "\n" + " ".join(words[split:])
-        out.append(f"{number}\n{stamp(group[0]['start'])} --> {stamp(group[-1]['end'] + 0.15)}\n{text}\n")
+        end = group[-1]["end"] + 0.15
+        if number < len(blocks):
+            end = min(end, blocks[number][0]["start"])  # Two captions must never show at once.
+        out.append(f"{number}\n{stamp(group[0]['start'])} --> {stamp(end)}\n{text}\n")
     return "\n".join(out)
