@@ -1,0 +1,2581 @@
+{
+ "scenes": [
+  {
+   "id": "sc1",
+   "type": "map",
+   "line_ids": [
+    "l1",
+    "l2"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "September 8, 2004",
+    "source": "NASA/JPL; Genesis Mishap Investigation Board",
+    "region": "us",
+    "bounds": [
+     -125,
+     31,
+     -101,
+     49.5
+    ],
+    "points": [
+     {
+      "lonlat": [
+       -113.2,
+       40.1
+      ],
+      "label": "Utah Test and Training Range"
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       -124.5,
+       44.6
+      ],
+      [
+       -119,
+       42.6
+      ],
+      [
+       -113.2,
+       40.1
+      ]
+     ],
+     "at": "l2",
+     "dur": 3.5
+    }
+   }
+  },
+  {
+   "id": "sc2",
+   "type": "archive_image",
+   "line_ids": [
+    "l3",
+    "l4"
+   ],
+   "asset_ids": [
+    "a1"
+   ],
+   "data": {
+    "caption": "The Genesis sample return capsule, Utah, 2004",
+    "focus": [
+     0.5,
+     0.62
+    ]
+   }
+  },
+  {
+   "id": "sc3",
+   "type": "statement",
+   "line_ids": [
+    "l5"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "Nothing in the capsule had broken.",
+    "sub": "So why did it fall?",
+    "sub_at": "l5:fine"
+   }
+  },
+  {
+   "id": "sc4",
+   "type": "cutaway",
+   "line_ids": [
+    "l6",
+    "l7"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "rect",
+      "x": 200.0,
+      "y": 220.0,
+      "w": 200.0,
+      "h": 560.0,
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "rect",
+      "x": 200.0,
+      "y": 740.0,
+      "w": 200.0,
+      "h": 40.0,
+      "fill": "blue",
+      "width": 6
+     },
+     {
+      "kind": "line",
+      "x1": 300.0,
+      "y1": 740.0,
+      "x2": 300.0,
+      "y2": 605.0,
+      "tone": "blue",
+      "width": 14.0
+     },
+     {
+      "kind": "spring",
+      "x1": 300.0,
+      "y1": 740.0,
+      "x2": 300.0,
+      "y2": 470.0,
+      "turns": 7,
+      "coil": 46.0,
+      "width": 5
+     },
+     {
+      "kind": "rect",
+      "x": 218.0,
+      "y": 350.0,
+      "w": 164.0,
+      "h": 120.0,
+      "fill": "ink"
+     },
+     {
+      "kind": "rect",
+      "x": 600.0,
+      "y": 220.0,
+      "w": 200.0,
+      "h": 560.0,
+      "fill": "sheet",
+      "width": 6,
+      "at": "l7"
+     },
+     {
+      "kind": "rect",
+      "x": 600.0,
+      "y": 220.0,
+      "w": 200.0,
+      "h": 40.0,
+      "fill": "blue",
+      "width": 6,
+      "at": "l7"
+     },
+     {
+      "kind": "line",
+      "x1": 700.0,
+      "y1": 260.0,
+      "x2": 700.0,
+      "y2": 395.0,
+      "tone": "blue",
+      "width": 14.0,
+      "at": "l7"
+     },
+     {
+      "kind": "spring",
+      "x1": 700.0,
+      "y1": 260.0,
+      "x2": 700.0,
+      "y2": 530.0,
+      "turns": 7,
+      "coil": 46.0,
+      "width": 5,
+      "at": "l7"
+     },
+     {
+      "kind": "rect",
+      "x": 618.0,
+      "y": 530.0,
+      "w": 164.0,
+      "h": 120.0,
+      "fill": "ink",
+      "at": "l7"
+     },
+     {
+      "kind": "label",
+      "x": 300,
+      "y": 140,
+      "text": "As intended",
+      "tone": "blue"
+     },
+     {
+      "kind": "label",
+      "x": 700,
+      "y": 140,
+      "text": "As drawn",
+      "tone": "alert",
+      "at": "l7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc5",
+   "type": "statement",
+   "line_ids": [
+    "l8"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "The question nobody asked",
+    "sub": "Load Path, episode 1: Genesis",
+    "sub_at": "l8:again"
+   }
+  },
+  {
+   "id": "sc6",
+   "type": "archive_image",
+   "line_ids": [
+    "l9",
+    "l10"
+   ],
+   "asset_ids": [
+    "a2"
+   ],
+   "data": {
+    "caption": "Artist's concept of the Genesis spacecraft",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "id": "sc7",
+   "type": "cutaway",
+   "line_ids": [
+    "l11",
+    "l12"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Catching the solar wind",
+    "source": "NASA/JPL",
+    "items": [
+     {
+      "kind": "path",
+      "d": "M230 134L313 182L313 278L230 326L147 278L147 182Z",
+      "fill": "steel",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M410 134L493 182L493 278L410 326L327 278L327 182Z",
+      "fill": "sheet",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M590 134L673 182L673 278L590 326L507 278L507 182Z",
+      "fill": "line",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M770 134L853 182L853 278L770 326L687 278L687 182Z",
+      "fill": "steel",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M320 290L403 338L403 434L320 482L237 434L237 338Z",
+      "fill": "sheet",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M500 290L583 338L583 434L500 482L417 434L417 338Z",
+      "fill": "line",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M680 290L763 338L763 434L680 482L597 434L597 338Z",
+      "fill": "steel",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M230 446L313 494L313 590L230 638L147 590L147 494Z",
+      "fill": "line",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M410 446L493 494L493 590L410 638L327 590L327 494Z",
+      "fill": "steel",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M590 446L673 494L673 590L590 638L507 590L507 494Z",
+      "fill": "steel",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M770 446L853 494L853 590L770 638L687 590L687 494Z",
+      "fill": "sheet",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M320 602L403 650L403 746L320 794L237 746L237 650Z",
+      "fill": "steel",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M500 602L583 650L583 746L500 794L417 746L417 650Z",
+      "fill": "steel",
+      "width": 4
+     },
+     {
+      "kind": "path",
+      "d": "M680 602L763 650L763 746L680 794L597 746L597 650Z",
+      "fill": "sheet",
+      "width": 4
+     },
+     {
+      "kind": "arrow",
+      "x1": -40,
+      "y1": 230,
+      "x2": 120,
+      "y2": 230,
+      "width": 8,
+      "head": 30,
+      "tone": "alert",
+      "at": 0.4
+     },
+     {
+      "kind": "arrow",
+      "x1": 50,
+      "y1": 386,
+      "x2": 210,
+      "y2": 386,
+      "width": 8,
+      "head": 30,
+      "tone": "alert",
+      "at": 0.9
+     },
+     {
+      "kind": "arrow",
+      "x1": -40,
+      "y1": 542,
+      "x2": 120,
+      "y2": 542,
+      "width": 8,
+      "head": 30,
+      "tone": "alert",
+      "at": 1.4
+     },
+     {
+      "kind": "arrow",
+      "x1": 50,
+      "y1": 698,
+      "x2": 210,
+      "y2": 698,
+      "width": 8,
+      "head": 30,
+      "tone": "alert",
+      "at": 1.9
+     }
+    ],
+    "notes": [
+     {
+      "text": "Hexagonal collector tiles",
+      "at": "l12",
+      "big": true
+     },
+     {
+      "text": "Silicon, gold, sapphire, diamond and other very pure materials",
+      "at": "l12:silicon"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc8",
+   "type": "statement",
+   "line_ids": [
+    "l13",
+    "l14"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "887 days",
+    "sub": "The first material collected from beyond the Moon",
+    "sub_at": "l14:first",
+    "size": 260
+   }
+  },
+  {
+   "id": "sc9",
+   "type": "cutaway",
+   "line_ids": [
+    "l15",
+    "l16"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Why not just land?",
+    "source": "NASA/JPL",
+    "items": [
+     {
+      "kind": "path",
+      "d": "M155 430L350 223L650 223L845 430Z",
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "path",
+      "d": "M144 430Q500 672 856 430Z",
+      "fill": "ink",
+      "width": 6
+     },
+     {
+      "kind": "line",
+      "x1": 80,
+      "y1": 800,
+      "x2": 920,
+      "y2": 800,
+      "width": 8
+     },
+     {
+      "kind": "path",
+      "d": "M120 860L200 800M300 860L380 800M480 860L560 800M660 860L740 800M840 860L920 800",
+      "width": 4
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 600,
+      "x2": 500,
+      "y2": 770,
+      "width": 12,
+      "head": 40,
+      "tone": "alert",
+      "at": "l15:landing"
+     }
+    ],
+    "notes": [
+     {
+      "text": "A bump could crack the tiles",
+      "at": "l15:brittle"
+     },
+     {
+      "text": "So: no landing at all",
+      "at": "l16",
+      "big": true,
+      "tone": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc10",
+   "type": "cutaway",
+   "line_ids": [
+    "l17",
+    "l18"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The catch",
+    "source": "NASA/JPL",
+    "items": [
+     {
+      "kind": "path",
+      "d": "M250 260Q500 60 750 260Q500 190 250 260Z",
+      "fill": "sheet",
+      "width": 6,
+      "at": "l17:wing"
+     },
+     {
+      "kind": "line",
+      "x1": 250,
+      "y1": 260,
+      "x2": 440,
+      "y2": 560,
+      "width": 3,
+      "at": "l17:wing"
+     },
+     {
+      "kind": "line",
+      "x1": 750,
+      "y1": 260,
+      "x2": 560,
+      "y2": 560,
+      "width": 3,
+      "at": "l17:wing"
+     },
+     {
+      "kind": "line",
+      "x1": 500,
+      "y1": 215,
+      "x2": 500,
+      "y2": 560,
+      "width": 3,
+      "at": "l17:wing"
+     },
+     {
+      "kind": "path",
+      "d": "M365 680L442 599L558 599L635 680Z",
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "path",
+      "d": "M360 680Q500 774 640 680Z",
+      "fill": "ink",
+      "width": 6
+     },
+     {
+      "kind": "arrow",
+      "x1": 60,
+      "y1": 330,
+      "x2": 215,
+      "y2": 280,
+      "width": 12,
+      "head": 40,
+      "tone": "blue",
+      "at": "l18"
+     },
+     {
+      "kind": "label",
+      "x": 120,
+      "y": 400,
+      "text": "Helicopter",
+      "tone": "blue",
+      "at": "l18",
+      "w": 260
+     }
+    ],
+    "notes": [
+     {
+      "text": "18.5-foot pole with a hook",
+      "at": "l18:hook"
+     },
+     {
+      "text": "About five chances to make the catch",
+      "at": "l18:pick"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc11",
+   "type": "statement",
+   "line_ids": [
+    "l19"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "“Former military aviators and Hollywood stunt pilots”",
+    "sub": "NASA/JPL, describing the helicopter crews",
+    "size": 120
+   }
+  },
+  {
+   "id": "sc12",
+   "type": "cutaway",
+   "line_ids": [
+    "l20"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "What the catch depended on",
+    "source": "Mishap Investigation Board, sections 1.0 and 4.0",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 180,
+      "y": 90,
+      "w": 640,
+      "h": 130,
+      "fill": "sheet"
+     },
+     {
+      "kind": "label",
+      "x": 500,
+      "y": 155,
+      "text": "The catch"
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 340,
+      "x2": 500,
+      "y2": 230,
+      "width": 8,
+      "head": 40
+     },
+     {
+      "kind": "rect",
+      "x": 180,
+      "y": 350,
+      "w": 640,
+      "h": 130,
+      "fill": "sheet"
+     },
+     {
+      "kind": "label",
+      "x": 500,
+      "y": 415,
+      "text": "First parachute"
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 600,
+      "x2": 500,
+      "y2": 490,
+      "width": 8,
+      "head": 40,
+      "at": "l20:depended"
+     },
+     {
+      "kind": "rect",
+      "x": 180,
+      "y": 610,
+      "w": 640,
+      "h": 130,
+      "fill": "sheet",
+      "tone": "alert",
+      "at": "l20:something"
+     },
+     {
+      "kind": "label",
+      "x": 500,
+      "y": 675,
+      "text": "A tiny switch",
+      "tone": "alert",
+      "at": "l20:something"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc13",
+   "type": "cutaway",
+   "line_ids": [
+    "l21",
+    "l22"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Feeling the moment",
+    "items": [
+     {
+      "kind": "path",
+      "d": "M140 430L344 214L656 214L860 430Z",
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "path",
+      "d": "M128 430Q500 682 872 430Z",
+      "fill": "ink",
+      "width": 6
+     },
+     {
+      "kind": "arrow",
+      "x1": 200,
+      "y1": 900,
+      "x2": 200,
+      "y2": 640,
+      "width": 12,
+      "head": 40,
+      "tone": "blue",
+      "at": "l22"
+     },
+     {
+      "kind": "arrow",
+      "x1": 800,
+      "y1": 900,
+      "x2": 800,
+      "y2": 640,
+      "width": 12,
+      "head": 40,
+      "tone": "blue",
+      "at": "l22"
+     },
+     {
+      "kind": "label",
+      "x": 500,
+      "y": 900,
+      "text": "Air pushes up",
+      "tone": "blue",
+      "at": "l22",
+      "w": 420
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 300,
+      "x2": 500,
+      "y2": 470,
+      "width": 12,
+      "head": 40,
+      "tone": "alert",
+      "at": "l22:thrown"
+     },
+     {
+      "kind": "label",
+      "x": 500,
+      "y": 170,
+      "text": "Contents pushed down",
+      "tone": "alert",
+      "at": "l22:thrown",
+      "w": 700
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc14",
+   "type": "cutaway",
+   "line_ids": [
+    "l23",
+    "l24",
+    "l25"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "How a g-switch works",
+    "source": "Mishap Investigation Board, section 1.0(e)",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 400.0,
+      "y": 200.0,
+      "w": 200.0,
+      "h": 560.0,
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "rect",
+      "x": 400.0,
+      "y": 720.0,
+      "w": 200.0,
+      "h": 40.0,
+      "fill": "blue",
+      "width": 6
+     },
+     {
+      "kind": "line",
+      "x1": 500.0,
+      "y1": 720.0,
+      "x2": 500.0,
+      "y2": 585.0,
+      "tone": "blue",
+      "width": 14.0
+     },
+     {
+      "kind": "spring",
+      "x1": 500.0,
+      "y1": 720.0,
+      "x2": 500.0,
+      "y2": 450.0,
+      "turns": 7,
+      "coil": 46.0,
+      "width": 5,
+      "squeeze": [
+       {
+        "at": "l24:presses",
+        "dy": 130.0,
+        "dur": 0.9
+       }
+      ]
+     },
+     {
+      "kind": "rect",
+      "x": 418.0,
+      "y": 330.0,
+      "w": 164.0,
+      "h": 120.0,
+      "fill": "ink",
+      "move": [
+       {
+        "at": "l24:presses",
+        "dy": 130.0,
+        "dur": 0.9
+       }
+      ]
+     },
+     {
+      "kind": "label",
+      "x": 800,
+      "y": 330,
+      "text": "Weight",
+      "at": "l23:weight",
+      "until": "l24:presses",
+      "lx": 720,
+      "ly": 330,
+      "tx": 585,
+      "ty": 380,
+      "w": 240
+     },
+     {
+      "kind": "label",
+      "x": 210,
+      "y": 600,
+      "text": "Spring",
+      "at": "l23:spring",
+      "lx": 290,
+      "ly": 600,
+      "tx": 450,
+      "ty": 600,
+      "w": 240
+     },
+     {
+      "kind": "label",
+      "x": 800,
+      "y": 800,
+      "text": "Contact",
+      "tone": "blue",
+      "at": "l24:contact",
+      "lx": 715,
+      "ly": 800,
+      "tx": 600,
+      "ty": 742,
+      "w": 240
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 30,
+      "x2": 500,
+      "y2": 180,
+      "width": 12,
+      "head": 40,
+      "tone": "alert",
+      "at": "l24"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Smaller than the metal band on a pencil",
+      "at": "l23:tiny"
+     },
+     {
+      "text": "3 g",
+      "at": "l24:three",
+      "big": true,
+      "tone": "alert"
+     },
+     {
+      "text": "The weight touches the contact",
+      "at": "l24:touches"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc15",
+   "type": "cutaway",
+   "line_ids": [
+    "l26",
+    "l27"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The signal is the release",
+    "source": "Mishap Investigation Board, section 1.0(e) and table 1",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 400.0,
+      "y": 200.0,
+      "w": 200.0,
+      "h": 560.0,
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "rect",
+      "x": 400.0,
+      "y": 720.0,
+      "w": 200.0,
+      "h": 40.0,
+      "fill": "blue",
+      "width": 6
+     },
+     {
+      "kind": "line",
+      "x1": 500.0,
+      "y1": 720.0,
+      "x2": 500.0,
+      "y2": 585.0,
+      "tone": "blue",
+      "width": 14.0
+     },
+     {
+      "kind": "spring",
+      "x1": 500.0,
+      "y1": 720.0,
+      "x2": 500.0,
+      "y2": 450.0,
+      "turns": 7,
+      "coil": 46.0,
+      "width": 5,
+      "squeeze": [
+       {
+        "at": "l26:springs",
+        "dy": -130.0,
+        "dur": 0.9
+       }
+      ]
+     },
+     {
+      "kind": "rect",
+      "x": 418.0,
+      "y": 330.0,
+      "w": 164.0,
+      "h": 120.0,
+      "fill": "ink",
+      "move": [
+       {
+        "at": "l26:springs",
+        "dy": -130.0,
+        "dur": 0.9
+       }
+      ]
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 30,
+      "x2": 500,
+      "y2": 180,
+      "width": 12,
+      "head": 40,
+      "tone": "alert",
+      "until": "l26:fades"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Force drops below 3 g",
+      "at": "l26:fades"
+     },
+     {
+      "text": "Contact breaks, clock starts",
+      "at": "l26:breaks"
+     },
+     {
+      "text": "5.7 seconds",
+      "at": "l27:5.7",
+      "big": true,
+      "tone": "blue"
+     },
+     {
+      "text": "First parachute fires",
+      "at": "l27:mortar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc16",
+   "type": "statement",
+   "line_ids": [
+    "l28",
+    "l29"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "One weight. One spring. One contact.",
+    "sub": "And one right way up.",
+    "sub_at": "l29:right"
+   }
+  },
+  {
+   "id": "sc17",
+   "type": "chart",
+   "line_ids": [
+    "l30",
+    "l31",
+    "l32"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The last few minutes",
+    "source": "NASA/JPL; Mishap Investigation Board, section 2.0",
+    "unit": "feet",
+    "bars": [
+     {
+      "label": "Tracking picks it up",
+      "value": 300000,
+      "display": "300,000 ft",
+      "tone": "blue",
+      "at": "l30:tracking"
+     },
+     {
+      "label": "First parachute due",
+      "value": 108000,
+      "display": "108,000 ft",
+      "tone": "alert",
+      "at": "l31"
+     },
+     {
+      "label": "Second parachute due",
+      "value": 20000,
+      "display": "20,000 ft",
+      "tone": "muted",
+      "at": "l32:Nothing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc18",
+   "type": "cutaway",
+   "line_ids": [
+    "l33"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "No parachute",
+    "source": "Mishap Investigation Board, executive summary",
+    "items": [
+     {
+      "kind": "path",
+      "d": "M260 400L396 256L604 256L740 400Z",
+      "fill": "sheet",
+      "width": 6,
+      "pivot": [
+       500,
+       400
+      ],
+      "move": [
+       {
+        "at": 0.2,
+        "rotate": 300,
+        "dy": 160,
+        "dur": 5
+       }
+      ]
+     },
+     {
+      "kind": "path",
+      "d": "M252 400Q500 568 748 400Z",
+      "fill": "ink",
+      "width": 6,
+      "pivot": [
+       500,
+       400
+      ],
+      "move": [
+       {
+        "at": 0.2,
+        "rotate": 300,
+        "dy": 160,
+        "dur": 5
+       }
+      ]
+     },
+     {
+      "kind": "arrow",
+      "x1": 860,
+      "y1": 150,
+      "x2": 860,
+      "y2": 800,
+      "width": 12,
+      "head": 40,
+      "tone": "alert",
+      "at": 0.4
+     }
+    ],
+    "notes": [
+     {
+      "text": "193 mph at the ground",
+      "at": "l33:falling",
+      "big": true,
+      "tone": "alert"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc19",
+   "type": "archive_image",
+   "line_ids": [
+    "l34",
+    "l35"
+   ],
+   "asset_ids": [
+    "a1"
+   ],
+   "data": {
+    "caption": "Impact site, Utah Test and Training Range",
+    "focus": [
+     0.45,
+     0.7
+    ],
+    "push": 0.16
+   }
+  },
+  {
+   "id": "sc20",
+   "type": "timeline",
+   "line_ids": [
+    "l36",
+    "l37"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "What the board ruled out",
+    "source": "Mishap Investigation Board, sections 4.1 to 4.4",
+    "even": true,
+    "events": [
+     {
+      "pos": 1,
+      "date": "Battery",
+      "label": "Unlikely or not credible",
+      "at": "l36:battery",
+      "tone": "muted"
+     },
+     {
+      "pos": 2,
+      "date": "Charges",
+      "label": "Not credible",
+      "at": "l36:explosive",
+      "tone": "muted"
+     },
+     {
+      "pos": 3,
+      "date": "Switches",
+      "label": "Compare them with the drawings",
+      "at": "l37",
+      "tone": "alert"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc21",
+   "type": "statement",
+   "line_ids": [
+    "l38"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "The switches matched the drawing. The drawing was wrong.",
+    "tone": "alert"
+   }
+  },
+  {
+   "id": "sc22",
+   "type": "cutaway",
+   "line_ids": [
+    "l39",
+    "l40",
+    "l41"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The same switch, upside down",
+    "source": "Mishap Investigation Board, section 4.1",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 400.0,
+      "y": 200.0,
+      "w": 200.0,
+      "h": 560.0,
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "rect",
+      "x": 400.0,
+      "y": 200.0,
+      "w": 200.0,
+      "h": 40.0,
+      "fill": "blue",
+      "width": 6
+     },
+     {
+      "kind": "line",
+      "x1": 500.0,
+      "y1": 240.0,
+      "x2": 500.0,
+      "y2": 375.0,
+      "tone": "blue",
+      "width": 14.0
+     },
+     {
+      "kind": "spring",
+      "x1": 500.0,
+      "y1": 240.0,
+      "x2": 500.0,
+      "y2": 510.0,
+      "turns": 7,
+      "coil": 46.0,
+      "width": 5
+     },
+     {
+      "kind": "rect",
+      "x": 418.0,
+      "y": 510.0,
+      "w": 164.0,
+      "h": 120.0,
+      "fill": "ink"
+     },
+     {
+      "kind": "label",
+      "x": 800,
+      "y": 240,
+      "text": "Contact",
+      "tone": "blue",
+      "at": "l39:contact",
+      "lx": 715,
+      "ly": 240,
+      "tx": 600,
+      "ty": 218,
+      "w": 240
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 30,
+      "x2": 500,
+      "y2": 180,
+      "width": 12,
+      "head": 40,
+      "tone": "alert",
+      "at": "l39:force"
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 790,
+      "x2": 500,
+      "y2": 940,
+      "width": 12,
+      "head": 40,
+      "tone": "alert",
+      "at": "l40:harder"
+     },
+     {
+      "kind": "label",
+      "x": 800,
+      "y": 560,
+      "text": "Weight",
+      "at": "l40",
+      "lx": 720,
+      "ly": 560,
+      "tx": 585,
+      "ty": 570,
+      "w": 240
+     }
+    ],
+    "notes": [
+     {
+      "text": "Impossible for the weight to compress the spring",
+      "at": "l41"
+     },
+     {
+      "text": "No contact",
+      "at": "l41:touch",
+      "big": true,
+      "tone": "alert"
+     },
+     {
+      "text": "No signal, no parachute",
+      "at": "l41:home"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc23",
+   "type": "cutaway",
+   "line_ids": [
+    "l42",
+    "l43"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "One of these is upside down",
+    "source": "Simplified drawing, not to scale",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 230,
+      "y": 220,
+      "w": 180,
+      "h": 520,
+      "fill": "steel",
+      "width": 6,
+      "r": 20
+     },
+     {
+      "kind": "rect",
+      "x": 230,
+      "y": 220,
+      "w": 180,
+      "h": 60,
+      "fill": "line",
+      "width": 6,
+      "r": 20
+     },
+     {
+      "kind": "line",
+      "x1": 280,
+      "y1": 740,
+      "x2": 280,
+      "y2": 860,
+      "width": 6
+     },
+     {
+      "kind": "line",
+      "x1": 360,
+      "y1": 740,
+      "x2": 360,
+      "y2": 860,
+      "width": 6
+     },
+     {
+      "kind": "rect",
+      "x": 590,
+      "y": 220,
+      "w": 180,
+      "h": 520,
+      "fill": "steel",
+      "width": 6,
+      "r": 20
+     },
+     {
+      "kind": "rect",
+      "x": 590,
+      "y": 220,
+      "w": 180,
+      "h": 60,
+      "fill": "line",
+      "width": 6,
+      "r": 20
+     },
+     {
+      "kind": "line",
+      "x1": 640,
+      "y1": 740,
+      "x2": 640,
+      "y2": 860,
+      "width": 6
+     },
+     {
+      "kind": "line",
+      "x1": 720,
+      "y1": 740,
+      "x2": 720,
+      "y2": 860,
+      "width": 6
+     },
+     {
+      "kind": "label",
+      "x": 320,
+      "y": 480,
+      "text": "?",
+      "size": 150,
+      "display": true
+     },
+     {
+      "kind": "label",
+      "x": 680,
+      "y": 480,
+      "text": "?",
+      "size": 150,
+      "display": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc24",
+   "type": "cutaway",
+   "line_ids": [
+    "l44",
+    "l45"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Four switches, one design",
+    "source": "Mishap Investigation Board, sections 1.0(e) and 4.1",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 90,
+      "y": 180,
+      "w": 380,
+      "h": 420,
+      "fill": "steel"
+     },
+     {
+      "kind": "rect",
+      "x": 530,
+      "y": 180,
+      "w": 380,
+      "h": 420,
+      "fill": "steel"
+     },
+     {
+      "kind": "label",
+      "x": 280,
+      "y": 130,
+      "text": "Box A"
+     },
+     {
+      "kind": "label",
+      "x": 720,
+      "y": 130,
+      "text": "Box B"
+     },
+     {
+      "kind": "rect",
+      "x": 148.0,
+      "y": 270.0,
+      "w": 84.0,
+      "h": 235.2,
+      "fill": "sheet",
+      "width": 6,
+      "at": "l44:two"
+     },
+     {
+      "kind": "rect",
+      "x": 148.0,
+      "y": 270.0,
+      "w": 84.0,
+      "h": 16.8,
+      "fill": "blue",
+      "width": 6,
+      "at": "l44:two"
+     },
+     {
+      "kind": "line",
+      "x1": 190.0,
+      "y1": 286.8,
+      "x2": 190.0,
+      "y2": 343.5,
+      "tone": "blue",
+      "width": 5.9,
+      "at": "l44:two"
+     },
+     {
+      "kind": "spring",
+      "x1": 190.0,
+      "y1": 286.8,
+      "x2": 190.0,
+      "y2": 400.2,
+      "turns": 7,
+      "coil": 19.3,
+      "width": 5,
+      "at": "l44:two"
+     },
+     {
+      "kind": "rect",
+      "x": 155.6,
+      "y": 400.2,
+      "w": 68.9,
+      "h": 50.4,
+      "fill": "ink",
+      "at": "l44:two"
+     },
+     {
+      "kind": "rect",
+      "x": 328.0,
+      "y": 270.0,
+      "w": 84.0,
+      "h": 235.2,
+      "fill": "sheet",
+      "width": 6,
+      "at": "l44:two"
+     },
+     {
+      "kind": "rect",
+      "x": 328.0,
+      "y": 270.0,
+      "w": 84.0,
+      "h": 16.8,
+      "fill": "blue",
+      "width": 6,
+      "at": "l44:two"
+     },
+     {
+      "kind": "line",
+      "x1": 370.0,
+      "y1": 286.8,
+      "x2": 370.0,
+      "y2": 343.5,
+      "tone": "blue",
+      "width": 5.9,
+      "at": "l44:two"
+     },
+     {
+      "kind": "spring",
+      "x1": 370.0,
+      "y1": 286.8,
+      "x2": 370.0,
+      "y2": 400.2,
+      "turns": 7,
+      "coil": 19.3,
+      "width": 5,
+      "at": "l44:two"
+     },
+     {
+      "kind": "rect",
+      "x": 335.6,
+      "y": 400.2,
+      "w": 68.9,
+      "h": 50.4,
+      "fill": "ink",
+      "at": "l44:two"
+     },
+     {
+      "kind": "rect",
+      "x": 588.0,
+      "y": 270.0,
+      "w": 84.0,
+      "h": 235.2,
+      "fill": "sheet",
+      "width": 6,
+      "at": "l44:separate"
+     },
+     {
+      "kind": "rect",
+      "x": 588.0,
+      "y": 270.0,
+      "w": 84.0,
+      "h": 16.8,
+      "fill": "blue",
+      "width": 6,
+      "at": "l44:separate"
+     },
+     {
+      "kind": "line",
+      "x1": 630.0,
+      "y1": 286.8,
+      "x2": 630.0,
+      "y2": 343.5,
+      "tone": "blue",
+      "width": 5.9,
+      "at": "l44:separate"
+     },
+     {
+      "kind": "spring",
+      "x1": 630.0,
+      "y1": 286.8,
+      "x2": 630.0,
+      "y2": 400.2,
+      "turns": 7,
+      "coil": 19.3,
+      "width": 5,
+      "at": "l44:separate"
+     },
+     {
+      "kind": "rect",
+      "x": 595.6,
+      "y": 400.2,
+      "w": 68.9,
+      "h": 50.4,
+      "fill": "ink",
+      "at": "l44:separate"
+     },
+     {
+      "kind": "rect",
+      "x": 768.0,
+      "y": 270.0,
+      "w": 84.0,
+      "h": 235.2,
+      "fill": "sheet",
+      "width": 6,
+      "at": "l44:separate"
+     },
+     {
+      "kind": "rect",
+      "x": 768.0,
+      "y": 270.0,
+      "w": 84.0,
+      "h": 16.8,
+      "fill": "blue",
+      "width": 6,
+      "at": "l44:separate"
+     },
+     {
+      "kind": "line",
+      "x1": 810.0,
+      "y1": 286.8,
+      "x2": 810.0,
+      "y2": 343.5,
+      "tone": "blue",
+      "width": 5.9,
+      "at": "l44:separate"
+     },
+     {
+      "kind": "spring",
+      "x1": 810.0,
+      "y1": 286.8,
+      "x2": 810.0,
+      "y2": 400.2,
+      "turns": 7,
+      "coil": 19.3,
+      "width": 5,
+      "at": "l44:separate"
+     },
+     {
+      "kind": "rect",
+      "x": 775.6,
+      "y": 400.2,
+      "w": 68.9,
+      "h": 50.4,
+      "fill": "ink",
+      "at": "l44:separate"
+     },
+     {
+      "kind": "rect",
+      "x": 300,
+      "y": 780,
+      "w": 400,
+      "h": 110,
+      "fill": "sheet",
+      "tone": "alert",
+      "at": "l45"
+     },
+     {
+      "kind": "label",
+      "x": 500,
+      "y": 835,
+      "text": "One design",
+      "tone": "alert",
+      "at": "l45"
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 770,
+      "x2": 190,
+      "y2": 620,
+      "width": 6,
+      "head": 28,
+      "tone": "alert",
+      "at": "l45:design"
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 770,
+      "x2": 370,
+      "y2": 620,
+      "width": 6,
+      "head": 28,
+      "tone": "alert",
+      "at": "l45:design"
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 770,
+      "x2": 630,
+      "y2": 620,
+      "width": 6,
+      "head": 28,
+      "tone": "alert",
+      "at": "l45:design"
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 770,
+      "x2": 810,
+      "y2": 620,
+      "width": 6,
+      "head": 28,
+      "tone": "alert",
+      "at": "l45:design"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Two switches in each box",
+      "at": "l44:two"
+     },
+     {
+      "text": "Two separate boxes",
+      "at": "l44:separate"
+     },
+     {
+      "text": "All four upside down",
+      "at": "l45:upside",
+      "big": true,
+      "tone": "alert"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc25",
+   "type": "statement",
+   "line_ids": [
+    "l46"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "A backup covers a broken part. It does not cover a wrong idea."
+   }
+  },
+  {
+   "id": "sc26",
+   "type": "statement",
+   "line_ids": [
+    "l47"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "Not because nobody checked",
+    "size": 150
+   }
+  },
+  {
+   "id": "sc27",
+   "type": "comparison",
+   "line_ids": [
+    "l48",
+    "l49"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "What a wiring diagram leaves out",
+    "source": "Mishap Investigation Board, sections 4.1 and 5.2",
+    "left": {
+     "title": "Stardust",
+     "tone": "blue",
+     "caption": "Contact at the bottom",
+     "items": [
+      {
+       "kind": "rect",
+       "x": 400.0,
+       "y": 200.0,
+       "w": 200.0,
+       "h": 560.0,
+       "fill": "sheet",
+       "width": 6
+      },
+      {
+       "kind": "rect",
+       "x": 400.0,
+       "y": 720.0,
+       "w": 200.0,
+       "h": 40.0,
+       "fill": "blue",
+       "width": 6
+      },
+      {
+       "kind": "line",
+       "x1": 500.0,
+       "y1": 720.0,
+       "x2": 500.0,
+       "y2": 585.0,
+       "tone": "blue",
+       "width": 14.0
+      },
+      {
+       "kind": "spring",
+       "x1": 500.0,
+       "y1": 720.0,
+       "x2": 500.0,
+       "y2": 450.0,
+       "turns": 7,
+       "coil": 46.0,
+       "width": 5
+      },
+      {
+       "kind": "rect",
+       "x": 418.0,
+       "y": 330.0,
+       "w": 164.0,
+       "h": 120.0,
+       "fill": "ink"
+      }
+     ]
+    },
+    "right": {
+     "title": "Genesis",
+     "tone": "alert",
+     "caption": "Contact at the top. Same wiring.",
+     "items": [
+      {
+       "kind": "rect",
+       "x": 400.0,
+       "y": 200.0,
+       "w": 200.0,
+       "h": 560.0,
+       "fill": "sheet",
+       "width": 6
+      },
+      {
+       "kind": "rect",
+       "x": 400.0,
+       "y": 200.0,
+       "w": 200.0,
+       "h": 40.0,
+       "fill": "blue",
+       "width": 6
+      },
+      {
+       "kind": "line",
+       "x1": 500.0,
+       "y1": 240.0,
+       "x2": 500.0,
+       "y2": 375.0,
+       "tone": "blue",
+       "width": 14.0
+      },
+      {
+       "kind": "spring",
+       "x1": 500.0,
+       "y1": 240.0,
+       "x2": 500.0,
+       "y2": 510.0,
+       "turns": 7,
+       "coil": 46.0,
+       "width": 5
+      },
+      {
+       "kind": "rect",
+       "x": 418.0,
+       "y": 510.0,
+       "w": 164.0,
+       "h": 120.0,
+       "fill": "ink"
+      }
+     ],
+     "at": "l49"
+    }
+   }
+  },
+  {
+   "id": "sc28",
+   "type": "document",
+   "line_ids": [
+    "l50"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The requirement",
+    "label": "Genesis requirement, as quoted by the board, section 5.2",
+    "quote": "descending X axial deceleration",
+    "highlight": "X",
+    "highlight_at": "l50:which"
+   }
+  },
+  {
+   "id": "sc29",
+   "type": "cutaway",
+   "line_ids": [
+    "l51",
+    "l52"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The test that would have caught it",
+    "source": "Mishap Investigation Board, section 5.2, root cause 1.1",
+    "items": [
+     {
+      "kind": "circle",
+      "x": 500,
+      "y": 520,
+      "r": 360,
+      "tone": "line",
+      "width": 4,
+      "dashed": true
+     },
+     {
+      "kind": "line",
+      "x1": 500,
+      "y1": 520,
+      "x2": 820,
+      "y2": 520,
+      "width": 22,
+      "pivot": [
+       500,
+       520
+      ],
+      "move": [
+       {
+        "at": "l51:spin",
+        "rotate": 1080,
+        "dur": 7
+       }
+      ]
+     },
+     {
+      "kind": "rect",
+      "x": 790,
+      "y": 450,
+      "w": 140,
+      "h": 140,
+      "fill": "alert",
+      "pivot": [
+       500,
+       520
+      ],
+      "move": [
+       {
+        "at": "l51:spin",
+        "rotate": 1080,
+        "dur": 7
+       }
+      ]
+     },
+     {
+      "kind": "circle",
+      "x": 500,
+      "y": 520,
+      "r": 44,
+      "fill": "ink"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Spin the box",
+      "at": "l51:spin"
+     },
+     {
+      "text": "Does the switch close?",
+      "at": "l51:see"
+     },
+     {
+      "text": "Planned",
+      "at": "l52:planned",
+      "big": true,
+      "tone": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc30",
+   "type": "document",
+   "line_ids": [
+    "l53",
+    "l54"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "One line on a slide",
+    "label": "Review slide, as quoted by the board, section 5.2, root cause 1.1",
+    "quote": "SRC AU 3-g test approach validated; moved to unit test; separate test not required.",
+    "highlight": "separate test not required",
+    "highlight_at": "l54:separate"
+   }
+  },
+  {
+   "id": "sc31",
+   "type": "comparison",
+   "line_ids": [
+    "l55",
+    "l56"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "What the replacement test asked",
+    "source": "Mishap Investigation Board, section 5.2, root cause 1.1",
+    "left": {
+     "title": "Centrifuge test",
+     "tone": "blue",
+     "value": "Which way?",
+     "caption": "Cancelled"
+    },
+    "right": {
+     "title": "Unit test",
+     "tone": "alert",
+     "value": "Is it wired?",
+     "caption": "Carried out",
+     "at": "l56"
+    }
+   }
+  },
+  {
+   "id": "sc32",
+   "type": "comparison",
+   "line_ids": [
+    "l57",
+    "l58"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The drawing check",
+    "source": "Mishap Investigation Board, section 5.2, root causes 2.3 and 2.4",
+    "left": {
+     "title": "Asked",
+     "tone": "blue",
+     "value": "Same?",
+     "caption": "Does the new drawing look like the old one?"
+    },
+    "right": {
+     "title": "Not asked",
+     "tone": "alert",
+     "value": "Down?",
+     "caption": "Which way will the force push?",
+     "at": "l58:difference"
+    }
+   }
+  },
+  {
+   "id": "sc33",
+   "type": "document",
+   "line_ids": [
+    "l59",
+    "l60"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Who signed the drawings",
+    "label": "Mishap Investigation Board, section 5.2, root cause 3.1",
+    "quote": "No one from Systems Engineering participated or was required to participate in the drawing signoffs.",
+    "highlight": "or was required to participate",
+    "highlight_at": "l59:process"
+   }
+  },
+  {
+   "id": "sc34",
+   "type": "cutaway",
+   "line_ids": [
+    "l61",
+    "l62"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Time to look closely",
+    "source": "Mishap Investigation Board, section 5.2, root causes 3.2 and 3.3",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 180,
+      "y": 120,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "rect",
+      "x": 194,
+      "y": 134,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "rect",
+      "x": 208,
+      "y": 148,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "rect",
+      "x": 222,
+      "y": 162,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "rect",
+      "x": 236,
+      "y": 176,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "rect",
+      "x": 250,
+      "y": 190,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "rect",
+      "x": 264,
+      "y": 204,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "rect",
+      "x": 278,
+      "y": 218,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "rect",
+      "x": 292,
+      "y": 232,
+      "w": 520,
+      "h": 640,
+      "fill": "sheet",
+      "width": 3
+     },
+     {
+      "kind": "line",
+      "x1": 360,
+      "y1": 340,
+      "x2": 740,
+      "y2": 340,
+      "tone": "line",
+      "width": 10
+     },
+     {
+      "kind": "line",
+      "x1": 360,
+      "y1": 410,
+      "x2": 740,
+      "y2": 410,
+      "tone": "line",
+      "width": 10
+     },
+     {
+      "kind": "line",
+      "x1": 360,
+      "y1": 480,
+      "x2": 740,
+      "y2": 480,
+      "tone": "line",
+      "width": 10
+     },
+     {
+      "kind": "line",
+      "x1": 360,
+      "y1": 550,
+      "x2": 740,
+      "y2": 550,
+      "tone": "line",
+      "width": 10
+     },
+     {
+      "kind": "line",
+      "x1": 360,
+      "y1": 620,
+      "x2": 740,
+      "y2": 620,
+      "tone": "line",
+      "width": 10
+     },
+     {
+      "kind": "line",
+      "x1": 360,
+      "y1": 690,
+      "x2": 740,
+      "y2": 690,
+      "tone": "line",
+      "width": 10
+     }
+    ],
+    "notes": [
+     {
+      "text": "4 hours",
+      "at": "l61:four",
+      "big": true,
+      "tone": "alert"
+     },
+     {
+      "text": "148 pages of charts. That is about a minute and a half a page.",
+      "at": "l61:148"
+     },
+     {
+      "text": "3 days",
+      "at": "l62:three",
+      "big": true,
+      "tone": "alert"
+     },
+     {
+      "text": "for the independent team to review the data",
+      "at": "l62:three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc35",
+   "type": "document",
+   "line_ids": [
+    "l63",
+    "l64"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Heritage",
+    "label": "Mishap Investigation Board, section 5.2, root cause 4.1",
+    "quote": "heritage hardware meant a lower standard of review and verification was acceptable",
+    "highlight": "a lower standard of review",
+    "highlight_at": "l64:less"
+   }
+  },
+  {
+   "id": "sc36",
+   "type": "chart",
+   "line_ids": [
+    "l65",
+    "l66"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Budget held in reserve",
+    "source": "Mishap Investigation Board, section 5.2, root cause 6.1",
+    "bars": [
+     {
+      "label": "When the project was approved",
+      "value": 11,
+      "display": "11%",
+      "tone": "blue",
+      "at": "l65:eleven"
+     },
+     {
+      "label": "At the Critical Design Review",
+      "value": 7.2,
+      "display": "7.2%",
+      "tone": "alert",
+      "at": "l65:fallen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc37",
+   "type": "timeline",
+   "line_ids": [
+    "l67",
+    "l68",
+    "l69"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Every check, in one line",
+    "source": "Load Path analysis of the board's findings, sections 4.1 and 5.2",
+    "even": true,
+    "events": [
+     {
+      "pos": 1,
+      "date": "Fitting",
+      "label": "Does it match the drawing?",
+      "at": "l68:match",
+      "tone": "blue"
+     },
+     {
+      "pos": 2,
+      "date": "Unit test",
+      "label": "Does current flow?",
+      "at": "l68:current",
+      "tone": "blue"
+     },
+     {
+      "pos": 3,
+      "date": "Comparison",
+      "label": "Does it look like the old one?",
+      "at": "l68:look",
+      "tone": "blue"
+     },
+     {
+      "pos": 4,
+      "date": "Never asked",
+      "label": "Which way does the weight move?",
+      "at": "l69:None",
+      "tone": "alert"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc38",
+   "type": "statement",
+   "line_ids": [
+    "l70"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "A check can pass and still tell you nothing."
+   }
+  },
+  {
+   "id": "sc39",
+   "type": "cutaway",
+   "line_ids": [
+    "l71",
+    "l72"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Three ways to check a smoke alarm",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 200,
+      "y": 120,
+      "w": 600,
+      "h": 40,
+      "fill": "steel"
+     },
+     {
+      "kind": "path",
+      "d": "M300 160H700L650 270H350Z",
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "circle",
+      "x": 500,
+      "y": 215,
+      "r": 16,
+      "fill": "alert",
+      "tone": "alert",
+      "at": "l72:wake"
+     },
+     {
+      "kind": "path",
+      "d": "M400 860C310 740 490 660 400 540S340 400 400 320",
+      "width": 12,
+      "tone": "muted",
+      "at": "l71:hold",
+      "dur": 2
+     },
+     {
+      "kind": "path",
+      "d": "M500 860C410 740 590 660 500 540S440 400 500 320",
+      "width": 12,
+      "tone": "muted",
+      "at": "l71:hold",
+      "dur": 2
+     },
+     {
+      "kind": "path",
+      "d": "M600 860C510 740 690 660 600 540S540 400 600 320",
+      "width": 12,
+      "tone": "muted",
+      "at": "l71:hold",
+      "dur": 2
+     }
+    ],
+    "notes": [
+     {
+      "text": "Does it match the picture?",
+      "at": "l71:matches"
+     },
+     {
+      "text": "Is the battery in?",
+      "at": "l71:battery"
+     },
+     {
+      "text": "Does it react to smoke?",
+      "at": "l71:hold",
+      "big": true,
+      "tone": "alert"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc40",
+   "type": "cutaway",
+   "line_ids": [
+    "l73"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The missing question",
+    "source": "Mishap Investigation Board, sections 1.0(e) and 5.2",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 400.0,
+      "y": 200.0,
+      "w": 200.0,
+      "h": 560.0,
+      "fill": "sheet",
+      "width": 6
+     },
+     {
+      "kind": "rect",
+      "x": 400.0,
+      "y": 720.0,
+      "w": 200.0,
+      "h": 40.0,
+      "fill": "blue",
+      "width": 6
+     },
+     {
+      "kind": "line",
+      "x1": 500.0,
+      "y1": 720.0,
+      "x2": 500.0,
+      "y2": 585.0,
+      "tone": "blue",
+      "width": 14.0
+     },
+     {
+      "kind": "spring",
+      "x1": 500.0,
+      "y1": 720.0,
+      "x2": 500.0,
+      "y2": 450.0,
+      "turns": 7,
+      "coil": 46.0,
+      "width": 5,
+      "squeeze": [
+       {
+        "at": "l73:push",
+        "dy": 130.0,
+        "dur": 0.9
+       }
+      ]
+     },
+     {
+      "kind": "rect",
+      "x": 418.0,
+      "y": 330.0,
+      "w": 164.0,
+      "h": 120.0,
+      "fill": "ink",
+      "move": [
+       {
+        "at": "l73:push",
+        "dy": 130.0,
+        "dur": 0.9
+       }
+      ]
+     },
+     {
+      "kind": "arrow",
+      "x1": 500,
+      "y1": 30,
+      "x2": 500,
+      "y2": 180,
+      "width": 12,
+      "head": 40,
+      "tone": "alert",
+      "at": "l73:push"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Push it the way the atmosphere will",
+      "at": "l73:push"
+     },
+     {
+      "text": "Does the weight reach the contact?",
+      "at": "l73:direction",
+      "big": true,
+      "tone": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc41",
+   "type": "timeline",
+   "line_ids": [
+    "l74",
+    "l75",
+    "l76"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The other capsule",
+    "source": "Space.com; NASA/JPL",
+    "even": false,
+    "events": [
+     {
+      "pos": 1999.1,
+      "date": "Feb 1999",
+      "label": "Stardust launches",
+      "at": "l74"
+     },
+     {
+      "pos": 2001.6,
+      "date": "Aug 2001",
+      "label": "Genesis launches",
+      "at": "l74"
+     },
+     {
+      "pos": 2004.7,
+      "date": "Sept 2004",
+      "label": "Genesis crashes",
+      "tone": "alert",
+      "at": "l74"
+     },
+     {
+      "pos": 2006.04,
+      "date": "Jan 2006",
+      "label": "Stardust lands safely",
+      "tone": "blue",
+      "at": "l76"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sc42",
+   "type": "statement",
+   "line_ids": [
+    "l77",
+    "l78",
+    "l79"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "The first measurements of oxygen and nitrogen from the Sun",
+    "sub": "Published in Science, 2011",
+    "sub_at": "l78:measurements",
+    "size": 130
+   }
+  },
+  {
+   "id": "sc43",
+   "type": "document",
+   "line_ids": [
+    "l80"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The recommendation",
+    "label": "Mishap Investigation Board on heritage hardware, section 6.3",
+    "quote": "is given less scrutiny than new hardware",
+    "highlight": "less scrutiny",
+    "highlight_at": "l80:borrowed"
+   }
+  },
+  {
+   "id": "sc44",
+   "type": "statement",
+   "line_ids": [
+    "l81"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "Checked against what?",
+    "size": 190,
+    "tone": "alert"
+   }
+  },
+  {
+   "id": "sc45",
+   "type": "statement",
+   "line_ids": [
+    "l82"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "Load Path",
+    "sub": "Engineering failures, from the investigation reports",
+    "size": 220
+   }
+  }
+ ]
+}

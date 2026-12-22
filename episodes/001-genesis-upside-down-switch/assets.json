@@ -1,0 +1,22 @@
+{
+ "assets": [
+  {
+   "id": "a1",
+   "kind": "image",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2022/november/GenesisImpact_nasa_960.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "USAF 388th Range Sqd., Genesis Mission, NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a2",
+   "kind": "image",
+   "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/07/63076main_genesis_artist_concept_med.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  }
+ ]
+}

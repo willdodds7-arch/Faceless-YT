@@ -1,6 +1,7 @@
 """Validate an episode folder: file formats, cross-references and state."""
 import hashlib
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -66,6 +67,34 @@ def _known(refs, known, label, errors):
     errors.extend(f"{label}: refers to unknown id {r}" for r in refs if r not in known)
 
 
+def _cues(value):
+    """Every moment a scene's data refers to, such as "l12" or "l12:word"."""
+    if isinstance(value, dict):
+        for key, item in value.items():
+            if (key in ("at", "until") or key.endswith("_at")) and isinstance(item, str):
+                yield item
+            else:
+                yield from _cues(item)
+    elif isinstance(value, list):
+        for item in value:
+            yield from _cues(item)
+
+
+def _bare(word):
+    return re.sub(r"[^a-z0-9]", "", word.lower())
+
+
+def _check_cues(docs, errors):
+    lines = {line["id"]: {_bare(w) for w in line["text"].split()} for line in docs["script"]["lines"]}
+    for scene in docs["storyboard"]["scenes"]:
+        for cue in _cues(scene["data"]):
+            line, _, word = cue.partition(":")
+            if line not in scene["line_ids"]:
+                errors.append(f"storyboard.json: {scene['id']}: cue {cue} is not one of this scene's lines")
+            elif word and _bare(word) not in lines[line]:
+                errors.append(f"storyboard.json: {scene['id']}: cue {cue}: that word is not in the line")
+
+
 def _cross_check(docs, errors):
     sources = _ids(docs["topic"]["sources"], "topic.json", errors)
     claims = _ids(docs["claims"]["claims"], "claims.json", errors)
@@ -93,10 +122,19 @@ def _cross_check(docs, errors):
             errors.append(f"{label}: an archive_image scene must name an asset")
         shown.update(scene["line_ids"])
     errors.extend(f"storyboard.json: script line {i} has no scene" for i in sorted(lines - shown))
+    spoken = [line["id"] for line in docs["script"]["lines"]]
+    drawn = [i for scene in docs["storyboard"]["scenes"] for i in scene["line_ids"]]
+    if lines == shown and drawn != spoken:
+        errors.append("storyboard.json: scenes must cover the script lines once each, in order")
+    if lines == shown:
+        _check_cues(docs, errors)
 
     metadata = docs["metadata"]
     if metadata["narration_notice"] not in metadata["description"]:
         errors.append("metadata.json: description must include the narration_notice text")
+    cutaways = [s["id"] for s in docs["storyboard"]["scenes"] if s["type"] == "cutaway"]
+    if metadata["thumbnail_scene"] not in cutaways:
+        errors.append("metadata.json: thumbnail_scene must name a cutaway scene")
 
 
 def _check_review(folder, docs, name, errors):

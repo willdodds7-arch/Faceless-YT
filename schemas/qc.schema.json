@@ -17,7 +17,7 @@
         "duration_seconds",
         "loudness_lufs",
         "longest_silence_seconds",
-        "black_or_frozen_frames",
+        "black_or_frozen_seconds",
         "transcript_match"
       ],
       "properties": {
@@ -40,7 +40,7 @@
           "minimum": 0,
           "maximum": 2
         },
-        "black_or_frozen_frames": {
+        "black_or_frozen_seconds": {
           "const": 0
         },
         "transcript_match": {
@@ -64,7 +64,7 @@
           "duration_seconds",
           "loudness_lufs",
           "longest_silence_seconds",
-          "black_or_frozen_frames",
+          "black_or_frozen_seconds",
           "transcript_match"
         ],
         "properties": {
@@ -87,7 +87,7 @@
             "minimum": 0,
             "maximum": 2
           },
-          "black_or_frozen_frames": {
+          "black_or_frozen_seconds": {
             "const": 0
           },
           "transcript_match": {

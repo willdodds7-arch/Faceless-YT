@@ -1,4 +1,4 @@
-"""Command line: python -m channel {check,advance,skip,hash} <episode folder>"""
+"""Command line: python -m channel {check,advance,skip,hash,produce} <episode folder>"""
 import argparse
 import json
 import sys
@@ -39,6 +39,10 @@ def main(argv=None):
     digest = commands.add_parser("hash", help="print the content_hash a review must record")
     digest.add_argument("folder", type=Path)
     digest.add_argument("stage", choices=["script", "video"])
+    build = commands.add_parser("produce", help="narrate, draw and measure an episode's videos")
+    build.add_argument("folder", type=Path)
+    build.add_argument("--build", type=Path, help="output folder (default build/<episode>)")
+    build.add_argument("--stills", action="store_true", help="stop after drawing one still per scene")
     args = parser.parse_args(argv)
 
     if args.command == "check":
@@ -57,6 +61,17 @@ def main(argv=None):
         return 0
 
     errors = check_episode(args.folder)
+    if args.command == "produce":
+        if errors:
+            return _fail(args.folder, errors)
+        from .produce import produce  # Imported here so that checking needs no media tools.
+
+        try:
+            produce(args.folder, args.build or Path("build") / args.folder.name, args.stills)
+        except RuntimeError as exc:
+            return _fail(args.folder, [str(exc)])
+        return 0
+
     current = None
     if (args.folder / "state.json").is_file():
         try:

@@ -35,14 +35,41 @@
     },
     {
       "id": "sc3",
-      "type": "comparison",
+      "type": "cutaway",
       "line_ids": [
         "l5"
       ],
       "asset_ids": [],
       "data": {
-        "left": "One rod",
-        "right": "Two rods"
+        "heading": "Two rods, one nut",
+        "items": [
+          {
+            "kind": "rect",
+            "x": 250,
+            "y": 120,
+            "w": 500,
+            "h": 70,
+            "fill": "steel"
+          },
+          {
+            "kind": "line",
+            "x1": 460,
+            "y1": 190,
+            "x2": 460,
+            "y2": 500,
+            "width": 14
+          },
+          {
+            "kind": "line",
+            "x1": 540,
+            "y1": 480,
+            "x2": 540,
+            "y2": 800,
+            "width": 14,
+            "tone": "alert",
+            "at": "l5:swap"
+          }
+        ]
       }
     }
   ]

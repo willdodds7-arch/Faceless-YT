@@ -40,7 +40,7 @@ def add_review(folder, stage, **failed):
 def add_qc(folder, **long_changes):
     def video(seconds):
         return {"sha256": "0" * 64, "duration_seconds": seconds, "loudness_lufs": -14,
-                "longest_silence_seconds": 0.8, "black_or_frozen_frames": 0, "transcript_match": 0.99}
+                "longest_silence_seconds": 0.8, "black_or_frozen_seconds": 0, "transcript_match": 0.99}
     write(folder, "qc", {"long": video(660) | long_changes, "shorts": [video(40)] * 3})
 
 
@@ -62,6 +62,9 @@ def test_sample_is_valid(episode):
     ("claims", lambda d: d["claims"][0].pop("page"), "'page' is a required property"),
     ("storyboard", lambda d: d["scenes"].pop(), "script line l5 has no scene"),
     ("storyboard", lambda d: d["scenes"][1].update(asset_ids=[]), "must name an asset"),
+    ("storyboard", lambda d: d["scenes"].reverse(), "once each, in order"),
+    ("storyboard", lambda d: d["scenes"][0]["data"].update(sub_at="l2:girder"), "that word is not in the line"),
+    ("storyboard", lambda d: d["scenes"][0]["data"].update(sub_at="l5"), "not one of this scene's lines"),
     ("assets", lambda d: d["assets"].clear(), "unknown id a1"),
     ("assets", lambda d: d["assets"][0].update(licence="found online"), "found online"),
     ("assets", lambda d: d["assets"][0].update(third_party_rights_checked=False), "third_party_rights_checked"),
@@ -129,7 +132,7 @@ def test_edit_after_review_voids_it(episode, capsys):
 
 @pytest.mark.parametrize("fault", [
     {"duration_seconds": 420}, {"loudness_lufs": -20}, {"longest_silence_seconds": 3},
-    {"black_or_frozen_frames": 2}, {"transcript_match": 0.9},
+    {"black_or_frozen_seconds": 2}, {"transcript_match": 0.9},
 ])
 def test_bad_measurements_block_render(episode, fault):
     add_review(episode, "script")

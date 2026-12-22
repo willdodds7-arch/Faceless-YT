@@ -1,0 +1,13 @@
+{
+  "note": "Ideas only. The Editor confirms every detail from the official report before using one.",
+  "cases": [
+    {"case": "Mars Climate Orbiter, 1999", "question": "How did two teams fly one spacecraft for months in different units?", "report": "NASA Mishap Investigation Board"},
+    {"case": "I-35W bridge, Minneapolis, 2007", "question": "Why did a plate that was too thin for 40 years fail on that day?", "report": "NTSB HAR-08/03"},
+    {"case": "Skylab launch, 1973", "question": "How did a shield meant to protect a space station nearly destroy it?", "report": "NASA Skylab 1 Investigation Report"},
+    {"case": "Tacoma Narrows Bridge, 1940", "question": "What did the official report actually blame?", "report": "Federal Works Agency report, 1941"},
+    {"case": "NOAA-N Prime satellite, 2003", "question": "How does a finished satellite fall off its stand?", "report": "NASA Mishap Investigation Board"},
+    {"case": "Hyatt Regency walkways, Kansas City, 1981", "question": "How did a change on one drawing double the load?", "report": "National Bureau of Standards BSS 143"},
+    {"case": "Hubble Space Telescope mirror, 1990", "question": "How do you polish a mirror perfectly to the wrong shape?", "report": "NASA Allen Commission report"},
+    {"case": "Big Dig ceiling panel, Boston, 2006", "question": "How can glue hold for years and then let go?", "report": "NTSB HAR-07/02"}
+  ]
+}
