@@ -1,0 +1,35 @@
+{
+ "stage": "video",
+ "attempt": 1,
+ "reviewed_at": "2026-12-22T16:37:45+00:00",
+ "content_hash": "0ec19ea4b7eb5c57b308f4539f0babce848d153d9a8500bd0efa45a7897a1edd",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "The captions match the reviewed script word for word (2,078 words). The dates, figures and quotes on screen match their claims, and the drawings show the null corrector, the chipped cap, the spacers and the flat edge as the report does."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "Every photo carries its NASA credit on screen, and the people in them are masked, suited or turned away."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "The script and pictures are safe: nobody was hurt and nobody is blamed by name. The one word that sounds like a swear word is recorded under sound_and_picture."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The thumbnail says PERFECTLY WRONG over the flat-edged mirror, and the first 17 seconds deliver it. Each Short delivers its title."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "There are no realistic AI-made scenes. The closing card says Tommy is made up and Hubble is not, and the description says the voice is computer generated."
+  },
+  "sound_and_picture": {
+   "pass": false,
+   "reason": "At 412.5 seconds the word \"shed\" does not come out clearly. Three speech recognisers were given five cuts each. In those 15 tries \"shed\" was heard three times, \"shirt\" five times and \"shit\" five times, once at 0.87 confidence, and two short cuts were heard as an unfinished word. YouTube also checks speech by machine, so this line must be recorded again. I could not check it by ear. Everything else passes: hashes match qc.json, my own measurements agree (601.7 seconds, -14.4 LUFS, Shorts -14.3 to -14.5, no clipping, no overlapping captions), and the pictures match the words. \"Hadn't set it\" is also usually heard as \"said it\", but the stamp and caption carry the meaning.",
+   "failing_quotes": [
+    "l56: I had a sign on my shed."
+   ]
+  }
+ }
+}
