@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T12:55:36+00:00",
- "content_hash": "adca3f26d4247ef165a000b44f2c162150faae0f879c18f431557eb2feec94f1",
+ "reviewed_at": "2026-12-22T13:26:44+00:00",
+ "content_hash": "adb99db1fd4a13a717d1bfa0e0bba20a4950257d48856c5afdc63b09bc206211",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "Every src1 quote was matched with the downloaded report, and the src2 to src4 quotes were confirmed on their pages. The faults I found at 6bea2ae are fixed: the clip captioned NASA animation now starts at 33.2 s, after the real footage ends, and I checked frames at its start, middle and end. sc19 now says that work on the cart began on 27 August, as the report does. l23, l53 and l56 keep the report's own caution. Since that review only sc13 was split: l20 moved to the new cutaway sc60, whose picture and source line match the claim it cites. The script, claims and assets are unchanged."
+   "reason": "Every src1 quote was matched with the downloaded report, and the src2 to src4 quotes were confirmed on their pages. The faults I found at 6bea2ae are fixed: the clip captioned NASA animation now starts at 33.2 s, after the real footage ends, and I checked frames at its start, middle and end. sc19 now says that work on the cart began on 27 August, as the report does. l23, l53 and l56 keep the report's own caution. Since that review only sc13 was split: l20 moved to the new cutaway sc60, whose picture and source line match the claim it cites. The script, claims and assets are unchanged. After the first video review, sc45 was corrected so that the plate lies on the floor with the satellite, and sc16, sc37 and sc42 were filled in. I drew all four scenes at six moments each and they match the words and the report."
   },
   "original_value": {
    "pass": true,
