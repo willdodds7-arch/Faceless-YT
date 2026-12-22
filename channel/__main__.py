@@ -72,7 +72,11 @@ def main(argv=None):
         try:
             youtube = YouTube()
             if args.command == "account":
-                print(f"signed in to: {youtube.channel()['snippet']['title']}")
+                title, problems = youtube.account()
+                print(f"signed in to: {title}")
+                if problems:
+                    return _fail("account", problems)
+                print("uploads, long videos, custom thumbnails and stats are all allowed")
             else:
                 print(json.dumps(publish(args.folder, args.build, args.at, youtube), indent=2))
         except YouTubeError as exc:

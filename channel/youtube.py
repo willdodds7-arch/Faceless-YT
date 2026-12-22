@@ -10,6 +10,8 @@ from pathlib import Path
 API = "https://www.googleapis.com/youtube/v3/"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3/"
 TOKEN = "https://oauth2.googleapis.com/token"
+STATS = "https://youtubeanalytics.googleapis.com/v2/"
+SCOPES = {"uploads": "https://www.googleapis.com/auth/youtube.force-ssl", "stats": "https://www.googleapis.com/auth/yt-analytics.readonly"}
 SECRETS = ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN")
 RETRY = (500, 502, 503, 504)
 
@@ -38,7 +40,7 @@ class YouTube:
             raise YouTubeError(f"missing secrets: {', '.join(missing)}. See docs/youtube-setup.md")
         self._secrets = [env[name].strip() for name in SECRETS]
         self._open, self._sleep = opener, sleep
-        self._token, self._expires = None, 0
+        self._token, self._expires, self._scopes = None, 0, []
 
     def _send(self, method, url, data=None, headers=None):
         request = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
@@ -54,6 +56,7 @@ class YouTube:
             except urllib.error.HTTPError as error:
                 raise YouTubeError(f"sign-in failed, so the access may need renewing: {_explain(error)}") from None
             answer = json.loads(body)
+            self._scopes = answer.get("scope", "").split()
             self._token, self._expires = answer["access_token"], time.time() + answer["expires_in"]
         return {"Authorization": f"Bearer {self._token}"}
 
@@ -119,6 +122,23 @@ class YouTube:
         if not found:
             raise YouTubeError("this Google account has no YouTube channel")
         return found[0]
+
+    def account(self):
+        """Test the stored access without changing anything. Returns (title, list of problems)."""
+        found = self.channel()
+        problems = [f"the sign-in does not allow {use}: {scope} is missing" for use, scope in SCOPES.items() if scope not in self._scopes]
+        if self.call("GET", "channels", part="status", mine="true")["items"][0]["status"].get("longUploadsStatus") != "allowed":
+            problems.append("the channel's phone number is not verified, so long videos and custom thumbnails would be refused")
+        try:
+            self.recent_uploads()
+        except YouTubeError as error:
+            problems.append(f"uploads cannot be listed: {error}")
+        today = time.strftime("%Y-%m-%d", time.gmtime())
+        try:
+            self.call("GET", "reports", base=STATS, ids="channel==MINE", startDate="2026-01-01", endDate=today, metrics="views")
+        except YouTubeError as error:
+            problems.append(f"stats cannot be read: {error}")
+        return found["snippet"]["title"], problems
 
     def recent_uploads(self):
         """The newest 50 uploads, private ones included."""

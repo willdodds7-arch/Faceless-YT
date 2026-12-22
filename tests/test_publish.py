@@ -26,6 +26,7 @@ class FakeYouTube:
         self.drop_after = None  # Bytes to accept before failing the first upload attempt.
         self.fail = {}  # Path ending to HTTP status, used once.
         self.pending = {}
+        self.scope, self.long_uploads = " ".join(client.SCOPES.values()), "allowed"
 
     def handle(self, method, url, headers, body):
         path, query = urlparse(url).path, {k: v[0] for k, v in parse_qs(urlparse(url).query).items()}
@@ -34,7 +35,7 @@ class FakeYouTube:
                 del self.fail[ending]
                 return code, {}, {"error": {"message": "told to fail", "errors": [{"reason": "test"}]}}
         if path == "/token":
-            return 200, {}, {"access_token": "t", "expires_in": 3600}
+            return 200, {}, {"access_token": "t", "expires_in": 3600, "scope": self.scope}
         if path.startswith("/session/"):
             return self.receive(path.rsplit("/", 1)[1], headers, body)
         if path == "/upload/videos":
@@ -51,7 +52,10 @@ class FakeYouTube:
         if path == "/api/captions":
             return 200, {}, {"items": [{"snippet": {"trackKind": "standard"}} for _ in self.captions.get(query["videoId"], [])]}
         if path == "/api/channels":
-            return 200, {}, {"items": [{"snippet": {"title": "Test channel"}, "contentDetails": {"relatedPlaylists": {"uploads": "UU"}}}]}
+            return 200, {}, {"items": [{"snippet": {"title": "Test channel"}, "contentDetails": {"relatedPlaylists": {"uploads": "UU"}},
+                                         "status": {"longUploadsStatus": self.long_uploads}}]}
+        if path == "/stats/reports":
+            return 200, {}, {"rows": []}
         if path == "/api/playlistItems":
             return 200, {}, {"items": [{"contentDetails": {"videoId": i}} for i in self.videos]}
         if path == "/api/videos" and method == "GET":
@@ -107,6 +111,7 @@ def fake(monkeypatch):
     monkeypatch.setattr(client, "API", site.base + "/api/")
     monkeypatch.setattr(client, "UPLOAD", site.base + "/upload/")
     monkeypatch.setattr(publishing, "UPLOAD", site.base + "/upload/")
+    monkeypatch.setattr(client, "STATS", site.base + "/stats/")
     monkeypatch.setattr(client, "TOKEN", site.base + "/token")
     yield site
     server.shutdown()
@@ -217,3 +222,14 @@ def test_expired_access_is_explained_without_the_secret(fake):
     with pytest.raises(client.YouTubeError, match="may need renewing") as caught:
         client.YouTube(ENV).channel()
     assert "test-value" not in str(caught.value)
+
+
+def test_working_access_has_no_problems(youtube):
+    assert youtube.account() == ("Test channel", [])
+
+
+def test_missing_permissions_are_listed(fake, youtube):
+    fake.scope, fake.long_uploads = client.SCOPES["uploads"], "eligible"
+    fake.fail["/stats/reports"] = 403
+    _, problems = youtube.account()
+    assert len(problems) == 3 and "stats" in problems[0] and "phone" in problems[1] and "told to fail" in problems[2]
