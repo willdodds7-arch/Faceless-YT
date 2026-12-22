@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T13:33:20+00:00",
- "content_hash": "a32bec770edb5ae87bef4a226cecb56fdb4c3c59ccf720e908e4947e7f650ebd",
+ "reviewed_at": "2026-12-22T13:34:18+00:00",
+ "content_hash": "cf26f1be3615092c4f567e903db2e49882a7e4ce9ba17ae6f24a3f40a3e8809c",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause. Since that review only sc19 changed: its recipe card appears a few words earlier. I drew all 54 scenes with estimated word times and they match the words and the sources. Later l78, l79 and l80 were added. They are invented Tommy stories marked as story lines, they state nothing about the mission, and their drawings (sc55, sc41, sc45) match the words."
+   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause. Since that review only sc19 changed: its recipe card appears a few words earlier. I drew all 54 scenes with estimated word times and they match the words and the sources. Later l78, l79 and l80 were added. They are invented Tommy stories marked as story lines, they state nothing about the mission, and their drawings (sc55, sc41, sc45) match the words. Last, cues in sc3, sc11, sc17 and sc50 were retimed. I drew them again and they match the words."
   },
   "original_value": {
    "pass": true,
