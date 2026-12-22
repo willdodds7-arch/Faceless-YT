@@ -1,20 +1,25 @@
 """Turn script.json into narration with a time for every word."""
 import hashlib
 import json
+import os
 import re
+from concurrent.futures import ProcessPoolExecutor
+from multiprocessing import get_context
 from pathlib import Path
 
 import numpy as np
 import soundfile as sf
+from num2words import num2words
 
-from . import models
-from .words import align, fill_gaps
+from . import models, pitch
+from .words import align, fill_gaps, normalise
 
-VOICE = "af_heart"
-LANGUAGE = "en-us"
-SPEED = 0.88  # A documentary pace, about 150 words a minute.
+VOICE = Path(__file__).resolve().parent.parent / "voices" / "host.wav"
+TAKES = 8  # The voice sometimes garbles a word or changes pitch, so a line can be spoken again.
+STEADY = 1.0  # Stop at a take with every word right and at most this much unsteadiness, in semitones.
+TEMPERATURE = 0.25  # Low, because higher values make the pitch wander.
 RATE = 24000
-PAUSE = 0.5  # Seconds between lines.
+PAUSE = 0.6  # Seconds between lines.
 LONG_PAUSE = 1.1  # Seconds where a line asks for a beat.
 PRONUNCIATIONS = Path(__file__).resolve().parent.parent / "pronunciations.json"
 
@@ -23,7 +28,26 @@ def spoken_text(text, pronunciations):
     """Swap words the voice gets wrong for respellings, longest first."""
     for word in sorted(pronunciations, key=len, reverse=True):
         text = re.sub(rf"(?<!\w){re.escape(word)}(?!\w)", lambda _: pronunciations[word], text)
-    return text
+    return re.sub(r"(\d{1,2}):(\d\d)|\d[\d,]*(?:\.\d+)?", _number_words, text)
+
+
+def _number_words(match):
+    """The voice drops digits, so write numbers out: 193 becomes one hundred and ninety-three."""
+    if match[1]:
+        return f"{num2words(int(match[1]))} {num2words(int(match[2]))}"
+    raw = match[0].rstrip(",")
+    tail = match[0][len(raw):]
+    plain = raw.replace(",", "")
+    year = "," not in raw and re.fullmatch(r"(19|20)\d\d", plain)
+    return num2words(float(plain) if "." in plain else int(plain), to="year" if year else "cardinal") + tail
+
+
+NUMBERS = {word for n in [*range(21), 30, 40, 50, 60, 70, 80, 90, 100, 1000, 10**6, 10**9] for word in normalise(num2words(n))}
+
+
+def numbers(text):
+    """The number words in a line, in order. A video must never say a wrong number."""
+    return [token for token in normalise(text) if token in NUMBERS]
 
 
 def trim(audio, threshold=0.004, keep=0.04):
@@ -34,14 +58,35 @@ def trim(audio, threshold=0.004, keep=0.04):
     return audio[max(0, loud[0] - pad): loud[-1] + pad]
 
 
+def level(audio, target=0.07):
+    """Bring every line to the same loudness, measured on the speech and not the gaps."""
+    speech = audio[np.abs(audio) > 0.01]
+    return audio * min(target / np.sqrt(np.mean(speech ** 2)), 0.95 / np.abs(audio).max()) if speech.size else audio
+
+
 def _speaker():
-    from kokoro_onnx import Kokoro
+    """Return a function that speaks text in the host's voice. A different seed gives a different take."""
+    import sherpa_onnx as sherpa
 
-    kokoro = Kokoro(str(models.fetch("kokoro-v1.0.onnx")), str(models.fetch("voices-v1.0.bin")))
-    return lambda text: trim(kokoro.create(text, voice=VOICE, speed=SPEED, lang=LANGUAGE)[0])
+    folder = models.pocket()
+    parts = {name: str(folder / f"{name}.onnx") for name in ("lm_flow", "lm_main", "encoder", "decoder", "text_conditioner")}
+    pocket = sherpa.OfflineTtsPocketModelConfig(**parts, vocab_json=str(folder / "vocab.json"),
+                                                token_scores_json=str(folder / "token_scores.json"))
+    engine = sherpa.OfflineTts(sherpa.OfflineTtsConfig(model=sherpa.OfflineTtsModelConfig(pocket=pocket, num_threads=1)))
+    voice, rate = sf.read(VOICE, dtype="float32")
+
+    def speak(text, seed):
+        config = sherpa.GenerationConfig()
+        config.reference_audio, config.reference_sample_rate = voice, rate
+        config.num_steps = 5
+        # Speak the whole line in one go. Split into sentences, each one lands on a different pitch.
+        config.extra = {"seed": str(seed), "temperature": str(TEMPERATURE), "min_char_in_sentence": "400", "max_char_in_sentence": "400"}
+        return trim(np.array(engine.generate(text, config).samples, dtype=np.float32))
+
+    return speak
 
 
-def recogniser():
+def recogniser(threads=4):
     """Return a function giving [(word, start, end)] for a mono clip."""
     import sherpa_onnx
 
@@ -49,7 +94,7 @@ def recogniser():
     engine = sherpa_onnx.OfflineRecognizer.from_transducer(
         encoder=str(folder / "encoder.int8.onnx"), decoder=str(folder / "decoder.int8.onnx"),
         joiner=str(folder / "joiner.int8.onnx"), tokens=str(folder / "tokens.txt"),
-        num_threads=4, model_type="nemo_transducer",
+        num_threads=threads, model_type="nemo_transducer",
     )
 
     def hear(audio, rate):
@@ -69,6 +114,35 @@ def recogniser():
     return hear
 
 
+def best_take(text, spoken, speak, hear):
+    """Speak a line until every word is heard back at a steady pitch, and keep the best take with every number right."""
+    best = (None, None, None)
+    for seed in range(1, TAKES + 1):
+        audio = speak(spoken if seed % 2 else f"... {spoken}", seed)  # A run-up sometimes saves the first word.
+        heard = hear(audio, RATE)
+        _, good, size = align(text, heard)
+        if numbers(text) != numbers(" ".join(word for word, _, _ in heard)):
+            continue
+        wobble = pitch.unsteadiness(audio, RATE)
+        score = (size - good, wobble)  # The right words matter most, then the steadiest pitch.
+        if best[0] is None or score < best[0]:
+            best = (score, audio, heard)
+        if good == size and wobble <= STEADY:
+            break
+    if best[0] is None:
+        raise RuntimeError(f"the voice never said the numbers right in: {text}")
+    return level(pitch.steady(best[1], RATE)), best[2]
+
+
+def _record(jobs):
+    """Speak lines in one process, saving each as it finishes. A job is (text, spoken, path without suffix)."""
+    speak, hear = _speaker(), recogniser(threads=1)
+    for text, spoken, stem in jobs:
+        audio, heard = best_take(text, spoken, speak, hear)
+        sf.write(stem.with_suffix(".wav"), audio, RATE, subtype="FLOAT")
+        stem.with_suffix(".json").write_text(json.dumps(heard), encoding="utf-8")
+
+
 def narrate(episode, build):
     """Write narration.wav and timings.json for an episode, and return the timings."""
     script = json.loads((Path(episode) / "script.json").read_text(encoding="utf-8"))
@@ -76,24 +150,25 @@ def narrate(episode, build):
     build = Path(build)
     cache = build / "lines"
     cache.mkdir(parents=True, exist_ok=True)
-    engines = []
-
-    def say(text):
-        """Speak and hear one line, reusing earlier work for lines that have not changed."""
-        spoken = spoken_text(text, pronunciations)
-        stem = cache / hashlib.sha256(f"{VOICE}|{SPEED}|{LANGUAGE}|{spoken}".encode()).hexdigest()[:24]
-        wav, notes = stem.with_suffix(".wav"), stem.with_suffix(".json")
-        if not notes.is_file():
-            if not engines:
-                engines.extend([_speaker(), recogniser()])
-            audio = engines[0](spoken).astype(np.float32)
-            sf.write(wav, audio, RATE, subtype="FLOAT")
-            notes.write_text(json.dumps(engines[1](audio, RATE)), encoding="utf-8")
-        return sf.read(wav, dtype="float32")[0], json.loads(notes.read_text(encoding="utf-8"))
+    voice = hashlib.sha256(VOICE.read_bytes()).hexdigest()[:16]
+    stems, jobs = [], []
+    for line in script["lines"]:
+        spoken = spoken_text(line["text"], pronunciations)
+        stem = cache / hashlib.sha256(f"{voice}|{TAKES}|{STEADY}|{TEMPERATURE}|{pitch.TARGET}|{pitch.LIMIT}|{spoken}".encode()).hexdigest()[:24]
+        stems.append(stem)
+        if not stem.with_suffix(".json").is_file() and all(stem != job[2] for job in jobs):
+            jobs.append((line["text"], spoken, stem))
+    if jobs:
+        # The speech model barely gains from extra threads, so several processes are much faster.
+        models.pocket(), models.parakeet()
+        count = min(os.cpu_count() or 1, len(jobs))
+        with ProcessPoolExecutor(count, mp_context=get_context("spawn")) as pool:
+            list(pool.map(_record, [jobs[i::count] for i in range(count)]))
 
     pieces, lines, clock, matched, total = [np.zeros(int(0.3 * RATE), np.float32)], [], 0.3, 0, 0
-    for line in script["lines"]:
-        audio, heard = say(line["text"])
+    for line, stem in zip(script["lines"], stems):
+        audio = sf.read(stem.with_suffix(".wav"), dtype="float32")[0]
+        heard = json.loads(stem.with_suffix(".json").read_text(encoding="utf-8"))
         length = len(audio) / RATE
         words, good, size = align(line["text"], heard)
         fill_gaps(words, 0.0, length)

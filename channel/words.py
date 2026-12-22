@@ -7,6 +7,7 @@ from num2words import num2words
 UNITS = {
     "%": "percent", "mph": "miles per hour", "kph": "kilometers per hour", "ft": "feet",
     "km": "kilometers", "kg": "kilograms", "vs": "versus", "&": "and", "okay": "ok",
+    "brake": "break", "brakes": "breaks",  # Sound alike, so a listener cannot tell them apart.
 }
 
 

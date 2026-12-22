@@ -21,10 +21,34 @@ def _frozen(line, at):
     return {"start": at, "end": at, "words": [{"word": w["word"], "start": at, "end": at} for w in line["words"]]}
 
 
-def _images(assets, scenes, asset_dir):
+CLIP_FPS = 12
+
+
+def _shots(value):
+    """Every part of a scene that shows an asset."""
+    if isinstance(value, dict):
+        if "asset" in value:
+            yield value
+        value = list(value.values())
+    for item in value if isinstance(value, list) else []:
+        yield from _shots(item)
+
+
+def _media(assets, scenes, asset_dir):
+    """The images and clips the scenes use. Each clip in a scene gets the key of its folder of frames."""
     used = {a for s in scenes for a in s["asset_ids"]}
-    return {a["id"]: {"path": str((Path(asset_dir) / a["id"]).resolve()), "credit": a["credit"]}
-            for a in assets if a["id"] in used and a["kind"] == "image"}
+    known = {a["id"]: a for a in assets if a["id"] in used}
+    images = {i: {"path": str((Path(asset_dir) / i).resolve()), "credit": a["credit"], "kind": "image"}
+              for i, a in known.items() if a["kind"] == "image"}
+    clips = {}
+    for shot in _shots([s["data"] for s in scenes]):
+        asset = known[shot["asset"]]
+        if asset["kind"] == "video":
+            start, length = shot.get("from", 0), shot.get("dur", 6)
+            shot["key"] = f"{asset['id']}-{start:g}-{length:g}"
+            clips[shot["key"]] = {"path": str((Path(asset_dir) / asset["id"]).resolve()), "from": start, "dur": length,
+                                  "fps": CLIP_FPS, "credit": asset["credit"], "kind": "video"}
+    return {"images": images, "clips": clips}
 
 
 def build_long(episode, timings, asset_dir):
@@ -38,7 +62,7 @@ def build_long(episode, timings, asset_dir):
     for scene, following in zip(scenes, scenes[1:] + [{"start": duration}]):
         scene["end"] = following["start"]
     return {"format": "wide", "title": _read(episode, "metadata")["title"], "duration": duration, "cues": cues,
-            "scenes": scenes, "images": _images(assets, scenes, asset_dir)}
+            "scenes": scenes, **_media(assets, scenes, asset_dir)}
 
 
 def build_short(episode, timings, asset_dir, short):
@@ -71,7 +95,7 @@ def build_short(episode, timings, asset_dir, short):
             if line_id not in placed:
                 placed[line_id] = _frozen(lines[line_id], 0 if order.index(line_id) < first else NEVER)
     show = {"format": "tall", "title": short["title"], "duration": duration, "cues": placed, "scenes": scenes,
-            "images": _images(assets, scenes, asset_dir)}
+            **_media(assets, scenes, asset_dir)}
     return show, segments
 
 

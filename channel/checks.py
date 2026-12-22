@@ -11,6 +11,8 @@ SCHEMAS = Path(__file__).resolve().parent.parent / "schemas"
 
 DRAFT_FILES = ["topic", "claims", "script", "storyboard", "assets", "metadata"]
 
+STORY_NOTICE = "Tommy, his mates and his stories are made up."
+
 ORDER = ["drafted", "script_passed", "rendered", "video_passed", "scheduled", "live"]
 
 # Files that must exist by the time an episode reaches each status.
@@ -80,6 +82,16 @@ def _cues(value):
             yield from _cues(item)
 
 
+def _shown_assets(value):
+    """Every asset a scene's data puts on screen."""
+    if isinstance(value, dict):
+        if isinstance(value.get("asset"), str):
+            yield value["asset"]
+        value = list(value.values())
+    for item in value if isinstance(value, list) else []:
+        yield from _shown_assets(item)
+
+
 def _bare(word):
     return re.sub(r"[^a-z0-9]", "", word.lower())
 
@@ -110,6 +122,8 @@ def _cross_check(docs, errors):
         _known(line["claim_ids"], claims, label, errors)
         if line["kind"] in ("fact", "analysis") and not line["claim_ids"]:
             errors.append(f"{label}: {line['kind']} lines must cite at least one claim")
+        if line["kind"] == "story" and line["claim_ids"]:
+            errors.append(f"{label}: story lines are made up, so they cannot cite a claim")
     for short in docs["script"]["shorts"]:
         _known(short["line_ids"], lines, f"script.json: {short['id']}", errors)
 
@@ -118,6 +132,8 @@ def _cross_check(docs, errors):
         label = f"storyboard.json: {scene['id']}"
         _known(scene["line_ids"], lines, label, errors)
         _known(scene["asset_ids"], assets, label, errors)
+        for asset in sorted(set(_shown_assets(scene["data"])) - set(scene["asset_ids"])):
+            errors.append(f"{label}: shows {asset}, which is not in its asset_ids")
         if scene["type"] == "archive_image" and not scene["asset_ids"]:
             errors.append(f"{label}: an archive_image scene must name an asset")
         shown.update(scene["line_ids"])
@@ -132,6 +148,8 @@ def _cross_check(docs, errors):
     metadata = docs["metadata"]
     if metadata["narration_notice"] not in metadata["description"]:
         errors.append("metadata.json: description must include the narration_notice text")
+    if any(line["kind"] == "story" for line in docs["script"]["lines"]) and STORY_NOTICE not in metadata["description"]:
+        errors.append(f"metadata.json: description must say: {STORY_NOTICE}")
     cutaways = [s["id"] for s in docs["storyboard"]["scenes"] if s["type"] == "cutaway"]
     if metadata["thumbnail_scene"] not in cutaways:
         errors.append("metadata.json: thumbnail_scene must name a cutaway scene")

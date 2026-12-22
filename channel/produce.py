@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 
-from . import qc
+from . import qc, sound
 from .narrate import RATE, narrate
 from .show import build_long, build_short, captions
 
@@ -41,30 +41,35 @@ def fetch_assets(episode, folder):
             path.write_bytes(response.read())
 
 
-def bed(seconds, seed):
-    """A quiet, slowly moving chord to sit under the voice. Generated, so there are no rights to clear."""
-    rng = np.random.default_rng(seed)
-    t = np.arange(int(seconds * RATE), dtype=np.float32) / RATE
-    chords = [(55.0, 82.41, 130.81), (43.65, 87.31, 130.81), (49.0, 73.42, 123.47), (55.0, 82.41, 123.47)]
-    out, span = np.zeros_like(t), 16.0
-    for index in range(int(seconds / span) + 2):
-        centre = index * span
-        window = np.clip(1 - np.abs(t - centre) / span, 0, 1)
-        window = window * window * (3 - 2 * window)
-        for note in chords[index % len(chords)]:
-            for detune in (0.997, 1.003):
-                phase = rng.uniform(0, 2 * np.pi)
-                out += window * np.sin(2 * np.pi * note * detune * t + phase) * (55 / note) ** 0.5
-    fade = np.clip(np.minimum(t / 2, (seconds - t) / 2.5), 0, 1)
-    return out * fade / np.abs(out).max()
+def cut_clips(show, folder):
+    """Turn each piece of footage into numbered pictures, which the drawings can show at an exact time."""
+    for key, clip in show["clips"].items():
+        frames = folder / key
+        if not frames.is_dir():
+            part = folder / f"{key}.part"
+            shutil.rmtree(part, ignore_errors=True)
+            part.mkdir(parents=True)
+            run("ffmpeg", "-y", "-v", "error", "-ss", clip["from"], "-t", clip["dur"], "-i", clip["path"], "-an",
+                "-vf", f"fps={clip['fps']},scale='min(960,iw)':-2", "-q:v", 3, part / "%04d.jpg")
+            part.rename(frames)
+        clip["paths"] = [str(p.resolve()) for p in sorted(frames.glob("*.jpg"))]
+        if not clip["paths"]:
+            raise RuntimeError(f"clip {key} has no pictures: is it past the end of the footage?")
 
 
-def mix(voice, path, seed):
-    """Lay the bed under the voice, then bring the mix to broadcast loudness."""
+def mouth(voice, fps=30):
+    """How far the host's mouth is open in each frame, from the loudness of the voice."""
+    size = RATE // fps
+    padded = np.pad(voice, (0, -len(voice) % size)).reshape(-1, size)
+    loud = np.sqrt((padded ** 2).mean(axis=1))
+    level = np.percentile(loud[loud > 0.005], 90) if (loud > 0.005).any() else 1
+    return [round(float(v), 2) for v in np.clip((loud / level - 0.08) * 1.1, 0, 1)]
+
+
+def mix(voice, show, path, seed):
+    """Lay the music and effects under the voice, then bring the mix to broadcast loudness."""
     raw = path.with_suffix(".raw.wav")
-    level = np.sqrt(np.mean(voice[np.abs(voice) > 0.01] ** 2))
-    music = bed(len(voice) / RATE, seed)[: len(voice)]
-    sf.write(raw, voice + music * level * 0.16, RATE, subtype="FLOAT")
+    sf.write(raw, voice + sound.backing(voice, show, RATE, seed), RATE, subtype="FLOAT")
     target = f"loudnorm=I={LOUDNESS}:TP=-1.5:LRA=11"
     report = run("ffmpeg", "-i", raw, "-af", f"{target}:print_format=json", "-f", "null", "-")
     first = json.loads(re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", report)[0])
@@ -95,7 +100,7 @@ def plan(episode, build):
     """Narrate, then work out the timed show for each video."""
     episode, build = Path(episode), Path(build)
     timings_path, key_path = build / "timings.json", build / "narration.key"
-    sources = [episode / "script.json", ROOT / "pronunciations.json", ROOT / "channel" / "narrate.py"]
+    sources = [episode / "script.json", ROOT / "pronunciations.json", ROOT / "channel" / "narrate.py", ROOT / "channel" / "pitch.py", ROOT / "voices" / "host.wav"]
     key = hashlib.sha256(b"".join(p.read_bytes() for p in sources)).hexdigest()
     if key_path.is_file() and key_path.read_text() == key and (build / "narration.wav").is_file():
         timings = json.loads(timings_path.read_text(encoding="utf-8"))
@@ -110,7 +115,9 @@ def plan(episode, build):
     for short in json.loads((episode / "script.json").read_text(encoding="utf-8"))["shorts"]:
         show, segments = build_short(episode, timings, build / "assets", short)
         videos.append((short["id"], show, fit(cut(voice, segments, 0.6), show["duration"])))
-    for name, show, _ in videos:
+    for name, show, voiced in videos:
+        cut_clips(show, build / "clips")
+        show["mouth"] = mouth(voiced)
         (build / f"{name}.show.json").write_text(json.dumps(show), encoding="utf-8")
         cues = [show["cues"][line] for scene in show["scenes"] for line in scene["line_ids"] if show["cues"][line]["end"] > show["cues"][line]["start"]]
         (build / f"{name}.srt").write_text(captions(cues), encoding="utf-8")
@@ -135,9 +142,9 @@ def produce(episode, build, check_only=False):
     audit(build, [name for name, _, _ in videos])
     if check_only:
         return
-    for seed, (name, _, voice) in enumerate(videos):
+    for seed, (name, show, voice) in enumerate(videos):
         audio, silent, out = build / f"{name}.wav", build / f"{name}.silent.mp4", build / f"{name}.mp4"
-        mix(voice, audio, seed)
+        mix(voice, show, audio, seed)
         run("node", RENDER, build / f"{name}.show.json", "video", silent)
         run("ffmpeg", "-y", "-i", silent, "-i", audio, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out)
         silent.unlink()

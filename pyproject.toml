@@ -6,11 +6,11 @@ requires-python = ">=3.11"
 dependencies = ["jsonschema[format]>=4.20"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "num2words>=0.5.14", "numpy>=2", "soundfile>=0.13"]
+dev = ["pytest>=8", "num2words>=0.5.14", "numpy>=2", "praat-parselmouth==0.4.7", "soundfile>=0.13"]
 media = [
-  "kokoro-onnx==0.6.1",
   "num2words>=0.5.14",
   "numpy>=2",
+  "praat-parselmouth==0.4.7",
   "sherpa-onnx==2.0.4",
   "soundfile>=0.13",
 ]

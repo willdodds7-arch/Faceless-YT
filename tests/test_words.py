@@ -1,5 +1,7 @@
+import numpy as np
 import pytest
 
+from channel.narrate import best_take
 from channel.show import build_long, build_short, captions
 from channel.words import align, fill_gaps, normalise
 
@@ -12,6 +14,7 @@ from channel.words import align, fill_gaps, normalise
     ("on September eighth", "on September 8th"),
     ("5.7 seconds", "five point seven seconds"),
     ("It’s an O-ring", "its an o ring"),
+    ("it brakes hard", "it breaks hard"),
 ])
 def test_spoken_forms_agree(written, heard):
     assert normalise(written) == normalise(heard)
@@ -30,6 +33,18 @@ def test_missed_word_lowers_the_match_and_still_gets_a_time():
     assert (matched, total) == (4, 5)
     fill_gaps(words, 0, 2)
     assert all(w["start"] is not None and w["end"] >= w["start"] for w in words)
+
+
+def test_a_garbled_line_is_spoken_again():
+    takes = {1: "the was not required", 2: "the test was not required", 3: "never reached"}
+    asked = []
+
+    def speak(text, seed):
+        asked.append(seed)
+        return np.zeros(24000 + seed, np.float32)
+
+    audio, words = best_take("the test was not required", "", speak, lambda audio, rate: heard(takes[len(audio) - 24000]))
+    assert len(audio) == 24002 and asked == [1, 2] and len(words) == 5
 
 
 def test_added_word_lowers_the_match():
