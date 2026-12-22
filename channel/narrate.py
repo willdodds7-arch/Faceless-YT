@@ -20,11 +20,12 @@ VOICE = Path(PRIVATE) / "recording.wav" if PRIVATE else Path(__file__).resolve()
 QWEN = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"  # Apache 2.0. Used with the private voice. Pocket TTS and host.wav stand in without it.
 TAKES = 4 if PRIVATE else 8  # The voice sometimes garbles a word or changes pitch, so a line can be spoken again.
 BATCH = 8  # Lines the private voice speaks at once.
+PACE = 260  # Words a minute. The private voice sometimes gabbles, and faster than this is hard to follow.
 STEADY = 3.0 if PRIVATE else 1.0  # Stop at a take with every word right and at most this much unsteadiness, in semitones.
 TEMPERATURE = 0.25  # Low, because higher values make the pitch wander.
 RATE = 24000
-PAUSE = 0.6  # Seconds between lines.
-LONG_PAUSE = 1.1  # Seconds where a line asks for a beat.
+PAUSE = 0.52  # Seconds between lines.
+LONG_PAUSE = 1.0  # Seconds where a line asks for a beat.
 PRONUNCIATIONS = Path(__file__).resolve().parent.parent / "pronunciations.json"
 
 
@@ -144,7 +145,8 @@ def _judge(text, audio, hear):
     _, good, size = align(text, heard)
     if numbers(text) != numbers(" ".join(word for word, _, _ in heard)):
         return None, heard
-    return (size - good, pitch.unsteadiness(audio, RATE)), heard  # The right words matter most, then the steadiest pitch.
+    rushed = max(0.0, len(text.split()) / (len(audio) / RATE) * 60 - PACE) / 15 if PRIVATE and len(text.split()) > 6 else 0.0
+    return (size - good, pitch.unsteadiness(audio, RATE) + rushed), heard  # The right words matter most, then the steadiest pitch.
 
 
 def _save(stem, audio, heard):

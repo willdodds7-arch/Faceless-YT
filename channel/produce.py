@@ -70,7 +70,9 @@ def mix(voice, show, path, seed):
     """Lay the music and effects under the voice, then bring the mix to broadcast loudness."""
     raw = path.with_suffix(".raw.wav")
     sf.write(raw, voice + sound.backing(voice, show, RATE, seed), RATE, subtype="FLOAT")
-    target = f"loudnorm=I={LOUDNESS}:TP=-1.5:LRA=11"
+    # A real voice has sharp peaks, which would stop the loudness step short of its target, so even them out first.
+    even = "acompressor=threshold=0.08:ratio=3:attack=3:release=120:knee=6"
+    target = f"{even},loudnorm=I={LOUDNESS}:TP=-1.5:LRA=11"
     report = run("ffmpeg", "-i", raw, "-af", f"{target}:print_format=json", "-f", "null", "-")
     first = json.loads(re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", report)[0])
     measured = ":".join(f"measured_{k}={first['input_' + v]}" for k, v in

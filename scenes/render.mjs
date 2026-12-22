@@ -52,7 +52,7 @@ mkdirSync(parts, { recursive: true });
 async function chunk(i) {
   const from = Math.floor((frames * i) / workers), to = Math.floor((frames * (i + 1)) / workers), path = join(parts, `${i}.mp4`);
   const { browser, page } = await open();
-  const ff = spawn("ffmpeg", ["-y", "-v", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", String(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-threads", "1", path], { stdio: ["pipe", "inherit", "inherit"] });
+  const ff = spawn("ffmpeg", ["-y", "-v", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", String(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-threads", "1", path], { stdio: ["pipe", "inherit", "inherit"] });
   for (let n = from; n < to; n++) {
     const data = await page.evaluate((t) => window.frame(t), n / FPS);
     if (!ff.stdin.write(Buffer.from(data, "base64"))) await once(ff.stdin, "drain");
