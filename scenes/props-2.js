@@ -33,7 +33,9 @@ Object.assign(PROPS, {
   // A round plate from above with `n` holes. `fill` is "none", "all" or "half". Bolts lift out from `out_at` over `out_dur`, go in from `in_at`,
   // a cloth passes over from `wipe_at`, and paint goes round each hole at `ring_at`.
   boltplate(s, it, at, seed) {
-    const { ctx, t } = s, n = it.n || 24, r = it.r || 230, big = n > 40 ? 6.5 : 15, out = it.out_at === undefined ? 0 : (t - s.time(it.out_at)) / (it.out_dur || 2), inn = it.in_at === undefined ? 1 : (t - s.time(it.in_at)) / (it.in_dur || 2), paint = over(s, it, "ring_at", 1.2);
+    // The last bolt is gone 1.6 times `out_dur` after the first moves, so hurry when the scene would end before that.
+    const pull = it.out_at === undefined || s.end === undefined ? it.out_dur || 2 : Math.min(it.out_dur || 2, Math.max(0.1, (s.end - 0.3 - s.time(it.out_at)) / 1.6));
+    const { ctx, t } = s, n = it.n || 24, r = it.r || 230, big = n > 40 ? 6.5 : 15, out = it.out_at === undefined ? 0 : (t - s.time(it.out_at)) / pull, inn = it.in_at === undefined ? 1 : (t - s.time(it.in_at)) / (it.in_dur || 2), paint = over(s, it, "ring_at", 1.2);
     G.ellipse(ctx, 0, 0, r + 46, r + 46, { fill: it.fillTone || C.blue, lw: 8, seed, hatch: { color: "rgba(255,255,255,0.14)", gap: 16 } }); G.ellipse(ctx, 0, 0, r - 46, r - 46, { fill: C.steel, lw: 6, seed: seed + 1, hatch: shade(0.1, 15) });
     around(n, r).forEach(([x, y], i) => {
       if (paint > i / n) G.ellipse(ctx, x, y, big + 11, big + 11, { fill: "#FFE45C", lw: 4, seed: seed + i });
