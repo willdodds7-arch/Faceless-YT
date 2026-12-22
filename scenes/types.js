@@ -80,7 +80,6 @@ const TYPES = {
     const e = (s.memo.extent ??= extent(d.items)), k = Math.min(area.w / e.w, b.h / e.h, 1.15);
     ctx.save();
     ctx.translate(area.x + area.w / 2 - (e.x + e.w / 2) * k, b.y + b.h / 2 - (e.y + e.h / 2) * k); ctx.scale(k, k);
-    if (tight) ctx.translate(d.host === false ? -240 : -480, 0); // Shorts: leave out the side where the host would stand.
     d.items.forEach((it, i) => drawItem(s, it, i));
     ctx.restore();
     let top = b.y + 20;
