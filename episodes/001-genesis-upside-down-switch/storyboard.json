@@ -73,9 +73,9 @@
    ],
    "asset_ids": [],
    "data": {
-    "text": "Nothing in the capsule had broken.",
-    "sub": "So why did it fall?",
-    "sub_at": "l5:fine"
+    "text": "Investigators looked for a broken part.",
+    "sub": "Battery and charges: unlikely, or not credible",
+    "sub_at": "l5:ruled"
    }
   },
   {
@@ -1297,7 +1297,7 @@
      {
       "kind": "rect",
       "x": 230,
-      "y": 220,
+      "y": 240,
       "w": 180,
       "h": 520,
       "fill": "steel",
@@ -1306,34 +1306,18 @@
      },
      {
       "kind": "rect",
-      "x": 230,
-      "y": 220,
-      "w": 180,
-      "h": 60,
+      "x": 212,
+      "y": 226,
+      "w": 216,
+      "h": 44,
       "fill": "line",
       "width": 6,
-      "r": 20
-     },
-     {
-      "kind": "line",
-      "x1": 280,
-      "y1": 740,
-      "x2": 280,
-      "y2": 860,
-      "width": 6
-     },
-     {
-      "kind": "line",
-      "x1": 360,
-      "y1": 740,
-      "x2": 360,
-      "y2": 860,
-      "width": 6
+      "r": 10
      },
      {
       "kind": "rect",
       "x": 590,
-      "y": 220,
+      "y": 240,
       "w": 180,
       "h": 520,
       "fill": "steel",
@@ -1342,34 +1326,18 @@
      },
      {
       "kind": "rect",
-      "x": 590,
-      "y": 220,
-      "w": 180,
-      "h": 60,
+      "x": 572,
+      "y": 730,
+      "w": 216,
+      "h": 44,
       "fill": "line",
       "width": 6,
-      "r": 20
-     },
-     {
-      "kind": "line",
-      "x1": 640,
-      "y1": 740,
-      "x2": 640,
-      "y2": 860,
-      "width": 6
-     },
-     {
-      "kind": "line",
-      "x1": 720,
-      "y1": 740,
-      "x2": 720,
-      "y2": 860,
-      "width": 6
+      "r": 10
      },
      {
       "kind": "label",
       "x": 320,
-      "y": 480,
+      "y": 500,
       "text": "?",
       "size": 150,
       "display": true
@@ -1377,7 +1345,7 @@
      {
       "kind": "label",
       "x": 680,
-      "y": 480,
+      "y": 500,
       "text": "?",
       "size": 150,
       "display": true
@@ -2197,7 +2165,7 @@
       "tone": "alert"
      },
      {
-      "text": "for the independent team to review the data",
+      "text": "for the Red Team to review the data",
       "at": "l62:three"
      }
     ]
@@ -2530,7 +2498,7 @@
    ],
    "asset_ids": [],
    "data": {
-    "text": "The first measurements of oxygen and nitrogen from the Sun",
+    "text": "The first oxygen and nitrogen isotopes measured from the Sun",
     "sub": "Published in Science, 2011",
     "sub_at": "l78:measurements",
     "size": 130
@@ -2545,9 +2513,9 @@
    "asset_ids": [],
    "data": {
     "heading": "The recommendation",
-    "label": "Mishap Investigation Board on heritage hardware, section 6.3",
-    "quote": "is given less scrutiny than new hardware",
-    "highlight": "less scrutiny",
+    "label": "Mishap Investigation Board, Recommendation 9, on heritage hardware and software",
+    "quote": "the same level of review as new designs",
+    "highlight": "same level of review",
     "highlight_at": "l80:borrowed"
    }
   },
