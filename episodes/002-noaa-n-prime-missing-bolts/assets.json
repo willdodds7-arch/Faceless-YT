@@ -1,0 +1,85 @@
+{
+ "assets": [
+  {
+   "id": "a1",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-1373/KSC-2009-1373~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a3",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-1376/KSC-2009-1376~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a4",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-1411/KSC-2009-1411~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a5",
+   "kind": "video",
+   "url": "https://images-assets.nasa.gov/video/van_020609_noaa_launch/van_020609_noaa_launch~orig.mp4",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a6",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-1378/KSC-2009-1378~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a7",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-1486/KSC-2009-1486~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a8",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-1483/KSC-2009-1483~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a9",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-1388/KSC-2009-1388~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a10",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-2009-1380/KSC-2009-1380~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  }
+ ]
+}

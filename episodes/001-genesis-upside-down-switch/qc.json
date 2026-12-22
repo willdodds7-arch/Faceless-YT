@@ -1,0 +1,36 @@
+{
+  "long": {
+    "sha256": "f69d45ae2d5a5c83d1f36e31669ade50d843c26718afe128fed8fdc2e6e7676d",
+    "duration_seconds": 717.33,
+    "loudness_lufs": -14.4,
+    "longest_silence_seconds": 1.08,
+    "black_or_frozen_seconds": 0,
+    "transcript_match": 0.9953
+  },
+  "shorts": [
+    {
+      "sha256": "d5e434ab8fda39b17cdd5dc040335c8304ad0f253f6a9da0e7cc75ca3c3d708d",
+      "duration_seconds": 30.82,
+      "loudness_lufs": -14.6,
+      "longest_silence_seconds": 0.35,
+      "black_or_frozen_seconds": 0,
+      "transcript_match": 0.9908
+    },
+    {
+      "sha256": "44d5d5f77f3c10f590c2db744d6f04f0dd7433e10d8810ffa4f1f1f708522bae",
+      "duration_seconds": 38.9,
+      "loudness_lufs": -14.3,
+      "longest_silence_seconds": 0.35,
+      "black_or_frozen_seconds": 0,
+      "transcript_match": 1.0
+    },
+    {
+      "sha256": "d7a07143921cbd3133e0ebf370a6ced7b5eac96c51b9fd63c1960fd316bb84d1",
+      "duration_seconds": 40.73,
+      "loudness_lufs": -14.5,
+      "longest_silence_seconds": 0.35,
+      "black_or_frozen_seconds": 0,
+      "transcript_match": 0.9929
+    }
+  ]
+}

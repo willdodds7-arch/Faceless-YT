@@ -11,16 +11,20 @@ You make one episode of Load Path: an engineering failure explained from its off
 2. Pick the backlog case with the strongest unanswered question, a complete official report you can open, and something worth drawing. Do not pick a case with recent victims, or one where the only interest is the harm.
 3. Create `episodes/<next number>-<slug>/`. Copy the shape of the newest episode's files. Schemas are in `schemas/`.
 4. Read the report itself. Fill `claims.json` before writing a line. Each `quote` must be word for word from the source, with its section or page. If you cannot open the source, you cannot use it.
-5. Write `script.json`: 1,400 to 1,650 words, for the ear.
+5. Write `script.json`: 1,900 to 2,400 words, for the ear.
    - Open on the puzzle within 20 seconds. Say what the episode will answer.
-   - Mark each line `fact`, `analysis` or `narration`. If a line says something checkable, it is not narration.
+   - Mark each line `fact`, `analysis`, `narration` or `story`. If a line says something checkable, it is not narration.
    - Explain the mechanism before the blame. Name roles, not people.
    - Include one insight that is not in the report but follows from it, and say it plainly.
+   - The host is Tommy, an invented Australian who has made a mess of most things and is fairly calm about it. Read `docs/tommy.md` and stay in character.
+   - Put his stories in `story` lines and nowhere else. They cite no claims, and nothing about the real case may appear in them. About a fifth to a quarter of the words, with one long tangent, two short ones, and one-liners between.
+   - Every tangent must land back on the engineering: it is the same mistake, made by an idiot. If it does not help someone understand the fault, cut it.
+   - Tommy is the butt of the joke. Laugh at paperwork, plans and processes too, but never at a real person, a victim or an injury. Where someone was hurt, tell those parts straight, with no jokes near them.
    - Short sentences. No filler, no cliffhanger tricks, no "but here's the thing".
    - Do not reuse the last five episodes' opening shape or section order.
 6. Choose three Shorts of 90 to 120 words each. Each must make sense to someone who has not seen the episode.
 7. Write `storyboard.json` with `docs/scenes.md`. Draw the mechanism with `cutaway`; do not decorate. Aim for a new scene every 8 to 20 seconds, and no more than two of one type in a row.
-8. List images in `assets.json`. Open each image's own page and check whose it is. Official sites also host third-party pictures.
-9. Write `metadata.json`. The title and thumbnail must promise only what the first minute delivers.
-10. Run `python -m channel produce <episode> --stills` and look at every still. Then run `pytest` and `python -m channel check`.
+8. Find real photos and footage of the case, about one for every minute, and list them in `assets.json`. Open each item's own page and check whose it is: official sites also host third-party pictures. Use sources the environment already allows, such as images.nasa.gov, Wikimedia Commons, the Library of Congress, the National Archives, NTSB, NIST, USGS and the other official sites the reports come from. If a site is blocked, use a different picture. Do not ask the owner to allow a site for one picture. Credit each item in the description.
+9. Write `metadata.json`. The title and thumbnail must promise only what the first minute delivers. Copy the voice credit from the newest episode.
+10. Run `python -m channel advance <episode>` to start it as `drafted`. Run `python -m channel produce <episode> --stills` and look at every still. Then run `pytest` and `python -m channel check`.
 11. Open a pull request titled `Episode <number>: <topic>`. Say what you were least sure of.

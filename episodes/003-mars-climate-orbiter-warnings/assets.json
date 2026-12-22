@@ -1,0 +1,58 @@
+{
+ "assets": [
+  {
+   "id": "a1",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-98pc1084/KSC-98pc1084~orig.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a2",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-98pc1085/KSC-98pc1085~orig.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a5",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/KSC-98pc1813/KSC-98pc1813~orig.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a6",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/PIA13277/PIA13277~orig.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA/JPL-Caltech",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a7",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/PIA02330/PIA02330~orig.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA/JPL/MSSS",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a8",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/PIA01243/PIA01243~orig.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA/JPL/STScI",
+   "third_party_rights_checked": true
+  }
+ ]
+}

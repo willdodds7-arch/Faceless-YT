@@ -1,0 +1,709 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "G'day. It's a Saturday morning in California, September 2003. Early. A small crew is moving a weather satellite, and it is going beautifully.",
+   "kind": "fact",
+   "claim_ids": [
+    "c1"
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "So beautifully that some of them say so. This was the smoothest this operation has ever gone. That's a real quote, from the official report.",
+   "kind": "fact",
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "By 7:28, the satellite was lying on the floor.",
+   "kind": "fact",
+   "claim_ids": [
+    "c3"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l4",
+   "text": "Nobody was hurt, thank goodness. But NASA had already spent about 223 million dollars on that satellite. And now it was in a very bad way.",
+   "kind": "fact",
+   "claim_ids": [
+    "c4",
+    "c5"
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "The cart holding that satellite was supposed to have 24 bolts in it. It had none.",
+   "kind": "fact",
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "And this is my favourite terrible fact in the whole report. That's why it went so smoothly. The bolts were usually in the way.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c7"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l7",
+   "text": "So, one question today. How does a room of trained people, with a checklist, a supervisor and an inspector, not notice 24 missing bolts?",
+   "kind": "analysis",
+   "claim_ids": [
+    "c22",
+    "c23",
+    "c28",
+    "c33"
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "I'm Tommy. And I would love to tell you I'd have spotted it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l9",
+   "text": "My ex wife, Sharelle, rang me once and said, do you notice anything different about the house? I had a good look around. I said, no.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l10",
+   "text": "She said, Tommy, I moved out on Tuesday.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l11",
+   "text": "The satellite was called NOAA N-Prime. Its family watched the weather, and they also listened for emergency beacons, from ships and planes and lost people. By then, that system was credited with more than 17,000 lives.",
+   "kind": "fact",
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "id": "l12",
+   "text": "So it was a good egg, this one. Standing on its end, in a very clean room, minding its own business.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l13",
+   "text": "On this Saturday, they needed to get at one instrument on its side, and slip a thin spacer behind it. That's it. That was the job.",
+   "kind": "fact",
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "But to reach it, you had to lay the satellite down. And you don't just tip over a satellite. You use a turnover cart.",
+   "kind": "fact",
+   "claim_ids": [
+    "c1",
+    "c8"
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "Picture a big trolley with a round plate on top. The satellite bolts to the plate. The plate bolts to the cart. Then the cart tilts, nice and slow, and the whole lot lies down together.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c6",
+    "c36"
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "So there are two joints. Satellite to plate. Plate to cart. If either one is just sitting there, you have not built a cart. You've built a tray.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c6"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l17",
+   "text": "Now, that cart had housemates. Two satellite programs lived in the same building, and shared a storage area in between.",
+   "kind": "fact",
+   "claim_ids": [
+    "c10"
+   ]
+  },
+  {
+   "id": "l18",
+   "text": "And if you've ever lived in a share house, you already know where this is going. I once lived with Wombat. We had one good frying pan. I found it in March, in the garden, with a tomato growing in it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l19",
+   "text": "So the other program needed a turnover cart, and theirs had a red tag on it. Red tag means, there's a problem, don't use this.",
+   "kind": "fact",
+   "claim_ids": [
+    "c11"
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "So, late in August, they borrowed this one. They started swapping its top plate for their own. And to do that, you take out the bolts. All 24.",
+   "kind": "fact",
+   "claim_ids": [
+    "c12",
+    "c14"
+   ]
+  },
+  {
+   "id": "l21",
+   "text": "Then, half way through, somebody noticed that this cart had a red tag on it as well.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l22",
+   "text": "And they worked out it'd be easier to go and fix their own. Fair enough. I'd have done the same.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l23",
+   "text": "So they stopped. The plate was still on the cart. The bolts were not in the plate. And the only tag on it was about a faulty jack. Nobody added a tag, or a note, to say, by the way, this is now a tray.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13",
+    "c14",
+    "c15"
+   ]
+  },
+  {
+   "id": "l24",
+   "text": "Nobody even agreed where the bolts went. One story was, they went to the other cart. Another was, they were in the cupboard.",
+   "kind": "fact",
+   "claim_ids": [
+    "c37",
+    "c48"
+   ]
+  },
+  {
+   "id": "l25",
+   "text": "And nobody told the first team. They didn't have to. The rule was, whoever uses a cart checks the cart, every single time.",
+   "kind": "fact",
+   "claim_ids": [
+    "c16"
+   ]
+  },
+  {
+   "id": "l26",
+   "text": "And that is not a silly rule. It's a good rule. It means you don't have to trust the last bloke. But it does mean that the whole thing rests on one word. Check.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c16"
+   ]
+  },
+  {
+   "id": "l27",
+   "text": "The job was meant for the next Wednesday. Then a gap came up in the schedule, and it was pulled forward to Saturday.",
+   "kind": "fact",
+   "claim_ids": [
+    "c17"
+   ]
+  },
+  {
+   "id": "l28",
+   "text": "Some of the crew found out at quitting time on Friday. And people had been asked to start work before the paperwork was released. One very experienced person said, no thanks.",
+   "kind": "fact",
+   "claim_ids": [
+    "c18",
+    "c19",
+    "c50"
+   ]
+  },
+  {
+   "id": "l29",
+   "text": "I have never once listened to the person who says no thanks. It's usually Sharelle.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l30",
+   "text": "So, Saturday, about six in the morning. The first step for the cart is to make sure it's right. And the engineer in charge did that, with paperwork. From the last time the cart was used.",
+   "kind": "fact",
+   "claim_ids": [
+    "c20"
+   ]
+  },
+  {
+   "id": "l31",
+   "text": "And the paperwork was probably right. That's what gets me. As far as the report shows, the last time they used it, the bolts were in.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c14",
+    "c20",
+    "c51"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l32",
+   "text": "The engineer had done this job eight times before. But a colleague had always set up the cart. And that colleague wasn't working that Saturday.",
+   "kind": "fact",
+   "claim_ids": [
+    "c21"
+   ]
+  },
+  {
+   "id": "l33",
+   "text": "Now, I need to tell you about the toilet.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l34",
+   "text": "My cousin Darryl went into business hiring out portable toilets. Well, one portable toilet. It was for Wombat's fortieth, and my job was to strap it on the trailer.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l35",
+   "text": "And I'm organised. I had a list. It said, straps, and next to it, there was a tick. In my own handwriting. So I looked at the tick, and I thought, good on you, Tommy, and off I drove.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l36",
+   "text": "That tick was from the week before.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l37",
+   "text": "It gets worse. Wombat had popped in there for a minute. He didn't know we were leaving. I didn't know he'd arrived.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l38",
+   "text": "He told me later it was the smoothest sit he'd ever had. Right up until the roundabout.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l39",
+   "text": "He was fine. He stepped out, very calm, and he was blue. All of him. He was blue until Easter.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l40",
+   "text": "And I've still got that list. There's nothing wrong with it. It's a very good list. It's just about a different Saturday.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l41",
+   "text": "That's what a form is. It's a photograph of a moment. It can tell you the bolts were in. It can't tell you they still are.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c20"
+   ]
+  },
+  {
+   "id": "l42",
+   "text": "Right. Next safety net. The inspector. They were called in from another building that morning, and walked in at 6:42.",
+   "kind": "fact",
+   "claim_ids": [
+    "c22",
+    "c52"
+   ]
+  },
+  {
+   "id": "l43",
+   "text": "By then the cart was already set up. The step they were there to watch was done. So they could stop everyone, and go back, or they could trust the crew. And they stamped it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c22",
+    "c23"
+   ]
+  },
+  {
+   "id": "l44",
+   "text": "And before you get cross at one person, stamping things you hadn't watched was common enough that government inspectors had already written it up, numerous times. And it kept happening.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24"
+   ]
+  },
+  {
+   "id": "l45",
+   "text": "Next net. The safety engineer. The procedure said there had to be one. Nobody had told safety. And we know that, because someone wrote it in the margin. Safety, not notified.",
+   "kind": "fact",
+   "claim_ids": [
+    "c25"
+   ]
+  },
+  {
+   "id": "l46",
+   "text": "They documented the hole in the net. Beautifully. In pen.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c25"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l47",
+   "text": "Next. The government's own representative. They rang him at home. He said, yep, go ahead, I'll be in soon. And he was. He got there at 8:25. The satellite had been on the floor for nearly an hour.",
+   "kind": "fact",
+   "claim_ids": [
+    "c26",
+    "c27"
+   ]
+  },
+  {
+   "id": "l48",
+   "text": "I approved something over the phone once. Darryl rang at tea time, and said, mate, are you happy for me to sort it? I said, yep. That's how we got the caravan.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l49",
+   "text": "So that's four people whose job was to look. And not one of them had looked at the cart.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c22",
+    "c23",
+    "c25",
+    "c26"
+   ]
+  },
+  {
+   "id": "l50",
+   "text": "But hang on. The crew were standing right next to it. Surely they'd see it with their own eyes. Well. This is where it gets really good.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c33"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l51",
+   "text": "Before you lower a satellite onto the plate, you wipe the plate clean with alcohol. Normally, 24 bolt heads stick up, and you have to wipe around them. That morning, they wiped straight over the holes.",
+   "kind": "fact",
+   "claim_ids": [
+    "c31",
+    "c32"
+   ]
+  },
+  {
+   "id": "l52",
+   "text": "A cloth went over those holes, and the only message it sent back was, ooh, lovely, that's easier than usual.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c7",
+    "c31"
+   ]
+  },
+  {
+   "id": "l53",
+   "text": "But at some point that morning, somebody may have seen it. The supervisor said, out loud, that there were empty bolt holes.",
+   "kind": "fact",
+   "claim_ids": [
+    "c28"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l54",
+   "text": "And the comment was dismissed. Nobody chased it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c28"
+   ]
+  },
+  {
+   "id": "l55",
+   "text": "And there was a reason, and it's a cracker. Another ring of bolts joined the satellite to the plate. 88 holes. And they only ever filled half. Every second hole was supposed to be empty.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c29",
+    "c30"
+   ]
+  },
+  {
+   "id": "l56",
+   "text": "So when someone said, there are empty holes, the engineer seems to have heard, yes, there are, that's how we do it. They were both talking about holes. Maybe not the same holes.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c29"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l57",
+   "text": "That's the trap. When some holes are meant to be empty, an empty hole doesn't look like a problem. It looks like Tuesday.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c29",
+    "c30"
+   ]
+  },
+  {
+   "id": "l58",
+   "text": "The board heard something else in the interviews. People there didn't like to stop a job unless they were absolutely sure something was wrong. An uncomfortable feeling wasn't enough.",
+   "kind": "fact",
+   "claim_ids": [
+    "c38",
+    "c39"
+   ]
+  },
+  {
+   "id": "l59",
+   "text": "An uncomfortable feeling is the only instrument I own. I've had it since about 1994.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l60",
+   "text": "So, down goes the satellite. In go half of the 88 bolts, done up properly, to the right number. That joint was perfect. Then they turned it around on the spot, to get the instrument facing up.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c34"
+   ]
+  },
+  {
+   "id": "l61",
+   "text": "And it didn't slip. It was heavy, and flat on the plate, and friction held it. The board compared it to a Lazy Susan. You know, the spinning thing in the middle of the table, with the sauces on it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c34"
+   ]
+  },
+  {
+   "id": "l62",
+   "text": "So now it's passed a test. It sat there. It spun around. Everything about it said, I'm bolted down. And it was just heavy.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c34"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l63",
+   "text": "Then they started to tilt it. And it's slow. Lying it down takes the best part of an hour.",
+   "kind": "fact",
+   "claim_ids": [
+    "c47"
+   ]
+  },
+  {
+   "id": "l64",
+   "text": "One degree. Two degrees. Friction's still got it. Five. Ten. And every degree, a little bit more of that weight stops pushing down, and starts pushing sideways.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c36"
+   ]
+  },
+  {
+   "id": "l65",
+   "text": "At 13 degrees, it let go. It slid off the cart, fell about three feet, and tipped over.",
+   "kind": "fact",
+   "claim_ids": [
+    "c35",
+    "c36"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l66",
+   "text": "And then, I imagine, it was very quiet.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l67",
+   "text": "So let's count them up. The paperwork. The stamp. The cloth. The comment. The lift that went a bit too well. The cart told them, again and again. It just told them in the quietest way there is, by something not being there.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c7",
+    "c20",
+    "c23",
+    "c28",
+    "c31"
+   ]
+  },
+  {
+   "id": "l68",
+   "text": "And I reckon that's the real lesson, and it isn't, pay more attention. They were paying attention. They worked within inches of it. But a missing thing doesn't look like anything. You can't see a gap unless something shows you what was meant to be in it.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c33"
+   ]
+  },
+  {
+   "id": "l69",
+   "text": "Glenn worked this out. Glenn is Sharelle's husband. And in his garage, he's got a board on the wall, with all his tools hung up. And around every tool, he's painted its outline.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l70",
+   "text": "So if the hammer's gone, there isn't just a bit of wall. There's a hammer shaped hole, looking at you.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l71",
+   "text": "I've got a drawer. If something's missing from my drawer, that's between it and God.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l72",
+   "text": "So give the cart an outline. Paint a bright ring around every bolt hole that must be filled. Or hang the 24 bolts in a bag on the handle, so the bag is the thing you trip over. Make nothing look like something.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c14",
+    "c15",
+    "c33"
+   ]
+  },
+  {
+   "id": "l73",
+   "text": "And the other half is cheap. Next to every tick, write what you looked at. If the answer is, a piece of paper, then you haven't checked the cart. You've checked the paper.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c20"
+   ]
+  },
+  {
+   "id": "l74",
+   "text": "The board put it another way. They said the crew should be taught that there is no such thing as a routine operation.",
+   "kind": "fact",
+   "claim_ids": [
+    "c40"
+   ]
+  },
+  {
+   "id": "l75",
+   "text": "Now, they did fix it. About three quarters of its parts were replaced. It cost more than 217 million dollars. That's an expensive set of bolts.",
+   "kind": "fact",
+   "claim_ids": [
+    "c41",
+    "c42"
+   ]
+  },
+  {
+   "id": "l76",
+   "text": "And in February 2009, at 2:22 in the morning, it finally left the ground in the correct direction. In orbit, it got a new name. NOAA-19.",
+   "kind": "fact",
+   "claim_ids": [
+    "c43",
+    "c44"
+   ]
+  },
+  {
+   "id": "l77",
+   "text": "These satellites were designed to last five years. That one worked for sixteen. They retired it in August 2025.",
+   "kind": "fact",
+   "claim_ids": [
+    "c43",
+    "c45",
+    "c46"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l78",
+   "text": "The one that fell on the floor.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l79",
+   "text": "That gives me a bit of hope, to be honest. You can be dropped, in front of everybody, on a Saturday, and still have your best years coming.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l80",
+   "text": "So next time you've got a checklist, and every box is ticked, ask when. Ask who was looking. And ask what they were looking at.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c14",
+    "c20"
+   ]
+  },
+  {
+   "id": "l81",
+   "text": "I was over at Glenn's last week, giving back a ladder. And I noticed a new outline on his board. Down the bottom, near the kettle. It was the shape of a mug.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l82",
+   "text": "I said, what goes there? He said, that's yours, mate. We noticed when it wasn't here.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l83",
+   "text": "I'm Tommy, and this is Load Path. If you had an uncomfortable feeling during this video, say so in the comments. Somebody should write it down.",
+   "kind": "narration",
+   "claim_ids": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The smoothest job they ever did",
+   "line_ids": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l6"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The remark nobody chased",
+   "line_ids": [
+    "l5",
+    "l53",
+    "l54",
+    "l55",
+    "l56",
+    "l57"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "A tick from a different Saturday",
+   "line_ids": [
+    "l5",
+    "l30",
+    "l31",
+    "l41",
+    "l80"
+   ]
+  }
+ ]
+}

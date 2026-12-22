@@ -1,0 +1,696 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "226. 170. 110. 57.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24",
+    "c25",
+    "c26",
+    "c28"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l2",
+   "text": "Those are kilometres. It's how high a spacecraft was going to pass over Mars. And every time somebody worked it out, the number got smaller.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24",
+    "c25",
+    "c26",
+    "c28"
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Below 80, it doesn't survive.",
+   "kind": "fact",
+   "claim_ids": [
+    "c27"
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "On the 23rd of September, 1999, NASA's Mars Climate Orbiter fired its engine to slow down and go into orbit. The radio went quiet 49 seconds early.",
+   "kind": "fact",
+   "claim_ids": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "And it never came back.",
+   "kind": "fact",
+   "claim_ids": [
+    "c3"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l6",
+   "text": "Now, you might know this one. It's the famous one. One team used pounds, and the other team used metric. Everyone has a good laugh, and we all go home.",
+   "kind": "fact",
+   "claim_ids": [
+    "c4"
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "And yes, the official report calls that the root cause. But NASA's head of space science said, the problem here was not the error. It was the failure to detect the error.",
+   "kind": "fact",
+   "claim_ids": [
+    "c5",
+    "c53"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l8",
+   "text": "Because people did notice something. Months out. And again in the last week. So today's question is, how do you watch a spacecraft drift towards a planet, and not stop it?",
+   "kind": "analysis",
+   "claim_ids": [
+    "c21",
+    "c25",
+    "c29"
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "I'm Tommy. I once watched a pot of rice boil over for a full minute, because I thought, surely that's meant to happen.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l10",
+   "text": "The orbiter launched in December 1998. It was going to be the first weather satellite on another planet.",
+   "kind": "fact",
+   "claim_ids": [
+    "c6",
+    "c7"
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "Which is lovely. I can't get a straight answer about the weekend.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l12",
+   "text": "It would study the weather and the climate, and pass on messages for a lander that was following along behind. A weatherman, and a postie.",
+   "kind": "fact",
+   "claim_ids": [
+    "c8",
+    "c52"
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "And it had a nine month drive to get there. And the thing about a long drive in space is, everything gives you a little nudge. Even sunlight.",
+   "kind": "fact",
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "See, this Mars orbiter had one big solar panel, sticking out on one side. Sunlight actually pushes on things. Hardly at all. But if you only push on one side, for months, the whole thing tries to turn.",
+   "kind": "fact",
+   "claim_ids": [
+    "c10",
+    "c11",
+    "c43"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l15",
+   "text": "So it had wheels inside, spinning to soak up that twist. But they can only take so much. So every now and then, it fired some little thrusters, and let the wheels unwind.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c11",
+    "c44"
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "It's like carrying a couch with a mate who leans. You can hold it for a while. Then you have to stop, put it down, and have a word.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c12"
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "There had been a plan for this. Flip the spacecraft over once a day, so the Sun pushed on both sides evenly. They called it barbecue mode.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l18",
+   "text": "I'd like it noted that this is the only bit of spacecraft engineering I was born knowing.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l19",
+   "text": "And somebody decided barbecue mode wasn't needed, and took it out of the plan.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "So the thrusters fired 10 to 14 times more often than the navigators were expecting.",
+   "kind": "fact",
+   "claim_ids": [
+    "c12"
+   ]
+  },
+  {
+   "id": "l21",
+   "text": "And each firing did two things. It unwound the wheels. And it gave the whole spacecraft a tiny shove. A shove you have to write down, because it changes where you end up.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c12"
+   ]
+  },
+  {
+   "id": "l22",
+   "text": "So a program on the ground worked out the size of each shove, and passed it to the navigators. The navigators' software wanted it in newton seconds. That's metric. And it arrived in pound seconds.",
+   "kind": "fact",
+   "claim_ids": [
+    "c14",
+    "c15"
+   ]
+  },
+  {
+   "id": "l23",
+   "text": "Now, a pound is about four and a half newtons. So when a shove of, say, one pound turned up, the software read it as one newton. It thought every shove was about four and a half times weaker than it really was.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c16"
+   ]
+  },
+  {
+   "id": "l24",
+   "text": "And there was nothing on the number to give it away. A number doesn't look like pounds. It just looks like a number.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c15"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l25",
+   "text": "I know how this happens. I made Sharelle a birthday cake once, off her nan's recipe. It said, one cup of sugar.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l26",
+   "text": "Now, I've only got one cup. I won it at the bowls club. It's got handles.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l27",
+   "text": "She had one bite, and rang her sister, who lives in Portugal. They talked for eleven hours. And at no point had anybody lied. The recipe said cup. I used a cup.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l28",
+   "text": "And there was a document that said which units to use. It said it clearly. It just wasn't followed.",
+   "kind": "fact",
+   "claim_ids": [
+    "c17"
+   ]
+  },
+  {
+   "id": "l29",
+   "text": "But that's an ordinary mistake. People make it every day of the week. If your spacecraft dies because one person slipped up once, then you didn't have a mistake. You had a spacecraft with no net.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c5",
+    "c17"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l30",
+   "text": "So let's look at the net. For the first few months, the files with the shoves in them didn't work at all. The format was wrong. So nobody could use them.",
+   "kind": "fact",
+   "claim_ids": [
+    "c18"
+   ]
+  },
+  {
+   "id": "l31",
+   "text": "So the contractor just sent the navigators an email each time the thrusters fired. And they worked out the shove by hand, as best they could.",
+   "kind": "fact",
+   "claim_ids": [
+    "c19",
+    "c47"
+   ]
+  },
+  {
+   "id": "l32",
+   "text": "Then in April 1999, the files were fixed, and they plugged them in. And within a week, it was plain that something was off. The numbers didn't match how the spacecraft was moving.",
+   "kind": "fact",
+   "claim_ids": [
+    "c20",
+    "c21"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l33",
+   "text": "April. It wasn't due at Mars until September. That's five months of, hmm.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c20",
+    "c21"
+   ]
+  },
+  {
+   "id": "l34",
+   "text": "So why not just look where it is? Well, you can't. It's a dot, a very long way away. What you can do is listen to its radio, and hear whether it's moving towards you or away from you. A bit like a siren going past.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c22"
+   ]
+  },
+  {
+   "id": "l35",
+   "text": "That tells you about movement along one line. The line between you and it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c22"
+   ]
+  },
+  {
+   "id": "l36",
+   "text": "And these shoves were mostly sideways to that line. The one direction where they were hardest to see.",
+   "kind": "fact",
+   "claim_ids": [
+    "c23"
+   ]
+  },
+  {
+   "id": "l37",
+   "text": "So they knew the sums didn't add up. But the error was hiding in their blind spot. All they had was a feeling, and some numbers that wouldn't sit still.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c22",
+    "c23"
+   ]
+  },
+  {
+   "id": "l38",
+   "text": "Which brings me to the wedding.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l39",
+   "text": "It was Glenn's cousin's wedding. It was a four hour drive. It was me, Wombat, and Darryl, in Darryl's car. Darryl had sold me half of it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l40",
+   "text": "And after about ten minutes, I said, fellas, I reckon we're going a bit left. And Darryl said, can you prove it?",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l41",
+   "text": "And I couldn't. I said, it's just a feeling. He said, well, the road's straight, the car's straight, I don't know what you want from me. So I had a sandwich.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l42",
+   "text": "About two hours in, Wombat said, should the sea be on that side? And Darryl said, that's a big call, Wombat. Have you got anything on paper?",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l43",
+   "text": "So we got there. Lovely spot. Big white tent. We sat down. We had the chicken. Wombat got up, and gave a speech, about love, and he cried, and then other people cried.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l78",
+   "text": "Halfway through, I leaned over to Darryl, and I said, do you know anybody here? He said, don't be rude, Tommy, it's a wedding. So I danced with a lady called Bev. She said, are you with the bride, or the groom? I said, sorry, Bev. Have you got anything on paper?",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l44",
+   "text": "And I looked at the cake, and I thought, that's not Glenn's cousin.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l45",
+   "text": "We were in the wrong state. We'd been at that wedding for five hours. They still send us a card every Christmas. It says, to Wombat, and friends.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l46",
+   "text": "And the thing is, all three of us knew. We all had a bit of a feeling. We just didn't have enough of one each.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l47",
+   "text": "So, back to space, and September. The last planned course correction is done. The aim is to pass Mars at 226 kilometres. Close, but comfortable.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24",
+    "c45"
+   ]
+  },
+  {
+   "id": "l48",
+   "text": "Over the next week, the navigators work it out again. Now it's between 150 and 170.",
+   "kind": "fact",
+   "claim_ids": [
+    "c25"
+   ]
+  },
+  {
+   "id": "l49",
+   "text": "Then, about an hour before the engine has to fire, they work it out again. It might be as low as 110.",
+   "kind": "fact",
+   "claim_ids": [
+    "c26",
+    "c54"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l50",
+   "text": "Now, 110 is still above 80. So if you look at each number on its own, it's fine. It's not great, but it's fine.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c25",
+    "c26",
+    "c27"
+   ]
+  },
+  {
+   "id": "l51",
+   "text": "But don't look at the number. Look at which way the number is going. When you measure the same thing three times, and it's worse every time, the news isn't the last number. The news is that you don't know where your spacecraft is. And that first big drop was sitting there for days.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c24",
+    "c25",
+    "c26"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l52",
+   "text": "They did have a way out. There was a spare course correction in the plan, number five. It was there in case the path needed changing late. It was discussed, out loud, not long before arrival. And it was never done.",
+   "kind": "fact",
+   "claim_ids": [
+    "c30"
+   ]
+  },
+  {
+   "id": "l53",
+   "text": "People had raised worries earlier, as well. There'd been a big meeting about it. The chairman of the board said, it was never resolved.",
+   "kind": "fact",
+   "claim_ids": [
+    "c32",
+    "c49",
+    "c55"
+   ]
+  },
+  {
+   "id": "l54",
+   "text": "And one magazine investigation put its finger on why. People with doubts, it said, had been asked to prove that something was wrong.",
+   "kind": "fact",
+   "claim_ids": [
+    "c33"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l55",
+   "text": "And that is exactly backwards. You're about to fly past a planet, with one go at it. The question isn't, can you prove it's broken? It's, can anyone here prove it's all right?",
+   "kind": "analysis",
+   "claim_ids": [
+    "c34"
+   ]
+  },
+  {
+   "id": "l56",
+   "text": "Same evidence. Same people. Same feeling in the stomach. But flip that one question over, and the fuzzy numbers aren't an annoyance any more. They're the answer. No, we can't prove it. So move it.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c33",
+    "c34"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l57",
+   "text": "And the worries never got a proper place to live. There was a formal system, for writing a problem down, and keeping track of it. The team used email instead.",
+   "kind": "fact",
+   "claim_ids": [
+    "c31",
+    "c35"
+   ]
+  },
+  {
+   "id": "l58",
+   "text": "Sharelle told me for two years that she wasn't happy. I said, you never put it in writing. She had. It was on the fridge. I thought it was a shopping list.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l59",
+   "text": "To be fair to me, it did say milk.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l79",
+   "text": "And under that, it said, I mean it, Tommy. And I thought, that's a funny name for a cheese.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l60",
+   "text": "And before anybody calls them lazy. That team was running three missions at once. It was short of people. And it hadn't been trained properly on this particular spacecraft.",
+   "kind": "fact",
+   "claim_ids": [
+    "c36",
+    "c37",
+    "c38"
+   ]
+  },
+  {
+   "id": "l61",
+   "text": "The report says they weren't familiar with how it kept itself pointed. In other words, nobody had sat them down and said, by the way, this one leans.",
+   "kind": "fact",
+   "claim_ids": [
+    "c46"
+   ]
+  },
+  {
+   "id": "l62",
+   "text": "The board also wrote down some of the beliefs they thought had crept in. One of them was four words long. Orbiting Mars is routine.",
+   "kind": "fact",
+   "claim_ids": [
+    "c39"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l63",
+   "text": "I've never been to Mars. But I have reversed a trailer, and I thought that was routine too.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l80",
+   "text": "There used to be a letterbox at the end of our street.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l64",
+   "text": "So. The 23rd. The engine lights. It's meant to burn, slow the spacecraft down, and let Mars catch it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c1"
+   ]
+  },
+  {
+   "id": "l65",
+   "text": "Four minutes in, the radio cuts out. Now, it was supposed to, about then. It was going behind the planet. But it went 49 seconds early.",
+   "kind": "fact",
+   "claim_ids": [
+    "c2",
+    "c50"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l66",
+   "text": "And you only disappear behind something early, if you're lower than you thought.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c2",
+    "c28"
+   ]
+  },
+  {
+   "id": "l67",
+   "text": "When they went back through it all, they got the real number. It hadn't been 226. It hadn't been 110. It was 57 kilometres. That isn't an orbit. That's the atmosphere.",
+   "kind": "fact",
+   "claim_ids": [
+    "c28"
+   ]
+  },
+  {
+   "id": "l68",
+   "text": "At that speed, thin air is not thin. And that was the first weather satellite at Mars. It got to study the weather extremely briefly, from the inside.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c3",
+    "c28"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l69",
+   "text": "One magazine called it a 125 million dollar debacle. And the board looked for the test that should have caught it, running that ground software from end to end. It did not appear to have been done.",
+   "kind": "fact",
+   "claim_ids": [
+    "c40",
+    "c41",
+    "c48"
+   ]
+  },
+  {
+   "id": "l70",
+   "text": "So yes. Write the units next to the number. Please. Every time. Four pounds. Four newtons. It takes one second.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c4",
+    "c14",
+    "c15"
+   ]
+  },
+  {
+   "id": "l71",
+   "text": "And there was another spacecraft on its way to Mars, right behind it. The board's advice to that team was, be skeptics, and raise all your concerns. Not the ones you can prove. All of them.",
+   "kind": "fact",
+   "claim_ids": [
+    "c51"
+   ]
+  },
+  {
+   "id": "l72",
+   "text": "Because the bigger thing is the bit that nobody puts on the poster. Somebody in your life is going to say, I can't prove it, but this doesn't look right. And you will be very tempted to say, well, come back when you can.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c21",
+    "c33",
+    "c34"
+   ]
+  },
+  {
+   "id": "l73",
+   "text": "Don't. They've just done the hard part. They noticed. Proving it was never meant to be their job on their own.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c33",
+    "c34"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l74",
+   "text": "Glenn rang me up the other day. He said, Tommy, I drove past, and I reckon your gutter's sitting a bit low on one side.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l75",
+   "text": "I said, can you prove it, Glenn?",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l76",
+   "text": "He said, nah, mate. I'm just out the front with the ladder.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l77",
+   "text": "I'm Tommy, and this is Load Path. Thanks for coming along. If you've got a bit of a feeling about something, today's a good day to mention it.",
+   "kind": "narration",
+   "claim_ids": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Everybody laughs at the units",
+   "line_ids": [
+    "l4",
+    "l6",
+    "l7",
+    "l29"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Prove it",
+   "line_ids": [
+    "l1",
+    "l2",
+    "l3",
+    "l54",
+    "l55",
+    "l56"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The spacecraft that was pushed by sunlight",
+   "line_ids": [
+    "l14",
+    "l15",
+    "l17",
+    "l19",
+    "l20"
+   ]
+  }
+ ]
+}

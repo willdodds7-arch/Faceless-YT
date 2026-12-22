@@ -18,6 +18,8 @@ If the status is `drafted`, review the script. If it is `rendered`, review the v
 
 ## Script gates
 
+Lines marked `story` are the host's invented life and need no source. Fail the **facts** gate if one could be mistaken for part of the real case, or if a joke hides a checkable claim. Fail **advertiser_safety** if one mocks a real person.
+
 - **facts**: Open every source yourself. For each claim, find the quote and check that the statement follows from it. Then check each script line against its claims, including lines marked `narration` that say something checkable. A source you cannot open fails its claims.
 - **original_value**: Name the insight or drawing that is not in the report.
 - **not_a_template**: Compare the opening, section order and scene sequence with the last five episodes.

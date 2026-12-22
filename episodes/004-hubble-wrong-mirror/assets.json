@@ -1,0 +1,76 @@
+{
+ "assets": [
+  {
+   "id": "a1",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/S31-76-026/S31-76-026~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a2",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/7995584/7995584~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a3",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/8108126/8108126~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a4",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/8109563/8109563~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a5",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/8218871/8218871~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a6",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/sts061-47-014/sts061-47-014~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a7",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/sts061-65-015/sts061-65-015~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a8",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/9408670/9408670~large.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA/STScI",
+   "third_party_rights_checked": true
+  }
+ ]
+}

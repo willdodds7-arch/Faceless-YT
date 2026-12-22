@@ -1,0 +1,4021 @@
+{
+ "scenes": [
+  {
+   "id": "sc1",
+   "type": "sketch",
+   "line_ids": [
+    "l1",
+    "l2"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 1220,
+      "y": 700,
+      "s": 1.25,
+      "mood": 1,
+      "rays": true
+     },
+     {
+      "kind": "arrow",
+      "x1": 700,
+      "y1": 880,
+      "x2": 1740,
+      "y2": 880,
+      "tone": "ink",
+      "width": 10,
+      "head": 34,
+      "at": "l1:metres"
+     },
+     {
+      "kind": "label",
+      "text": "2.4 metres",
+      "x": 1220,
+      "y": 950,
+      "at": "l1:metres",
+      "display": true,
+      "size": 70
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 900,
+      "y": 150,
+      "at": "l1:polished"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1050,
+      "y": 150,
+      "at": "l1:carefully"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1200,
+      "y": 150,
+      "at": "l1:best"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1350,
+      "y": 150,
+      "at": "l1:nothing"
+     },
+     {
+      "kind": "stamp",
+      "text": "WRONG IN THE SAME WAY",
+      "x": 1220,
+      "y": 420,
+      "at": "l2:wrong",
+      "size": 88
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990). Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l1:nothing",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l2:exactly",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l2:same",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc2",
+   "type": "archive_image",
+   "line_ids": [
+    "l3"
+   ],
+   "asset_ids": [
+    "a1"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a1",
+      "caption": "Hubble on the shuttle's arm, April 1990"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l3:went",
+       "gesture": "point"
+      },
+      {
+       "at": "l3:further",
+       "gesture": "cheer"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc3",
+   "type": "sketch",
+   "line_ids": [
+    "l4"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "hubble",
+      "x": 1200,
+      "y": 430,
+      "s": 1.35,
+      "mood": 0.2
+     },
+     {
+      "kind": "prop",
+      "name": "lemon",
+      "x": 1560,
+      "y": 800,
+      "s": 1.0,
+      "text": "$2 BILLION",
+      "at": "l4:lemon",
+      "until": "l4:nasa"
+     },
+     {
+      "kind": "stamp",
+      "text": "BLURRY",
+      "x": 1200,
+      "y": 820,
+      "at": "l4:blurry",
+      "size": 190
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l4:lemon",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l4:blurry",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc4",
+   "type": "sketch",
+   "line_ids": [
+    "l5"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1250,
+      "y": 958,
+      "who": "manager",
+      "s": 1.3,
+      "gesture": "shrug",
+      "brows": "worried",
+      "mouth": "wavy"
+     },
+     {
+      "kind": "note",
+      "text": "spher... spherical...",
+      "x": 1260,
+      "y": 200,
+      "at": "l5:stuttered",
+      "size": 84,
+      "rot": -0.03,
+      "until": "l5:spherical"
+     },
+     {
+      "kind": "stamp",
+      "text": "SPHERICAL ABERRATION",
+      "x": 1210,
+      "y": 200,
+      "at": "l5:spherical",
+      "size": 88
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Servicing mission history, NASA SP-4219, page 373",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l5:id",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc5",
+   "type": "sketch",
+   "line_ids": [
+    "l6",
+    "l7"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "turkey",
+      "x": 1250,
+      "y": 900,
+      "s": 1.6,
+      "at": "l6:techno"
+     },
+     {
+      "kind": "note",
+      "text": "techno turkey",
+      "x": 1260,
+      "y": 190,
+      "at": "l6:techno",
+      "size": 88,
+      "rot": -0.03,
+      "until": "l6:it"
+     },
+     {
+      "kind": "note",
+      "text": "also: in a film",
+      "x": 1260,
+      "y": 190,
+      "at": "l6:film",
+      "size": 80,
+      "rot": 0.02,
+      "until": "l7"
+     },
+     {
+      "kind": "note",
+      "text": "nobody made a film about me",
+      "x": 1230,
+      "y": 190,
+      "at": "l7:nobody",
+      "size": 70,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "source": "Servicing mission history, NASA SP-4219, page 373",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "dua"
+      },
+      {
+       "at": "l7",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l7:nobody",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc6",
+   "type": "cutaway",
+   "line_ids": [
+    "l8"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Too flat at the edge",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990). Hugely exaggerated",
+    "items": [
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 500,
+      "y": 640,
+      "s": 1.0,
+      "flaw": 1.5,
+      "at": 0,
+      "box": [
+       960,
+       330
+      ]
+     },
+     {
+      "kind": "label",
+      "text": "the shape it should be",
+      "x": 500,
+      "y": 250,
+      "at": "l8:flat",
+      "note": true,
+      "size": 60,
+      "tone": "blue",
+      "w": 700
+     },
+     {
+      "kind": "circle",
+      "x": 130,
+      "y": 570,
+      "r": 95,
+      "tone": "alert",
+      "width": 11,
+      "at": "l8:edge"
+     },
+     {
+      "kind": "circle",
+      "x": 870,
+      "y": 570,
+      "r": 95,
+      "tone": "alert",
+      "width": 11,
+      "at": "l8:edge"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Wrong by about",
+      "at": "l8:wrong"
+     },
+     {
+      "text": "1/40 of a hair",
+      "big": true,
+      "tone": "alert",
+      "at": "l8:fortieth"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l8:fortieth",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l8:edge",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc7",
+   "type": "sketch",
+   "line_ids": [
+    "l9",
+    "l10"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 1220,
+      "y": 850,
+      "s": 0.85,
+      "mood": 1
+     },
+     {
+      "kind": "note",
+      "text": "it's not right",
+      "x": 900,
+      "y": 250,
+      "at": "l9:its",
+      "size": 80,
+      "rot": -0.04,
+      "until": "l10"
+     },
+     {
+      "kind": "note",
+      "text": "it's not right",
+      "x": 1530,
+      "y": 250,
+      "at": "l9:two",
+      "size": 80,
+      "rot": 0.04,
+      "until": "l10"
+     },
+     {
+      "kind": "stamp",
+      "text": "IGNORED",
+      "x": 900,
+      "y": 430,
+      "at": "l9:ignored",
+      "size": 100,
+      "until": "l10"
+     },
+     {
+      "kind": "stamp",
+      "text": "IGNORED",
+      "x": 1530,
+      "y": 430,
+      "at": "l9:ignored",
+      "size": 100,
+      "until": "l10"
+     },
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1230,
+      "y": 330,
+      "s": 0.85,
+      "title": "SENSIBLE",
+      "lines": [
+       "reasons"
+      ],
+      "at": "l10:sensible"
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990)",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l9:ignored",
+       "gesture": "shrug",
+       "brows": "worried"
+      },
+      {
+       "at": "l10",
+       "gesture": "think"
+      },
+      {
+       "at": "l10:clipboard",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc8",
+   "type": "sketch",
+   "line_ids": [
+    "l11"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 860,
+      "y": 958,
+      "who": "manager",
+      "s": 1.0,
+      "gesture": "point",
+      "at": "l11:experts"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1180,
+      "y": 958,
+      "who": "glenn",
+      "s": 1.0,
+      "gesture": "point",
+      "at": "l11:strangers"
+     },
+     {
+      "kind": "prop",
+      "name": "parrot",
+      "x": 1540,
+      "y": 700,
+      "s": 1.9,
+      "at": "l11:parrot"
+     },
+     {
+      "kind": "note",
+      "text": "listen to them, Tommy",
+      "x": 1450,
+      "y": 220,
+      "at": "l11:parrot",
+      "size": 76,
+      "rot": 0.03
+     },
+     {
+      "kind": "note",
+      "text": "hello",
+      "x": 1000,
+      "y": 300,
+      "at": "l11:tommy",
+      "size": 110,
+      "rot": -0.03,
+      "until": "l11:strangers"
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l11:parrot",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l11:didnt",
+       "gesture": "akimbo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc9",
+   "type": "archive_image",
+   "line_ids": [
+    "l12"
+   ],
+   "asset_ids": [
+    "a2",
+    "a3",
+    "a4"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a2",
+      "caption": "grinding the real mirror",
+      "crop": [
+       0.26,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "asset": "a3",
+      "at": "l12:polish",
+      "caption": "polishing it",
+      "crop": [
+       0,
+       0,
+       0.86,
+       1
+      ]
+     },
+     {
+      "asset": "a4",
+      "at": "l12:over",
+      "caption": "checking it",
+      "crop": [
+       0,
+       0.4,
+       1,
+       1
+      ]
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l12:slowly",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l12:over",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc10",
+   "type": "statement",
+   "line_ids": [
+    "l13"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "The test is the boss.",
+    "size": 190,
+    "sub": "The polishing just does what it is told.",
+    "sub_at": "l13:polishing",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l13:boss",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc11",
+   "type": "sketch",
+   "line_ids": [
+    "l14",
+    "l15"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 480,
+      "y": 740,
+      "s": 0.92,
+      "rays": false
+     },
+     {
+      "kind": "prop",
+      "name": "gadget",
+      "x": 480,
+      "y": 420,
+      "s": 0.72,
+      "mood": 1,
+      "at": "l14:gadget"
+     },
+     {
+      "kind": "label",
+      "text": "null corrector",
+      "x": 1090,
+      "y": 170,
+      "at": "l15:null",
+      "display": true,
+      "size": 66
+     },
+     {
+      "kind": "label",
+      "text": "two little mirrors",
+      "x": 1090,
+      "y": 300,
+      "at": "l15:two",
+      "note": true,
+      "size": 58
+     },
+     {
+      "kind": "label",
+      "text": "and a lens",
+      "x": 1090,
+      "y": 400,
+      "at": "l15:lens",
+      "note": true,
+      "size": 58
+     },
+     {
+      "kind": "label",
+      "text": "the big mirror",
+      "x": 1120,
+      "y": 690,
+      "at": "l15:big",
+      "note": true,
+      "size": 58
+     }
+    ],
+    "heading": "The gadget that knew the answer",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990). Simplified, not to scale",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l14:perfect",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l15",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc12",
+   "type": "comparison",
+   "line_ids": [
+    "l16"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "What the test shows",
+    "source": "Simplified",
+    "left": {
+     "title": "Good mirror",
+     "tone": "blue",
+     "caption": "nice, straight stripes",
+     "items": [
+      {
+       "kind": "prop",
+       "name": "stripes",
+       "x": 500,
+       "y": 500,
+       "s": 1.6,
+       "box": [
+        720,
+        720
+       ]
+      }
+     ],
+     "at": "l16:mirror"
+    },
+    "right": {
+     "title": "Keep polishing",
+     "tone": "alert",
+     "caption": "wobbly",
+     "items": [
+      {
+       "kind": "prop",
+       "name": "stripes",
+       "x": 500,
+       "y": 500,
+       "s": 1.6,
+       "bend": 46,
+       "box": [
+        720,
+        720
+       ]
+      }
+     ],
+     "at": "l16:wobbly"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l16:chase",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc13",
+   "type": "sketch",
+   "line_ids": [
+    "l17"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "gadget",
+      "x": 240,
+      "y": 540,
+      "s": 0.95,
+      "out": 34,
+      "mood": 1
+     },
+     {
+      "kind": "arrow",
+      "x1": 420,
+      "y1": 320,
+      "x2": 560,
+      "y2": 320,
+      "tone": "ink",
+      "width": 14,
+      "head": 40,
+      "at": "l17:beautiful"
+     },
+     {
+      "kind": "prop",
+      "name": "stripes",
+      "x": 760,
+      "y": 320,
+      "s": 0.8,
+      "at": "l17:beautiful"
+     },
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 980,
+      "y": 730,
+      "s": 0.7,
+      "flaw": 1.6,
+      "mood": 1,
+      "at": "l17:mirror"
+     },
+     {
+      "kind": "label",
+      "text": "beautiful",
+      "x": 1120,
+      "y": 240,
+      "at": "l17:beautiful",
+      "note": true,
+      "size": 66,
+      "tone": "blue"
+     },
+     {
+      "kind": "label",
+      "text": "beautifully wrong",
+      "x": 1080,
+      "y": 520,
+      "at": "l17:beautifully",
+      "note": true,
+      "size": 66,
+      "tone": "alert"
+     }
+    ],
+    "heading": "If the gadget is wrong",
+    "source": "Hugely exaggerated",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l17:beautiful",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l17:beautifully",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc14",
+   "type": "sketch",
+   "line_ids": [
+    "l18",
+    "l19"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "rod",
+      "x": 420,
+      "y": 300,
+      "s": 1.0
+     },
+     {
+      "kind": "note",
+      "text": "hardly changes size",
+      "x": 960,
+      "y": 200,
+      "at": "l18:hardly",
+      "size": 66,
+      "rot": 0.02
+     },
+     {
+      "kind": "arrow",
+      "x1": 420,
+      "y1": 20,
+      "x2": 420,
+      "y2": 200,
+      "tone": "gold",
+      "width": 20,
+      "head": 52,
+      "at": "l19:shone"
+     },
+     {
+      "kind": "note",
+      "text": "not with your thumb",
+      "x": 980,
+      "y": 400,
+      "at": "l19:thumb",
+      "size": 66,
+      "rot": -0.03
+     },
+     {
+      "kind": "label",
+      "text": "the light finds the end",
+      "x": 980,
+      "y": 620,
+      "at": "l19:reflection",
+      "note": true,
+      "size": 62
+     }
+    ],
+    "heading": "The measuring rod",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter VII. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l19:thumb",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l19:shone",
+       "gesture": "point"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc15",
+   "type": "sketch",
+   "line_ids": [
+    "l20",
+    "l21"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "rod",
+      "x": 460,
+      "y": 430,
+      "s": 1.15,
+      "beam": "rod"
+     },
+     {
+      "kind": "label",
+      "text": "a little cap",
+      "x": 980,
+      "y": 390,
+      "at": "l20:cap",
+      "note": true,
+      "size": 62,
+      "lx": 800,
+      "ly": 390,
+      "tx": 620,
+      "ty": 400
+     },
+     {
+      "kind": "label",
+      "text": "a tiny hole",
+      "x": 980,
+      "y": 250,
+      "at": "l20:hole",
+      "note": true,
+      "size": 62,
+      "lx": 800,
+      "ly": 260,
+      "tx": 490,
+      "ty": 350
+     },
+     {
+      "kind": "label",
+      "text": "painted dull",
+      "x": 980,
+      "y": 530,
+      "at": "l21:dull",
+      "note": true,
+      "size": 62
+     },
+     {
+      "kind": "label",
+      "text": "the rod shines back",
+      "x": 1000,
+      "y": 670,
+      "at": "l21:rod",
+      "note": true,
+      "size": 62,
+      "tone": "blue"
+     }
+    ],
+    "heading": "The cap on the rod",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter VII. Cut open, simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l20:lovely",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l21:rod",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc16",
+   "type": "sketch",
+   "line_ids": [
+    "l22",
+    "l23"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "rod",
+      "x": 460,
+      "y": 430,
+      "s": 1.15,
+      "chip": true
+     },
+     {
+      "kind": "prop",
+      "name": "rod",
+      "x": 460,
+      "y": 430,
+      "s": 1.15,
+      "chip": true,
+      "beam": "cap",
+      "at": "l23",
+      "pop": false
+     },
+     {
+      "kind": "circle",
+      "x": 512,
+      "y": 355,
+      "r": 72,
+      "tone": "alert",
+      "width": 11,
+      "at": "l22:chipped"
+     },
+     {
+      "kind": "label",
+      "text": "a chip of paint",
+      "x": 1000,
+      "y": 250,
+      "at": "l22:chipped",
+      "note": true,
+      "size": 66,
+      "tone": "alert",
+      "lx": 790,
+      "ly": 260,
+      "tx": 590,
+      "ty": 345
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT THE ROD",
+      "x": 1000,
+      "y": 460,
+      "at": "l23:not",
+      "size": 92
+     },
+     {
+      "kind": "label",
+      "text": "a little higher",
+      "x": 1000,
+      "y": 640,
+      "at": "l23:higher",
+      "note": true,
+      "size": 66
+     }
+    ],
+    "heading": "The chip",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter VII. Cut open, simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l22:chipped",
+       "gesture": "think",
+       "brows": "worried"
+      },
+      {
+       "at": "l23:not",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc17",
+   "type": "sketch",
+   "line_ids": [
+    "l24"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "label",
+      "text": "1.3 mm",
+      "x": 1240,
+      "y": 330,
+      "display": true,
+      "size": 210,
+      "w": 1300,
+      "tone": "alert"
+     },
+     {
+      "kind": "rect",
+      "x": 940,
+      "y": 640,
+      "w": 620,
+      "h": 26,
+      "r": 10,
+      "fill": "#3D7AB8",
+      "at": "l24:bank"
+     },
+     {
+      "kind": "rect",
+      "x": 960,
+      "y": 672,
+      "w": 620,
+      "h": 26,
+      "r": 10,
+      "fill": "#5B8E5A",
+      "at": "l24:bank"
+     },
+     {
+      "kind": "note",
+      "text": "not even two bank cards",
+      "x": 1240,
+      "y": 820,
+      "at": "l24:bank",
+      "size": 76,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990)",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l24:bank",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l24:gadget",
+       "gesture": "point"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc18",
+   "type": "sketch",
+   "line_ids": [
+    "l25"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "rod",
+      "x": 330,
+      "y": 430,
+      "s": 1.0,
+      "chip": true,
+      "beam": "cap"
+     },
+     {
+      "kind": "label",
+      "text": "1990",
+      "x": 930,
+      "y": 170,
+      "at": "l25:1990",
+      "display": true,
+      "size": 110
+     },
+     {
+      "kind": "note",
+      "text": "easy to do",
+      "x": 930,
+      "y": 370,
+      "at": "l25:easy",
+      "size": 80,
+      "rot": -0.03
+     },
+     {
+      "kind": "stamp",
+      "text": "EVEN PROBABLE",
+      "x": 950,
+      "y": 570,
+      "at": "l25:probable",
+      "size": 92
+     }
+    ],
+    "heading": "They tried it again",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter VII",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l25:easy",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l25:probable",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc19",
+   "type": "sketch",
+   "line_ids": [
+    "l26",
+    "l27"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "gadget",
+      "x": 430,
+      "y": 680,
+      "s": 1.25,
+      "out_at": "l26:lens",
+      "out": 50,
+      "mood": -0.4
+     },
+     {
+      "kind": "label",
+      "text": "screws ran out",
+      "x": 1040,
+      "y": 230,
+      "at": "l26:screws",
+      "note": true,
+      "size": 72,
+      "tone": "alert"
+     },
+     {
+      "kind": "note",
+      "text": "no",
+      "x": 1040,
+      "y": 470,
+      "at": "l27:no",
+      "size": 170,
+      "rot": -0.05
+     }
+    ],
+    "heading": "The gadget complains",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter VII. Hugely exaggerated",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l26:out",
+       "gesture": "think",
+       "brows": "worried"
+      },
+      {
+       "at": "l27:no",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc20",
+   "type": "sketch",
+   "line_ids": [
+    "l28",
+    "l29"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "gadget",
+      "x": 1180,
+      "y": 930,
+      "s": 1.55,
+      "out": 34,
+      "spacer": true,
+      "until": "l29"
+     },
+     {
+      "kind": "stamp",
+      "text": "SPACERS",
+      "x": 1620,
+      "y": 560,
+      "at": "l28:spacers",
+      "size": 100,
+      "until": "l29"
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "house",
+      "x": 1180,
+      "y": 956,
+      "s": 0.95,
+      "at": "l29"
+     },
+     {
+      "kind": "note",
+      "text": "door won't shut",
+      "x": 1240,
+      "y": 220,
+      "at": "l29:door",
+      "size": 76,
+      "rot": -0.02,
+      "until": "l29:so"
+     },
+     {
+      "kind": "stamp",
+      "text": "MOVED THE WALL",
+      "x": 1230,
+      "y": 220,
+      "at": "l29:wall",
+      "size": 110
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter VII",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l28:spacers",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l29",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l29:wall",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc21",
+   "type": "sketch",
+   "line_ids": [
+    "l30"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "drawer",
+      "x": 1200,
+      "y": 600,
+      "s": 1.2
+     },
+     {
+      "kind": "note",
+      "text": "spacer paperwork?",
+      "x": 1220,
+      "y": 220,
+      "at": "l30:paperwork",
+      "size": 84,
+      "rot": -0.02,
+      "until": "l30:nobody"
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT FOUND",
+      "x": 1220,
+      "y": 240,
+      "at": "l30:nobody",
+      "size": 130
+     }
+    ],
+    "full": true,
+    "backdrop": "desk",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990)",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l30:lost",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc22",
+   "type": "sketch",
+   "line_ids": [
+    "l31",
+    "l32"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 1200,
+      "y": 820,
+      "s": 1.25,
+      "flaw": 1.6,
+      "mood": 1
+     },
+     {
+      "kind": "note",
+      "text": "April 1981",
+      "x": 1580,
+      "y": 190,
+      "at": "l31:april",
+      "size": 72,
+      "rot": 0.03,
+      "until": "l32"
+     },
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1200,
+      "y": 330,
+      "s": 0.75,
+      "title": "TEST",
+      "lines": [
+       "perfect"
+      ],
+      "at": "l32:perfect"
+     },
+     {
+      "kind": "stamp",
+      "text": "10 TIMES TOO WRONG",
+      "x": 1200,
+      "y": 560,
+      "at": "l32:ten",
+      "size": 92
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990). Hugely exaggerated",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l31:wrong",
+       "gesture": "dua"
+      },
+      {
+       "at": "l32:ten",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc23",
+   "type": "sketch",
+   "line_ids": [
+    "l33",
+    "l34",
+    "l35"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "note",
+      "text": "the clock",
+      "x": 1220,
+      "y": 240,
+      "at": "l33:tell",
+      "size": 100,
+      "rot": -0.02,
+      "until": "l34:laboratory"
+     },
+     {
+      "kind": "prop",
+      "name": "labclock",
+      "x": 1180,
+      "y": 950,
+      "s": 1.7,
+      "at": "l34:laboratory"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 860,
+      "y": 958,
+      "who": "darryl",
+      "s": 1.1,
+      "gesture": "thumbsUp",
+      "mouth": "grin",
+      "at": "l34:darryl",
+      "until": "l34:laboratory"
+     },
+     {
+      "kind": "note",
+      "text": "one thousandth of a second",
+      "x": 1220,
+      "y": 240,
+      "at": "l34:thousandth",
+      "size": 80,
+      "rot": -0.02,
+      "until": "l35"
+     },
+     {
+      "kind": "stamp",
+      "text": "HADN'T SET IT",
+      "x": 1200,
+      "y": 260,
+      "at": "l35:hadnt",
+      "size": 140
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l34:accurate",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l35",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc24",
+   "type": "sketch",
+   "line_ids": [
+    "l36"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "house",
+      "x": 1240,
+      "y": 956,
+      "s": 1.0,
+      "dark": true
+     },
+     {
+      "kind": "note",
+      "text": "the sun's running late",
+      "x": 1240,
+      "y": 170,
+      "at": "l36:suns",
+      "size": 84,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l36:black",
+       "gesture": "think"
+      },
+      {
+       "at": "l36:suns",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc25",
+   "type": "sketch",
+   "line_ids": [
+    "l37"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 1180,
+      "y": 840,
+      "s": 1.8,
+      "until": "l37:batteries"
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 1180,
+      "y": 840,
+      "s": 1.8,
+      "dead": true,
+      "at": "l37:batteries",
+      "pop": false
+     },
+     {
+      "kind": "prop",
+      "name": "battery",
+      "x": 1640,
+      "y": 520,
+      "s": 0.55,
+      "at": "l37:batteries",
+      "rot": 14
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "note",
+      "text": "$6 at the servo",
+      "x": 1520,
+      "y": 250,
+      "at": "l37:cheap",
+      "size": 70,
+      "rot": 0.03,
+      "until": "l37:batteries"
+     },
+     {
+      "kind": "note",
+      "text": "so nobody gets confused",
+      "x": 1200,
+      "y": 180,
+      "at": "l37:confuse",
+      "size": 74,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l37:chicken",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l37:batteries",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc26",
+   "type": "sketch",
+   "line_ids": [
+    "l38"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "phone",
+      "x": 1000,
+      "y": 560,
+      "s": 1.4,
+      "ring": true
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1560,
+      "y": 958,
+      "who": "sharelle",
+      "s": 1.2,
+      "gesture": "think",
+      "mouth": "flat"
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "stamp",
+      "text": "TO THE THOUSANDTH",
+      "x": 1220,
+      "y": 190,
+      "at": "l38:thousandth",
+      "size": 110
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l38:yes",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l38:thousandth",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc27",
+   "type": "sketch",
+   "line_ids": [
+    "l39"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "house",
+      "x": 1240,
+      "y": 956,
+      "s": 1.0,
+      "dark": true
+     },
+     {
+      "kind": "label",
+      "text": "BANK",
+      "x": 1240,
+      "y": 560,
+      "display": true,
+      "size": 100
+     },
+     {
+      "kind": "note",
+      "text": "three weeks",
+      "x": 1560,
+      "y": 200,
+      "at": "l39:three",
+      "size": 80,
+      "rot": 0.03,
+      "until": "l39:shook"
+     },
+     {
+      "kind": "note",
+      "text": "closed? at noon?",
+      "x": 1200,
+      "y": 250,
+      "at": "l39:shook",
+      "size": 80,
+      "rot": -0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l39:bank",
+       "gesture": "point"
+      },
+      {
+       "at": "l39:shook",
+       "gesture": "akimbo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc59",
+   "type": "sketch",
+   "line_ids": [
+    "l80"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "house",
+      "x": 1420,
+      "y": 956,
+      "s": 1.0,
+      "dark": true
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 930,
+      "y": 958,
+      "who": "neighbour",
+      "s": 1.1,
+      "gesture": "akimbo",
+      "brows": "worried",
+      "mouth": "flat",
+      "at": "l80:told"
+     },
+     {
+      "kind": "stamp",
+      "text": "3 AM",
+      "x": 1300,
+      "y": 230,
+      "at": "l80:three",
+      "size": 150
+     },
+     {
+      "kind": "note",
+      "text": "the rooster was fine",
+      "x": 1500,
+      "y": 400,
+      "at": "l80:exactly",
+      "size": 80,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l80:rooster",
+       "gesture": "point"
+      },
+      {
+       "at": "l80:mate",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc28",
+   "type": "sketch",
+   "line_ids": [
+    "l40",
+    "l41"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1100,
+      "y": 958,
+      "who": "wombat",
+      "s": 1.25,
+      "gesture": "wave",
+      "mouth": "smile",
+      "at": "l40:wombat"
+     },
+     {
+      "kind": "prop",
+      "name": "chairs",
+      "x": 1520,
+      "y": 950,
+      "s": 0.9
+     },
+     {
+      "kind": "note",
+      "text": "2 AM",
+      "x": 1660,
+      "y": 300,
+      "at": "l40:two",
+      "size": 110,
+      "rot": 0.03
+     },
+     {
+      "kind": "note",
+      "text": "see?",
+      "x": 780,
+      "y": 300,
+      "at": "l41:see",
+      "size": 84,
+      "rot": -0.04,
+      "until": "l41:but"
+     },
+     {
+      "kind": "note",
+      "text": "doesn't own a clock",
+      "x": 1180,
+      "y": 230,
+      "at": "l41:own",
+      "size": 76,
+      "rot": -0.02,
+      "until": "l41:he"
+     },
+     {
+      "kind": "note",
+      "text": "just waits",
+      "x": 1180,
+      "y": 230,
+      "at": "l41:waits",
+      "size": 84,
+      "rot": 0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l41",
+       "gesture": "cheer"
+      },
+      {
+       "at": "l41:but",
+       "gesture": "facepalm"
+      },
+      {
+       "at": "l41:waits",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc29",
+   "type": "sketch",
+   "line_ids": [
+    "l42"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 860,
+      "y": 958,
+      "who": "wombat",
+      "s": 1.2,
+      "gesture": "point",
+      "mouth": "talk"
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 1450,
+      "y": 900,
+      "s": 1.7,
+      "at": "l42:chicken"
+     },
+     {
+      "kind": "note",
+      "text": "does your chicken say two o'clock?",
+      "x": 1240,
+      "y": 200,
+      "at": "l42:does",
+      "size": 74,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l42:chicken",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc30",
+   "type": "sketch",
+   "line_ids": [
+    "l43"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 900,
+      "y": 890,
+      "s": 1.4
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 1500,
+      "y": 890,
+      "s": 1.4,
+      "at": "l43:two"
+     },
+     {
+      "kind": "label",
+      "text": "HUBBLE'S CHICKENS",
+      "x": 1220,
+      "y": 260,
+      "at": "l43:hubbles",
+      "display": true,
+      "size": 130,
+      "w": 1300
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "clap"
+      },
+      {
+       "at": "l43:two",
+       "gesture": "point"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc31",
+   "type": "sketch",
+   "line_ids": [
+    "l44"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "gadget",
+      "x": 480,
+      "y": 430,
+      "s": 0.75,
+      "mood": 1
+     },
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 480,
+      "y": 720,
+      "s": 0.4,
+      "mood": 0,
+      "at": "l44:pretend"
+     },
+     {
+      "kind": "label",
+      "text": "the good instrument",
+      "x": 1090,
+      "y": 250,
+      "note": true,
+      "size": 58
+     },
+     {
+      "kind": "label",
+      "text": "chicken 1: the pretend mirror",
+      "x": 1070,
+      "y": 640,
+      "at": "l44:pretend",
+      "note": true,
+      "size": 58,
+      "tone": "blue"
+     },
+     {
+      "kind": "prop",
+      "name": "stripes",
+      "x": 1080,
+      "y": 440,
+      "s": 0.42,
+      "at": "l44:straight"
+     }
+    ],
+    "heading": "Chicken number one",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990). Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l44:straight",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc32",
+   "type": "sketch",
+   "line_ids": [
+    "l45"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "stripes",
+      "x": 1000,
+      "y": 520,
+      "s": 1.7,
+      "bend": 52
+     },
+     {
+      "kind": "stamp",
+      "text": "BENT",
+      "x": 1560,
+      "y": 250,
+      "at": "l45:bent",
+      "size": 140
+     },
+     {
+      "kind": "note",
+      "text": "must be the pretend one",
+      "x": 1540,
+      "y": 760,
+      "at": "l45:pretend",
+      "size": 66,
+      "rot": 0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990)",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l45:rid",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l45:pretend",
+       "gesture": "think"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc33",
+   "type": "statement",
+   "line_ids": [
+    "l46"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "And indeed did so.",
+    "size": 180,
+    "sub": "The report, on whether it could detect the error",
+    "sub_at": "l46:accurate",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990)",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l46:indeed",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc34",
+   "type": "sketch",
+   "line_ids": [
+    "l47"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "stripes",
+      "x": 950,
+      "y": 500,
+      "s": 1.45,
+      "bend": 50
+     },
+     {
+      "kind": "prop",
+      "name": "stripes",
+      "x": 1580,
+      "y": 500,
+      "s": 1.1,
+      "bend": 46,
+      "at": "l47:same"
+     },
+     {
+      "kind": "label",
+      "text": "chicken 1",
+      "x": 950,
+      "y": 870,
+      "note": true,
+      "size": 66
+     },
+     {
+      "kind": "label",
+      "text": "chicken 2",
+      "x": 1580,
+      "y": 870,
+      "at": "l47:same",
+      "note": true,
+      "size": 66
+     },
+     {
+      "kind": "stamp",
+      "text": "SAME FLAW",
+      "x": 1260,
+      "y": 170,
+      "at": "l47:flaw",
+      "size": 120
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990)",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l47:finished",
+       "gesture": "think"
+      },
+      {
+       "at": "l47:flaw",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc35",
+   "type": "sketch",
+   "line_ids": [
+    "l48"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 1200,
+      "y": 880,
+      "s": 1.7
+     },
+     {
+      "kind": "note",
+      "text": "less precise",
+      "x": 900,
+      "y": 250,
+      "at": "l48:less",
+      "size": 80,
+      "rot": -0.03,
+      "until": "l48:reliable"
+     },
+     {
+      "kind": "stamp",
+      "text": "SO: NOT RELIABLE?",
+      "x": 1220,
+      "y": 200,
+      "at": "l48:reliable",
+      "size": 110
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990)",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l48:believed",
+       "gesture": "think"
+      },
+      {
+       "at": "l48:reliable",
+       "gesture": "akimbo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc36",
+   "type": "comparison",
+   "line_ids": [
+    "l49",
+    "l50"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Not the same thing",
+    "left": {
+     "title": "Precise",
+     "tone": "blue",
+     "caption": "wrong, to the thousandth",
+     "items": [
+      {
+       "kind": "prop",
+       "name": "labclock",
+       "x": 500,
+       "y": 600,
+       "s": 1.45,
+       "box": [
+        820,
+        300
+       ]
+      }
+     ]
+    },
+    "right": {
+     "title": "Right",
+     "tone": "alert",
+     "caption": "chicken",
+     "at": "l49:right",
+     "items": [
+      {
+       "kind": "prop",
+       "name": "chickenclock",
+       "x": 500,
+       "y": 700,
+       "s": 1.6,
+       "box": [
+        700,
+        300
+       ]
+      },
+      {
+       "kind": "line",
+       "x1": 499,
+       "y1": 150,
+       "x2": 501,
+       "y2": 150,
+       "width": 0.01
+      }
+     ]
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l50",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l50:chicken",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc37",
+   "type": "sketch",
+   "line_ids": [
+    "l51"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "dog",
+      "x": 1240,
+      "y": 930,
+      "s": 2.0,
+      "at": "l51:dog"
+     },
+     {
+      "kind": "circle",
+      "x": 900,
+      "y": 560,
+      "r": 7,
+      "fill": "ink",
+      "at": "l51:hunting"
+     },
+     {
+      "kind": "label",
+      "text": "a flea",
+      "x": 900,
+      "y": 480,
+      "at": "l51:hunting",
+      "note": true,
+      "size": 66,
+      "lx": 900,
+      "ly": 500,
+      "tx": 900,
+      "ty": 545
+     },
+     {
+      "kind": "note",
+      "text": "any old ruler",
+      "x": 1530,
+      "y": 230,
+      "at": "l51:any",
+      "size": 80,
+      "rot": 0.03
+     },
+     {
+      "kind": "rect",
+      "x": 880,
+      "y": 975,
+      "w": 760,
+      "h": 44,
+      "fill": "gold",
+      "at": "l51:ruler"
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l51:dog",
+       "gesture": "dua"
+      },
+      {
+       "at": "l51:any",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc38",
+   "type": "sketch",
+   "line_ids": [
+    "l52"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 920,
+      "y": 890,
+      "s": 1.35
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 1500,
+      "y": 890,
+      "s": 1.35
+     },
+     {
+      "kind": "note",
+      "text": "it is bent",
+      "x": 900,
+      "y": 350,
+      "at": "l52:both",
+      "size": 80,
+      "rot": -0.03
+     },
+     {
+      "kind": "note",
+      "text": "it is bent",
+      "x": 1520,
+      "y": 350,
+      "at": "l52:same",
+      "size": 80,
+      "rot": 0.03
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT DODGY ANY MORE",
+      "x": 1220,
+      "y": 170,
+      "at": "l52:any",
+      "size": 100
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990). Our reading of it",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l52:built",
+       "gesture": "point"
+      },
+      {
+       "at": "l52:tell",
+       "gesture": "think"
+      },
+      {
+       "at": "l52:any",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc39",
+   "type": "sketch",
+   "line_ids": [
+    "l53"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "gadget",
+      "x": 700,
+      "y": 700,
+      "s": 1.15,
+      "out": 34,
+      "mood": 1
+     },
+     {
+      "kind": "note",
+      "text": "trusted because it is the best",
+      "x": 700,
+      "y": 60,
+      "at": "l53:believed",
+      "size": 58
+     },
+     {
+      "kind": "note",
+      "text": "best",
+      "x": 250,
+      "y": 380,
+      "at": "l53:best",
+      "size": 70,
+      "rot": -0.05
+     },
+     {
+      "kind": "note",
+      "text": "because it is trusted",
+      "x": 1130,
+      "y": 380,
+      "at": "l53:everybody",
+      "size": 58,
+      "rot": 0.04
+     }
+    ],
+    "heading": "Round and round",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l53:best",
+       "gesture": "point"
+      },
+      {
+       "at": "l53:everybody",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc40",
+   "type": "statement",
+   "line_ids": [
+    "l54"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "Complete reliance on one device.",
+    "size": 140,
+    "sub": "And nobody had measured it independently.",
+    "sub_at": "l54:independently",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990)",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l54:nobody",
+       "gesture": "pointUp",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc41",
+   "type": "sketch",
+   "line_ids": [
+    "l55",
+    "l56"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "door",
+      "x": 1200,
+      "y": 956,
+      "s": 1.35,
+      "sign": "ENGINEERS ONLY",
+      "until": "l56"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1600,
+      "y": 958,
+      "who": "technician",
+      "s": 1.05,
+      "gesture": "shrug",
+      "at": "l55:quality",
+      "until": "l56"
+     },
+     {
+      "kind": "note",
+      "text": "being built where?",
+      "x": 1580,
+      "y": 300,
+      "at": "l55:told",
+      "size": 70,
+      "rot": 0.03,
+      "until": "l56"
+     },
+     {
+      "kind": "prop",
+      "name": "shed",
+      "x": 1150,
+      "y": 956,
+      "s": 1.45,
+      "at": "l56",
+      "smoke": true
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1690,
+      "y": 958,
+      "who": "sharelle",
+      "s": 1.1,
+      "gesture": "akimbo",
+      "at": "l56:sharelle"
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "note",
+      "text": "I can smell burning",
+      "x": 1560,
+      "y": 200,
+      "at": "l56:smell",
+      "size": 74,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter VIII",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l55:werent",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l56",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l56:read",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc42",
+   "type": "sketch",
+   "line_ids": [
+    "l57"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 860,
+      "y": 958,
+      "who": "engineer",
+      "s": 1.05,
+      "gesture": "think",
+      "brows": "worried"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1190,
+      "y": 958,
+      "who": "technician",
+      "s": 1.05,
+      "gesture": "think",
+      "brows": "worried"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1520,
+      "y": 958,
+      "who": "electrician",
+      "s": 1.05,
+      "gesture": "think",
+      "brows": "worried"
+     },
+     {
+      "kind": "note",
+      "text": "deeply concerned",
+      "x": 1200,
+      "y": 250,
+      "at": "l57:deeply",
+      "size": 84,
+      "rot": -0.02,
+      "until": "l57:but"
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT FORMALLY RAISED",
+      "x": 1200,
+      "y": 250,
+      "at": "l57:raised",
+      "size": 100
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter IX",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l57:but",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc43",
+   "type": "archive_image",
+   "line_ids": [
+    "l58"
+   ],
+   "asset_ids": [
+    "a5"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a5",
+      "caption": "Hubble's mirror, the one that flew"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l58:check",
+       "gesture": "think"
+      },
+      {
+       "at": "l58:nobody",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc44",
+   "type": "sketch",
+   "line_ids": [
+    "l59",
+    "l60"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 360,
+      "y": 400,
+      "s": 1.05,
+      "title": "IDEAS",
+      "lines": [
+       "one simple test"
+      ],
+      "ticked": false
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT LIKELY",
+      "x": 1000,
+      "y": 230,
+      "at": "l59:likely",
+      "size": 100
+     },
+     {
+      "kind": "label",
+      "text": "full test cost",
+      "x": 1000,
+      "y": 470,
+      "at": "l60:full",
+      "note": true,
+      "size": 62
+     },
+     {
+      "kind": "note",
+      "text": "about as much as the optics",
+      "x": 1000,
+      "y": 600,
+      "at": "l60:much",
+      "size": 60,
+      "rot": -0.02
+     }
+    ],
+    "heading": "The advice",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapters VI and X",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l59:wasnt",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l60:optics",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc45",
+   "type": "comparison",
+   "line_ids": [
+    "l61"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Which test?",
+    "left": {
+     "title": "For the flea",
+     "tone": "blue",
+     "value": "$$$$$",
+     "caption": "the whole telescope"
+    },
+    "right": {
+     "title": "For the dog",
+     "tone": "alert",
+     "value": "$",
+     "caption": "and somebody to believe it",
+     "at": "l61:cheap"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l61:cheap",
+       "gesture": "point"
+      },
+      {
+       "at": "l61:believe",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc46",
+   "type": "sketch",
+   "line_ids": [
+    "l62",
+    "l63"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "gadget",
+      "x": 1050,
+      "y": 952,
+      "s": 1.55,
+      "out": 34,
+      "mood": 0
+     },
+     {
+      "kind": "note",
+      "text": "1990: still here",
+      "x": 1540,
+      "y": 230,
+      "at": "l62:still",
+      "size": 80,
+      "rot": 0.03,
+      "until": "l63"
+     },
+     {
+      "kind": "prop",
+      "name": "glass",
+      "x": 1420,
+      "y": 560,
+      "s": 1.5,
+      "at": "l62:measure",
+      "bob": 10,
+      "until": "l63:glasses"
+     },
+     {
+      "kind": "stamp",
+      "text": "WE KNOW HOW WRONG",
+      "x": 1230,
+      "y": 120,
+      "at": "l63:exactly",
+      "size": 92,
+      "until": "l63:glasses"
+     },
+     {
+      "kind": "prop",
+      "name": "glasses",
+      "x": 1300,
+      "y": 400,
+      "s": 1.7,
+      "at": "l63:glasses",
+      "bob": 8
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Hubble Optical Systems Failure Report (NASA, 1990), chapter VII",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l62:actual",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l63",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l63:glasses",
+       "gesture": "cheer"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc47",
+   "type": "sketch",
+   "line_ids": [
+    "l64"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 330,
+      "y": 660,
+      "s": 0.62,
+      "flaw": 1.6,
+      "mood": -0.4
+     },
+     {
+      "kind": "label",
+      "text": "wrong",
+      "x": 330,
+      "y": 300,
+      "note": true,
+      "size": 70,
+      "tone": "alert"
+     },
+     {
+      "kind": "prop",
+      "name": "mirror",
+      "x": 1040,
+      "y": 560,
+      "s": 0.4,
+      "rot": 180,
+      "at": "l64:opposite",
+      "mood": null
+     },
+     {
+      "kind": "label",
+      "text": "wrong the other way",
+      "x": 1040,
+      "y": 300,
+      "at": "l64:opposite",
+      "note": true,
+      "size": 62,
+      "tone": "blue"
+     },
+     {
+      "kind": "note",
+      "text": "= right",
+      "x": 760,
+      "y": 150,
+      "at": "l64:opposite",
+      "size": 88,
+      "rot": -0.03
+     }
+    ],
+    "heading": "The new camera",
+    "source": "NASA Science, Hubble's Mirror Flaw. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l64:wrong",
+       "gesture": "think"
+      },
+      {
+       "at": "l64:opposite",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc48",
+   "type": "sketch",
+   "line_ids": [
+    "l65"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "costar",
+      "x": 310,
+      "y": 740,
+      "s": 1.45,
+      "arms_at": "l65:hold"
+     },
+     {
+      "kind": "label",
+      "text": "the size of a big fridge",
+      "x": 1070,
+      "y": 200,
+      "at": "l65:fridge",
+      "note": true,
+      "size": 62
+     },
+     {
+      "kind": "label",
+      "text": "little mirrors on arms",
+      "x": 1070,
+      "y": 340,
+      "at": "l65:little",
+      "note": true,
+      "size": 62
+     },
+     {
+      "kind": "note",
+      "text": "but how?",
+      "x": 1070,
+      "y": 580,
+      "at": "l65:how",
+      "size": 90,
+      "rot": -0.04
+     }
+    ],
+    "heading": "Glasses for everything else",
+    "source": "NASA Science, Hubble's Mirror Flaw. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l65:trouble",
+       "gesture": "think"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc49",
+   "type": "sketch",
+   "line_ids": [
+    "l66",
+    "l67"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "shower",
+      "x": 1080,
+      "y": 960,
+      "s": 1.35,
+      "until": "l67:mirrors"
+     },
+     {
+      "kind": "prop",
+      "name": "shower",
+      "x": 1080,
+      "y": 960,
+      "s": 1.35,
+      "mirrors": true,
+      "at": "l67:mirrors",
+      "pop": false
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1560,
+      "y": 985,
+      "who": "engineer",
+      "s": 1.15,
+      "gesture": "think",
+      "look": -0.6
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "note",
+      "text": "a hotel in Germany",
+      "x": 1540,
+      "y": 190,
+      "at": "l66:germany",
+      "size": 72,
+      "rot": 0.03,
+      "until": "l67"
+     },
+     {
+      "kind": "note",
+      "text": "hang on",
+      "x": 1560,
+      "y": 220,
+      "at": "l67:pictured",
+      "size": 96,
+      "rot": -0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "Servicing mission history, NASA SP-4219, page 376",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l66:shower",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l67:mirrors",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l67:glasses",
+       "gesture": "cheer"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc50",
+   "type": "sketch",
+   "line_ids": [
+    "l68",
+    "l81"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "shower",
+      "x": 1250,
+      "y": 960,
+      "s": 1.08
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "stamp",
+      "text": "WRONG ROOM",
+      "x": 1300,
+      "y": 200,
+      "at": "l68:elses",
+      "size": 130
+     },
+     {
+      "kind": "note",
+      "text": "eventually",
+      "x": 840,
+      "y": 480,
+      "at": "l81:slowly",
+      "size": 90,
+      "rot": -0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l68:somebody",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc51",
+   "type": "archive_image",
+   "line_ids": [
+    "l69"
+   ],
+   "asset_ids": [
+    "a6",
+    "a7"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a6",
+      "caption": "the box going in, December 1993"
+     },
+     {
+      "asset": "a7",
+      "at": "l69:fitted",
+      "caption": "at work, over Australia"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l69:fitted",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc52",
+   "type": "sketch",
+   "line_ids": [
+    "l70"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "hubble",
+      "x": 1250,
+      "y": 430,
+      "s": 1.35,
+      "mood": 0.4,
+      "flap_at": "l70:threw"
+     },
+     {
+      "kind": "note",
+      "text": "like a pterodactyl",
+      "x": 1450,
+      "y": 880,
+      "at": "l70:pterodactyl",
+      "size": 84,
+      "rot": 0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "source": "Servicing mission history, NASA SP-4219",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l70:flapped",
+       "gesture": "dua"
+      },
+      {
+       "at": "l70:love",
+       "gesture": "clap"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc53",
+   "type": "archive_image",
+   "line_ids": [
+    "l71"
+   ],
+   "asset_ids": [
+    "a8"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a8",
+      "crop": [
+       0,
+       0.32,
+       1,
+       0.95
+      ],
+      "caption": "the same galaxy, before and after"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "cheer"
+      },
+      {
+       "at": "l71:senator",
+       "gesture": "point"
+      },
+      {
+       "at": "l71:over",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc54",
+   "type": "chart",
+   "line_ids": [
+    "l72"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Not bad for a lemon",
+    "source": "NASA",
+    "bars": [
+     {
+      "label": "Built to last",
+      "value": 15,
+      "display": "15 years",
+      "tone": "blue"
+     },
+     {
+      "label": "So far",
+      "value": 36,
+      "display": "36 years",
+      "tone": "gold",
+      "at": "l72:double"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l72:double",
+       "gesture": "cheer"
+      },
+      {
+       "at": "l72:million",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc55",
+   "type": "sketch",
+   "line_ids": [
+    "l73",
+    "l74"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "labclock",
+      "x": 920,
+      "y": 620,
+      "s": 1.0
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 1560,
+      "y": 680,
+      "s": 1.25
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "note",
+      "text": "which is better?",
+      "x": 1230,
+      "y": 180,
+      "at": "l73:which",
+      "size": 76,
+      "until": "l73:what"
+     },
+     {
+      "kind": "note",
+      "text": "what if the chicken is right?",
+      "x": 1230,
+      "y": 180,
+      "at": "l73:what",
+      "size": 80,
+      "rot": -0.02,
+      "until": "l74"
+     },
+     {
+      "kind": "stamp",
+      "text": "PUT THEM BACK",
+      "x": 1230,
+      "y": 220,
+      "at": "l74:batteries",
+      "size": 130
+     },
+     {
+      "kind": "prop",
+      "name": "battery",
+      "x": 1230,
+      "y": 760,
+      "s": 0.6,
+      "at": "l74:batteries"
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l73:which",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l73:look",
+       "gesture": "point"
+      },
+      {
+       "at": "l74:stop",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc56",
+   "type": "sketch",
+   "line_ids": [
+    "l75",
+    "l76",
+    "l77"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 980,
+      "y": 958,
+      "who": "sharelle",
+      "s": 1.15,
+      "gesture": "wave",
+      "mouth": "smile",
+      "until": "l76"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1420,
+      "y": 958,
+      "who": "glenn",
+      "s": 1.15,
+      "gesture": "wave",
+      "mouth": "smile",
+      "until": "l76"
+     },
+     {
+      "kind": "prop",
+      "name": "blurryphoto",
+      "x": 1230,
+      "y": 560,
+      "s": 1.35,
+      "at": "l76"
+     },
+     {
+      "kind": "note",
+      "text": "nothing wrong with the camera",
+      "x": 1230,
+      "y": 130,
+      "at": "l76:nothing",
+      "size": 70,
+      "rot": -0.02,
+      "until": "l77"
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l76:lens",
+       "gesture": "point"
+      },
+      {
+       "at": "l76:nothing",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l77",
+       "gesture": "think",
+       "brows": "worried"
+      },
+      {
+       "at": "l77:crying",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc57",
+   "type": "sketch",
+   "line_ids": [
+    "l78"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "blurryphoto",
+      "x": 1230,
+      "y": 430,
+      "s": 1.45,
+      "label": "everyone was there"
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l78:everyone",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc58",
+   "type": "sketch",
+   "line_ids": [
+    "l79"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "label",
+      "text": "LOAD PATH",
+      "x": 1240,
+      "y": 330,
+      "display": true,
+      "size": 170,
+      "w": 1300
+     },
+     {
+      "kind": "line",
+      "x1": 760,
+      "y1": 440,
+      "x2": 1720,
+      "y2": 430,
+      "tone": "alert",
+      "width": 16,
+      "at": 0.4
+     },
+     {
+      "kind": "note",
+      "text": "Tommy is made up. Hubble is not.",
+      "x": 1240,
+      "y": 570,
+      "at": "l79:load",
+      "size": 60
+     },
+     {
+      "kind": "note",
+      "text": "sources in the description",
+      "x": 1240,
+      "y": 710,
+      "at": "l79:load",
+      "size": 60
+     },
+     {
+      "kind": "prop",
+      "name": "chickenclock",
+      "x": 1700,
+      "y": 1000,
+      "s": 0.7,
+      "at": "l79:chicken"
+     }
+    ],
+    "full": true,
+    "backdrop": "desert",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l79:check",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -3,8 +3,6 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@fontsource/barlow": "5.3.1",
-    "@fontsource/barlow-condensed": "5.3.1",
     "d3-array": "3.2.5",
     "d3-geo": "3.1.2",
     "playwright": "1.63.0",

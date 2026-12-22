@@ -1,0 +1,32 @@
+{
+ "stage": "video",
+ "attempt": 2,
+ "reviewed_at": "2026-12-22T17:25:47+00:00",
+ "content_hash": "75bdecba7943f0ee3725859155bcc596aaea1a1f7dc8ad554c391ef2aaf478b7",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "The captions match the reviewed script word for word (2,078 words). The dates, figures and quotes on screen match their claims, and the drawings show the null corrector, the chipped cap, the spacers and the flat edge as the report does."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "Every photo carries its NASA credit on screen, and the people in them are masked, suited or turned away."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "The script and pictures are safe: nobody was hurt and nobody is blamed by name. The word that could be heard as a swear word on the first attempt is now clear."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The thumbnail says PERFECTLY WRONG over the flat-edged mirror, and the first 17 seconds deliver it. Each Short delivers its title."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "There are no realistic AI-made scenes. The closing card says Tommy is made up and Hubble is not, and the description says the voice is computer generated."
+  },
+  "sound_and_picture": {
+   "pass": true,
+   "reason": "\"Shed\" at 412.5 seconds is now clear: three speech recognisers were given five cuts each of the finished video and heard \"shed\" all 15 times. I could not check it by ear. Only that line was recorded again. The picture and voice before it match the first version, what follows is the same but 0.8 seconds earlier, and the Shorts and their captions are identical files. Hashes match qc.json, and my own measurements agree (600.9 seconds, -14.4 LUFS, no clipping, no overlapping captions). \"Hadn't set it\" is still usually heard as \"said it\", but the stamp and caption carry the meaning."
+  }
+ }
+}

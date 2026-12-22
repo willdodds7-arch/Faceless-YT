@@ -7,14 +7,13 @@ from pathlib import Path
 
 CACHE = Path(os.environ.get("FACELESS_YT_CACHE", Path.home() / ".cache" / "faceless-yt"))
 
-KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
-SHERPA = "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/"
+SHERPA = "https://github.com/k2-fsa/sherpa-onnx/releases/download/"
+POCKET = "sherpa-onnx-pocket-tts-2026-01-26"
 PARAKEET = "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8"
 
 FILES = {
-    "kokoro-v1.0.onnx": (KOKORO, "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5"),
-    "voices-v1.0.bin": (KOKORO, "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"),
-    f"{PARAKEET}.tar.bz2": (SHERPA, "6fc4426b54aa549a0019b8a75b8dea59164e71790a37ac56a045ad57f915f714"),
+    f"{POCKET}.tar.bz2": (SHERPA + "tts-models/", "cb2eab02aa70db813129d6d601cd5134ab0fcf55b557d0ee12460f2332200321"),
+    f"{PARAKEET}.tar.bz2": (SHERPA + "asr-models/", "6fc4426b54aa549a0019b8a75b8dea59164e71790a37ac56a045ad57f915f714"),
 }
 
 
@@ -38,10 +37,19 @@ def fetch(name):
     return path
 
 
-def parakeet():
-    """Return the folder of the speech recognition model."""
-    folder = CACHE / PARAKEET
-    if not (folder / "tokens.txt").is_file():
-        with tarfile.open(fetch(f"{PARAKEET}.tar.bz2")) as archive:
+def _unpacked(name):
+    folder = CACHE / name
+    if not folder.is_dir():
+        with tarfile.open(fetch(f"{name}.tar.bz2")) as archive:
             archive.extractall(CACHE, filter="data")
     return folder
+
+
+def parakeet():
+    """Return the folder of the speech recognition model."""
+    return _unpacked(PARAKEET)
+
+
+def pocket():
+    """Return the folder of the speech model."""
+    return _unpacked(POCKET)

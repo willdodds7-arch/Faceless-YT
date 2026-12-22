@@ -1,0 +1,32 @@
+{
+ "stage": "video",
+ "attempt": 1,
+ "reviewed_at": "2026-12-22T11:47:51+00:00",
+ "content_hash": "0d2d9ef530f0737ba8b74cb9f723d8e7f80af77af202d5da48d9c12221a842fb",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "The captions match the reviewed script word for word (2,371 words). I compared frames every 2.5 seconds, and closer around the mechanism, with the words over them. The g-switch is drawn correctly both ways: upright, the weight presses the spring onto the contact and the lamp lights, then goes out as the weight springs back; upside down, the weight lies at the bottom and never reaches the contact. The quote cards match their claims."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "Every photo and clip on screen carries its owner's credit, and the same owners are listed in the description. The pictures are the ones cleared at the script stage. I saw no recognisable faces and no unlisted material."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "Nothing graphic. No one was hurt, the crash footage shows only a capsule, and the jokes are mild and aimed at invented people."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The thumbnail says DRAWN UPSIDE DOWN and shows the switch inverted, which is what the report found. The reveal comes by 43.3 seconds and the title's promise about checks is stated by 51.9 seconds. Each Short shows what its title says."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "The animation, artist's concepts and practice catch are labelled on screen, and there are no realistic AI-made scenes. The closing line and card say Tommy is made up. The description says the voice is computer generated and modelled on a real person with permission. YouTube's help page exempts cloning one's own voice and does not mention a consenting other person's, so declaring it would be the cautious choice if the voice is not the channel owner's."
+  },
+  "sound_and_picture": {
+   "pass": true,
+   "reason": "The files match the hashes in qc.json, and my own measurements agree: 717.3 seconds, -14.4 LUFS, Shorts -14.3 to -14.6, no clipping. A second speech recogniser heard the script with only small mishearings; it writes Sharelle as Cheryl or Sheryl, which is a matter of spelling a rare name. I checked the sound by measurement and recognition, not by ear. Small faults that do not block: caption times overlap by 0.15 seconds in 125 places, and Short 3 has an empty picture area for about four seconds as its last joke starts."
+  }
+ }
+}

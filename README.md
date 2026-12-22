@@ -22,17 +22,19 @@ A review stores a fingerprint of what it read. Any later edit to those files voi
 
 `python -m channel produce` turns an episode folder into finished files in `build/`:
 
-1. The narrator (Kokoro) speaks each script line. Speech recognition then listens back, which times every word and catches misread ones.
-2. Scenes are drawn as SVG in a browser and timed to the words. See `docs/scenes.md`. The run stops if text is cut off or overlaps.
-3. Frames are encoded, mixed with a generated background chord at -14 LUFS, and measured into `qc.json`.
+1. The host, a computer generated Australian voice (see `voices/README.md`), speaks each script line. Speech recognition listens back, which times every word, and garbled lines are spoken again.
+2. Scenes are hand drawn style animations, photos and footage, drawn in a browser and timed to the words. See `docs/scenes.md`. The run stops if text is cut off or overlaps.
+3. Frames are encoded, mixed with generated music and sound effects at -14 LUFS, and measured into `qc.json`.
 
-The Produce workflow does the same on GitHub and keeps the files for five days.
+The Produce workflow does the same on GitHub and keeps the files for five days. It also puts them in a draft release, which only people who can edit the repository can see, for the Critic to review.
 
 ## Publishing
 
-The Publish workflow runs from `main`, by hand or by an agent, for an episode whose status is `video_passed`. It takes the reviewed files from a Produce run, uploads all four as private, adds captions and the thumbnail, and only then schedules them. It refuses a file that differs from the one measured in `qc.json`. A second run finds what was already sent and does not send it twice. Set the repository variable `PUBLISHING_PAUSED` to `true` to stop it.
+The Publish workflow runs from `main`, by hand or by an agent, for an episode whose status is `video_passed`. It takes the reviewed files from a Produce run, or from a draft release tagged like `episode-001` (the files, or one `.tar` of them) when the episode uses a private voice that GitHub does not have, uploads all four as private, adds captions and the thumbnail, and only then schedules them. It refuses a file that differs from the one measured in `qc.json`. A second run finds what was already sent and does not send it twice. Set the repository variable `PUBLISHING_PAUSED` to `true` to stop it.
 
 One-time access: `docs/youtube-setup.md`.
+
+The host, Tommy, and everyone in his stories are invented: see `docs/tommy.md`.
 
 Agent instructions are in `.claude/skills/`: `editor`, `critic`, `analyst` and `watchdog`.
 

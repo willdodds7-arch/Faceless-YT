@@ -7,12 +7,16 @@ from num2words import num2words
 UNITS = {
     "%": "percent", "mph": "miles per hour", "kph": "kilometers per hour", "ft": "feet",
     "km": "kilometers", "kg": "kilograms", "vs": "versus", "&": "and", "okay": "ok",
+    # Sound alike, so a listener cannot tell them apart.
+    "brake": "break", "brakes": "breaks", "sherelle": "sharelle", "daryl": "darryl", "anymore": "any more",
+    "favourite": "favorite",
 }
 
 
 def normalise(text):
     """Reduce text to comparable spoken words: '193 mph.' and '193 miles per hour' agree."""
     text = text.lower().replace("’", "'").replace("%", " % ").replace("&", " & ")
+    text = re.sub(r"\b(?:[gj][' -]?|gid)day\b", "gday", text)  # Speech recognition spells G'day many ways.
     text = re.sub(r"\$([\d,.]*\d)( (?:thousand|million|billion))?", r"\1\2 dollars", text)
     text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
     text = re.sub(r"\b([a-z])\.(?=[a-z]\b)", r"\1", text)  # a.m. -> am
@@ -26,6 +30,22 @@ def normalise(text):
             raw = UNITS.get(raw, raw)
         tokens += [t for t in re.findall(r"[a-z]+", raw.replace("'", "")) if t != "and"]
     return tokens
+
+
+def _as_written(heard, text):
+    """Undo two habits of speech recognition that only change how a number is written down.
+
+    "$223" then "million" is "223 million dollars" when spoken, and "7.28" is a time if the script has "7:28".
+    """
+    clock = set(re.findall(r"\b\d{1,2}:\d\d\b", text))
+    joined = []
+    for word, start, end in heard:
+        if joined and re.fullmatch(r"\$[\d,.]*\d", joined[-1][0]) and re.match(r"(thousand|million|billion)\b", word.lower()):
+            joined[-1] = (f"{joined[-1][0]} {word}", joined[-1][1], end)
+            continue
+        time = re.sub(r"\b(\d{1,2})\.(\d\d)\b", r"\1:\2", word)
+        joined.append((time if set(re.findall(r"\d+:\d+", time)) & clock else word, start, end))
+    return joined
 
 
 def align(text, heard):
@@ -42,7 +62,7 @@ def align(text, heard):
             script.append(token)
             owner.append(index)
     spoken, times = [], []
-    for word, start, end in heard:
+    for word, start, end in _as_written(heard, text):
         for token in normalise(word):
             spoken.append(token)
             times.append((start, end))

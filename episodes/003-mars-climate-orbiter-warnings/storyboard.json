@@ -1,0 +1,4096 @@
+{
+ "scenes": [
+  {
+   "id": "sc1",
+   "type": "sketch",
+   "line_ids": [
+    "l1",
+    "l2",
+    "l3"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "limb",
+      "x": 1180,
+      "y": 930
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 342.4,
+      "x2": 1900,
+      "y2": 342.4,
+      "tone": "blue",
+      "width": 7,
+      "dashed": true,
+      "at": "l1:226"
+     },
+     {
+      "kind": "label",
+      "text": "226 km",
+      "x": 1640,
+      "y": 304.4,
+      "at": "l1:226",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 488.0,
+      "x2": 1900,
+      "y2": 488.0,
+      "tone": "blue",
+      "width": 7,
+      "dashed": true,
+      "at": "l1:170"
+     },
+     {
+      "kind": "label",
+      "text": "170 km",
+      "x": 1640,
+      "y": 450.0,
+      "at": "l1:170",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 644.0,
+      "x2": 1900,
+      "y2": 644.0,
+      "tone": "gold",
+      "width": 7,
+      "dashed": true,
+      "at": "l1:110"
+     },
+     {
+      "kind": "label",
+      "text": "110 km",
+      "x": 1640,
+      "y": 606.0,
+      "at": "l1:110",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 781.8,
+      "x2": 1900,
+      "y2": 781.8,
+      "tone": "alert",
+      "width": 7,
+      "dashed": true,
+      "at": "l1:57"
+     },
+     {
+      "kind": "label",
+      "text": "57 km",
+      "x": 1640,
+      "y": 743.8,
+      "at": "l1:57",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 860,
+      "y": 342.4,
+      "s": 0.5,
+      "mood": 0.6,
+      "lean": 0.12,
+      "move": [
+       {
+        "at": "l2:every",
+        "dx": 0,
+        "dy": 0,
+        "dur": 0.1
+       },
+       {
+        "at": "l2:smaller",
+        "dx": 0,
+        "dy": 439.40000000000003,
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "kind": "stamp",
+      "text": "BELOW 80: GONE",
+      "x": 1180,
+      "y": 150,
+      "at": "l3",
+      "size": 110
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "source": "MCO Mishap Investigation Board Phase I Report, pages 13 and 14. Heights to scale, spacecraft is not",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l2:mars",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l3",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc2",
+   "type": "sketch",
+   "line_ids": [
+    "l4",
+    "l5"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "limb",
+      "x": 1180,
+      "y": 930
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 1500,
+      "y": 430,
+      "s": 0.8,
+      "mood": 0.4,
+      "rot": -12,
+      "until": "l5",
+      "move": [
+       {
+        "at": "l4:slow",
+        "dx": -420,
+        "dy": 190,
+        "dur": 4,
+        "rotate": -10
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "flames",
+      "x": 1500,
+      "y": 560,
+      "s": 0.6,
+      "at": "l4:fired",
+      "until": "l4:radio"
+     },
+     {
+      "kind": "note",
+      "text": "23 September 1999",
+      "x": 1500,
+      "y": 150,
+      "at": "l4:23rd",
+      "size": 72,
+      "rot": 0.03,
+      "until": "l4:radio"
+     },
+     {
+      "kind": "stamp",
+      "text": "49 SECONDS EARLY",
+      "x": 1200,
+      "y": 180,
+      "at": "l4:49",
+      "size": 100,
+      "until": "l5"
+     },
+     {
+      "kind": "note",
+      "text": "...",
+      "x": 1200,
+      "y": 320,
+      "at": "l5",
+      "size": 150
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "source": "MCO Mishap Investigation Board Phase I Report, pages 13 and 14",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l4:radio",
+       "gesture": "think",
+       "brows": "worried"
+      },
+      {
+       "at": "l5",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc3",
+   "type": "comparison",
+   "line_ids": [
+    "l6"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The famous one",
+    "left": {
+     "title": "One team",
+     "tone": "alert",
+     "value": "POUNDS",
+     "at": "l6:might"
+    },
+    "right": {
+     "title": "The other team",
+     "tone": "blue",
+     "value": "METRIC",
+     "at": "l6:metric"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l6:laugh",
+       "gesture": "cheer"
+      },
+      {
+       "at": "l6:home",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc4",
+   "type": "document",
+   "line_ids": [
+    "l7"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "NASA's head of space science",
+    "label": "NASA press release 99-113, 30 September 1999",
+    "quote": "The problem here was not the error, it was the failure of NASA's systems engineering, and the checks and balances in our processes to detect the error.",
+    "highlight": "not the error",
+    "highlight_at": "l7:not",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l7:but",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l7:failure",
+       "gesture": "think"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc5",
+   "type": "sketch",
+   "line_ids": [
+    "l8"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "mars",
+      "x": 1500,
+      "y": 560,
+      "s": 2.6,
+      "air": true
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 800,
+      "y": 330,
+      "s": 0.62,
+      "mood": -0.3,
+      "lean": 0.15,
+      "move": [
+       {
+        "at": "l8:drift",
+        "dx": 330,
+        "dy": 120,
+        "dur": 4
+       }
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "hmm",
+      "x": 960,
+      "y": 170,
+      "at": "l8:notice",
+      "size": 90,
+      "rot": -0.04
+     },
+     {
+      "kind": "note",
+      "text": "hmm again",
+      "x": 1260,
+      "y": 200,
+      "at": "l8:again",
+      "size": 80,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l8:months",
+       "gesture": "point"
+      },
+      {
+       "at": "l8:how",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc6",
+   "type": "sketch",
+   "line_ids": [
+    "l9"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "pot",
+      "x": 1180,
+      "y": 956,
+      "s": 1.5,
+      "boil_at": "l9:boil"
+     },
+     {
+      "kind": "note",
+      "text": "surely that is meant to happen",
+      "x": 1240,
+      "y": 170,
+      "at": "l9:surely",
+      "size": 72,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l9:watched",
+       "gesture": "point"
+      },
+      {
+       "at": "l9:surely",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc7",
+   "type": "archive_image",
+   "line_ids": [
+    "l10"
+   ],
+   "asset_ids": [
+    "a1",
+    "a5",
+    "a2"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a1",
+      "caption": "the real Mars Climate Orbiter"
+     },
+     {
+      "asset": "a5",
+      "at": "l10:launched",
+      "caption": "December 1998"
+     },
+     {
+      "asset": "a2",
+      "at": "l10:first"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l10:first",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc8",
+   "type": "sketch",
+   "line_ids": [
+    "l11"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "sun",
+      "x": 1050,
+      "y": 330,
+      "s": 1.5
+     },
+     {
+      "kind": "prop",
+      "name": "papers",
+      "x": 1480,
+      "y": 900,
+      "n": 6,
+      "dur": 0.1
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "note",
+      "text": "Saturday: rain? sun? both?",
+      "x": 1300,
+      "y": 640,
+      "at": "l11:weekend",
+      "size": 76,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l11:cant",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc9",
+   "type": "sketch",
+   "line_ids": [
+    "l12"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "mars",
+      "x": 1200,
+      "y": 640,
+      "s": 2.7,
+      "air": true,
+      "mood": 0.6
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 900,
+      "y": 250,
+      "s": 0.6,
+      "mood": 1
+     },
+     {
+      "kind": "note",
+      "text": "the weatherman",
+      "x": 870,
+      "y": 430,
+      "at": "l12:weatherman",
+      "size": 62,
+      "rot": -0.03
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1300,
+      "y": 250,
+      "s": 0.8,
+      "at": "l12:messages",
+      "bob": 12
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1520,
+      "y": 200,
+      "s": 0.6,
+      "at": "l12:lander",
+      "bob": 12
+     },
+     {
+      "kind": "note",
+      "text": "and the postie",
+      "x": 1620,
+      "y": 360,
+      "at": "l12:postie",
+      "size": 62,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l12:postie",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc10",
+   "type": "sketch",
+   "line_ids": [
+    "l13"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "earth",
+      "x": 640,
+      "y": 300,
+      "s": 1.1
+     },
+     {
+      "kind": "prop",
+      "name": "mars",
+      "x": 1720,
+      "y": 300,
+      "s": 1.0
+     },
+     {
+      "kind": "path",
+      "d": "M 770 330 Q 1200 620 1600 340",
+      "tone": "white",
+      "width": 7,
+      "dashed": true,
+      "at": "l13:nine"
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 820,
+      "y": 390,
+      "s": 0.4,
+      "mood": 1,
+      "at": "l13:drive",
+      "move": [
+       {
+        "at": "l13:drive",
+        "dx": 600,
+        "dy": 60,
+        "dur": 7
+       }
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "nine months",
+      "x": 1200,
+      "y": 250,
+      "at": "l13:nine",
+      "size": 74,
+      "until": "l13:everything"
+     },
+     {
+      "kind": "prop",
+      "name": "sun",
+      "x": 1200,
+      "y": 880,
+      "s": 1.0,
+      "at": "l13:sunlight"
+     },
+     {
+      "kind": "note",
+      "text": "nudge",
+      "x": 1500,
+      "y": 740,
+      "at": "l13:nudge",
+      "size": 80,
+      "rot": 0.05
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l13:thing",
+       "gesture": "think"
+      },
+      {
+       "at": "l13:nudge",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc11",
+   "type": "cutaway",
+   "line_ids": [
+    "l14"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "One panel, one side",
+    "source": "IEEE Spectrum. Simplified drawing, not to scale",
+    "items": [
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 300,
+      "y": 460,
+      "s": 1.3,
+      "mood": 0.2,
+      "lean": 0.16,
+      "box": [
+       300,
+       300
+      ]
+     },
+     {
+      "kind": "line",
+      "x1": 120,
+      "y1": 960,
+      "x2": 1000,
+      "y2": 960,
+      "width": 0.01
+     },
+     {
+      "kind": "arrow",
+      "x1": 520,
+      "y1": 930,
+      "x2": 520,
+      "y2": 640,
+      "tone": "gold",
+      "width": 20,
+      "head": 50,
+      "at": "l14:sunlight"
+     },
+     {
+      "kind": "arrow",
+      "x1": 680,
+      "y1": 930,
+      "x2": 680,
+      "y2": 640,
+      "tone": "gold",
+      "width": 20,
+      "head": 50,
+      "at": "l14:sunlight"
+     },
+     {
+      "kind": "arrow",
+      "x1": 840,
+      "y1": 930,
+      "x2": 840,
+      "y2": 640,
+      "tone": "gold",
+      "width": 20,
+      "head": 50,
+      "at": "l14:sunlight"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Sunlight pushes",
+      "at": "l14:pushes"
+     },
+     {
+      "text": "only on this side",
+      "at": "l14:only"
+     },
+     {
+      "text": "So it leans",
+      "big": true,
+      "tone": "alert",
+      "at": "l14:turn"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l14:turn",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc12",
+   "type": "sketch",
+   "line_ids": [
+    "l15"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 520,
+      "y": 420,
+      "s": 1.35,
+      "fire": 2.4
+     },
+     {
+      "kind": "circle",
+      "x": 505,
+      "y": 440,
+      "r": 46,
+      "tone": "steel",
+      "width": 12,
+      "spin": 300,
+      "at": "l15:wheels"
+     },
+     {
+      "kind": "label",
+      "text": "wheels soak it up",
+      "x": 1080,
+      "y": 120,
+      "at": "l15:wheels",
+      "note": true,
+      "size": 62
+     },
+     {
+      "kind": "note",
+      "text": "puff",
+      "x": 250,
+      "y": 640,
+      "at": "l15:thrusters",
+      "size": 80,
+      "rot": -0.05
+     },
+     {
+      "kind": "label",
+      "text": "thrusters let it go",
+      "x": 1060,
+      "y": 700,
+      "at": "l15:thrusters",
+      "note": true,
+      "size": 62
+     }
+    ],
+    "heading": "Soak it up, let it go",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 17. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l15:only",
+       "gesture": "think"
+      },
+      {
+       "at": "l15:unwind",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc13",
+   "type": "sketch",
+   "line_ids": [
+    "l16"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "couch",
+      "x": 1240,
+      "y": 770,
+      "s": 1.35,
+      "move": [
+       {
+        "at": "l16:down",
+        "dx": 0,
+        "dy": 140,
+        "dur": 0.6
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 870,
+      "y": 958,
+      "who": "darryl",
+      "s": 1.1,
+      "gesture": "shrug"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1620,
+      "y": 958,
+      "who": "wombat",
+      "s": 1.1,
+      "gesture": "shrug",
+      "move": [
+       {
+        "at": "l16:leans",
+        "dx": 30,
+        "dy": 0,
+        "rotate": 8
+       }
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "mate",
+      "x": 1560,
+      "y": 300,
+      "at": "l16:word",
+      "size": 90,
+      "rot": 0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l16:leans",
+       "gesture": "facepalm"
+      },
+      {
+       "at": "l16:word",
+       "gesture": "point"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc14",
+   "type": "sketch",
+   "line_ids": [
+    "l17",
+    "l18",
+    "l19"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "sun",
+      "x": 1200,
+      "y": 900,
+      "s": 1.7
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 1080,
+      "y": 380,
+      "s": 1.0,
+      "mood": 1,
+      "move": [
+       {
+        "at": "l17:flip",
+        "dx": 0,
+        "dy": 0,
+        "rotate": 360,
+        "dur": 2.2
+       },
+       {
+        "at": "l17:barbecue",
+        "dx": 0,
+        "dy": 0,
+        "rotate": 360,
+        "dur": 2.6
+       }
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "BARBECUE MODE",
+      "x": 1300,
+      "y": 130,
+      "at": "l17:barbecue",
+      "size": 90,
+      "rot": -0.02
+     },
+     {
+      "kind": "note",
+      "text": "born ready",
+      "x": 1550,
+      "y": 640,
+      "at": "l18:born",
+      "size": 84,
+      "rot": 0.04,
+      "until": "l19"
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT NEEDED",
+      "x": 1200,
+      "y": 500,
+      "at": "l19:needed",
+      "size": 150
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 21",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l17:barbecue",
+       "gesture": "cheer"
+      },
+      {
+       "at": "l18",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l19",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc15",
+   "type": "chart",
+   "line_ids": [
+    "l20"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "How often the thrusters fired",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 6",
+    "bars": [
+     {
+      "label": "Expected",
+      "value": 1,
+      "display": "1x",
+      "tone": "blue"
+     },
+     {
+      "label": "Actual",
+      "value": 14,
+      "display": "10 to 14x",
+      "tone": "alert",
+      "at": "l20:10"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l20:14",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc16",
+   "type": "sketch",
+   "line_ids": [
+    "l21"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 260,
+      "y": 360,
+      "s": 1.0,
+      "mood": 0.3,
+      "fire": 2.2,
+      "move": [
+       {
+        "at": "l21:shove",
+        "dx": 50,
+        "dy": 120,
+        "dur": 4
+       }
+      ]
+     },
+     {
+      "kind": "label",
+      "text": "1. unwinds the wheels",
+      "x": 1080,
+      "y": 170,
+      "at": "l21:unwound",
+      "note": true,
+      "size": 62
+     },
+     {
+      "kind": "label",
+      "text": "2. a tiny shove",
+      "x": 1060,
+      "y": 300,
+      "at": "l21:shove",
+      "note": true,
+      "size": 62,
+      "tone": "alert"
+     },
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1100,
+      "y": 590,
+      "s": 0.62,
+      "title": "SHOVES",
+      "lines": [
+       "tiny",
+       "tiny",
+       "tiny"
+      ],
+      "at": "l21:write"
+     }
+    ],
+    "heading": "Every puff does two things",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l21:write",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc17",
+   "type": "comparison",
+   "line_ids": [
+    "l22"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The file with the shoves in it",
+    "source": "MCO Mishap Investigation Board Phase I Report, pages 14 and 16",
+    "left": {
+     "title": "What it wanted",
+     "tone": "blue",
+     "value": "newton seconds",
+     "caption": "metric",
+     "at": "l22:worked"
+    },
+    "right": {
+     "title": "What it got",
+     "tone": "alert",
+     "value": "pound seconds",
+     "caption": "not metric",
+     "at": "l22:pound"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l22:pound",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc18",
+   "type": "comparison",
+   "line_ids": [
+    "l23",
+    "l24"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The same shove",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 16. The number 1 is an example",
+    "left": {
+     "title": "What really happened",
+     "tone": "alert",
+     "items": [
+      {
+       "kind": "arrow",
+       "x1": 120,
+       "y1": 480,
+       "x2": 880,
+       "y2": 480,
+       "tone": "alert",
+       "width": 60,
+       "head": 130
+      }
+     ],
+     "caption": "1 pound. About 4.45 newtons",
+     "at": "l23:pound"
+    },
+    "right": {
+     "title": "What the software read",
+     "tone": "blue",
+     "items": [
+      {
+       "kind": "arrow",
+       "x1": 410,
+       "y1": 480,
+       "x2": 580,
+       "y2": 480,
+       "tone": "blue",
+       "width": 30,
+       "head": 60
+      },
+      {
+       "kind": "line",
+       "x1": 120,
+       "y1": 480,
+       "x2": 121,
+       "y2": 480,
+       "width": 0.01
+      },
+      {
+       "kind": "line",
+       "x1": 879,
+       "y1": 480,
+       "x2": 880,
+       "y2": 480,
+       "width": 0.01
+      }
+     ],
+     "caption": "1. So, 1 newton?",
+     "at": "l23:software"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l23:thought",
+       "gesture": "think"
+      },
+      {
+       "at": "l24:doesnt",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc19",
+   "type": "sketch",
+   "line_ids": [
+    "l25",
+    "l26"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 900,
+      "y": 520,
+      "s": 1.0,
+      "title": "NAN'S CAKE",
+      "lines": [
+       "1 cup sugar"
+      ],
+      "at": "l25:how"
+     },
+     {
+      "kind": "prop",
+      "name": "trophy",
+      "x": 1430,
+      "y": 956,
+      "s": 1.9,
+      "at": "l26:one"
+     },
+     {
+      "kind": "note",
+      "text": "it's got handles",
+      "x": 1480,
+      "y": 230,
+      "at": "l26:handles",
+      "size": 80,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l25:cup",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l26:bowls",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l26:handles",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc20",
+   "type": "sketch",
+   "line_ids": [
+    "l27"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 860,
+      "y": 958,
+      "who": "sharelle",
+      "s": 1.15,
+      "gesture": "think",
+      "brows": "worried",
+      "mouth": "wavy"
+     },
+     {
+      "kind": "prop",
+      "name": "cake",
+      "x": 1430,
+      "y": 956,
+      "s": 1.4,
+      "sad": true
+     },
+     {
+      "kind": "prop",
+      "name": "phone",
+      "x": 1130,
+      "y": 300,
+      "s": 0.62,
+      "ring": true,
+      "at": "l27:rang",
+      "until": "l27:lied"
+     },
+     {
+      "kind": "stamp",
+      "text": "11 HOURS",
+      "x": 1560,
+      "y": 230,
+      "at": "l27:eleven",
+      "size": 110,
+      "until": "l27:lied"
+     },
+     {
+      "kind": "note",
+      "text": "technically correct",
+      "x": 1400,
+      "y": 230,
+      "at": "l27:used",
+      "size": 80,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l27:eleven",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l27:used",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc21",
+   "type": "document",
+   "line_ids": [
+    "l28"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The rule was written down",
+    "label": "MCO Mishap Investigation Board Phase I Report, page 16",
+    "quote": "was to be in metric units of Newtonseconds (N-s)",
+    "highlight": "metric units",
+    "highlight_at": "l28:units",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l28:followed",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc22",
+   "type": "sketch",
+   "line_ids": [
+    "l29"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 1200,
+      "y": 250,
+      "s": 0.72,
+      "mood": -0.6,
+      "until": "l29:net",
+      "move": [
+       {
+        "at": "l29:dies",
+        "dx": 0,
+        "dy": 60,
+        "rotate": 14
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "net",
+      "x": 1200,
+      "y": 560,
+      "s": 1.35,
+      "hole": true,
+      "at": "l29:net"
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 1200,
+      "y": 250,
+      "s": 0.72,
+      "mood": -1,
+      "at": "l29:net",
+      "pop": false,
+      "move": [
+       {
+        "at": "l29:net",
+        "dx": 0,
+        "dy": 900,
+        "rotate": 60,
+        "dur": 1.6,
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "kind": "stamp",
+      "text": "NO NET",
+      "x": 1200,
+      "y": 240,
+      "at": "l29:net",
+      "size": 140
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l29:dies",
+       "gesture": "think"
+      },
+      {
+       "at": "l29:net",
+       "gesture": "point",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc23",
+   "type": "sketch",
+   "line_ids": [
+    "l30"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "net",
+      "x": 1200,
+      "y": 330,
+      "s": 1.35
+     },
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 1180,
+      "y": 600,
+      "s": 1.2,
+      "at": "l30:files"
+     },
+     {
+      "kind": "stamp",
+      "text": "WRONG FORMAT",
+      "x": 1190,
+      "y": 650,
+      "at": "l30:format",
+      "size": 110
+     },
+     {
+      "kind": "note",
+      "text": "months 1 to 4",
+      "x": 1650,
+      "y": 880,
+      "at": "l30:months",
+      "size": 62,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "MCO Mishap Investigation Board Phase I Report, pages 17 and 18",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l30:format",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc24",
+   "type": "sketch",
+   "line_ids": [
+    "l31"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 900,
+      "y": 250,
+      "s": 0.85,
+      "at": 0.5,
+      "bob": 9
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1070,
+      "y": 370,
+      "s": 0.85,
+      "at": 1.0,
+      "bob": 9
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1240,
+      "y": 250,
+      "s": 0.85,
+      "at": 1.5,
+      "bob": 9
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1410,
+      "y": 370,
+      "s": 0.85,
+      "at": 2.0,
+      "bob": 9
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1580,
+      "y": 250,
+      "s": 0.85,
+      "at": 2.5,
+      "bob": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1180,
+      "y": 958,
+      "who": "engineer",
+      "gesture": "think",
+      "s": 1.1,
+      "brows": "worried"
+     },
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1580,
+      "y": 700,
+      "s": 0.7,
+      "title": "BY HAND",
+      "lines": [
+       "shove 1",
+       "shove 2",
+       "shove ..."
+      ],
+      "at": "l31:hand"
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 18",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l31:hand",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc25",
+   "type": "timeline",
+   "line_ids": [
+    "l32",
+    "l33"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "When they knew something was off",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 18",
+    "even": true,
+    "events": [
+     {
+      "pos": 1,
+      "date": "Dec 1998",
+      "label": "Launch",
+      "tone": "blue"
+     },
+     {
+      "pos": 2,
+      "date": "April 1999",
+      "label": "The files work. The numbers do not match",
+      "tone": "alert",
+      "at": "l32:april"
+     },
+     {
+      "pos": 3,
+      "date": "May to August",
+      "label": "Hmm",
+      "at": "l33:five"
+     },
+     {
+      "pos": 4,
+      "date": "September",
+      "label": "Mars",
+      "tone": "alert",
+      "at": "l33:september"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l32:off",
+       "gesture": "think",
+       "brows": "worried"
+      },
+      {
+       "at": "l33:hmm",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc26",
+   "type": "archive_image",
+   "line_ids": [
+    "l34"
+   ],
+   "asset_ids": [
+    "a6"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a6",
+      "caption": "one of the big ears that listens"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l34:listen",
+       "gesture": "point"
+      },
+      {
+       "at": "l34:siren",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc27",
+   "type": "sketch",
+   "line_ids": [
+    "l35",
+    "l36",
+    "l37"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "antenna",
+      "x": 200,
+      "y": 770,
+      "s": 0.95,
+      "listen": true
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 980,
+      "y": 240,
+      "s": 0.62,
+      "mood": 0,
+      "move": [
+       {
+        "at": "l36:sideways",
+        "dx": 70,
+        "dy": 210,
+        "dur": 5
+       }
+      ]
+     },
+     {
+      "kind": "line",
+      "x1": 300,
+      "y1": 520,
+      "x2": 880,
+      "y2": 270,
+      "tone": "blue",
+      "width": 9,
+      "dashed": true,
+      "at": "l35:line"
+     },
+     {
+      "kind": "label",
+      "text": "easy to hear",
+      "x": 560,
+      "y": 250,
+      "at": "l35:tells",
+      "note": true,
+      "size": 62,
+      "tone": "blue"
+     },
+     {
+      "kind": "arrow",
+      "x1": 1010,
+      "y1": 370,
+      "x2": 1130,
+      "y2": 640,
+      "tone": "alert",
+      "width": 20,
+      "head": 52,
+      "at": "l36:sideways"
+     },
+     {
+      "kind": "label",
+      "text": "hard to hear",
+      "x": 860,
+      "y": 660,
+      "at": "l36:hardest",
+      "note": true,
+      "size": 62,
+      "tone": "alert"
+     }
+    ],
+    "heading": "The blind spot",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 18. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l36:hardest",
+       "gesture": "think"
+      },
+      {
+       "at": "l37:feeling",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc28",
+   "type": "sketch",
+   "line_ids": [
+    "l38",
+    "l39"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "carpool",
+      "x": 900,
+      "y": 960,
+      "s": 1.3,
+      "move": [
+       {
+        "at": "l39:drive",
+        "dx": 600,
+        "dy": 0,
+        "dur": 9
+       }
+      ]
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "note",
+      "text": "Glenn's cousin's wedding",
+      "x": 1260,
+      "y": 190,
+      "at": "l39:glenns",
+      "size": 78,
+      "rot": -0.02
+     },
+     {
+      "kind": "note",
+      "text": "my half",
+      "x": 1500,
+      "y": 480,
+      "at": "l39:half",
+      "size": 66,
+      "rot": 0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l39:me",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l39:half",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc29",
+   "type": "sketch",
+   "line_ids": [
+    "l40",
+    "l41"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "carpool",
+      "x": 1200,
+      "y": 960,
+      "s": 1.5
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "arrow",
+      "x1": 1300,
+      "y1": 230,
+      "x2": 960,
+      "y2": 230,
+      "tone": "alert",
+      "width": 22,
+      "head": 60,
+      "at": "l40:left",
+      "until": "l40:can"
+     },
+     {
+      "kind": "note",
+      "text": "can you prove it?",
+      "x": 1230,
+      "y": 260,
+      "at": "l40:can",
+      "size": 90,
+      "rot": -0.02,
+      "until": "l41:roads"
+     },
+     {
+      "kind": "note",
+      "text": "road: straight",
+      "x": 1000,
+      "y": 230,
+      "at": "l41:roads",
+      "size": 66,
+      "until": "l41:sandwich"
+     },
+     {
+      "kind": "note",
+      "text": "car: straight",
+      "x": 1460,
+      "y": 230,
+      "at": "l41:cars",
+      "size": 66,
+      "until": "l41:sandwich"
+     },
+     {
+      "kind": "note",
+      "text": "sandwich: yes",
+      "x": 1230,
+      "y": 250,
+      "at": "l41:sandwich",
+      "size": 80,
+      "rot": 0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "desert",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l40:can",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l41",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l41:sandwich",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc30",
+   "type": "sketch",
+   "line_ids": [
+    "l42"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "lake",
+      "x": 1300,
+      "y": 840,
+      "s": 1.4
+     },
+     {
+      "kind": "prop",
+      "name": "carpool",
+      "x": 1200,
+      "y": 960,
+      "s": 1.3
+     },
+     {
+      "kind": "note",
+      "text": "should the sea be there?",
+      "x": 1230,
+      "y": 190,
+      "at": "l42:sea",
+      "size": 78,
+      "rot": 0.02,
+      "until": "l42:big"
+     },
+     {
+      "kind": "note",
+      "text": "got anything on paper?",
+      "x": 1230,
+      "y": 190,
+      "at": "l42:paper",
+      "size": 78,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l42:sea",
+       "gesture": "think",
+       "brows": "worried"
+      },
+      {
+       "at": "l42:paper",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc31",
+   "type": "sketch",
+   "line_ids": [
+    "l43"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "tent",
+      "x": 1300,
+      "y": 950,
+      "s": 1.35
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 980,
+      "y": 958,
+      "who": "wombat",
+      "s": 1.15,
+      "gesture": "dua",
+      "mouth": "talk",
+      "at": "l43:wombat"
+     },
+     {
+      "kind": "prop",
+      "name": "turkey",
+      "x": 1560,
+      "y": 930,
+      "s": 0.5,
+      "at": "l43:chicken",
+      "until": "l43:wombat"
+     },
+     {
+      "kind": "note",
+      "text": "... about love",
+      "x": 1010,
+      "y": 240,
+      "at": "l43:love",
+      "size": 76,
+      "rot": -0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l43:love",
+       "gesture": "clap"
+      },
+      {
+       "at": "l43:cried",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc55",
+   "type": "sketch",
+   "line_ids": [
+    "l78"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "tent",
+      "x": 1250,
+      "y": 950,
+      "s": 1.35
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 900,
+      "y": 958,
+      "who": "darryl",
+      "s": 1.05,
+      "gesture": "shrug",
+      "at": "l78:darryl",
+      "until": "l78:danced"
+     },
+     {
+      "kind": "note",
+      "text": "don't be rude",
+      "x": 1080,
+      "y": 260,
+      "at": "l78:rude",
+      "size": 80,
+      "rot": 0.03,
+      "until": "l78:danced"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1000,
+      "y": 958,
+      "who": "bev",
+      "s": 1.1,
+      "gesture": "wave",
+      "mouth": "grin",
+      "at": "l78:danced"
+     },
+     {
+      "kind": "note",
+      "text": "Bev",
+      "x": 1000,
+      "y": 300,
+      "at": "l78:bev",
+      "size": 100,
+      "rot": -0.03,
+      "until": "l78:anything"
+     },
+     {
+      "kind": "note",
+      "text": "anything on paper?",
+      "x": 1330,
+      "y": 260,
+      "at": "l78:anything",
+      "size": 84,
+      "rot": 0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l78:danced",
+       "gesture": "clap"
+      },
+      {
+       "at": "l78:sorry",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc32",
+   "type": "sketch",
+   "line_ids": [
+    "l44"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cake",
+      "x": 1220,
+      "y": 956,
+      "s": 2.0,
+      "couple": true
+     },
+     {
+      "kind": "circle",
+      "x": 1220,
+      "y": 260,
+      "r": 135,
+      "tone": "alert",
+      "width": 12,
+      "at": "l44:thats"
+     },
+     {
+      "kind": "note",
+      "text": "who is that?",
+      "x": 1590,
+      "y": 300,
+      "at": "l44:cousin",
+      "size": 80,
+      "rot": 0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l44:thats",
+       "gesture": "think",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc33",
+   "type": "sketch",
+   "line_ids": [
+    "l45",
+    "l46"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1180,
+      "y": 520,
+      "s": 3.3,
+      "at": "l45:card"
+     },
+     {
+      "kind": "stamp",
+      "text": "WRONG STATE",
+      "x": 1200,
+      "y": 190,
+      "at": "l45:state",
+      "size": 130,
+      "until": "l45:card"
+     },
+     {
+      "kind": "prop",
+      "name": "tent",
+      "x": 1200,
+      "y": 950,
+      "s": 0.95,
+      "until": "l45:card"
+     },
+     {
+      "kind": "note",
+      "text": "to Wombat, and friends",
+      "x": 1190,
+      "y": 540,
+      "at": "l45:wombat",
+      "size": 84,
+      "rot": -0.03
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 930,
+      "y": 1000,
+      "who": "wombat",
+      "s": 0.7,
+      "gesture": "shrug",
+      "at": "l46:three"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1200,
+      "y": 1000,
+      "who": "darryl",
+      "s": 0.7,
+      "gesture": "shrug",
+      "at": "l46:three"
+     },
+     {
+      "kind": "note",
+      "text": "1 bit of a feeling each",
+      "x": 1330,
+      "y": 220,
+      "at": "l46:feeling",
+      "size": 72,
+      "rot": 0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "facepalm"
+      },
+      {
+       "at": "l45:card",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l46:feeling",
+       "gesture": "think"
+      },
+      {
+       "at": "l46:enough",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc34",
+   "type": "sketch",
+   "line_ids": [
+    "l47",
+    "l48",
+    "l49"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "limb",
+      "x": 1180,
+      "y": 930
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 820,
+      "y": 342.4,
+      "s": 0.5,
+      "mood": 0.7,
+      "lean": 0.12,
+      "move": [
+       {
+        "at": "l48:150",
+        "dx": 0,
+        "dy": 171.6,
+        "dur": 1.2
+       },
+       {
+        "at": "l49:110",
+        "dx": 0,
+        "dy": 130.0,
+        "dur": 1.2
+       }
+      ]
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 342.4,
+      "x2": 1900,
+      "y2": 342.4,
+      "tone": "blue",
+      "width": 7,
+      "dashed": true,
+      "at": "l47:226"
+     },
+     {
+      "kind": "label",
+      "text": "226 km",
+      "x": 1640,
+      "y": 304.4,
+      "at": "l47:226",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 514.0,
+      "x2": 1900,
+      "y2": 514.0,
+      "tone": "gold",
+      "width": 7,
+      "dashed": true,
+      "at": "l48:150"
+     },
+     {
+      "kind": "label",
+      "text": "150 to 170",
+      "x": 1640,
+      "y": 476.0,
+      "at": "l48:150",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 644.0,
+      "x2": 1900,
+      "y2": 644.0,
+      "tone": "alert",
+      "width": 7,
+      "dashed": true,
+      "at": "l49:110"
+     },
+     {
+      "kind": "label",
+      "text": "110 km",
+      "x": 1640,
+      "y": 606.0,
+      "at": "l49:110",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 13. Heights to scale, spacecraft is not",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l47:comfortable",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l48",
+       "gesture": "think"
+      },
+      {
+       "at": "l49:110",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc35",
+   "type": "sketch",
+   "line_ids": [
+    "l50",
+    "l51"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "limb",
+      "x": 1180,
+      "y": 930,
+      "floor": true
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 342.4,
+      "x2": 1900,
+      "y2": 342.4,
+      "tone": "blue",
+      "width": 7,
+      "dashed": true,
+      "at": 0.1
+     },
+     {
+      "kind": "label",
+      "text": "226 km",
+      "x": 1640,
+      "y": 304.4,
+      "at": 0.1,
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 514.0,
+      "x2": 1900,
+      "y2": 514.0,
+      "tone": "gold",
+      "width": 7,
+      "dashed": true,
+      "at": 0.1
+     },
+     {
+      "kind": "label",
+      "text": "150 to 170",
+      "x": 1640,
+      "y": 476.0,
+      "at": 0.1,
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 644.0,
+      "x2": 1900,
+      "y2": 644.0,
+      "tone": "alert",
+      "width": 7,
+      "dashed": true,
+      "at": 0.1
+     },
+     {
+      "kind": "label",
+      "text": "110 km",
+      "x": 1640,
+      "y": 606.0,
+      "at": 0.1,
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "note",
+      "text": "fine. not great. fine.",
+      "x": 1130,
+      "y": 200,
+      "at": "l50:fine",
+      "size": 72,
+      "until": "l51"
+     },
+     {
+      "kind": "arrow",
+      "x1": 900,
+      "y1": 250,
+      "x2": 900,
+      "y2": 700,
+      "tone": "alert",
+      "width": 34,
+      "head": 80,
+      "at": "l51:way"
+     },
+     {
+      "kind": "label",
+      "text": "80 km",
+      "x": 1130,
+      "y": 767.0,
+      "at": "l50:80",
+      "display": true,
+      "size": 54,
+      "tone": "white"
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l51",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l51:way",
+       "gesture": "point",
+       "brows": "worried"
+      },
+      {
+       "at": "l51:spacecraft",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc36",
+   "type": "sketch",
+   "line_ids": [
+    "l52"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 420,
+      "y": 400,
+      "s": 1.1,
+      "title": "FIXES",
+      "lines": [
+       "one",
+       "two",
+       "three",
+       "four"
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "number five",
+      "x": 1020,
+      "y": 170,
+      "at": "l52:five",
+      "size": 80,
+      "rot": 0.03
+     },
+     {
+      "kind": "note",
+      "text": "discussed...",
+      "x": 1030,
+      "y": 350,
+      "at": "l52:discussed",
+      "size": 72,
+      "rot": -0.02
+     },
+     {
+      "kind": "stamp",
+      "text": "NEVER DONE",
+      "x": 1000,
+      "y": 560,
+      "at": "l52:never",
+      "size": 100
+     }
+    ],
+    "heading": "The spare",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 19",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l52:discussed",
+       "gesture": "think"
+      },
+      {
+       "at": "l52:never",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc37",
+   "type": "document",
+   "line_ids": [
+    "l53"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The chairman of the board",
+    "label": "IEEE Spectrum",
+    "quote": "But the issue was never resolved.",
+    "highlight": "never resolved",
+    "highlight_at": "l53:never",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l53:never",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc38",
+   "type": "comparison",
+   "line_ids": [
+    "l54",
+    "l55"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Two questions",
+    "source": "IEEE Spectrum, paraphrased",
+    "left": {
+     "title": "What they were asked",
+     "tone": "alert",
+     "value": "Prove it's broken",
+     "at": "l54:prove"
+    },
+    "right": {
+     "title": "What to ask",
+     "tone": "blue",
+     "value": "Prove it's all right",
+     "at": "l55:anyone"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l55:backwards",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l55:anyone",
+       "gesture": "think"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc39",
+   "type": "sketch",
+   "line_ids": [
+    "l56"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "limb",
+      "x": 1180,
+      "y": 930,
+      "floor": true
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 900,
+      "y": 560,
+      "s": 0.62,
+      "mood": -0.2,
+      "lean": 0.1,
+      "move": [
+       {
+        "at": "l56:move",
+        "dx": 0,
+        "dy": -300,
+        "dur": 1.3,
+        "ease": "inOut"
+       }
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "same evidence",
+      "x": 1500,
+      "y": 190,
+      "at": "l56:evidence",
+      "size": 66,
+      "rot": 0.02,
+      "until": "l56:flip"
+     },
+     {
+      "kind": "stamp",
+      "text": "CAN'T PROVE IT",
+      "x": 1450,
+      "y": 210,
+      "at": "l56:cant",
+      "size": 100,
+      "until": "l56:move"
+     },
+     {
+      "kind": "arrow",
+      "x1": 1180,
+      "y1": 640,
+      "x2": 1180,
+      "y2": 370,
+      "tone": "blue",
+      "width": 30,
+      "head": 76,
+      "at": "l56:move"
+     },
+     {
+      "kind": "label",
+      "text": "so move it",
+      "x": 1500,
+      "y": 480,
+      "at": "l56:move",
+      "display": true,
+      "size": 84,
+      "tone": "blue"
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l56:flip",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l56:move",
+       "gesture": "cheer"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc40",
+   "type": "sketch",
+   "line_ids": [
+    "l57"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "drawer",
+      "x": 400,
+      "y": 440,
+      "s": 0.85
+     },
+     {
+      "kind": "label",
+      "text": "the formal system",
+      "x": 400,
+      "y": 720,
+      "note": true,
+      "size": 56
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 900,
+      "y": 200,
+      "s": 0.66,
+      "at": "l57:email",
+      "bob": 8
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1060,
+      "y": 200,
+      "s": 0.66,
+      "at": "l57:email",
+      "bob": 8
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1220,
+      "y": 200,
+      "s": 0.66,
+      "at": "l57:email",
+      "bob": 8
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 900,
+      "y": 350,
+      "s": 0.66,
+      "at": "l57:email",
+      "bob": 8
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1060,
+      "y": 350,
+      "s": 0.66,
+      "at": "l57:email",
+      "bob": 8
+     },
+     {
+      "kind": "prop",
+      "name": "envelope",
+      "x": 1220,
+      "y": 350,
+      "s": 0.66,
+      "at": "l57:email",
+      "bob": 8
+     },
+     {
+      "kind": "label",
+      "text": "what they used",
+      "x": 1060,
+      "y": 720,
+      "at": "l57:email",
+      "note": true,
+      "size": 56,
+      "tone": "alert"
+     }
+    ],
+    "heading": "Where the worries went",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 22",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l57:email",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc41",
+   "type": "sketch",
+   "line_ids": [
+    "l58",
+    "l59",
+    "l79"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "fridge",
+      "x": 1240,
+      "y": 956,
+      "s": 1.32,
+      "note": "I am not happy.\nmilk"
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "circle",
+      "x": 1200,
+      "y": 600,
+      "r": 230,
+      "tone": "alert",
+      "width": 11,
+      "at": "l58:fridge",
+      "until": "l59"
+     },
+     {
+      "kind": "arrow",
+      "x1": 1640,
+      "y1": 720,
+      "x2": 1330,
+      "y2": 650,
+      "tone": "gold",
+      "width": 20,
+      "head": 52,
+      "at": "l59:milk"
+     },
+     {
+      "kind": "note",
+      "text": "I mean it, Tommy",
+      "x": 1610,
+      "y": 420,
+      "at": "l79:mean",
+      "size": 84,
+      "rot": 0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l58:had",
+       "gesture": "facepalm",
+       "brows": "worried"
+      },
+      {
+       "at": "l59",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l79:thought",
+       "gesture": "think"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc42",
+   "type": "sketch",
+   "line_ids": [
+    "l60"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 260,
+      "y": 180,
+      "s": 0.52,
+      "mood": 0,
+      "at": "l60:three"
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 650,
+      "y": 300,
+      "s": 0.52,
+      "mood": 0,
+      "at": "l60:missions"
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 1050,
+      "y": 170,
+      "s": 0.52,
+      "mood": 0,
+      "at": "l60:once"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 420,
+      "y": 800,
+      "who": "engineer",
+      "s": 0.9,
+      "gesture": "shrug",
+      "brows": "worried"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 690,
+      "y": 800,
+      "who": "technician",
+      "s": 0.9,
+      "gesture": "think"
+     },
+     {
+      "kind": "stamp",
+      "text": "SHORT OF PEOPLE",
+      "x": 1090,
+      "y": 600,
+      "at": "l60:short",
+      "size": 66
+     }
+    ],
+    "heading": "Three missions, one team",
+    "source": "MCO Mishap Investigation Board Phase I Report, pages 23 and 24",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l60:short",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l60:trained",
+       "gesture": "think"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc43",
+   "type": "sketch",
+   "line_ids": [
+    "l61"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 560,
+      "y": 470,
+      "s": 1.5,
+      "mood": 0.2,
+      "lean": 0.25
+     },
+     {
+      "kind": "note",
+      "text": "this one leans",
+      "x": 1030,
+      "y": 150,
+      "at": "l61:leans",
+      "size": 88,
+      "rot": 0.04
+     }
+    ],
+    "heading": "Nobody mentioned it",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 18",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l61:nobody",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc44",
+   "type": "statement",
+   "line_ids": [
+    "l62"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "Orbiting Mars is routine.",
+    "size": 170,
+    "sub": "One of the beliefs the board thought had crept in",
+    "sub_at": "l62:beliefs",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 29",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l62:orbiting",
+       "gesture": "akimbo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc45",
+   "type": "sketch",
+   "line_ids": [
+    "l63",
+    "l80"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "trailer",
+      "x": 1330,
+      "y": 956,
+      "s": 1.1,
+      "rot": 0,
+      "move": [
+       {
+        "at": "l63:trailer",
+        "dx": -60,
+        "dy": -10,
+        "rotate": -24,
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "car",
+      "x": 820,
+      "y": 905,
+      "s": 1.0
+     },
+     {
+      "kind": "stamp",
+      "text": "ROUTINE",
+      "x": 1330,
+      "y": 230,
+      "at": "l63:routine",
+      "size": 130
+     },
+     {
+      "kind": "note",
+      "text": "letterbox: retired",
+      "x": 860,
+      "y": 420,
+      "at": "l80:letterbox",
+      "size": 80,
+      "rot": -0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l63:reversed",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc46",
+   "type": "sketch",
+   "line_ids": [
+    "l64",
+    "l65",
+    "l66"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "mars",
+      "x": 1330,
+      "y": 640,
+      "s": 3.0,
+      "air": true
+     },
+     {
+      "kind": "path",
+      "d": "M 700 170 Q 1050 230 1190 420",
+      "tone": "white",
+      "width": 7,
+      "dashed": true
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 760,
+      "y": 190,
+      "s": 0.5,
+      "mood": 0.3,
+      "move": [
+       {
+        "at": "l64:burn",
+        "dx": 380,
+        "dy": 210,
+        "dur": 11,
+        "rotate": 30
+       }
+      ]
+     },
+     {
+      "kind": "label",
+      "text": "meant to vanish here",
+      "x": 1600,
+      "y": 220,
+      "at": "l65:supposed",
+      "note": true,
+      "size": 56,
+      "tone": "white",
+      "w": 420,
+      "lx": 1520,
+      "ly": 250,
+      "tx": 1350,
+      "ty": 345
+     },
+     {
+      "kind": "stamp",
+      "text": "49 SECONDS EARLY",
+      "x": 1330,
+      "y": 640,
+      "at": "l65:49",
+      "size": 92,
+      "until": "l66"
+     },
+     {
+      "kind": "note",
+      "text": "because you are lower",
+      "x": 1330,
+      "y": 640,
+      "at": "l66:lower",
+      "size": 80,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "source": "MCO Mishap Investigation Board Phase I Report, pages 13 and 39. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l64:catch",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l65:cuts",
+       "gesture": "think",
+       "brows": "worried"
+      },
+      {
+       "at": "l66",
+       "gesture": "pointUp",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc47",
+   "type": "sketch",
+   "line_ids": [
+    "l67"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "limb",
+      "x": 1180,
+      "y": 930,
+      "floor": true
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 342.4,
+      "x2": 1900,
+      "y2": 342.4,
+      "tone": "blue",
+      "width": 7,
+      "dashed": true,
+      "at": "l67:226",
+      "until": "l67:57"
+     },
+     {
+      "kind": "label",
+      "text": "226 km",
+      "x": 1640,
+      "y": 304.4,
+      "at": "l67:226",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420,
+      "until": "l67:57"
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 644.0,
+      "x2": 1900,
+      "y2": 644.0,
+      "tone": "gold",
+      "width": 7,
+      "dashed": true,
+      "at": "l67:110",
+      "until": "l67:57"
+     },
+     {
+      "kind": "label",
+      "text": "110 km",
+      "x": 1640,
+      "y": 606.0,
+      "at": "l67:110",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420,
+      "until": "l67:57"
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 781.8,
+      "x2": 1900,
+      "y2": 781.8,
+      "tone": "alert",
+      "width": 7,
+      "dashed": true,
+      "at": "l67:57"
+     },
+     {
+      "kind": "label",
+      "text": "57 km",
+      "x": 1640,
+      "y": 743.8,
+      "at": "l67:57",
+      "display": true,
+      "size": 64,
+      "tone": "white",
+      "w": 420
+     },
+     {
+      "kind": "prop",
+      "name": "orbiter",
+      "x": 880,
+      "y": 781.8,
+      "s": 0.5,
+      "mood": -1,
+      "at": "l67:57"
+     },
+     {
+      "kind": "stamp",
+      "text": "THAT IS THE ATMOSPHERE",
+      "x": 1200,
+      "y": 220,
+      "at": "l67:atmosphere",
+      "size": 96
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 14. Heights to scale, spacecraft is not",
+    "shake_at": "l67:57",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l67:57",
+       "gesture": "point",
+       "brows": "worried"
+      },
+      {
+       "at": "l67:atmosphere",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc48",
+   "type": "sketch",
+   "line_ids": [
+    "l68"
+   ],
+   "asset_ids": [
+    "a7",
+    "a8"
+   ],
+   "data": {
+    "items": [
+     {
+      "kind": "photo",
+      "asset": "a7",
+      "x": 960,
+      "y": 330,
+      "w": 440,
+      "caption": "Mars, by the orbiter itself"
+     },
+     {
+      "kind": "photo",
+      "asset": "a8",
+      "x": 1470,
+      "y": 620,
+      "w": 640,
+      "at": "l68:weather",
+      "caption": "Mars, seen by Hubble"
+     },
+     {
+      "kind": "note",
+      "text": "tiny, but its own",
+      "x": 960,
+      "y": 680,
+      "at": "l68:first",
+      "size": 64,
+      "rot": -0.03,
+      "until": "l68:weather"
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l68:briefly",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc49",
+   "type": "sketch",
+   "line_ids": [
+    "l69"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "stamp",
+      "text": "$125 MILLION",
+      "x": 700,
+      "y": 170,
+      "at": "l69:125",
+      "size": 120
+     },
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 430,
+      "y": 560,
+      "s": 0.85,
+      "title": "END TO END",
+      "lines": [],
+      "at": "l69:test"
+     },
+     {
+      "kind": "note",
+      "text": "ground software test?",
+      "x": 980,
+      "y": 430,
+      "at": "l69:software",
+      "size": 70,
+      "rot": 0.02
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT DONE?",
+      "x": 1000,
+      "y": 640,
+      "at": "l69:done",
+      "size": 90
+     }
+    ],
+    "heading": "The test that should have caught it",
+    "source": "IEEE Spectrum; MCO Mishap Investigation Board Phase I Report, page 25",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l69:done",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc50",
+   "type": "comparison",
+   "line_ids": [
+    "l70"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Write the units. Please.",
+    "left": {
+     "title": "This",
+     "tone": "blue",
+     "value": "4 pounds",
+     "at": "l70:units"
+    },
+    "right": {
+     "title": "Or this",
+     "tone": "blue",
+     "value": "4 newtons",
+     "at": "l70:newtons"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "clap"
+      },
+      {
+       "at": "l70:every",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l70:second",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc51",
+   "type": "document",
+   "line_ids": [
+    "l71"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "To the next team, already on the way",
+    "label": "MCO Mishap Investigation Board Phase I Report, page 23",
+    "quote": "encourage the MPL team to be skeptics and raise all concerns",
+    "highlight": "all concerns",
+    "highlight_at": "l71:all",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l71:not",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc52",
+   "type": "sketch",
+   "line_ids": [
+    "l72",
+    "l73"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 900,
+      "y": 958,
+      "who": "engineer",
+      "s": 1.2,
+      "gesture": "think",
+      "brows": "worried"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1550,
+      "y": 958,
+      "who": "manager",
+      "s": 1.2,
+      "gesture": "shrug",
+      "at": "l72:tempted"
+     },
+     {
+      "kind": "note",
+      "text": "this doesn't look right",
+      "x": 950,
+      "y": 250,
+      "at": "l72:doesnt",
+      "size": 66,
+      "rot": -0.02,
+      "until": "l73"
+     },
+     {
+      "kind": "note",
+      "text": "come back when you can",
+      "x": 1530,
+      "y": 250,
+      "at": "l72:come",
+      "size": 66,
+      "rot": 0.02,
+      "until": "l73"
+     },
+     {
+      "kind": "stamp",
+      "text": "THEY NOTICED",
+      "x": 1400,
+      "y": 220,
+      "at": "l73:noticed",
+      "size": 100
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l72:tempted",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l73",
+       "gesture": "point"
+      },
+      {
+       "at": "l73:proving",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc53",
+   "type": "sketch",
+   "line_ids": [
+    "l74",
+    "l75",
+    "l76"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "house",
+      "x": 1220,
+      "y": 950,
+      "s": 1.15,
+      "gutter": true
+     },
+     {
+      "kind": "prop",
+      "name": "phone",
+      "x": 830,
+      "y": 250,
+      "s": 0.55,
+      "ring": true,
+      "until": "l75"
+     },
+     {
+      "kind": "note",
+      "text": "can you prove it, Glenn?",
+      "x": 1240,
+      "y": 170,
+      "at": "l75",
+      "size": 80,
+      "rot": -0.02,
+      "until": "l76"
+     },
+     {
+      "kind": "prop",
+      "name": "ladder",
+      "x": 1700,
+      "y": 955,
+      "s": 1.0,
+      "at": "l76:ladder"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1560,
+      "y": 985,
+      "who": "glenn",
+      "s": 0.95,
+      "gesture": "wave",
+      "mouth": "smile",
+      "at": "l76:front"
+     },
+     {
+      "kind": "note",
+      "text": "nah, mate",
+      "x": 1530,
+      "y": 250,
+      "at": "l76:nah",
+      "size": 84,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l75",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l76",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l76:ladder",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc54",
+   "type": "sketch",
+   "line_ids": [
+    "l77"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "label",
+      "text": "LOAD PATH",
+      "x": 1240,
+      "y": 330,
+      "display": true,
+      "size": 170,
+      "w": 1300
+     },
+     {
+      "kind": "line",
+      "x1": 760,
+      "y1": 440,
+      "x2": 1720,
+      "y2": 430,
+      "tone": "alert",
+      "width": 16,
+      "at": 0.4
+     },
+     {
+      "kind": "note",
+      "text": "Tommy is made up. The orbiter is not.",
+      "x": 1240,
+      "y": 570,
+      "at": "l77:load",
+      "size": 60
+     },
+     {
+      "kind": "note",
+      "text": "sources in the description",
+      "x": 1240,
+      "y": 710,
+      "at": "l77:thanks",
+      "size": 60
+     }
+    ],
+    "full": true,
+    "backdrop": "desert",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l77:feeling",
+       "gesture": "think"
+      },
+      {
+       "at": "l77:mention",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

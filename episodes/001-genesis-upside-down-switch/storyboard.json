@@ -2,85 +2,378 @@
  "scenes": [
   {
    "id": "sc1",
-   "type": "map",
+   "type": "sketch",
    "line_ids": [
-    "l1",
-    "l2"
+    "l1"
    ],
-   "asset_ids": [],
+   "asset_ids": [
+    "a3"
+   ],
    "data": {
-    "heading": "September 8, 2004",
-    "source": "NASA/JPL; Genesis Mishap Investigation Board",
-    "region": "us",
-    "bounds": [
-     -125,
-     31,
-     -101,
-     49.5
-    ],
-    "points": [
+    "items": [
      {
-      "lonlat": [
-       -113.2,
-       40.1
+      "kind": "prop",
+      "name": "helicopter",
+      "x": 2300,
+      "y": 330,
+      "at": "l1:two",
+      "pop": false,
+      "fill": "red",
+      "move": [
+       {
+        "at": "l1:two",
+        "dx": -1080,
+        "dy": 0,
+        "dur": 1.3
+       }
       ],
-      "label": "Utah Test and Training Range"
+      "bob": 10,
+      "until": "l1:catch"
+     },
+     {
+      "kind": "prop",
+      "name": "helicopter",
+      "x": 2700,
+      "y": 520,
+      "s": 0.8,
+      "at": "l1:two",
+      "pop": false,
+      "fill": "blue",
+      "move": [
+       {
+        "at": "l1:two",
+        "dx": -1080,
+        "dy": 0,
+        "dur": 1.3
+       }
+      ],
+      "bob": 12,
+      "until": "l1:catch"
+     },
+     {
+      "kind": "note",
+      "text": "8 September 2004",
+      "x": 1010,
+      "y": 130,
+      "at": "l1:september",
+      "size": 74,
+      "rot": -0.03
+     },
+     {
+      "kind": "note",
+      "text": "Utah, USA",
+      "x": 1080,
+      "y": 250,
+      "at": "l1:utah",
+      "until": "l1:catch",
+      "size": 60,
+      "rot": 0.03
+     },
+     {
+      "kind": "clip",
+      "asset": "a3",
+      "from": 7.6,
+      "dur": 6,
+      "x": 1250,
+      "y": 660,
+      "w": 760,
+      "at": "l1:catch",
+      "caption": "the practice run (real footage)",
+      "crop": [
+       0.05,
+       0.1,
+       0.95,
+       0.76
+      ],
+      "h": 470
      }
     ],
-    "route": {
-     "points": [
-      [
-       -124.5,
-       44.6
-      ],
-      [
-       -119,
-       42.6
-      ],
-      [
-       -113.2,
-       40.1
-      ]
-     ],
-     "at": "l2",
-     "dur": 3.5
+    "full": true,
+    "backdrop": "desert",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l1:above"
+      },
+      {
+       "at": "l1:two",
+       "gesture": "point"
+      },
+      {
+       "at": "l1:as",
+       "gesture": "shrug"
+      }
+     ]
     }
    }
   },
   {
    "id": "sc2",
-   "type": "archive_image",
+   "type": "sketch",
    "line_ids": [
-    "l3",
-    "l4"
+    "l2",
+    "l3"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "flames",
+      "x": 620,
+      "y": 170,
+      "rot": -60,
+      "move": [
+       {
+        "at": "l2",
+        "dx": 500,
+        "dy": 420,
+        "dur": 8,
+        "ease": "linear"
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 620,
+      "y": 170,
+      "rot": -57,
+      "move": [
+       {
+        "at": "l2",
+        "dx": 500,
+        "dy": 420,
+        "dur": 8,
+        "ease": "linear"
+       }
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "on time  ✓",
+      "x": 1530,
+      "y": 170,
+      "at": "l2:time",
+      "size": 66,
+      "rot": 0.03
+     },
+     {
+      "kind": "note",
+      "text": "on course  ✓",
+      "x": 1550,
+      "y": 300,
+      "at": "l2:course",
+      "size": 66
+     },
+     {
+      "kind": "note",
+      "text": "parachute",
+      "x": 1540,
+      "y": 430,
+      "at": "l3:small",
+      "size": 66,
+      "rot": 0.02
+     },
+     {
+      "kind": "stamp",
+      "text": "NOPE",
+      "x": 1540,
+      "y": 600,
+      "at": "l3:no",
+      "size": 120
+     }
+    ],
+    "full": true,
+    "backdrop": "dusk",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l3",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc3",
+   "type": "sketch",
+   "line_ids": [
+    "l4",
+    "l93"
    ],
    "asset_ids": [
     "a1"
    ],
    "data": {
-    "caption": "The Genesis sample return capsule, Utah, 2004",
-    "focus": [
-     0.5,
-     0.62
-    ]
+    "items": [
+     {
+      "kind": "prop",
+      "name": "streaks",
+      "x": 960,
+      "y": 540,
+      "until": "l4:ground"
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 960,
+      "y": -160,
+      "s": 1.5,
+      "spin": 5.2,
+      "pop": false,
+      "until": "l4:ground",
+      "move": [
+       {
+        "at": "l4",
+        "dy": 960,
+        "to_at": "l4:ground",
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "impact",
+      "x": 960,
+      "y": 850,
+      "at": "l4:ground",
+      "pop": false
+     },
+     {
+      "kind": "stamp",
+      "text": "193 MPH",
+      "x": 960,
+      "y": 290,
+      "at": "l4:193",
+      "size": 170,
+      "rot": -0.04,
+      "until": "l4:hour"
+     },
+     {
+      "kind": "photo",
+      "asset": "a1",
+      "x": 960,
+      "y": 520,
+      "w": 1330,
+      "at": "l4:hour",
+      "caption": "the real thing"
+     }
+    ],
+    "full": true,
+    "backdrop": "desert",
+    "host": false,
+    "shake_at": "l4:ground"
    }
   },
   {
-   "id": "sc3",
-   "type": "statement",
+   "id": "sc4",
+   "type": "sketch",
    "line_ids": [
     "l5"
    ],
    "asset_ids": [],
    "data": {
-    "text": "Investigators looked for a broken part.",
-    "sub": "Battery and charges: unlikely, or not credible",
-    "sub_at": "l5:ruled"
+    "items": [
+     {
+      "kind": "rect",
+      "x": 170,
+      "y": 80,
+      "w": 440,
+      "h": 560,
+      "fill": "sheet",
+      "at": "l5:battery"
+     },
+     {
+      "kind": "prop",
+      "name": "battery",
+      "x": 390,
+      "y": 330,
+      "at": "l5:battery"
+     },
+     {
+      "kind": "label",
+      "text": "the battery",
+      "x": 390,
+      "y": 580,
+      "at": "l5:battery",
+      "note": true,
+      "size": 60
+     },
+     {
+      "kind": "rect",
+      "x": 790,
+      "y": 80,
+      "w": 440,
+      "h": 560,
+      "fill": "sheet",
+      "at": "l5:charge"
+     },
+     {
+      "kind": "prop",
+      "name": "bomb",
+      "x": 1010,
+      "y": 360,
+      "at": "l5:charge"
+     },
+     {
+      "kind": "label",
+      "text": "the explosive charge",
+      "x": 1010,
+      "y": 580,
+      "at": "l5:charge",
+      "note": true,
+      "size": 60,
+      "w": 560
+     },
+     {
+      "kind": "stamp",
+      "text": "UNLIKELY",
+      "x": 390,
+      "y": 350,
+      "at": "l5:unlikely",
+      "size": 78,
+      "rot": -0.14
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT CREDIBLE",
+      "x": 1010,
+      "y": 370,
+      "at": "l5:not",
+      "size": 62,
+      "rot": 0.1
+     }
+    ],
+    "heading": "The suspects",
+    "source": "Mishap Investigation Board, sections 4.2 to 4.4",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l5:they",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc4",
-   "type": "cutaway",
+   "id": "sc5",
+   "type": "sketch",
    "line_ids": [
     "l6",
     "l7"
@@ -89,644 +382,1628 @@
    "data": {
     "items": [
      {
-      "kind": "rect",
-      "x": 200.0,
-      "y": 220.0,
-      "w": 200.0,
-      "h": 560.0,
-      "fill": "sheet",
-      "width": 6
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 200,
+      "y": 330,
+      "s": 1.15,
+      "at": "l6:four",
+      "flip_at": "l7:upside",
+      "bob": 6,
+      "face": "auto"
      },
      {
-      "kind": "rect",
-      "x": 200.0,
-      "y": 740.0,
-      "w": 200.0,
-      "h": 40.0,
-      "fill": "blue",
-      "width": 6
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 533,
+      "y": 330,
+      "s": 1.15,
+      "at": "l6:four",
+      "flip_at": "l7:upside",
+      "bob": 6,
+      "face": "auto"
      },
      {
-      "kind": "line",
-      "x1": 300.0,
-      "y1": 740.0,
-      "x2": 300.0,
-      "y2": 605.0,
-      "tone": "blue",
-      "width": 14.0
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 866,
+      "y": 330,
+      "s": 1.15,
+      "at": "l6:four",
+      "flip_at": "l7:upside",
+      "bob": 6,
+      "face": "auto"
      },
      {
-      "kind": "spring",
-      "x1": 300.0,
-      "y1": 740.0,
-      "x2": 300.0,
-      "y2": 470.0,
-      "turns": 7,
-      "coil": 46.0,
-      "width": 5
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 1199,
+      "y": 330,
+      "s": 1.15,
+      "at": "l6:four",
+      "flip_at": "l7:upside",
+      "bob": 6,
+      "face": "auto"
      },
      {
-      "kind": "rect",
-      "x": 218.0,
-      "y": 350.0,
-      "w": 164.0,
-      "h": 120.0,
-      "fill": "ink"
-     },
-     {
-      "kind": "rect",
-      "x": 600.0,
-      "y": 220.0,
-      "w": 200.0,
-      "h": 560.0,
-      "fill": "sheet",
-      "width": 6,
-      "at": "l7"
-     },
-     {
-      "kind": "rect",
-      "x": 600.0,
-      "y": 220.0,
-      "w": 200.0,
-      "h": 40.0,
-      "fill": "blue",
-      "width": 6,
-      "at": "l7"
-     },
-     {
-      "kind": "line",
-      "x1": 700.0,
-      "y1": 260.0,
-      "x2": 700.0,
-      "y2": 395.0,
-      "tone": "blue",
-      "width": 14.0,
-      "at": "l7"
-     },
-     {
-      "kind": "spring",
-      "x1": 700.0,
-      "y1": 260.0,
-      "x2": 700.0,
-      "y2": 530.0,
-      "turns": 7,
-      "coil": 46.0,
-      "width": 5,
-      "at": "l7"
-     },
-     {
-      "kind": "rect",
-      "x": 618.0,
-      "y": 530.0,
-      "w": 164.0,
-      "h": 120.0,
-      "fill": "ink",
-      "at": "l7"
-     },
-     {
-      "kind": "label",
-      "x": 300,
-      "y": 140,
-      "text": "As intended",
-      "tone": "blue"
-     },
-     {
-      "kind": "label",
+      "kind": "note",
+      "text": "doing exactly what they were built to do",
       "x": 700,
-      "y": 140,
-      "text": "As drawn",
-      "tone": "alert",
-      "at": "l7"
+      "y": 690,
+      "at": "l6:exactly",
+      "size": 66,
+      "until": "l7"
+     },
+     {
+      "kind": "stamp",
+      "text": "UPSIDE DOWN",
+      "x": 700,
+      "y": 690,
+      "at": "l7:down",
+      "size": 120
      }
-    ]
+    ],
+    "source": "Simplified drawing, not to scale",
+    "shake_at": "l7:upside",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l7",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc5",
-   "type": "statement",
+   "id": "sc6",
+   "type": "sketch",
    "line_ids": [
     "l8"
    ],
    "asset_ids": [],
    "data": {
-    "text": "The question nobody asked",
-    "sub": "Load Path, episode 1: Genesis",
-    "sub_at": "l8:again"
-   }
-  },
-  {
-   "id": "sc6",
-   "type": "archive_image",
-   "line_ids": [
-    "l9",
-    "l10"
-   ],
-   "asset_ids": [
-    "a2"
-   ],
-   "data": {
-    "caption": "Artist's concept of the Genesis spacecraft",
-    "focus": [
-     0.5,
-     0.45
-    ]
+    "items": [
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 150,
+      "y": 800,
+      "who": "engineer",
+      "gesture": "think",
+      "look": 0.8
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 480,
+      "y": 800,
+      "who": "technician",
+      "gesture": "thumbsUp",
+      "look": 0.8,
+      "at": "l8:people"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 800,
+      "y": 800,
+      "who": "manager",
+      "gesture": "thumbsUp",
+      "look": 0.8,
+      "at": "l8:checked"
+     },
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 1180,
+      "y": 360,
+      "s": 1.45,
+      "blueprint": true,
+      "flipped": true
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 150,
+      "y": 210,
+      "at": "l8:checked"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 480,
+      "y": 210,
+      "at": "l8:again"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 800,
+      "y": 210,
+      "at": "l8:never"
+     },
+     {
+      "kind": "stamp",
+      "text": "?",
+      "x": 1180,
+      "y": 380,
+      "at": "l8:question",
+      "size": 210
+     }
+    ],
+    "heading": "The question nobody asked",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l8:never",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
    "id": "sc7",
-   "type": "cutaway",
+   "type": "sketch",
    "line_ids": [
-    "l11",
-    "l12"
+    "l94",
+    "l95"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "Catching the solar wind",
-    "source": "NASA/JPL",
     "items": [
      {
-      "kind": "path",
-      "d": "M230 134L313 182L313 278L230 326L147 278L147 182Z",
-      "fill": "steel",
-      "width": 4
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
      },
      {
-      "kind": "path",
-      "d": "M410 134L493 182L493 278L410 326L327 278L327 182Z",
-      "fill": "sheet",
-      "width": 4
+      "kind": "prop",
+      "name": "dogdoor",
+      "x": 900,
+      "y": 956,
+      "flipped": true,
+      "push_at": "l94:out"
      },
      {
-      "kind": "path",
-      "d": "M590 134L673 182L673 278L590 326L507 278L507 182Z",
-      "fill": "line",
-      "width": 4
+      "kind": "prop",
+      "name": "dog",
+      "x": 900,
+      "y": 958,
+      "s": 0.8,
+      "pose": "stand",
+      "at": "l94:out",
+      "move": [
+       {
+        "at": "l94:out",
+        "dx": 430,
+        "dy": 0,
+        "dur": 1.6
+       }
+      ],
+      "until": "l95"
      },
      {
-      "kind": "path",
-      "d": "M770 134L853 182L853 278L770 326L687 278L687 182Z",
-      "fill": "steel",
-      "width": 4
+      "kind": "label",
+      "text": "hinge at the bottom",
+      "x": 1290,
+      "y": 560,
+      "at": "l94:upside",
+      "note": true,
+      "size": 62,
+      "lx": 1200,
+      "ly": 620,
+      "tx": 985,
+      "ty": 925,
+      "until": "l94:out"
      },
      {
-      "kind": "path",
-      "d": "M320 290L403 338L403 434L320 482L237 434L237 338Z",
-      "fill": "sheet",
-      "width": 4
+      "kind": "note",
+      "text": "Kevin",
+      "x": 1500,
+      "y": 250,
+      "at": "l95:kevin",
+      "size": 90,
+      "rot": 0.04
      },
      {
-      "kind": "path",
-      "d": "M500 290L583 338L583 434L500 482L417 434L417 338Z",
-      "fill": "line",
-      "width": 4
+      "kind": "prop",
+      "name": "dog",
+      "x": 1500,
+      "y": 958,
+      "s": 1.5,
+      "stout": true,
+      "happy": 1,
+      "at": "l95"
      },
      {
-      "kind": "path",
-      "d": "M680 290L763 338L763 434L680 482L597 434L597 338Z",
-      "fill": "steel",
-      "width": 4
-     },
-     {
-      "kind": "path",
-      "d": "M230 446L313 494L313 590L230 638L147 590L147 494Z",
-      "fill": "line",
-      "width": 4
-     },
-     {
-      "kind": "path",
-      "d": "M410 446L493 494L493 590L410 638L327 590L327 494Z",
-      "fill": "steel",
-      "width": 4
-     },
-     {
-      "kind": "path",
-      "d": "M590 446L673 494L673 590L590 638L507 590L507 494Z",
-      "fill": "steel",
-      "width": 4
-     },
-     {
-      "kind": "path",
-      "d": "M770 446L853 494L853 590L770 638L687 590L687 494Z",
-      "fill": "sheet",
-      "width": 4
-     },
-     {
-      "kind": "path",
-      "d": "M320 602L403 650L403 746L320 794L237 746L237 650Z",
-      "fill": "steel",
-      "width": 4
-     },
-     {
-      "kind": "path",
-      "d": "M500 602L583 650L583 746L500 794L417 746L417 650Z",
-      "fill": "steel",
-      "width": 4
-     },
-     {
-      "kind": "path",
-      "d": "M680 602L763 650L763 746L680 794L597 746L597 650Z",
-      "fill": "sheet",
-      "width": 4
-     },
-     {
-      "kind": "arrow",
-      "x1": -40,
-      "y1": 230,
-      "x2": 120,
-      "y2": 230,
-      "width": 8,
-      "head": 30,
-      "tone": "alert",
-      "at": 0.4
-     },
-     {
-      "kind": "arrow",
-      "x1": 50,
-      "y1": 386,
-      "x2": 210,
-      "y2": 386,
-      "width": 8,
-      "head": 30,
-      "tone": "alert",
-      "at": 0.9
-     },
-     {
-      "kind": "arrow",
-      "x1": -40,
-      "y1": 542,
-      "x2": 120,
-      "y2": 542,
-      "width": 8,
-      "head": 30,
-      "tone": "alert",
-      "at": 1.4
-     },
-     {
-      "kind": "arrow",
-      "x1": 50,
-      "y1": 698,
-      "x2": 210,
-      "y2": 698,
-      "width": 8,
-      "head": 30,
-      "tone": "alert",
-      "at": 1.9
+      "kind": "stamp",
+      "text": "MOVED OUT",
+      "x": 900,
+      "y": 420,
+      "at": "l95:neighbours",
+      "size": 92
      }
     ],
-    "notes": [
-     {
-      "text": "Hexagonal collector tiles",
-      "at": "l12",
-      "big": true
-     },
-     {
-      "text": "Silicon, gold, sapphire, diamond and other very pure materials",
-      "at": "l12:silicon"
-     }
-    ]
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l94:once",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l94:back",
+       "gesture": "facepalm"
+      },
+      {
+       "at": "l95",
+       "brows": "worried"
+      },
+      {
+       "at": "l95:happy",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
    }
   },
   {
    "id": "sc8",
-   "type": "statement",
+   "type": "archive_image",
    "line_ids": [
-    "l13",
-    "l14"
+    "l9",
+    "l96"
    ],
-   "asset_ids": [],
+   "asset_ids": [
+    "a3",
+    "a7"
+   ],
    "data": {
-    "text": "887 days",
-    "sub": "The first material collected from beyond the Moon",
-    "sub_at": "l14:first",
-    "size": 260
+    "shots": [
+     {
+      "asset": "a3",
+      "from": 22,
+      "dur": 6,
+      "caption": "August 2001",
+      "crop": [
+       0.05,
+       0.03,
+       0.95,
+       0.97
+      ]
+     },
+     {
+      "asset": "a7",
+      "at": "l9:best",
+      "caption": "Genesis, before launch"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l9:hold",
+       "gesture": "dua"
+      },
+      {
+       "at": "l96",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
    "id": "sc9",
-   "type": "cutaway",
+   "type": "sketch",
    "line_ids": [
-    "l15",
-    "l16"
+    "l10",
+    "l83"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "Why not just land?",
-    "source": "NASA/JPL",
     "items": [
      {
-      "kind": "path",
-      "d": "M155 430L350 223L650 223L845 430Z",
-      "fill": "sheet",
-      "width": 6
+      "kind": "prop",
+      "name": "sun",
+      "x": 700,
+      "y": 260,
+      "s": 1.7
      },
      {
-      "kind": "path",
-      "d": "M144 430Q500 672 856 430Z",
-      "fill": "ink",
-      "width": 6
+      "kind": "prop",
+      "name": "earth",
+      "x": 1690,
+      "y": 700,
+      "s": 1.5
      },
      {
       "kind": "line",
-      "x1": 80,
-      "y1": 800,
-      "x2": 920,
-      "y2": 800,
-      "width": 8
+      "x1": 880,
+      "y1": 340,
+      "x2": 1530,
+      "y2": 640,
+      "tone": "white",
+      "dashed": true,
+      "at": "l10:million"
      },
      {
-      "kind": "path",
-      "d": "M120 860L200 800M300 860L380 800M480 860L560 800M660 860L740 800M840 860L920 800",
-      "width": 4
+      "kind": "prop",
+      "name": "spacecraft",
+      "x": 1260,
+      "y": 470,
+      "s": 0.5,
+      "bob": 8,
+      "at": "l10:spot"
      },
      {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 600,
-      "x2": 500,
-      "y2": 770,
-      "width": 12,
-      "head": 40,
-      "tone": "alert",
-      "at": "l15:landing"
+      "kind": "label",
+      "text": "about a million miles from Earth",
+      "x": 1470,
+      "y": 330,
+      "at": "l10:earth",
+      "tone": "white",
+      "w": 700,
+      "size": 54
+     },
+     {
+      "kind": "label",
+      "text": "the Lagrange point",
+      "x": 960,
+      "y": 560,
+      "at": "l83:lagrange",
+      "tone": "white",
+      "size": 58,
+      "lx": 1060,
+      "ly": 530,
+      "tx": 1190,
+      "ty": 500
+     },
+     {
+      "kind": "prop",
+      "name": "beach",
+      "x": 960,
+      "y": 1010,
+      "s": 0.8,
+      "at": "l83:beach"
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT A BEACH",
+      "x": 1120,
+      "y": 930,
+      "at": "l83:not",
+      "size": 92
      }
     ],
-    "notes": [
-     {
-      "text": "A bump could crack the tiles",
-      "at": "l15:brittle"
-     },
-     {
-      "text": "So: no landing at all",
-      "at": "l16",
-      "big": true,
-      "tone": "blue"
-     }
-    ]
+    "full": true,
+    "backdrop": "space",
+    "source": "Mishap Investigation Board, section 1.0. Not to scale",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l83",
+       "gesture": "think"
+      },
+      {
+       "at": "l83:it",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
    "id": "sc10",
-   "type": "cutaway",
+   "type": "archive_image",
    "line_ids": [
-    "l17",
-    "l18"
+    "l11"
    ],
-   "asset_ids": [],
+   "asset_ids": [
+    "a10",
+    "a3"
+   ],
    "data": {
-    "heading": "The catch",
-    "source": "NASA/JPL",
-    "items": [
+    "shots": [
      {
-      "kind": "path",
-      "d": "M250 260Q500 60 750 260Q500 190 250 260Z",
-      "fill": "sheet",
-      "width": 6,
-      "at": "l17:wing"
+      "asset": "a10",
+      "caption": "the Sun, in ultraviolet"
      },
      {
-      "kind": "line",
-      "x1": 250,
-      "y1": 260,
-      "x2": 440,
-      "y2": 560,
-      "width": 3,
-      "at": "l17:wing"
-     },
-     {
-      "kind": "line",
-      "x1": 750,
-      "y1": 260,
-      "x2": 560,
-      "y2": 560,
-      "width": 3,
-      "at": "l17:wing"
-     },
-     {
-      "kind": "line",
-      "x1": 500,
-      "y1": 215,
-      "x2": 500,
-      "y2": 560,
-      "width": 3,
-      "at": "l17:wing"
-     },
-     {
-      "kind": "path",
-      "d": "M365 680L442 599L558 599L635 680Z",
-      "fill": "sheet",
-      "width": 6
-     },
-     {
-      "kind": "path",
-      "d": "M360 680Q500 774 640 680Z",
-      "fill": "ink",
-      "width": 6
-     },
-     {
-      "kind": "arrow",
-      "x1": 60,
-      "y1": 330,
-      "x2": 215,
-      "y2": 280,
-      "width": 12,
-      "head": 40,
-      "tone": "blue",
-      "at": "l18"
-     },
-     {
-      "kind": "label",
-      "x": 120,
-      "y": 400,
-      "text": "Helicopter",
-      "tone": "blue",
-      "at": "l18",
-      "w": 260
-     }
-    ],
-    "notes": [
-     {
-      "text": "18.5-foot pole with a hook",
-      "at": "l18:hook"
-     },
-     {
-      "text": "About five chances to make the catch",
-      "at": "l18:pick"
+      "asset": "a3",
+      "from": 19.7,
+      "dur": 1.2,
+      "at": "l11:particles",
+      "caption": "NASA animation",
+      "crop": [
+       0.05,
+       0.2,
+       0.95,
+       0.97
+      ]
      }
     ]
    }
   },
   {
    "id": "sc11",
-   "type": "statement",
+   "type": "sketch",
+   "line_ids": [
+    "l12",
+    "l13",
+    "l97"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "sun",
+      "x": 650,
+      "y": 300,
+      "s": 1.5
+     },
+     {
+      "kind": "prop",
+      "name": "wind",
+      "x": 800,
+      "y": 470,
+      "w": 900,
+      "h": 460
+     },
+     {
+      "kind": "prop",
+      "name": "spacecraft",
+      "x": 1510,
+      "y": 600,
+      "s": 1.0,
+      "open_at": "l12:opened"
+     },
+     {
+      "kind": "label",
+      "text": "silicon",
+      "x": 1250,
+      "y": 250,
+      "at": "l12:silicon",
+      "tone": "white"
+     },
+     {
+      "kind": "label",
+      "text": "gold",
+      "x": 1450,
+      "y": 180,
+      "at": "l12:gold",
+      "tone": "gold"
+     },
+     {
+      "kind": "label",
+      "text": "sapphire",
+      "x": 1640,
+      "y": 250,
+      "at": "l12:sapphire",
+      "tone": "#9CC7F0"
+     },
+     {
+      "kind": "label",
+      "text": "diamond",
+      "x": 1780,
+      "y": 350,
+      "at": "l12:diamond",
+      "tone": "white"
+     },
+     {
+      "kind": "note",
+      "text": "very fancy flypaper",
+      "x": 1500,
+      "y": 830,
+      "at": "l12:fancy",
+      "until": "l13"
+     },
+     {
+      "kind": "stamp",
+      "text": "887 DAYS",
+      "x": 1480,
+      "y": 850,
+      "at": "l13:887",
+      "size": 120
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "source": "NASA/JPL; NASA Science",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l12:held",
+       "gesture": "dua"
+      },
+      {
+       "at": "l13"
+      },
+      {
+       "at": "l13:sunbake",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l97",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc12",
+   "type": "archive_image",
+   "line_ids": [
+    "l14",
+    "l84"
+   ],
+   "asset_ids": [
+    "a2",
+    "a11"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a2",
+      "caption": "Genesis collecting (artist's concept)"
+     },
+     {
+      "asset": "a11",
+      "at": "l84:last",
+      "caption": "Apollo 17, 1972"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l84:no",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc13",
+   "type": "sketch",
+   "line_ids": [
+    "l15",
+    "l16"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "tiles",
+      "x": 380,
+      "y": 390,
+      "s": 1.35,
+      "break_at": "l15:shaken"
+     },
+     {
+      "kind": "label",
+      "text": "those tiles",
+      "x": 380,
+      "y": 720,
+      "at": "l15:tiles",
+      "note": true,
+      "size": 60,
+      "until": "l15:shaken"
+     },
+     {
+      "kind": "line",
+      "x1": 800,
+      "y1": 760,
+      "x2": 1380,
+      "y2": 760,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "chute",
+      "x": 1080,
+      "y": 360,
+      "s": 0.9,
+      "until": "l16:dont",
+      "move": [
+       {
+        "at": "l15:landing",
+        "dx": 0,
+        "dy": 150,
+        "dur": 2.4
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 1080,
+      "y": 400,
+      "s": 0.9,
+      "until": "l16:dont",
+      "move": [
+       {
+        "at": "l15:landing",
+        "dx": 0,
+        "dy": 150,
+        "dur": 2.4
+       }
+      ]
+     },
+     {
+      "kind": "stamp",
+      "text": "DON'T LAND",
+      "x": 1070,
+      "y": 420,
+      "at": "l16:dont",
+      "size": 92
+     }
+    ],
+    "heading": "Why not just land?",
+    "source": "NASA/JPL",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l16",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc14",
+   "type": "sketch",
+   "line_ids": [
+    "l17",
+    "l18"
+   ],
+   "asset_ids": [
+    "a3"
+   ],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "chute",
+      "x": 1010,
+      "y": 600,
+      "s": 1.1,
+      "at": "l17:small",
+      "until": "l17:then"
+     },
+     {
+      "kind": "prop",
+      "name": "wing",
+      "x": 1010,
+      "y": 600,
+      "s": 1.35,
+      "at": "l17:wing"
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 1010,
+      "y": 650,
+      "s": 0.9
+     },
+     {
+      "kind": "note",
+      "text": "1. steady it",
+      "x": 1500,
+      "y": 250,
+      "at": "l17:steady"
+     },
+     {
+      "kind": "note",
+      "text": "2. let it glide",
+      "x": 1520,
+      "y": 390,
+      "at": "l17:glide"
+     },
+     {
+      "kind": "prop",
+      "name": "helicopter",
+      "x": 2250,
+      "y": 300,
+      "s": 1.1,
+      "hook": true,
+      "at": "l18:helicopter",
+      "pop": false,
+      "bob": 8,
+      "move": [
+       {
+        "at": "l18:helicopter",
+        "dx": -780,
+        "dy": 130,
+        "dur": 1.8
+       }
+      ],
+      "until": "l18:that"
+     },
+     {
+      "kind": "note",
+      "text": "3. hook it out of the sky",
+      "x": 1450,
+      "y": 840,
+      "at": "l18:hook",
+      "until": "l18:that"
+     },
+     {
+      "kind": "clip",
+      "asset": "a3",
+      "from": 66,
+      "dur": 8,
+      "x": 1190,
+      "y": 580,
+      "w": 980,
+      "at": "l18:that",
+      "caption": "the actual plan (NASA animation)",
+      "crop": [
+       0.05,
+       0.2,
+       0.95,
+       0.97
+      ]
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "source": "NASA/JPL",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l18:actual",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l18:somebody",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc15",
+   "type": "sketch",
+   "line_ids": [
+    "l85"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "wing",
+      "x": 980,
+      "y": 650,
+      "s": 1.0,
+      "bob": 8
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 980,
+      "y": 690,
+      "s": 0.7,
+      "bob": 8
+     },
+     {
+      "kind": "prop",
+      "name": "helicopter",
+      "x": 2100,
+      "y": 330,
+      "s": 1.0,
+      "hook": true,
+      "bob": 10,
+      "move": [
+       {
+        "at": "l85",
+        "dx": -1500,
+        "dy": 0,
+        "dur": 3,
+        "ease": "linear"
+       },
+       {
+        "at": "l85:come",
+        "dx": 1100,
+        "dy": 0,
+        "dur": 2.6
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1260,
+      "y": 880,
+      "s": 0.9,
+      "at": "l85:five"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1380,
+      "y": 880,
+      "s": 0.9,
+      "at": "l85:goes"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1500,
+      "y": 880,
+      "s": 0.9,
+      "at": "l85:goes"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1620,
+      "y": 880,
+      "s": 0.9,
+      "at": "l85:goes"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1740,
+      "y": 880,
+      "s": 0.9,
+      "at": "l85:goes"
+     },
+     {
+      "kind": "label",
+      "text": "about five chances",
+      "x": 1500,
+      "y": 970,
+      "at": "l85:five",
+      "note": true,
+      "size": 64
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "source": "NASA/JPL",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l85:five",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc16",
+   "type": "sketch",
+   "line_ids": [
+    "l98",
+    "l99"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1150,
+      "y": 980,
+      "who": "wombat",
+      "gesture": "thumbsUp",
+      "s": 1.35,
+      "mouth": "grin",
+      "at": "l98:wombat"
+     },
+     {
+      "kind": "note",
+      "text": "Wombat",
+      "x": 1150,
+      "y": 190,
+      "at": "l98:wombat",
+      "size": 100,
+      "rot": -0.03
+     },
+     {
+      "kind": "note",
+      "text": "real name: unknown",
+      "x": 1580,
+      "y": 360,
+      "at": "l99:nobody",
+      "size": 60,
+      "rot": 0.04
+     },
+     {
+      "kind": "prop",
+      "name": "letter",
+      "x": 1590,
+      "y": 640,
+      "at": "l99:letter",
+      "s": 1.1,
+      "rot": 6
+     },
+     {
+      "kind": "stamp",
+      "text": "WE SAW NOTHING",
+      "x": 1560,
+      "y": 850,
+      "at": "l99:looked",
+      "size": 72
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l98:mate",
+       "gesture": "point"
+      },
+      {
+       "at": "l99:looked",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc17",
+   "type": "sketch",
+   "line_ids": [
+    "l100",
+    "l101"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "club",
+      "x": 850,
+      "y": 960,
+      "s": 0.8
+     },
+     {
+      "kind": "prop",
+      "name": "turkey",
+      "x": 850,
+      "y": 410,
+      "s": 0.75,
+      "at": "l100:turkey",
+      "until": "l101"
+     },
+     {
+      "kind": "prop",
+      "name": "pool",
+      "x": 1420,
+      "y": 900,
+      "at": "l100:pool"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1420,
+      "y": 880,
+      "who": "wombat",
+      "gesture": "cheer",
+      "s": 0.95,
+      "mouth": "grin",
+      "at": "l100:trained",
+      "style": {
+       "headwear": "none"
+      }
+     },
+     {
+      "kind": "rect",
+      "x": 1372,
+      "y": 432,
+      "w": 100,
+      "h": 24,
+      "fill": "alert",
+      "at": "l100:headband",
+      "until": "l101"
+     },
+     {
+      "kind": "prop",
+      "name": "pillow",
+      "x": 1000,
+      "y": 470,
+      "at": "l101:pillow",
+      "spin": 1.2,
+      "pop": false,
+      "move": [
+       {
+        "at": "l101:pillow",
+        "dx": 420,
+        "dy": 170,
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "six weeks of training",
+      "x": 1420,
+      "y": 190,
+      "at": "l100:six",
+      "size": 64,
+      "until": "l101:pillow"
+     },
+     {
+      "kind": "stamp",
+      "text": "A PILLOW",
+      "x": 1420,
+      "y": 220,
+      "at": "l101:pillow",
+      "size": 120
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l100:six",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l101",
+       "gesture": "dua"
+      },
+      {
+       "at": "l101:but",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc18",
+   "type": "sketch",
+   "line_ids": [
+    "l102",
+    "l103",
+    "l104"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "club",
+      "x": 850,
+      "y": 960,
+      "s": 0.8
+     },
+     {
+      "kind": "prop",
+      "name": "pool",
+      "x": 1420,
+      "y": 900,
+      "burst_at": "l103"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1420,
+      "y": 880,
+      "who": "wombat",
+      "gesture": "cheer",
+      "s": 0.95,
+      "mouth": "grin",
+      "until": "l103"
+     },
+     {
+      "kind": "note",
+      "text": "somebody's made a dip",
+      "x": 1450,
+      "y": 180,
+      "at": "l102:dip",
+      "size": 62,
+      "until": "l103"
+     },
+     {
+      "kind": "prop",
+      "name": "turkey",
+      "x": 850,
+      "y": 430,
+      "s": 0.95,
+      "at": "l102:turkey",
+      "until": "l103",
+      "pop": false,
+      "spin": 5,
+      "move": [
+       {
+        "at": "l102:turkey",
+        "dx": 570,
+        "dy": 380,
+        "to_at": "l103",
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "the pool",
+      "x": 1330,
+      "y": 420,
+      "at": "l103:pool",
+      "size": 70,
+      "until": "l104"
+     },
+     {
+      "kind": "note",
+      "text": "the deck",
+      "x": 1470,
+      "y": 540,
+      "at": "l103:deck",
+      "size": 70,
+      "until": "l104"
+     },
+     {
+      "kind": "note",
+      "text": "the plumbing",
+      "x": 1600,
+      "y": 660,
+      "at": "l103:plumbing",
+      "size": 70,
+      "until": "l104"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1420,
+      "y": 960,
+      "who": "wombat",
+      "gesture": "shrug",
+      "s": 1.05,
+      "mouth": "flat",
+      "brows": "worried",
+      "at": "l104"
+     },
+     {
+      "kind": "prop",
+      "name": "scrap",
+      "x": 1640,
+      "y": 640,
+      "s": 0.8,
+      "at": "l104:plastic"
+     },
+     {
+      "kind": "note",
+      "text": "\"the pillow never did that\"",
+      "x": 1330,
+      "y": 200,
+      "at": "l104:pillow",
+      "size": 72,
+      "rot": -0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "shake_at": "l103",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "dua"
+      },
+      {
+       "at": "l102:turkey",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l103",
+       "gesture": "facepalm",
+       "brows": "worried"
+      },
+      {
+       "at": "l104",
+       "gesture": "akimbo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc19",
+   "type": "sketch",
    "line_ids": [
     "l19"
    ],
    "asset_ids": [],
    "data": {
-    "text": "“Former military aviators and Hollywood stunt pilots”",
-    "sub": "NASA/JPL, describing the helicopter crews",
-    "size": 120
+    "items": [
+     {
+      "kind": "prop",
+      "name": "helicopter",
+      "x": 1330,
+      "y": 330,
+      "s": 1.3,
+      "fill": "red",
+      "bob": 4
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 870,
+      "y": 1010,
+      "who": "pilot",
+      "gesture": "akimbo",
+      "s": 1.15,
+      "mouth": "smirk",
+      "at": "l19:former"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1250,
+      "y": 1010,
+      "who": "pilot",
+      "gesture": "thumbsUp",
+      "s": 1.15,
+      "mouth": "grin",
+      "at": "l19:hollywood"
+     },
+     {
+      "kind": "note",
+      "text": "former military aviators",
+      "x": 800,
+      "y": 330,
+      "at": "l19:military",
+      "size": 54
+     },
+     {
+      "kind": "note",
+      "text": "Hollywood stunt pilots",
+      "x": 1600,
+      "y": 560,
+      "at": "l19:hollywood",
+      "size": 54
+     },
+     {
+      "kind": "stamp",
+      "text": "WRONG",
+      "x": 1080,
+      "y": 850,
+      "at": "l19:wrong",
+      "size": 170
+     }
+    ],
+    "full": true,
+    "backdrop": "desert",
+    "source": "NASA/JPL",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l19:straight",
+       "gesture": "point"
+      },
+      {
+       "at": "l19:and",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc12",
-   "type": "cutaway",
+   "id": "sc20",
+   "type": "sketch",
    "line_ids": [
     "l20"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "What the catch depended on",
-    "source": "Mishap Investigation Board, sections 1.0 and 4.0",
     "items": [
      {
-      "kind": "rect",
-      "x": 180,
-      "y": 90,
-      "w": 640,
-      "h": 130,
-      "fill": "sheet"
+      "kind": "prop",
+      "name": "wing",
+      "x": 330,
+      "y": 430,
+      "s": 0.8
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 330,
+      "y": 450,
+      "s": 0.6
      },
      {
       "kind": "label",
-      "x": 500,
-      "y": 155,
-      "text": "The catch"
+      "text": "the big catch",
+      "x": 330,
+      "y": 560,
+      "note": true,
+      "size": 60
      },
      {
       "kind": "arrow",
-      "x1": 500,
-      "y1": 340,
-      "x2": 500,
-      "y2": 230,
-      "width": 8,
-      "head": 40
+      "x1": 480,
+      "y1": 330,
+      "x2": 610,
+      "y2": 330,
+      "at": "l20:first"
      },
      {
-      "kind": "rect",
-      "x": 180,
-      "y": 350,
-      "w": 640,
-      "h": 130,
-      "fill": "sheet"
+      "kind": "prop",
+      "name": "chute",
+      "x": 760,
+      "y": 470,
+      "s": 0.8,
+      "at": "l20:first"
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 760,
+      "y": 490,
+      "s": 0.5,
+      "at": "l20:first"
      },
      {
       "kind": "label",
-      "x": 500,
-      "y": 415,
-      "text": "First parachute"
+      "text": "one small parachute",
+      "x": 760,
+      "y": 575,
+      "at": "l20:first",
+      "note": true,
+      "size": 56,
+      "w": 520
      },
      {
       "kind": "arrow",
-      "x1": 500,
-      "y1": 600,
-      "x2": 500,
-      "y2": 490,
-      "width": 8,
-      "head": 40,
-      "at": "l20:depended"
+      "x1": 910,
+      "y1": 330,
+      "x2": 1040,
+      "y2": 330,
+      "at": "l20:something"
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 1180,
+      "y": 330,
+      "s": 0.42,
+      "at": "l20:something"
+     },
+     {
+      "kind": "prop",
+      "name": "glass",
+      "x": 1180,
+      "y": 330,
+      "s": 1.5,
+      "at": "l20:smaller"
      },
      {
       "kind": "rect",
-      "x": 180,
-      "y": 610,
-      "w": 640,
-      "h": 130,
-      "fill": "sheet",
-      "tone": "alert",
-      "at": "l20:something"
+      "x": 120,
+      "y": 660,
+      "w": 760,
+      "h": 70,
+      "fill": "gold",
+      "at": "l20:metal"
+     },
+     {
+      "kind": "rect",
+      "x": 880,
+      "y": 656,
+      "w": 120,
+      "h": 78,
+      "fill": "steel",
+      "at": "l20:metal"
+     },
+     {
+      "kind": "rect",
+      "x": 1000,
+      "y": 660,
+      "w": 80,
+      "h": 70,
+      "fill": "#E8718D",
+      "r": 20,
+      "at": "l20:metal"
      },
      {
       "kind": "label",
-      "x": 500,
-      "y": 675,
-      "text": "A tiny switch",
-      "tone": "alert",
-      "at": "l20:something"
+      "text": "smaller than this bit",
+      "x": 1200,
+      "y": 770,
+      "at": "l20:band",
+      "note": true,
+      "size": 54,
+      "lx": 1050,
+      "ly": 768,
+      "tx": 945,
+      "ty": 738
      }
-    ]
+    ],
+    "heading": "What the catch depended on",
+    "source": "Mishap Investigation Board, sections 1.0 and 4.0"
    }
   },
   {
-   "id": "sc13",
-   "type": "cutaway",
+   "id": "sc21",
+   "type": "sketch",
    "line_ids": [
     "l21",
     "l22"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "Feeling the moment",
     "items": [
      {
-      "kind": "path",
-      "d": "M140 430L344 214L656 214L860 430Z",
-      "fill": "sheet",
-      "width": 6
+      "kind": "prop",
+      "name": "capsule",
+      "x": 700,
+      "y": 400,
+      "s": 2.6,
+      "until": "l22"
      },
      {
-      "kind": "path",
-      "d": "M128 430Q500 682 872 430Z",
-      "fill": "ink",
-      "width": 6
-     },
-     {
-      "kind": "arrow",
-      "x1": 200,
-      "y1": 900,
-      "x2": 200,
-      "y2": 640,
-      "width": 12,
-      "head": 40,
-      "tone": "blue",
-      "at": "l22"
-     },
-     {
-      "kind": "arrow",
-      "x1": 800,
-      "y1": 900,
-      "x2": 800,
-      "y2": 640,
-      "width": 12,
-      "head": 40,
-      "tone": "blue",
-      "at": "l22"
-     },
-     {
-      "kind": "label",
-      "x": 500,
-      "y": 900,
-      "text": "Air pushes up",
-      "tone": "blue",
-      "at": "l22",
-      "w": 420
-     },
-     {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 300,
-      "x2": 500,
-      "y2": 470,
-      "width": 12,
-      "head": 40,
-      "tone": "alert",
-      "at": "l22:thrown"
-     },
-     {
-      "kind": "label",
-      "x": 500,
+      "kind": "note",
+      "text": "nobody home",
+      "x": 700,
       "y": 170,
-      "text": "Contents pushed down",
+      "at": "l21:nobody",
+      "until": "l22"
+     },
+     {
+      "kind": "prop",
+      "name": "car",
+      "x": 640,
+      "y": 470,
+      "s": 1.5,
+      "at": "l22",
+      "brake_at": "l22:brake",
+      "move": [
+       {
+        "at": "l22",
+        "dx": 160,
+        "dy": 0,
+        "dur": 1.6
+       }
+      ],
+      "until": "l22:except"
+     },
+     {
+      "kind": "line",
+      "x1": 60,
+      "y1": 612,
+      "x2": 1340,
+      "y2": 612,
+      "width": 9,
+      "at": "l22",
+      "until": "l22:except"
+     },
+     {
+      "kind": "arrow",
+      "x1": 760,
+      "y1": 180,
+      "x2": 1010,
+      "y2": 180,
       "tone": "alert",
-      "at": "l22:thrown",
-      "w": 700
+      "width": 16,
+      "head": 46,
+      "at": "l22:forward",
+      "until": "l22:except"
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 700,
+      "y": 520,
+      "s": 1.9,
+      "at": "l22:capsule",
+      "rot": 0
+     },
+     {
+      "kind": "prop",
+      "name": "flames",
+      "x": 700,
+      "y": 470,
+      "s": 1.5,
+      "at": "l22:atmosphere"
+     },
+     {
+      "kind": "label",
+      "text": "same idea, much harder",
+      "x": 700,
+      "y": 740,
+      "at": "l22:harder",
+      "note": true,
+      "size": 64
      }
-    ]
+    ],
+    "heading": "Feeling the moment",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l22",
+       "gesture": "point"
+      },
+      {
+       "at": "l22:except",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc14",
-   "type": "cutaway",
+   "id": "sc22",
+   "type": "sketch",
    "line_ids": [
     "l23",
     "l24",
@@ -734,432 +2011,864 @@
    ],
    "asset_ids": [],
    "data": {
-    "heading": "How a g-switch works",
-    "source": "Mishap Investigation Board, section 1.0(e)",
     "items": [
      {
-      "kind": "rect",
-      "x": 400.0,
-      "y": 200.0,
-      "w": 200.0,
-      "h": 560.0,
-      "fill": "sheet",
-      "width": 6
-     },
-     {
-      "kind": "rect",
-      "x": 400.0,
-      "y": 720.0,
-      "w": 200.0,
-      "h": 40.0,
-      "fill": "blue",
-      "width": 6
-     },
-     {
-      "kind": "line",
-      "x1": 500.0,
-      "y1": 720.0,
-      "x2": 500.0,
-      "y2": 585.0,
-      "tone": "blue",
-      "width": 14.0
-     },
-     {
-      "kind": "spring",
-      "x1": 500.0,
-      "y1": 720.0,
-      "x2": 500.0,
-      "y2": 450.0,
-      "turns": 7,
-      "coil": 46.0,
-      "width": 5,
-      "squeeze": [
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 440,
+      "y": 400,
+      "s": 1.75,
+      "force": [
        {
         "at": "l24:presses",
-        "dy": 130.0,
-        "dur": 0.9
-       }
-      ]
-     },
-     {
-      "kind": "rect",
-      "x": 418.0,
-      "y": 330.0,
-      "w": 164.0,
-      "h": 120.0,
-      "fill": "ink",
-      "move": [
+        "to": 0.55,
+        "dur": 1
+       },
        {
-        "at": "l24:presses",
-        "dy": 130.0,
-        "dur": 0.9
+        "at": "l24:touches",
+        "to": 1,
+        "dur": 0.5
        }
       ]
      },
      {
       "kind": "label",
+      "text": "a weight",
+      "x": 800,
+      "y": 130,
+      "at": "l23:weight",
+      "anchor": "start",
+      "w": 560,
+      "size": 62,
+      "lx": 780,
+      "ly": 140,
+      "tx": 560,
+      "ty": 230
+     },
+     {
+      "kind": "label",
+      "text": "a spring",
       "x": 800,
       "y": 330,
-      "text": "Weight",
-      "at": "l23:weight",
-      "until": "l24:presses",
-      "lx": 720,
-      "ly": 330,
-      "tx": 585,
-      "ty": 380,
-      "w": 240
-     },
-     {
-      "kind": "label",
-      "x": 210,
-      "y": 600,
-      "text": "Spring",
       "at": "l23:spring",
-      "lx": 290,
-      "ly": 600,
-      "tx": 450,
-      "ty": 600,
-      "w": 240
+      "anchor": "start",
+      "w": 560,
+      "size": 62,
+      "lx": 780,
+      "ly": 340,
+      "tx": 510,
+      "ty": 530
      },
      {
       "kind": "label",
+      "text": "a contact",
       "x": 800,
-      "y": 800,
-      "text": "Contact",
-      "tone": "blue",
+      "y": 560,
       "at": "l24:contact",
-      "lx": 715,
-      "ly": 800,
-      "tx": 600,
-      "ty": 742,
-      "w": 240
+      "anchor": "start",
+      "w": 560,
+      "size": 62,
+      "lx": 780,
+      "ly": 570,
+      "tx": 580,
+      "ty": 715
      },
      {
       "kind": "arrow",
-      "x1": 500,
-      "y1": 30,
-      "x2": 500,
-      "y2": 180,
-      "width": 12,
-      "head": 40,
+      "x1": 120,
+      "y1": 170,
+      "x2": 120,
+      "y2": 560,
       "tone": "alert",
-      "at": "l24"
+      "width": 18,
+      "head": 52,
+      "at": "l24:presses"
+     },
+     {
+      "kind": "label",
+      "text": "3 g",
+      "x": 120,
+      "y": 630,
+      "at": "l24:three",
+      "tone": "alert",
+      "display": true,
+      "size": 64
+     },
+     {
+      "kind": "prop",
+      "name": "lamp",
+      "x": 1220,
+      "y": 640,
+      "s": 1.35,
+      "on": "l24:touches"
      }
     ],
-    "notes": [
-     {
-      "text": "Smaller than the metal band on a pencil",
-      "at": "l23:tiny"
-     },
-     {
-      "text": "3 g",
-      "at": "l24:three",
-      "big": true,
-      "tone": "alert"
-     },
-     {
-      "text": "The weight touches the contact",
-      "at": "l24:touches"
-     }
-    ]
+    "heading": "How a g-switch works",
+    "source": "Mishap Investigation Board, section 1.0(e). Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l23:thats",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l24",
+       "gesture": "point"
+      },
+      {
+       "at": "l25",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc15",
-   "type": "cutaway",
+   "id": "sc23",
+   "type": "sketch",
    "line_ids": [
     "l26",
     "l27"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "The signal is the release",
-    "source": "Mishap Investigation Board, section 1.0(e) and table 1",
     "items": [
      {
-      "kind": "rect",
-      "x": 400.0,
-      "y": 200.0,
-      "w": 200.0,
-      "h": 560.0,
-      "fill": "sheet",
-      "width": 6
-     },
-     {
-      "kind": "rect",
-      "x": 400.0,
-      "y": 720.0,
-      "w": 200.0,
-      "h": 40.0,
-      "fill": "blue",
-      "width": 6
-     },
-     {
-      "kind": "line",
-      "x1": 500.0,
-      "y1": 720.0,
-      "x2": 500.0,
-      "y2": 585.0,
-      "tone": "blue",
-      "width": 14.0
-     },
-     {
-      "kind": "spring",
-      "x1": 500.0,
-      "y1": 720.0,
-      "x2": 500.0,
-      "y2": 450.0,
-      "turns": 7,
-      "coil": 46.0,
-      "width": 5,
-      "squeeze": [
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 290,
+      "y": 400,
+      "s": 1.6,
+      "force": [
+       {
+        "at": 0,
+        "to": 1,
+        "dur": 0.01
+       },
        {
         "at": "l26:springs",
-        "dy": -130.0,
-        "dur": 0.9
+        "to": 0,
+        "dur": 0.7
        }
       ]
      },
      {
-      "kind": "rect",
-      "x": 418.0,
-      "y": 330.0,
-      "w": 164.0,
-      "h": 120.0,
-      "fill": "ink",
-      "move": [
-       {
-        "at": "l26:springs",
-        "dy": -130.0,
-        "dur": 0.9
-       }
-      ]
+      "kind": "prop",
+      "name": "lamp",
+      "x": 640,
+      "y": 640,
+      "s": 1.2,
+      "on": 0,
+      "off": "l26:breaks"
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 1060,
+      "y": 640,
+      "s": 1.5
+     },
+     {
+      "kind": "stamp",
+      "text": "5.7 SECONDS",
+      "x": 980,
+      "y": 150,
+      "at": "l27:57",
+      "size": 84
+     },
+     {
+      "kind": "prop",
+      "name": "chute",
+      "x": 1060,
+      "y": 540,
+      "s": 1.0,
+      "at": "l27:fires"
      },
      {
       "kind": "arrow",
-      "x1": 500,
-      "y1": 30,
-      "x2": 500,
-      "y2": 180,
-      "width": 12,
-      "head": 40,
+      "x1": 520,
+      "y1": 330,
+      "x2": 760,
+      "y2": 330,
       "tone": "alert",
-      "until": "l26:fades"
+      "width": 14,
+      "head": 44,
+      "at": "l27:signal"
      }
     ],
-    "notes": [
-     {
-      "text": "Force drops below 3 g",
-      "at": "l26:fades"
-     },
-     {
-      "text": "Contact breaks, clock starts",
-      "at": "l26:breaks"
-     },
-     {
-      "text": "5.7 seconds",
-      "at": "l27:5.7",
-      "big": true,
-      "tone": "blue"
-     },
-     {
-      "text": "First parachute fires",
-      "at": "l27:mortar"
-     }
-    ]
+    "heading": "The signal is the letting go",
+    "source": "Mishap Investigation Board, section 1.0(e) and table 1",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l27:fires",
+       "gesture": "pointUp"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc16",
-   "type": "statement",
+   "id": "sc24",
+   "type": "sketch",
    "line_ids": [
     "l28",
-    "l29"
+    "l29",
+    "l105"
    ],
    "asset_ids": [],
    "data": {
-    "text": "One weight. One spring. One contact.",
-    "sub": "And one right way up.",
-    "sub_at": "l29:right"
+    "items": [
+     {
+      "kind": "prop",
+      "name": "dog",
+      "x": 620,
+      "y": 790,
+      "s": 0.9,
+      "happy": 0.2,
+      "look": 0.4,
+      "at": "l105"
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 360,
+      "y": 390,
+      "s": 1.7,
+      "face": "happy",
+      "bob": 5
+     },
+     {
+      "kind": "note",
+      "text": "no software to crash",
+      "x": 1000,
+      "y": 150,
+      "at": "l28:software"
+     },
+     {
+      "kind": "note",
+      "text": "hardly anything to go wrong",
+      "x": 1010,
+      "y": 300,
+      "at": "l28:hardly"
+     },
+     {
+      "kind": "arrow",
+      "x1": 1000,
+      "y1": 720,
+      "x2": 1000,
+      "y2": 440,
+      "tone": "alert",
+      "width": 24,
+      "head": 64,
+      "at": "l29:right"
+     },
+     {
+      "kind": "stamp",
+      "text": "THIS WAY UP",
+      "x": 1000,
+      "y": 730,
+      "at": "l29:way",
+      "size": 84
+     }
+    ],
+    "source": "Simplified drawing, not to scale",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l29",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l105",
+       "gesture": "dua",
+       "brows": "worried"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc17",
-   "type": "chart",
+   "id": "sc25",
+   "type": "sketch",
    "line_ids": [
     "l30",
     "l31",
-    "l32"
+    "l86"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "The last few minutes",
-    "source": "NASA/JPL; Mishap Investigation Board, section 2.0",
-    "unit": "feet",
-    "bars": [
+    "items": [
      {
-      "label": "Tracking picks it up",
-      "value": 300000,
-      "display": "300,000 ft",
-      "tone": "blue",
-      "at": "l30:tracking"
+      "kind": "line",
+      "x1": 560,
+      "y1": 230,
+      "x2": 1860,
+      "y2": 230,
+      "tone": "white",
+      "dashed": true
      },
      {
-      "label": "First parachute due",
-      "value": 108000,
-      "display": "108,000 ft",
-      "tone": "alert",
+      "kind": "label",
+      "text": "300,000 ft",
+      "x": 1700,
+      "y": 180,
+      "at": "l30:tracking",
+      "tone": "white",
+      "display": true,
+      "size": 58
+     },
+     {
+      "kind": "label",
+      "text": "tracking picks it up",
+      "x": 1690,
+      "y": 290,
+      "at": "l30:tracking",
+      "tone": "white"
+     },
+     {
+      "kind": "line",
+      "x1": 560,
+      "y1": 690,
+      "x2": 1860,
+      "y2": 690,
+      "tone": "gold",
+      "dashed": true,
       "at": "l31"
      },
      {
-      "label": "Second parachute due",
-      "value": 20000,
-      "display": "20,000 ft",
-      "tone": "muted",
-      "at": "l32:Nothing"
+      "kind": "label",
+      "text": "108,000 ft",
+      "x": 1700,
+      "y": 640,
+      "at": "l31:first",
+      "tone": "gold",
+      "display": true,
+      "size": 58
+     },
+     {
+      "kind": "label",
+      "text": "first parachute due",
+      "x": 1690,
+      "y": 750,
+      "at": "l31:due",
+      "tone": "gold"
+     },
+     {
+      "kind": "prop",
+      "name": "flames",
+      "x": 800,
+      "y": 200,
+      "s": 0.9,
+      "rot": -35,
+      "move": [
+       {
+        "at": "l30",
+        "dx": 130,
+        "dy": 360,
+        "dur": 12,
+        "ease": "linear"
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 800,
+      "y": 200,
+      "rot": -32,
+      "move": [
+       {
+        "at": "l30",
+        "dx": 130,
+        "dy": 360,
+        "dur": 12,
+        "ease": "linear"
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "clock",
+      "x": 1330,
+      "y": 430,
+      "at": "l86:two"
+     },
+     {
+      "kind": "note",
+      "text": "about two minutes",
+      "x": 1290,
+      "y": 615,
+      "at": "l86:two",
+      "size": 52
      }
-    ]
+    ],
+    "full": true,
+    "backdrop": "dusk",
+    "source": "NASA/JPL; Mishap Investigation Board, section 2.0. Not to scale",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l86"
+      },
+      {
+       "at": "l86:start",
+       "gesture": "pointUp"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc18",
-   "type": "cutaway",
+   "id": "sc26",
+   "type": "sketch",
    "line_ids": [
+    "l32",
     "l33"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "No parachute",
-    "source": "Mishap Investigation Board, executive summary",
     "items": [
      {
-      "kind": "path",
-      "d": "M260 400L396 256L604 256L740 400Z",
-      "fill": "sheet",
-      "width": 6,
-      "pivot": [
-       500,
-       400
-      ],
-      "move": [
-       {
-        "at": 0.2,
-        "rotate": 300,
-        "dy": 160,
-        "dur": 5
-       }
-      ]
+      "kind": "line",
+      "x1": 560,
+      "y1": 400,
+      "x2": 1860,
+      "y2": 400,
+      "tone": "gold",
+      "dashed": true
      },
      {
-      "kind": "path",
-      "d": "M252 400Q500 568 748 400Z",
-      "fill": "ink",
-      "width": 6,
-      "pivot": [
-       500,
-       400
-      ],
-      "move": [
-       {
-        "at": 0.2,
-        "rotate": 300,
-        "dy": 160,
-        "dur": 5
-       }
-      ]
+      "kind": "label",
+      "text": "108,000 ft",
+      "x": 1700,
+      "y": 350,
+      "tone": "gold",
+      "display": true,
+      "size": 58
      },
      {
-      "kind": "arrow",
-      "x1": 860,
-      "y1": 150,
-      "x2": 860,
-      "y2": 800,
-      "width": 12,
-      "head": 40,
-      "tone": "alert",
-      "at": 0.4
+      "kind": "prop",
+      "name": "capsule",
+      "x": 1080,
+      "y": 180,
+      "s": 1.2,
+      "rot": -10,
+      "move": [
+       {
+        "at": "l32",
+        "dx": 0,
+        "dy": 330,
+        "dur": 3,
+        "ease": "linear"
+       }
+      ],
+      "until": "l33"
+     },
+     {
+      "kind": "stamp",
+      "text": "NOTHING",
+      "x": 1450,
+      "y": 560,
+      "at": "l32:nothing",
+      "size": 120
+     },
+     {
+      "kind": "prop",
+      "name": "capsule",
+      "x": 1080,
+      "y": 510,
+      "s": 1.2,
+      "at": "l33",
+      "pop": false,
+      "spin": 3.4,
+      "move": [
+       {
+        "at": "l33",
+        "dx": 120,
+        "dy": 900,
+        "dur": 5,
+        "ease": "in"
+       }
+      ]
      }
     ],
-    "notes": [
-     {
-      "text": "193 mph at the ground",
-      "at": "l33:falling",
-      "big": true,
-      "tone": "alert"
-     }
-    ]
+    "full": true,
+    "backdrop": "dusk",
+    "source": "Mishap Investigation Board, section 2.0",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l32:nothing",
+       "gesture": "shrug",
+       "brows": "worried"
+      },
+      {
+       "at": "l33",
+       "brows": "worried"
+      },
+      {
+       "at": "l33:falling",
+       "gesture": "facepalm"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc19",
+   "id": "sc27",
    "type": "archive_image",
    "line_ids": [
     "l34",
     "l35"
    ],
    "asset_ids": [
-    "a1"
+    "a1",
+    "a4"
    ],
    "data": {
-    "caption": "Impact site, Utah Test and Training Range",
-    "focus": [
-     0.45,
-     0.7
+    "shots": [
+     {
+      "asset": "a1",
+      "focus": [
+       0.6,
+       0.75
+      ],
+      "push": 0.2,
+      "caption": "8 September 2004"
+     },
+     {
+      "asset": "a4",
+      "from": 13,
+      "dur": 4.8,
+      "at": "l34:dinner",
+      "crop": [
+       0.05,
+       0.03,
+       0.95,
+       0.97
+      ]
+     },
+     {
+      "asset": "a4",
+      "from": 20.2,
+      "dur": 3.6,
+      "at": "l35:nearly",
+      "crop": [
+       0.08,
+       0.24,
+       0.66,
+       0.98
+      ]
+     },
+     {
+      "asset": "a4",
+      "from": 41.3,
+      "dur": 3.7,
+      "at": "l35:tag",
+      "caption": "one of the pieces",
+      "crop": [
+       0.05,
+       0.03,
+       0.95,
+       0.97
+      ]
+     }
     ],
-    "push": 0.16
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l34:like",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l35",
+       "brows": "worried"
+      },
+      {
+       "at": "l35:jigsaw",
+       "gesture": "facepalm"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc20",
+   "id": "sc28",
    "type": "timeline",
+   "line_ids": [
+    "l87",
+    "l106"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "How it came undone",
+    "source": "NASA; NASA/JPL",
+    "events": [
+     {
+      "pos": 2001.6,
+      "date": "Aug 2001",
+      "label": "Launch",
+      "tone": "blue",
+      "at": "l87:three"
+     },
+     {
+      "pos": 2003,
+      "date": "887 days",
+      "label": "Collecting, about a million miles from Earth",
+      "tone": "blue",
+      "at": "l87:million"
+     },
+     {
+      "pos": 2004.7,
+      "date": "8 Sept 2004",
+      "label": "The last few minutes",
+      "tone": "alert",
+      "at": "l87:last"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l87:undone",
+       "gesture": "facepalm",
+       "brows": "worried"
+      },
+      {
+       "at": "l106",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc29",
+   "type": "sketch",
    "line_ids": [
     "l36",
     "l37"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "What the board ruled out",
-    "source": "Mishap Investigation Board, sections 4.1 to 4.4",
-    "even": true,
-    "events": [
+    "items": [
      {
-      "pos": 1,
-      "date": "Battery",
-      "label": "Unlikely or not credible",
-      "at": "l36:battery",
-      "tone": "muted"
+      "kind": "prop",
+      "name": "battery",
+      "x": 200,
+      "y": 300,
+      "at": "l36:battery"
      },
      {
-      "pos": 2,
-      "date": "Charges",
-      "label": "Not credible",
-      "at": "l36:explosive",
-      "tone": "muted"
+      "kind": "prop",
+      "name": "cross",
+      "x": 200,
+      "y": 320,
+      "s": 3.4,
+      "at": "l36:explosive"
      },
      {
-      "pos": 3,
-      "date": "Switches",
-      "label": "Compare them with the drawings",
-      "at": "l37",
-      "tone": "alert"
+      "kind": "prop",
+      "name": "bomb",
+      "x": 560,
+      "y": 350,
+      "at": "l36:explosive"
+     },
+     {
+      "kind": "prop",
+      "name": "cross",
+      "x": 560,
+      "y": 340,
+      "s": 3.4,
+      "at": "l36:none"
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 830,
+      "y": 330,
+      "s": 0.72,
+      "at": "l37:four"
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 990,
+      "y": 330,
+      "s": 0.72,
+      "at": "l37:four"
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 1150,
+      "y": 330,
+      "s": 0.72,
+      "at": "l37:four"
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 1310,
+      "y": 330,
+      "s": 0.72,
+      "at": "l37:four"
+     },
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 1070,
+      "y": 660,
+      "s": 0.62,
+      "blueprint": true,
+      "flipped": true,
+      "at": "l37:drawings",
+      "rot": 88
+     },
+     {
+      "kind": "prop",
+      "name": "glass",
+      "x": 1010,
+      "y": 640,
+      "s": 0.9,
+      "at": "l37:drawings",
+      "bob": 6
      }
-    ]
+    ],
+    "heading": "What did not break",
+    "source": "Mishap Investigation Board, sections 4.1 to 4.4",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l36:none",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l37",
+       "gesture": "point"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc21",
-   "type": "statement",
+   "id": "sc30",
+   "type": "sketch",
    "line_ids": [
     "l38"
    ],
    "asset_ids": [],
    "data": {
-    "text": "The switches matched the drawing. The drawing was wrong.",
-    "tone": "alert"
+    "items": [
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 280,
+      "y": 380,
+      "s": 1.6,
+      "blueprint": true,
+      "flipped": true
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 720,
+      "y": 380,
+      "s": 1.45,
+      "flipped": true
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1130,
+      "y": 800,
+      "who": "technician",
+      "gesture": "thumbsUp",
+      "s": 1.1
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 720,
+      "y": 150,
+      "s": 1.6,
+      "at": "l38:perfectly"
+     },
+     {
+      "kind": "label",
+      "text": "the drawing",
+      "x": 280,
+      "y": 760,
+      "note": true,
+      "size": 60
+     },
+     {
+      "kind": "label",
+      "text": "the switch",
+      "x": 720,
+      "y": 760,
+      "note": true,
+      "size": 60
+     },
+     {
+      "kind": "stamp",
+      "text": "SHAME ABOUT THE DRAWING",
+      "x": 600,
+      "y": 430,
+      "at": "l38:shame",
+      "size": 70
+     }
+    ],
+    "source": "Mishap Investigation Board, section 4.1",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l38:shame",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc22",
+   "id": "sc31",
    "type": "cutaway",
    "line_ids": [
     "l39",
@@ -1169,654 +2878,907 @@
    "asset_ids": [],
    "data": {
     "heading": "The same switch, upside down",
-    "source": "Mishap Investigation Board, section 4.1",
+    "source": "Mishap Investigation Board, section 4.1. Simplified",
     "items": [
      {
-      "kind": "rect",
-      "x": 400.0,
-      "y": 200.0,
-      "w": 200.0,
-      "h": 560.0,
-      "fill": "sheet",
-      "width": 6
-     },
-     {
-      "kind": "rect",
-      "x": 400.0,
-      "y": 200.0,
-      "w": 200.0,
-      "h": 40.0,
-      "fill": "blue",
-      "width": 6
-     },
-     {
-      "kind": "line",
-      "x1": 500.0,
-      "y1": 240.0,
-      "x2": 500.0,
-      "y2": 375.0,
-      "tone": "blue",
-      "width": 14.0
-     },
-     {
-      "kind": "spring",
-      "x1": 500.0,
-      "y1": 240.0,
-      "x2": 500.0,
-      "y2": 510.0,
-      "turns": 7,
-      "coil": 46.0,
-      "width": 5
-     },
-     {
-      "kind": "rect",
-      "x": 418.0,
-      "y": 510.0,
-      "w": 164.0,
-      "h": 120.0,
-      "fill": "ink"
-     },
-     {
-      "kind": "label",
-      "x": 800,
-      "y": 240,
-      "text": "Contact",
-      "tone": "blue",
-      "at": "l39:contact",
-      "lx": 715,
-      "ly": 240,
-      "tx": 600,
-      "ty": 218,
-      "w": 240
-     },
-     {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 30,
-      "x2": 500,
-      "y2": 180,
-      "width": 12,
-      "head": 40,
-      "tone": "alert",
-      "at": "l39:force"
-     },
-     {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 790,
-      "x2": 500,
-      "y2": 940,
-      "width": 12,
-      "head": 40,
-      "tone": "alert",
-      "at": "l40:harder"
-     },
-     {
-      "kind": "label",
-      "x": 800,
-      "y": 560,
-      "text": "Weight",
-      "at": "l40",
-      "lx": 720,
-      "ly": 560,
-      "tx": 585,
-      "ty": 570,
-      "w": 240
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 500,
+      "y": 500,
+      "s": 2.0,
+      "flip_at": "l39:turn",
+      "force": [
+       {
+        "at": "l39:force",
+        "to": 0.6
+       },
+       {
+        "at": "l40:harder",
+        "to": 1
+       }
+      ],
+      "box": [
+       420,
+       860
+      ]
      }
     ],
     "notes": [
      {
-      "text": "Impossible for the weight to compress the spring",
-      "at": "l41"
+      "text": "The force pushes down",
+      "at": "l39:force"
      },
      {
-      "text": "No contact",
-      "at": "l41:touch",
+      "text": "The contact is up here now",
+      "at": "l39:contact",
+      "tone": "blue"
+     },
+     {
+      "text": "The weight just lies on the bottom",
+      "at": "l40:lying"
+     },
+     {
+      "text": "NO SIGNAL",
       "big": true,
-      "tone": "alert"
-     },
-     {
-      "text": "No signal, no parachute",
-      "at": "l41:home"
+      "tone": "alert",
+      "at": "l41:touch"
      }
-    ]
+    ],
+    "tall": {
+     "items": [
+      {
+       "kind": "arrow",
+       "x1": 180,
+       "y1": 250,
+       "x2": 180,
+       "y2": 720,
+       "tone": "alert",
+       "width": 20,
+       "head": 56,
+       "at": "l39:force"
+      },
+      {
+       "kind": "label",
+       "text": "force",
+       "x": 180,
+       "y": 800,
+       "at": "l39:force",
+       "tone": "alert",
+       "size": 60
+      },
+      {
+       "kind": "prop",
+       "name": "gswitch",
+       "x": 500,
+       "y": 500,
+       "s": 2.0,
+       "flip_at": "l39:turn",
+       "force": [
+        {
+         "at": "l39:force",
+         "to": 0.6
+        },
+        {
+         "at": "l40:harder",
+         "to": 1
+        }
+       ],
+       "box": [
+        420,
+        860
+       ]
+      },
+      {
+       "kind": "label",
+       "text": "contact",
+       "x": 900,
+       "y": 130,
+       "at": "l39:contact",
+       "tone": "blue",
+       "size": 64
+      },
+      {
+       "kind": "line",
+       "x1": 800,
+       "y1": 130,
+       "x2": 650,
+       "y2": 130,
+       "tone": "blue",
+       "at": "l39:contact"
+      },
+      {
+       "kind": "label",
+       "text": "weight",
+       "x": 900,
+       "y": 740,
+       "at": "l40:weight",
+       "size": 64
+      },
+      {
+       "kind": "line",
+       "x1": 800,
+       "y1": 740,
+       "x2": 640,
+       "y2": 740,
+       "at": "l40:weight"
+      },
+      {
+       "kind": "stamp",
+       "text": "NO SIGNAL",
+       "x": 500,
+       "y": 480,
+       "at": "l41:touch",
+       "size": 110
+      }
+     ]
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l40",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l41",
+       "brows": "worried"
+      },
+      {
+       "at": "l41:idea",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc23",
-   "type": "cutaway",
+   "id": "sc32",
+   "type": "sketch",
    "line_ids": [
     "l42",
-    "l43"
+    "l43",
+    "l88"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "One of these is upside down",
-    "source": "Simplified drawing, not to scale",
     "items": [
      {
-      "kind": "rect",
-      "x": 230,
-      "y": 240,
-      "w": 180,
-      "h": 520,
-      "fill": "steel",
-      "width": 6,
-      "r": 20
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 400,
+      "y": 380,
+      "s": 1.55,
+      "face": false,
+      "lip": true
      },
      {
-      "kind": "rect",
-      "x": 212,
-      "y": 226,
-      "w": 216,
-      "h": 44,
-      "fill": "line",
-      "width": 6,
-      "r": 10
-     },
-     {
-      "kind": "rect",
-      "x": 590,
-      "y": 240,
-      "w": 180,
-      "h": 520,
-      "fill": "steel",
-      "width": 6,
-      "r": 20
-     },
-     {
-      "kind": "rect",
-      "x": 572,
-      "y": 730,
-      "w": 216,
-      "h": 44,
-      "fill": "line",
-      "width": 6,
-      "r": 10
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 980,
+      "y": 380,
+      "s": 1.55,
+      "face": false,
+      "lip": true,
+      "flipped": true
      },
      {
       "kind": "label",
-      "x": 320,
-      "y": 500,
-      "text": "?",
-      "size": 150,
-      "display": true
+      "text": "one of these is upside down",
+      "x": 430,
+      "y": 765,
+      "at": "l42:right",
+      "note": true,
+      "size": 66
      },
      {
-      "kind": "label",
-      "x": 680,
-      "y": 500,
-      "text": "?",
-      "size": 150,
-      "display": true
+      "kind": "circle",
+      "x": 400,
+      "y": 78,
+      "r": 120,
+      "tone": "alert",
+      "width": 10,
+      "at": "l43:lip"
+     },
+     {
+      "kind": "circle",
+      "x": 980,
+      "y": 682,
+      "r": 120,
+      "tone": "alert",
+      "width": 10,
+      "at": "l43:lip"
+     },
+     {
+      "kind": "stamp",
+      "text": "LOOKS FINE",
+      "x": 690,
+      "y": 390,
+      "at": "l88:fine",
+      "size": 130
      }
-    ]
+    ],
+    "heading": "Nothing to see here",
+    "source": "Mishap Investigation Board, sections 1.0(e) and 4.1. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l43",
+       "gesture": "point"
+      },
+      {
+       "at": "l43:which",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l88",
+       "gesture": "think"
+      },
+      {
+       "at": "l88:confident",
+       "gesture": "akimbo"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc24",
-   "type": "cutaway",
+   "id": "sc33",
+   "type": "sketch",
    "line_ids": [
     "l44",
     "l45"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "Four switches, one design",
-    "source": "Mishap Investigation Board, sections 1.0(e) and 4.1",
     "items": [
      {
-      "kind": "rect",
-      "x": 90,
-      "y": 180,
-      "w": 380,
-      "h": 420,
-      "fill": "steel"
+      "kind": "prop",
+      "name": "relaybox",
+      "x": 330,
+      "y": 400,
+      "s": 1.4
      },
      {
-      "kind": "rect",
-      "x": 530,
-      "y": 180,
-      "w": 380,
-      "h": 420,
-      "fill": "steel"
-     },
-     {
-      "kind": "label",
-      "x": 280,
-      "y": 130,
-      "text": "Box A"
+      "kind": "prop",
+      "name": "relaybox",
+      "x": 1050,
+      "y": 400,
+      "s": 1.4
      },
      {
       "kind": "label",
-      "x": 720,
-      "y": 130,
-      "text": "Box B"
-     },
-     {
-      "kind": "rect",
-      "x": 148.0,
-      "y": 270.0,
-      "w": 84.0,
-      "h": 235.2,
-      "fill": "sheet",
-      "width": 6,
-      "at": "l44:two"
-     },
-     {
-      "kind": "rect",
-      "x": 148.0,
-      "y": 270.0,
-      "w": 84.0,
-      "h": 16.8,
-      "fill": "blue",
-      "width": 6,
-      "at": "l44:two"
-     },
-     {
-      "kind": "line",
-      "x1": 190.0,
-      "y1": 286.8,
-      "x2": 190.0,
-      "y2": 343.5,
-      "tone": "blue",
-      "width": 5.9,
-      "at": "l44:two"
-     },
-     {
-      "kind": "spring",
-      "x1": 190.0,
-      "y1": 286.8,
-      "x2": 190.0,
-      "y2": 400.2,
-      "turns": 7,
-      "coil": 19.3,
-      "width": 5,
-      "at": "l44:two"
-     },
-     {
-      "kind": "rect",
-      "x": 155.6,
-      "y": 400.2,
-      "w": 68.9,
-      "h": 50.4,
-      "fill": "ink",
-      "at": "l44:two"
-     },
-     {
-      "kind": "rect",
-      "x": 328.0,
-      "y": 270.0,
-      "w": 84.0,
-      "h": 235.2,
-      "fill": "sheet",
-      "width": 6,
-      "at": "l44:two"
-     },
-     {
-      "kind": "rect",
-      "x": 328.0,
-      "y": 270.0,
-      "w": 84.0,
-      "h": 16.8,
-      "fill": "blue",
-      "width": 6,
-      "at": "l44:two"
-     },
-     {
-      "kind": "line",
-      "x1": 370.0,
-      "y1": 286.8,
-      "x2": 370.0,
-      "y2": 343.5,
-      "tone": "blue",
-      "width": 5.9,
-      "at": "l44:two"
-     },
-     {
-      "kind": "spring",
-      "x1": 370.0,
-      "y1": 286.8,
-      "x2": 370.0,
-      "y2": 400.2,
-      "turns": 7,
-      "coil": 19.3,
-      "width": 5,
-      "at": "l44:two"
-     },
-     {
-      "kind": "rect",
-      "x": 335.6,
-      "y": 400.2,
-      "w": 68.9,
-      "h": 50.4,
-      "fill": "ink",
-      "at": "l44:two"
-     },
-     {
-      "kind": "rect",
-      "x": 588.0,
-      "y": 270.0,
-      "w": 84.0,
-      "h": 235.2,
-      "fill": "sheet",
-      "width": 6,
-      "at": "l44:separate"
-     },
-     {
-      "kind": "rect",
-      "x": 588.0,
-      "y": 270.0,
-      "w": 84.0,
-      "h": 16.8,
-      "fill": "blue",
-      "width": 6,
-      "at": "l44:separate"
-     },
-     {
-      "kind": "line",
-      "x1": 630.0,
-      "y1": 286.8,
-      "x2": 630.0,
-      "y2": 343.5,
-      "tone": "blue",
-      "width": 5.9,
-      "at": "l44:separate"
-     },
-     {
-      "kind": "spring",
-      "x1": 630.0,
-      "y1": 286.8,
-      "x2": 630.0,
-      "y2": 400.2,
-      "turns": 7,
-      "coil": 19.3,
-      "width": 5,
-      "at": "l44:separate"
-     },
-     {
-      "kind": "rect",
-      "x": 595.6,
-      "y": 400.2,
-      "w": 68.9,
-      "h": 50.4,
-      "fill": "ink",
-      "at": "l44:separate"
-     },
-     {
-      "kind": "rect",
-      "x": 768.0,
-      "y": 270.0,
-      "w": 84.0,
-      "h": 235.2,
-      "fill": "sheet",
-      "width": 6,
-      "at": "l44:separate"
-     },
-     {
-      "kind": "rect",
-      "x": 768.0,
-      "y": 270.0,
-      "w": 84.0,
-      "h": 16.8,
-      "fill": "blue",
-      "width": 6,
-      "at": "l44:separate"
-     },
-     {
-      "kind": "line",
-      "x1": 810.0,
-      "y1": 286.8,
-      "x2": 810.0,
-      "y2": 343.5,
-      "tone": "blue",
-      "width": 5.9,
-      "at": "l44:separate"
-     },
-     {
-      "kind": "spring",
-      "x1": 810.0,
-      "y1": 286.8,
-      "x2": 810.0,
-      "y2": 400.2,
-      "turns": 7,
-      "coil": 19.3,
-      "width": 5,
-      "at": "l44:separate"
-     },
-     {
-      "kind": "rect",
-      "x": 775.6,
-      "y": 400.2,
-      "w": 68.9,
-      "h": 50.4,
-      "fill": "ink",
-      "at": "l44:separate"
-     },
-     {
-      "kind": "rect",
-      "x": 300,
-      "y": 780,
-      "w": 400,
-      "h": 110,
-      "fill": "sheet",
-      "tone": "alert",
-      "at": "l45"
+      "text": "Box A",
+      "x": 330,
+      "y": 40,
+      "note": true,
+      "size": 60
      },
      {
       "kind": "label",
-      "x": 500,
-      "y": 835,
-      "text": "One design",
-      "tone": "alert",
-      "at": "l45"
+      "text": "Box B",
+      "x": 1050,
+      "y": 40,
+      "note": true,
+      "size": 60
      },
      {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 770,
-      "x2": 190,
-      "y2": 620,
-      "width": 6,
-      "head": 28,
-      "tone": "alert",
-      "at": "l45:design"
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 210,
+      "y": 410,
+      "s": 0.95,
+      "at": "l44:two",
+      "flip_at": "l45:four"
      },
      {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 770,
-      "x2": 370,
-      "y2": 620,
-      "width": 6,
-      "head": 28,
-      "tone": "alert",
-      "at": "l45:design"
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 450,
+      "y": 410,
+      "s": 0.95,
+      "at": "l44:two",
+      "flip_at": "l45:four"
      },
      {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 770,
-      "x2": 630,
-      "y2": 620,
-      "width": 6,
-      "head": 28,
-      "tone": "alert",
-      "at": "l45:design"
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 930,
+      "y": 410,
+      "s": 0.95,
+      "at": "l44:separate",
+      "flip_at": "l45:four"
      },
      {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 770,
-      "x2": 810,
-      "y2": 620,
-      "width": 6,
-      "head": 28,
-      "tone": "alert",
-      "at": "l45:design"
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 1170,
+      "y": 410,
+      "s": 0.95,
+      "at": "l44:separate",
+      "flip_at": "l45:four"
+     },
+     {
+      "kind": "stamp",
+      "text": "ALL FOUR",
+      "x": 690,
+      "y": 400,
+      "at": "l45:all",
+      "size": 120,
+      "until": "l45:full"
+     },
+     {
+      "kind": "note",
+      "text": "full marks for consistency",
+      "x": 690,
+      "y": 760,
+      "at": "l45:full",
+      "size": 66
      }
     ],
-    "notes": [
-     {
-      "text": "Two switches in each box",
-      "at": "l44:two"
-     },
-     {
-      "text": "Two separate boxes",
-      "at": "l44:separate"
-     },
-     {
-      "text": "All four upside down",
-      "at": "l45:upside",
-      "big": true,
-      "tone": "alert"
-     }
-    ]
+    "source": "Mishap Investigation Board, sections 1.0(e) and 4.1",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l45",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l45:full",
+       "gesture": "clap"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc25",
-   "type": "statement",
+   "id": "sc34",
+   "type": "sketch",
+   "line_ids": [
+    "l107"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "waker",
+      "x": 400,
+      "y": 330,
+      "s": 1.15,
+      "at": "l107:two",
+      "text": "7:00"
+     },
+     {
+      "kind": "prop",
+      "name": "waker",
+      "x": 1000,
+      "y": 330,
+      "s": 1.15,
+      "at": "l107:proper",
+      "text": "7:00"
+     },
+     {
+      "kind": "label",
+      "text": "alarm",
+      "x": 400,
+      "y": 590,
+      "at": "l107:two",
+      "note": true,
+      "size": 64,
+      "until": "l107:night"
+     },
+     {
+      "kind": "label",
+      "text": "backup alarm",
+      "x": 1000,
+      "y": 590,
+      "at": "l107:backup",
+      "note": true,
+      "size": 64,
+      "until": "l107:night"
+     },
+     {
+      "kind": "stamp",
+      "text": "BOTH P.M.",
+      "x": 700,
+      "y": 710,
+      "at": "l107:night",
+      "size": 150
+     }
+    ],
+    "heading": "The big day",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l107:proper",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l107:night",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc35",
+   "type": "sketch",
+   "line_ids": [
+    "l108"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "chairs",
+      "x": 700,
+      "y": 956,
+      "n": 6,
+      "s": 1.05
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1040,
+      "y": 958,
+      "who": "sharelle",
+      "gesture": "cheer",
+      "s": 1.1,
+      "mouth": "grin",
+      "at": "l108:sharelle"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1330,
+      "y": 958,
+      "who": "glenn",
+      "gesture": "cheer",
+      "s": 1.1,
+      "mouth": "smile",
+      "at": "l108:glenn"
+     },
+     {
+      "kind": "prop",
+      "name": "urn",
+      "x": 1660,
+      "y": 760,
+      "s": 0.95,
+      "at": "l108:urn"
+     },
+     {
+      "kind": "note",
+      "text": "Sharelle",
+      "x": 1040,
+      "y": 190,
+      "at": "l108:sharelle",
+      "size": 74,
+      "rot": -0.03
+     },
+     {
+      "kind": "note",
+      "text": "Glenn",
+      "x": 1350,
+      "y": 190,
+      "at": "l108:glenn",
+      "size": 74,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug",
+       "brows": "worried"
+      },
+      {
+       "at": "l108:sharelle",
+       "gesture": "point"
+      },
+      {
+       "at": "l108:glenn",
+       "gesture": "think"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc36",
+   "type": "sketch",
+   "line_ids": [
+    "l109"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "skip",
+      "x": 830,
+      "y": 956,
+      "s": 1.0
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1190,
+      "y": 958,
+      "who": "sharelle",
+      "gesture": "akimbo",
+      "s": 1.1,
+      "mouth": "smile",
+      "until": "l109:shes"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1190,
+      "y": 958,
+      "who": "sharelle",
+      "gesture": "wave",
+      "s": 1.1,
+      "mouth": "grin",
+      "at": "l109:shes",
+      "pop": false
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1520,
+      "y": 958,
+      "who": "glenn",
+      "gesture": "thumbsUp",
+      "s": 1.1,
+      "mouth": "grin",
+      "at": "l109:glenn"
+     },
+     {
+      "kind": "note",
+      "text": "very romantic",
+      "x": 830,
+      "y": 520,
+      "at": "l109:skip",
+      "size": 66,
+      "rot": -0.04,
+      "until": "l109:shes"
+     },
+     {
+      "kind": "prop",
+      "name": "label",
+      "x": 1200,
+      "y": 190,
+      "s": 1.0,
+      "text": "LOVELY FELLA",
+      "at": "l109:lovely",
+      "rot": -3
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l109:hate",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l109:lovely",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l109:label",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc37",
+   "type": "sketch",
    "line_ids": [
     "l46"
    ],
    "asset_ids": [],
    "data": {
-    "text": "A backup covers a broken part. It does not cover a wrong idea."
+    "items": [
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 240,
+      "y": 390,
+      "s": 1.35,
+      "blueprint": true,
+      "flipped": true
+     },
+     {
+      "kind": "label",
+      "text": "the idea",
+      "x": 240,
+      "y": 710,
+      "note": true,
+      "size": 60
+     },
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 650,
+      "y": 330,
+      "s": 0.95,
+      "blueprint": true,
+      "flipped": true,
+      "at": "l46:nothing",
+      "rot": -6
+     },
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 900,
+      "y": 370,
+      "s": 0.95,
+      "blueprint": true,
+      "flipped": true,
+      "at": "l46:idea",
+      "rot": 0
+     },
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 1150,
+      "y": 410,
+      "s": 0.95,
+      "blueprint": true,
+      "flipped": true,
+      "at": "l46:wrong",
+      "rot": 6
+     },
+     {
+      "kind": "arrow",
+      "x1": 440,
+      "y1": 390,
+      "x2": 520,
+      "y2": 390,
+      "at": "l46:nothing"
+     },
+     {
+      "kind": "note",
+      "text": "same idea, same mistake",
+      "x": 900,
+      "y": 720,
+      "at": "l46:copy",
+      "size": 66
+     }
+    ],
+    "heading": "The catch with a backup",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l46:you",
+       "gesture": "facepalm"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc26",
-   "type": "statement",
+   "id": "sc38",
+   "type": "sketch",
    "line_ids": [
     "l47"
    ],
    "asset_ids": [],
    "data": {
-    "text": "Not because nobody checked",
-    "size": 150
-   }
-  },
-  {
-   "id": "sc27",
-   "type": "comparison",
-   "line_ids": [
-    "l48",
-    "l49"
-   ],
-   "asset_ids": [],
-   "data": {
-    "heading": "What a wiring diagram leaves out",
-    "source": "Mishap Investigation Board, sections 4.1 and 5.2",
-    "left": {
-     "title": "Stardust",
-     "tone": "blue",
-     "caption": "Contact at the bottom",
-     "items": [
+    "items": [
+     {
+      "kind": "prop",
+      "name": "papers",
+      "x": 300,
+      "y": 760,
+      "n": 34,
+      "dur": 3.5
+     },
+     {
+      "kind": "prop",
+      "name": "papers",
+      "x": 760,
+      "y": 760,
+      "n": 42,
+      "dur": 4.5
+     },
+     {
+      "kind": "prop",
+      "name": "papers",
+      "x": 1150,
+      "y": 760,
+      "n": 26,
+      "dur": 5
+     },
+     {
+      "kind": "stamp",
+      "text": "CHECKED",
+      "x": 300,
+      "y": 400,
+      "at": "l47:they",
+      "size": 78
+     },
+     {
+      "kind": "stamp",
+      "text": "CHECKED",
+      "x": 760,
+      "y": 300,
+      "at": "l47:this",
+      "size": 78
+     },
+     {
+      "kind": "stamp",
+      "text": "CHECKED",
+      "x": 1130,
+      "y": 500,
+      "at": "l47:gets",
+      "size": 78
+     }
+    ],
+    "host": {
+     "do": [
       {
-       "kind": "rect",
-       "x": 400.0,
-       "y": 200.0,
-       "w": 200.0,
-       "h": 560.0,
-       "fill": "sheet",
-       "width": 6
+       "at": 0,
+       "gesture": "think"
       },
       {
-       "kind": "rect",
-       "x": 400.0,
-       "y": 720.0,
-       "w": 200.0,
-       "h": 40.0,
-       "fill": "blue",
-       "width": 6
+       "at": "l47:oh",
+       "gesture": "pointUp"
       },
       {
-       "kind": "line",
-       "x1": 500.0,
-       "y1": 720.0,
-       "x2": 500.0,
-       "y2": 585.0,
-       "tone": "blue",
-       "width": 14.0
-      },
-      {
-       "kind": "spring",
-       "x1": 500.0,
-       "y1": 720.0,
-       "x2": 500.0,
-       "y2": 450.0,
-       "turns": 7,
-       "coil": 46.0,
-       "width": 5
-      },
-      {
-       "kind": "rect",
-       "x": 418.0,
-       "y": 330.0,
-       "w": 164.0,
-       "h": 120.0,
-       "fill": "ink"
+       "at": "l47:this",
+       "gesture": "thumbsUp"
       }
      ]
-    },
-    "right": {
-     "title": "Genesis",
-     "tone": "alert",
-     "caption": "Contact at the top. Same wiring.",
-     "items": [
-      {
-       "kind": "rect",
-       "x": 400.0,
-       "y": 200.0,
-       "w": 200.0,
-       "h": 560.0,
-       "fill": "sheet",
-       "width": 6
-      },
-      {
-       "kind": "rect",
-       "x": 400.0,
-       "y": 200.0,
-       "w": 200.0,
-       "h": 40.0,
-       "fill": "blue",
-       "width": 6
-      },
-      {
-       "kind": "line",
-       "x1": 500.0,
-       "y1": 240.0,
-       "x2": 500.0,
-       "y2": 375.0,
-       "tone": "blue",
-       "width": 14.0
-      },
-      {
-       "kind": "spring",
-       "x1": 500.0,
-       "y1": 240.0,
-       "x2": 500.0,
-       "y2": 510.0,
-       "turns": 7,
-       "coil": 46.0,
-       "width": 5
-      },
-      {
-       "kind": "rect",
-       "x": 418.0,
-       "y": 510.0,
-       "w": 164.0,
-       "h": 120.0,
-       "fill": "ink"
-      }
-     ],
-     "at": "l49"
     }
    }
   },
   {
-   "id": "sc28",
+   "id": "sc39",
+   "type": "sketch",
+   "line_ids": [
+    "l48",
+    "l49"
+   ],
+   "asset_ids": [
+    "a16"
+   ],
+   "data": {
+    "items": [
+     {
+      "kind": "photo",
+      "asset": "a16",
+      "x": 230,
+      "y": 380,
+      "w": 360,
+      "h": 540,
+      "caption": "Stardust",
+      "crop": [
+       0.14,
+       0.08,
+       0.94,
+       0.7
+      ],
+      "until": "l49:its"
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 640,
+      "y": 380,
+      "s": 1.35,
+      "face": "happy",
+      "at": "l48:switches",
+      "until": "l49:its"
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 760,
+      "y": 140,
+      "s": 1.5,
+      "at": "l48:right",
+      "until": "l49:its"
+     },
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 1080,
+      "y": 380,
+      "s": 1.45,
+      "at": "l49:electrical",
+      "label": "wiring",
+      "until": "l49:its"
+     },
+     {
+      "kind": "prop",
+      "name": "trains",
+      "x": 560,
+      "y": 390,
+      "s": 1.35,
+      "at": "l49:its"
+     },
+     {
+      "kind": "note",
+      "text": "toilets?",
+      "x": 1180,
+      "y": 390,
+      "at": "l49:toilets",
+      "size": 80
+     }
+    ],
+    "heading": "The hand-me-down",
+    "source": "Mishap Investigation Board, sections 4.1 and 5.2",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l49:but",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l49:toilets",
+       "gesture": "think"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc40",
    "type": "document",
    "line_ids": [
     "l50"
@@ -1827,96 +3789,192 @@
     "label": "Genesis requirement, as quoted by the board, section 5.2",
     "quote": "descending X axial deceleration",
     "highlight": "X",
-    "highlight_at": "l50:which"
+    "highlight_at": "l50:which",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l50:lovely",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l50:it"
+      },
+      {
+       "at": "l50:which",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc29",
-   "type": "cutaway",
+   "id": "sc41",
+   "type": "sketch",
    "line_ids": [
-    "l51",
-    "l52"
+    "l51"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "The test that would have caught it",
-    "source": "Mishap Investigation Board, section 5.2, root cause 1.1",
     "items": [
      {
-      "kind": "circle",
-      "x": 500,
-      "y": 520,
-      "r": 360,
-      "tone": "line",
-      "width": 4,
-      "dashed": true
+      "kind": "prop",
+      "name": "centrifuge",
+      "x": 470,
+      "y": 360,
+      "s": 1.05,
+      "spin_at": "l51:spin"
      },
      {
-      "kind": "line",
-      "x1": 500,
-      "y1": 520,
-      "x2": 820,
-      "y2": 520,
-      "width": 22,
-      "pivot": [
-       500,
-       520
-      ],
-      "move": [
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 1160,
+      "y": 270,
+      "s": 0.95,
+      "force": [
        {
-        "at": "l51:spin",
-        "rotate": 1080,
-        "dur": 7
+        "at": "l51:switch",
+        "to": 1
        }
       ]
      },
      {
-      "kind": "rect",
-      "x": 790,
-      "y": 450,
-      "w": 140,
-      "h": 140,
-      "fill": "alert",
-      "pivot": [
-       500,
-       520
-      ],
-      "move": [
-       {
-        "at": "l51:spin",
-        "rotate": 1080,
-        "dur": 7
-       }
-      ]
+      "kind": "prop",
+      "name": "lamp",
+      "x": 1160,
+      "y": 620,
+      "on": "l51:closes"
      },
      {
-      "kind": "circle",
-      "x": 500,
-      "y": 520,
-      "r": 44,
-      "fill": "ink"
+      "kind": "label",
+      "text": "put it in, spin it up",
+      "x": 470,
+      "y": 700,
+      "at": "l51:centrifuge",
+      "note": true,
+      "size": 62
      }
     ],
-    "notes": [
-     {
-      "text": "Spin the box",
-      "at": "l51:spin"
-     },
-     {
-      "text": "Does the switch close?",
-      "at": "l51:see"
-     },
-     {
-      "text": "Planned",
-      "at": "l52:planned",
-      "big": true,
-      "tone": "blue"
-     }
-    ]
+    "heading": "The test that would have caught it",
+    "source": "Mishap Investigation Board, section 5.2, root cause 1.1",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc30",
+   "id": "sc42",
+   "type": "sketch",
+   "line_ids": [
+    "l110"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "clothesline",
+      "x": 560,
+      "y": 790,
+      "s": 0.95,
+      "spin_at": "l110:wombat"
+     },
+     {
+      "kind": "note",
+      "text": "BSc (Spinning)",
+      "x": 560,
+      "y": 90,
+      "at": "l110:degree",
+      "size": 70,
+      "rot": -0.03
+     },
+     {
+      "kind": "prop",
+      "name": "boot",
+      "x": 1150,
+      "y": 700,
+      "s": 0.9,
+      "at": "l110:boots"
+     },
+     {
+      "kind": "note",
+      "text": "found in March",
+      "x": 1150,
+      "y": 520,
+      "at": "l110:march",
+      "size": 58,
+      "rot": 0.04
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l110:degree",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l110:found",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc43",
+   "type": "archive_image",
+   "line_ids": [
+    "l52",
+    "l89"
+   ],
+   "asset_ids": [
+    "a12"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a12",
+      "caption": "a NASA centrifuge, 1971",
+      "crop": [
+       0.08,
+       0,
+       0.92,
+       1
+      ]
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l89",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l89:either",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc44",
    "type": "document",
    "line_ids": [
     "l53",
@@ -1928,11 +3986,30 @@
     "label": "Review slide, as quoted by the board, section 5.2, root cause 1.1",
     "quote": "SRC AU 3-g test approach validated; moved to unit test; separate test not required.",
     "highlight": "separate test not required",
-    "highlight_at": "l54:separate"
+    "highlight_at": "l54:separate",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l53:one",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l54"
+      },
+      {
+       "at": "l54:nobody",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc31",
+   "id": "sc45",
    "type": "comparison",
    "line_ids": [
     "l55",
@@ -1953,42 +4030,124 @@
      "tone": "alert",
      "value": "Is it wired?",
      "caption": "Carried out",
-     "at": "l56"
+     "at": "l55:unit"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l55:it",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l56",
+       "gesture": "shrug"
+      }
+     ]
     }
    }
   },
   {
-   "id": "sc32",
-   "type": "comparison",
+   "id": "sc46",
+   "type": "sketch",
    "line_ids": [
     "l57",
     "l58"
    ],
    "asset_ids": [],
    "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 280,
+      "y": 360,
+      "s": 1.45,
+      "blueprint": true
+     },
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 740,
+      "y": 360,
+      "s": 1.45,
+      "blueprint": true,
+      "flipped": true
+     },
+     {
+      "kind": "label",
+      "text": "Stardust",
+      "x": 280,
+      "y": 690,
+      "note": true,
+      "size": 60
+     },
+     {
+      "kind": "label",
+      "text": "Genesis",
+      "x": 740,
+      "y": 690,
+      "note": true,
+      "size": 60
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1180,
+      "y": 800,
+      "who": "electrician",
+      "gesture": "think",
+      "s": 1.12,
+      "look": -0.8,
+      "at": "l58:electrical"
+     },
+     {
+      "kind": "circle",
+      "x": 280,
+      "y": 528,
+      "r": 80,
+      "tone": "alert",
+      "width": 10,
+      "at": "l58:difference"
+     },
+     {
+      "kind": "circle",
+      "x": 740,
+      "y": 262,
+      "r": 80,
+      "tone": "alert",
+      "width": 10,
+      "at": "l58:difference"
+     }
+    ],
     "heading": "The drawing check",
     "source": "Mishap Investigation Board, section 5.2, root causes 2.3 and 2.4",
-    "left": {
-     "title": "Asked",
-     "tone": "blue",
-     "value": "Same?",
-     "caption": "Does the new drawing look like the old one?"
-    },
-    "right": {
-     "title": "Not asked",
-     "tone": "alert",
-     "value": "Down?",
-     "caption": "Which way will the force push?",
-     "at": "l58:difference"
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l58",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l58:thats",
+       "gesture": "shrug"
+      }
+     ]
     }
    }
   },
   {
-   "id": "sc33",
+   "id": "sc47",
    "type": "document",
    "line_ids": [
-    "l59",
-    "l60"
+    "l59"
    ],
    "asset_ids": [],
    "data": {
@@ -1996,183 +4155,115 @@
     "label": "Mishap Investigation Board, section 5.2, root cause 3.1",
     "quote": "No one from Systems Engineering participated or was required to participate in the drawing signoffs.",
     "highlight": "or was required to participate",
-    "highlight_at": "l59:process"
+    "highlight_at": "l59:process",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l59:process",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc34",
-   "type": "cutaway",
+   "id": "sc48",
+   "type": "sketch",
    "line_ids": [
     "l61",
     "l62"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "Time to look closely",
-    "source": "Mishap Investigation Board, section 5.2, root causes 3.2 and 3.3",
     "items": [
      {
-      "kind": "rect",
-      "x": 180,
-      "y": 120,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
+      "kind": "prop",
+      "name": "papers",
+      "x": 260,
+      "y": 740,
+      "n": 40,
+      "dur": 3
      },
      {
-      "kind": "rect",
-      "x": 194,
-      "y": 134,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
+      "kind": "stamp",
+      "text": "148 PAGES",
+      "x": 270,
+      "y": 110,
+      "at": "l61:148",
+      "size": 66
      },
      {
-      "kind": "rect",
-      "x": 208,
-      "y": 148,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
+      "kind": "prop",
+      "name": "clock",
+      "x": 760,
+      "y": 300,
+      "s": 1.25,
+      "at": "l61:four",
+      "rate": 4
      },
      {
-      "kind": "rect",
-      "x": 222,
-      "y": 162,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
+      "kind": "label",
+      "text": "4 hours",
+      "x": 760,
+      "y": 540,
+      "at": "l61:four",
+      "display": true,
+      "size": 64
      },
      {
-      "kind": "rect",
-      "x": 236,
-      "y": 176,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
+      "kind": "prop",
+      "name": "sheet",
+      "x": 1160,
+      "y": 330,
+      "s": 1.15,
+      "at": "l62:three",
+      "label": "Red Team"
      },
      {
-      "kind": "rect",
-      "x": 250,
-      "y": 190,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
+      "kind": "label",
+      "text": "3 days",
+      "x": 1160,
+      "y": 640,
+      "at": "l62:three",
+      "display": true,
+      "size": 64,
+      "tone": "alert"
      },
      {
-      "kind": "rect",
-      "x": 264,
-      "y": 204,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
-     },
-     {
-      "kind": "rect",
-      "x": 278,
-      "y": 218,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
-     },
-     {
-      "kind": "rect",
-      "x": 292,
-      "y": 232,
-      "w": 520,
-      "h": 640,
-      "fill": "sheet",
-      "width": 3
-     },
-     {
-      "kind": "line",
-      "x1": 360,
-      "y1": 340,
-      "x2": 740,
-      "y2": 340,
-      "tone": "line",
-      "width": 10
-     },
-     {
-      "kind": "line",
-      "x1": 360,
-      "y1": 410,
-      "x2": 740,
-      "y2": 410,
-      "tone": "line",
-      "width": 10
-     },
-     {
-      "kind": "line",
-      "x1": 360,
-      "y1": 480,
-      "x2": 740,
-      "y2": 480,
-      "tone": "line",
-      "width": 10
-     },
-     {
-      "kind": "line",
-      "x1": 360,
-      "y1": 550,
-      "x2": 740,
-      "y2": 550,
-      "tone": "line",
-      "width": 10
-     },
-     {
-      "kind": "line",
-      "x1": 360,
-      "y1": 620,
-      "x2": 740,
-      "y2": 620,
-      "tone": "line",
-      "width": 10
-     },
-     {
-      "kind": "line",
-      "x1": 360,
-      "y1": 690,
-      "x2": 740,
-      "y2": 690,
-      "tone": "line",
-      "width": 10
+      "kind": "note",
+      "text": "a long weekend",
+      "x": 1150,
+      "y": 740,
+      "at": "l62:weekend",
+      "size": 58
      }
     ],
-    "notes": [
-     {
-      "text": "4 hours",
-      "at": "l61:four",
-      "big": true,
-      "tone": "alert"
-     },
-     {
-      "text": "148 pages of charts. That is about a minute and a half a page.",
-      "at": "l61:148"
-     },
-     {
-      "text": "3 days",
-      "at": "l62:three",
-      "big": true,
-      "tone": "alert"
-     },
-     {
-      "text": "for the Red Team to review the data",
-      "at": "l62:three"
-     }
-    ]
+    "heading": "Time to look closely",
+    "source": "Mishap Investigation Board, section 5.2, root causes 3.2 and 3.3",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l61:ive",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l62:that",
+       "gesture": "facepalm"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc35",
+   "id": "sc49",
    "type": "document",
    "line_ids": [
     "l63",
@@ -2184,40 +4275,122 @@
     "label": "Mishap Investigation Board, section 5.2, root cause 4.1",
     "quote": "heritage hardware meant a lower standard of review and verification was acceptable",
     "highlight": "a lower standard of review",
-    "highlight_at": "l64:less"
+    "highlight_at": "l64:less",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "dua"
+      },
+      {
+       "at": "l64",
+       "gesture": "point"
+      },
+      {
+       "at": "l64:but",
+       "gesture": "pointUp"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc36",
-   "type": "chart",
+   "id": "sc50",
+   "type": "sketch",
    "line_ids": [
-    "l65",
-    "l66"
+    "l111",
+    "l112"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "Budget held in reserve",
-    "source": "Mishap Investigation Board, section 5.2, root cause 6.1",
-    "bars": [
+    "items": [
      {
-      "label": "When the project was approved",
-      "value": 11,
-      "display": "11%",
-      "tone": "blue",
-      "at": "l65:eleven"
+      "kind": "prop",
+      "name": "person",
+      "x": 760,
+      "y": 900,
+      "who": "darryl",
+      "gesture": "thumbsUp",
+      "s": 1.0,
+      "mouth": "grin",
+      "at": "l111:darryl",
+      "until": "l112"
      },
      {
-      "label": "At the Critical Design Review",
-      "value": 7.2,
-      "display": "7.2%",
-      "tone": "alert",
-      "at": "l65:fallen"
+      "kind": "note",
+      "text": "Darryl",
+      "x": 760,
+      "y": 220,
+      "at": "l111:darryl",
+      "size": 74,
+      "rot": -0.03,
+      "until": "l112"
+     },
+     {
+      "kind": "prop",
+      "name": "boat",
+      "x": 1360,
+      "y": 760,
+      "s": 1.0,
+      "at": "l111:boat",
+      "sink_at": "l112"
+     },
+     {
+      "kind": "prop",
+      "name": "lake",
+      "x": 1300,
+      "y": 800,
+      "w": 1500,
+      "h": 330,
+      "at": "l112",
+      "pop": false
+     },
+     {
+      "kind": "stamp",
+      "text": "NEVER SUNK",
+      "x": 1360,
+      "y": 300,
+      "at": "l111:sunk",
+      "size": 110,
+      "until": "l112"
+     },
+     {
+      "kind": "note",
+      "text": "very reliable",
+      "x": 1360,
+      "y": 430,
+      "at": "l112:reliable",
+      "size": 84,
+      "rot": -0.03
      }
-    ]
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l111:true",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l112",
+       "gesture": "facepalm",
+       "brows": "worried"
+      },
+      {
+       "at": "l112:fair",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc37",
+   "id": "sc51",
    "type": "timeline",
    "line_ids": [
     "l67",
@@ -2253,259 +4426,365 @@
      },
      {
       "pos": 4,
-      "date": "Never asked",
+      "date": "Not asked",
       "label": "Which way does the weight move?",
-      "at": "l69:None",
+      "at": "l69:which",
       "tone": "alert"
      }
-    ]
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l68",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l69",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l69:which",
+       "gesture": "pointUp"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc38",
+   "id": "sc52",
    "type": "statement",
    "line_ids": [
     "l70"
    ],
    "asset_ids": [],
    "data": {
-    "text": "A check can pass and still tell you nothing."
+    "text": "A check can pass and still tell you nothing.",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l70:just",
+       "gesture": "shrug"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc39",
-   "type": "cutaway",
+   "id": "sc53",
+   "type": "sketch",
    "line_ids": [
-    "l71",
-    "l72"
+    "l113",
+    "l114"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "Three ways to check a smoke alarm",
     "items": [
      {
-      "kind": "rect",
-      "x": 200,
-      "y": 120,
-      "w": 600,
-      "h": 40,
-      "fill": "steel"
+      "kind": "prop",
+      "name": "oven",
+      "x": 1180,
+      "y": 560,
+      "s": 1.35,
+      "at": "l113:oven",
+      "until": "l114"
      },
      {
-      "kind": "path",
-      "d": "M300 160H700L650 270H350Z",
-      "fill": "sheet",
-      "width": 6
+      "kind": "prop",
+      "name": "glass",
+      "x": 1010,
+      "y": 420,
+      "s": 1.0,
+      "at": "l113:yep",
+      "bob": 8,
+      "until": "l114"
      },
      {
-      "kind": "circle",
-      "x": 500,
-      "y": 215,
-      "r": 16,
-      "fill": "alert",
-      "tone": "alert",
-      "at": "l72:wake"
+      "kind": "prop",
+      "name": "tick",
+      "x": 1500,
+      "y": 330,
+      "s": 2,
+      "at": "l113:had",
+      "until": "l114"
      },
      {
-      "kind": "path",
-      "d": "M400 860C310 740 490 660 400 540S340 400 400 320",
-      "width": 12,
-      "tone": "muted",
-      "at": "l71:hold",
-      "dur": 2
+      "kind": "note",
+      "text": "oven: present",
+      "x": 1530,
+      "y": 520,
+      "at": "l113:still",
+      "size": 72,
+      "rot": 0.03,
+      "until": "l114"
      },
      {
-      "kind": "path",
-      "d": "M500 860C410 740 590 660 500 540S440 400 500 320",
-      "width": 12,
-      "tone": "muted",
-      "at": "l71:hold",
-      "dur": 2
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9,
+      "at": "l114",
+      "pop": false
      },
      {
-      "kind": "path",
-      "d": "M600 860C510 740 690 660 600 540S540 400 600 320",
-      "width": 12,
-      "tone": "muted",
-      "at": "l71:hold",
-      "dur": 2
+      "kind": "prop",
+      "name": "caravan",
+      "x": 1220,
+      "y": 945,
+      "s": 1.15,
+      "at": "l114",
+      "burn_at": "l114",
+      "pop": false
      }
     ],
-    "notes": [
-     {
-      "text": "Does it match the picture?",
-      "at": "l71:matches"
-     },
-     {
-      "text": "Is the battery in?",
-      "at": "l71:battery"
-     },
-     {
-      "text": "Does it react to smoke?",
-      "at": "l71:hold",
-      "big": true,
-      "tone": "alert"
-     }
-    ]
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l113:yep",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l114",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc40",
-   "type": "cutaway",
+   "id": "sc54",
+   "type": "sketch",
    "line_ids": [
     "l73"
    ],
    "asset_ids": [],
    "data": {
-    "heading": "The missing question",
-    "source": "Mishap Investigation Board, sections 1.0(e) and 5.2",
     "items": [
      {
-      "kind": "rect",
-      "x": 400.0,
-      "y": 200.0,
-      "w": 200.0,
-      "h": 560.0,
-      "fill": "sheet",
-      "width": 6
+      "kind": "prop",
+      "name": "centrifuge",
+      "x": 470,
+      "y": 360,
+      "s": 1.05,
+      "spin_at": "l73:push"
      },
      {
-      "kind": "rect",
-      "x": 400.0,
-      "y": 720.0,
-      "w": 200.0,
-      "h": 40.0,
-      "fill": "blue",
-      "width": 6
-     },
-     {
-      "kind": "line",
-      "x1": 500.0,
-      "y1": 720.0,
-      "x2": 500.0,
-      "y2": 585.0,
-      "tone": "blue",
-      "width": 14.0
-     },
-     {
-      "kind": "spring",
-      "x1": 500.0,
-      "y1": 720.0,
-      "x2": 500.0,
-      "y2": 450.0,
-      "turns": 7,
-      "coil": 46.0,
-      "width": 5,
-      "squeeze": [
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 1160,
+      "y": 250,
+      "s": 0.95,
+      "force": [
        {
-        "at": "l73:push",
-        "dy": 130.0,
-        "dur": 0.9
+        "at": "l73:three",
+        "to": 1
        }
       ]
      },
      {
-      "kind": "rect",
-      "x": 418.0,
-      "y": 330.0,
-      "w": 164.0,
-      "h": 120.0,
-      "fill": "ink",
-      "move": [
-       {
-        "at": "l73:push",
-        "dy": 130.0,
-        "dur": 0.9
-       }
-      ]
+      "kind": "prop",
+      "name": "lamp",
+      "x": 1160,
+      "y": 640,
+      "on": "l73:direction"
      },
      {
-      "kind": "arrow",
-      "x1": 500,
-      "y1": 30,
-      "x2": 500,
-      "y2": 180,
-      "width": 12,
-      "head": 40,
-      "tone": "alert",
-      "at": "l73:push"
+      "kind": "label",
+      "text": "3 g, the right way",
+      "x": 470,
+      "y": 700,
+      "at": "l73:three",
+      "note": true,
+      "size": 66
      }
     ],
-    "notes": [
-     {
-      "text": "Push it the way the atmosphere will",
-      "at": "l73:push"
-     },
-     {
-      "text": "Does the weight reach the contact?",
-      "at": "l73:direction",
-      "big": true,
-      "tone": "blue"
-     }
-    ]
+    "heading": "The missing question",
+    "source": "Mishap Investigation Board, sections 1.0(e) and 5.2",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l73:spinning",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc41",
-   "type": "timeline",
+   "id": "sc55",
+   "type": "archive_image",
    "line_ids": [
     "l74",
     "l75",
-    "l76"
+    "l76",
+    "l92"
    ],
-   "asset_ids": [],
+   "asset_ids": [
+    "a16",
+    "a14",
+    "a22",
+    "a13"
+   ],
    "data": {
-    "heading": "The other capsule",
-    "source": "Space.com; NASA/JPL",
-    "even": false,
-    "events": [
+    "shots": [
      {
-      "pos": 1999.1,
-      "date": "Feb 1999",
-      "label": "Stardust launches",
-      "at": "l74"
+      "asset": "a16",
+      "caption": "Stardust, before launch",
+      "crop": [
+       0.14,
+       0.08,
+       0.94,
+       0.7
+      ]
      },
      {
-      "pos": 2001.6,
-      "date": "Aug 2001",
-      "label": "Genesis launches",
-      "at": "l74"
+      "asset": "a14",
+      "at": "l76:came",
+      "caption": "the real Stardust, coming home"
      },
      {
-      "pos": 2004.7,
-      "date": "Sept 2004",
-      "label": "Genesis crashes",
-      "tone": "alert",
-      "at": "l74"
+      "asset": "a22",
+      "at": "l76:parachute",
+      "caption": "artist's impression"
      },
      {
-      "pos": 2006.04,
-      "date": "Jan 2006",
-      "label": "Stardust lands safely",
-      "tone": "blue",
-      "at": "l76"
+      "asset": "a13",
+      "at": "l92",
+      "caption": "the real capsule, in one piece"
      }
-    ]
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l74:awkward",
+       "gesture": "shrug",
+       "brows": "worried"
+      },
+      {
+       "at": "l75",
+       "gesture": "think"
+      },
+      {
+       "at": "l76",
+       "gesture": "point"
+      },
+      {
+       "at": "l76:opened",
+       "gesture": "cheer"
+      },
+      {
+       "at": "l92",
+       "gesture": "akimbo"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc42",
-   "type": "statement",
+   "id": "sc56",
+   "type": "archive_image",
    "line_ids": [
     "l77",
     "l78",
-    "l79"
+    "l79",
+    "l115"
    ],
-   "asset_ids": [],
+   "asset_ids": [
+    "a4",
+    "a15",
+    "a10",
+    "a1"
+   ],
    "data": {
-    "text": "The first oxygen and nitrogen isotopes measured from the Sun",
-    "sub": "Published in Science, 2011",
-    "sub_at": "l78:measurements",
-    "size": 130
+    "shots": [
+     {
+      "asset": "a4",
+      "from": 20.2,
+      "dur": 3.6,
+      "crop": [
+       0.08,
+       0.24,
+       0.66,
+       0.98
+      ]
+     },
+     {
+      "asset": "a15",
+      "at": "l77:gold",
+      "caption": "cutting its gold foil, before launch",
+      "crop": [
+       0.2,
+       0.5,
+       0.95,
+       0.83
+      ]
+     },
+     {
+      "asset": "a10",
+      "at": "l78:first",
+      "caption": "oxygen and nitrogen, measured"
+     },
+     {
+      "asset": "a1",
+      "at": "l115:mess"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l77:good",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l78",
+       "gesture": "point"
+      },
+      {
+       "at": "l79",
+       "gesture": "cheer"
+      },
+      {
+       "at": "l115",
+       "gesture": "think"
+      },
+      {
+       "at": "l115:something",
+       "gesture": "dua"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc43",
+   "id": "sc57",
    "type": "document",
    "line_ids": [
     "l80"
@@ -2516,11 +4795,77 @@
     "label": "Mishap Investigation Board, Recommendation 9, on heritage hardware and software",
     "quote": "the same level of review as new designs",
     "highlight": "same level of review",
-    "highlight_at": "l80:borrowed"
+    "highlight_at": "l80:borrowed",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l80:test",
+       "gesture": "pointUp"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc44",
+   "id": "sc58",
+   "type": "sketch",
+   "line_ids": [
+    "l116"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1250,
+      "y": 980,
+      "who": "wombat",
+      "gesture": "think",
+      "s": 1.3,
+      "brows": "worried",
+      "mouth": "flat"
+     },
+     {
+      "kind": "prop",
+      "name": "pillow",
+      "x": 1590,
+      "y": 620,
+      "s": 1.2,
+      "rot": -8,
+      "bob": 6
+     },
+     {
+      "kind": "note",
+      "text": "the pillow",
+      "x": 1590,
+      "y": 800,
+      "at": "l116:trying",
+      "size": 64
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l116:trying",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc59",
    "type": "statement",
    "line_ids": [
     "l81"
@@ -2528,21 +4873,226 @@
    "asset_ids": [],
    "data": {
     "text": "Checked against what?",
-    "size": 190,
-    "tone": "alert"
+    "size": 150,
+    "tone": "alert",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l81:when",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l81:ask",
+       "gesture": "pointUp"
+      }
+     ]
+    }
    }
   },
   {
-   "id": "sc45",
-   "type": "statement",
+   "id": "sc60",
+   "type": "sketch",
+   "line_ids": [
+    "l117",
+    "l118"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "parcel",
+      "x": 1180,
+      "y": 800,
+      "s": 0.95,
+      "at": "l117:parcel",
+      "until": "l118"
+     },
+     {
+      "kind": "note",
+      "text": "from Glenn",
+      "x": 1180,
+      "y": 480,
+      "at": "l117:glenn",
+      "size": 70,
+      "rot": -0.03,
+      "until": "l118"
+     },
+     {
+      "kind": "prop",
+      "name": "label",
+      "x": 1180,
+      "y": 250,
+      "s": 1.35,
+      "text": "THIS WAY UP",
+      "at": "l117:this",
+      "until": "l118"
+     },
+     {
+      "kind": "prop",
+      "name": "dogdoor",
+      "x": 1050,
+      "y": 956,
+      "flipped": true,
+      "at": "l118",
+      "fix_at": "l118:fixed",
+      "pop": false
+     },
+     {
+      "kind": "prop",
+      "name": "label",
+      "x": 1050,
+      "y": 300,
+      "s": 0.72,
+      "text": "THIS WAY UP",
+      "at": "l118:door"
+     },
+     {
+      "kind": "prop",
+      "name": "dog",
+      "x": 2150,
+      "y": 958,
+      "s": 1.25,
+      "stout": true,
+      "pose": "sit",
+      "happy": 1,
+      "look": -1,
+      "at": "l118:kevin",
+      "pop": false,
+      "move": [
+       {
+        "at": "l118:kevin",
+        "dx": -620,
+        "dy": 0,
+        "dur": 1.8
+       }
+      ]
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l117:this",
+       "gesture": "think"
+      },
+      {
+       "at": "l118",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l118:didnt",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l118:look",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc61",
+   "type": "sketch",
    "line_ids": [
     "l82"
    ],
    "asset_ids": [],
    "data": {
-    "text": "Load Path",
-    "sub": "Engineering failures, from the investigation reports",
-    "size": 220
+    "items": [
+     {
+      "kind": "note",
+      "text": "Tommy is made up. The spacecraft is not.",
+      "x": 1240,
+      "y": 190,
+      "at": "l82:made",
+      "size": 60
+     },
+     {
+      "kind": "label",
+      "text": "LOAD PATH",
+      "x": 1240,
+      "y": 400,
+      "display": true,
+      "size": 170,
+      "w": 1300
+     },
+     {
+      "kind": "line",
+      "x1": 760,
+      "y1": 510,
+      "x2": 1720,
+      "y2": 500,
+      "tone": "alert",
+      "width": 16,
+      "at": 0.4
+     },
+     {
+      "kind": "note",
+      "text": "sources in the description",
+      "x": 1240,
+      "y": 640,
+      "at": "l82:sources",
+      "size": 64
+     },
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 1000,
+      "y": 880,
+      "s": 0.6,
+      "flipped": true
+     },
+     {
+      "kind": "note",
+      "text": "this way up  ↑",
+      "x": 1400,
+      "y": 860,
+      "at": "l82:check",
+      "size": 80,
+      "rot": -0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "desert",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l82:tommy",
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l82:everything",
+       "gesture": "point"
+      },
+      {
+       "at": "l82:check",
+       "gesture": "pointUp"
+      }
+     ]
+    }
    }
   }
  ]

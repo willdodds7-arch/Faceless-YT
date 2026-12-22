@@ -1,0 +1,382 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "statement": "The engine started its burn at 09:00:46 UTC on September 23, 1999.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "The MOI engine start occurred at 09:00:46 (UTC) on September 23, 1999."
+  },
+  {
+   "id": "c2",
+   "statement": "The signal was lost at 09:04:52 UTC, 49 seconds earlier than predicted.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "occurred 49 seconds earlier than predicted"
+  },
+  {
+   "id": "c3",
+   "statement": "Contact was never regained, and the investigation found that it burned up in the atmosphere.",
+   "source_id": "src3",
+   "page": "Mission page",
+   "quote": "an investigation found that the spacecraft burned up in Mars' atmosphere"
+  },
+  {
+   "id": "c4",
+   "statement": "One team used English units while the other used metric.",
+   "source_id": "src2",
+   "page": "Press release body",
+   "quote": "one team used English units (e.g., inches, feet and pounds) while the other used metric units for a key spacecraft operation"
+  },
+  {
+   "id": "c5",
+   "statement": "NASA's head of space science said the error was not the problem, the failure to detect it was.",
+   "source_id": "src2",
+   "page": "Press release body",
+   "quote": "The problem here was not the error, it was the failure of NASA's systems engineering, and the checks and balances in our processes to detect the error."
+  },
+  {
+   "id": "c6",
+   "statement": "It launched on December 11, 1998.",
+   "source_id": "src1",
+   "page": "Page 9",
+   "quote": "The MCO was launched December 11, 1998"
+  },
+  {
+   "id": "c7",
+   "statement": "Its job was to be the first interplanetary weather satellite.",
+   "source_id": "src1",
+   "page": "Page 6",
+   "quote": "The MCO Mission objective was to orbit Mars as the first interplanetary weather satellite"
+  },
+  {
+   "id": "c8",
+   "statement": "It was also to relay signals for the Mars Polar Lander.",
+   "source_id": "src3",
+   "page": "Mission page",
+   "quote": "serve as a communications relay for the Mars Polar Lander"
+  },
+  {
+   "id": "c9",
+   "statement": "The trip took nine months.",
+   "source_id": "src1",
+   "page": "Page 6",
+   "quote": "During the 9-month journey from Earth to Mars"
+  },
+  {
+   "id": "c10",
+   "statement": "The solar array was lopsided compared with an earlier Mars craft.",
+   "source_id": "src1",
+   "page": "Page 6",
+   "quote": "the MCO solar array was asymmetrical relative to the spacecraft body as compared to Mars Global Surveyor"
+  },
+  {
+   "id": "c11",
+   "statement": "Sunlight pushing on the lopsided craft built up spin.",
+   "source_id": "src1",
+   "page": "Page 6",
+   "quote": "This asymmetric effect significantly increased the Sun-induced (solar pressure-induced) momentum"
+  },
+  {
+   "id": "c12",
+   "statement": "The thrusters had to unload that spin 10 to 14 times more often than the navigators expected.",
+   "source_id": "src1",
+   "page": "Page 6",
+   "quote": "occurred 10-14 times more often than was expected by the operations navigation team"
+  },
+  {
+   "id": "c13",
+   "statement": "A planned daily flip, called barbecue mode, would have cancelled the effect and was dropped.",
+   "source_id": "src1",
+   "page": "Page 21",
+   "quote": "this so-called \"barbecue\" mode was not needed and it was deleted from the spacecraft operations plan"
+  },
+  {
+   "id": "c14",
+   "statement": "The ground file was required to be in newton-seconds.",
+   "source_id": "src1",
+   "page": "Page 16",
+   "quote": "was to be in metric units of Newtonseconds (N-s)"
+  },
+  {
+   "id": "c15",
+   "statement": "It was delivered in pound-seconds.",
+   "source_id": "src1",
+   "page": "Page 14",
+   "quote": "impulse bit data contained in the AMD file was delivered in lb-sec instead of the specified"
+  },
+  {
+   "id": "c16",
+   "statement": "So the effect of each push was underestimated by a factor of 4.45.",
+   "source_id": "src1",
+   "page": "Page 16",
+   "quote": "underestimated the effect on the spacecraft trajectory by a factor of 4.45"
+  },
+  {
+   "id": "c17",
+   "statement": "The interface specification defined the units, and was not followed.",
+   "source_id": "src1",
+   "page": "Page 16",
+   "quote": "The SIS, which was not followed, defines both the format and units of the AMD file"
+  },
+  {
+   "id": "c18",
+   "statement": "For the first months the files were not used at all, because of format errors.",
+   "source_id": "src1",
+   "page": "Page 17",
+   "quote": "the ground software AMD files were not used in the orbit determination process because of multiple file format errors"
+  },
+  {
+   "id": "c19",
+   "statement": "Navigators got emails from the contractor instead, telling them when a firing happened.",
+   "source_id": "src1",
+   "page": "Page 18",
+   "quote": "used email from the contractor to notify them when an AMD desaturation event was occurring"
+  },
+  {
+   "id": "c20",
+   "statement": "Correct files could only be used from April 1999.",
+   "source_id": "src1",
+   "page": "Page 18",
+   "quote": "it was not until April 1999 that the operations team could begin using the correctly formatted files"
+  },
+  {
+   "id": "c21",
+   "statement": "Within a week it was apparent that the numbers were off.",
+   "source_id": "src1",
+   "page": "Page 18",
+   "quote": "Almost immediately (within a week) it became apparent that the files contained anomalous data"
+  },
+  {
+   "id": "c22",
+   "statement": "Navigators can only directly see motion along the line of sight.",
+   "source_id": "src1",
+   "page": "Page 18",
+   "quote": "The navigation team can only directly observe the thrust effects along the line of sight"
+  },
+  {
+   "id": "c23",
+   "statement": "Most of each push was across that line.",
+   "source_id": "src1",
+   "page": "Page 18",
+   "quote": "the major component of thrust during an AMD event was perpendicular to the line-of-sight"
+  },
+  {
+   "id": "c24",
+   "statement": "The plan was to pass 226 km above Mars.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "would be at a distance of 226km"
+  },
+  {
+   "id": "c25",
+   "statement": "In the last week the estimate fell to 150 to 170 km.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "decreased to the range of 150-170km"
+  },
+  {
+   "id": "c26",
+   "statement": "Shortly before the burn it was as low as 110 km.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "was calculated to be as low as 110km"
+  },
+  {
+   "id": "c27",
+   "statement": "The lowest survivable height was 80 km.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "The minimum periapse altitude considered survivable by MCO is 80 km."
+  },
+  {
+   "id": "c28",
+   "statement": "Afterwards the real figure was put at 57 km.",
+   "source_id": "src1",
+   "page": "Page 14",
+   "quote": "of 57 km which was judged too low for spacecraft survival"
+  },
+  {
+   "id": "c29",
+   "statement": "The discrepancies were seen and not resolved.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "These discrepancies were not resolved."
+  },
+  {
+   "id": "c30",
+   "statement": "A fifth course correction was discussed shortly before arrival and never made.",
+   "source_id": "src1",
+   "page": "Page 19",
+   "quote": "was discussed verbally shortly before the MOI onboard procedure was initiated, but was never executed"
+  },
+  {
+   "id": "c31",
+   "statement": "The team relied on email instead of the formal process for solving problems.",
+   "source_id": "src1",
+   "page": "Page 22",
+   "quote": "the team relied on e-mail to solve problems, instead of formal problem resolution processes"
+  },
+  {
+   "id": "c32",
+   "statement": "There was a big meeting about it, and it was never resolved.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "We even had a big meeting in Denver about this,"
+  },
+  {
+   "id": "c33",
+   "statement": "People with doubts were asked to prove something was wrong.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "prove something was wrong"
+  },
+  {
+   "id": "c34",
+   "statement": "The right standard was to prove that all was right.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "prove all is right"
+  },
+  {
+   "id": "c35",
+   "statement": "The board's chairman said the concerns were not put through the formal process.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "They did not use the existing formal process for such concerns,"
+  },
+  {
+   "id": "c36",
+   "statement": "The operation was running three missions at once.",
+   "source_id": "src1",
+   "page": "Page 24",
+   "quote": "was running 3 missions simultaneously (MGS, MCO, MPL)"
+  },
+  {
+   "id": "c37",
+   "statement": "The navigation team was short of people.",
+   "source_id": "src1",
+   "page": "Page 23",
+   "quote": "the staffing of the operations navigation team was less than adequate"
+  },
+  {
+   "id": "c38",
+   "statement": "The navigators had not been properly trained on this spacecraft.",
+   "source_id": "src1",
+   "page": "Page 24",
+   "quote": "had not received adequate training on the MCO spacecraft design and its operations"
+  },
+  {
+   "id": "c39",
+   "statement": "The board named a belief that orbiting Mars was routine.",
+   "source_id": "src1",
+   "page": "Page 29",
+   "quote": "Orbiting Mars is routine."
+  },
+  {
+   "id": "c40",
+   "statement": "The loss was called a 125 million dollar debacle.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "US $125 million debacle"
+  },
+  {
+   "id": "c41",
+   "statement": "The board doubted that end to end testing of the ground software had been done properly.",
+   "source_id": "src1",
+   "page": "Page 25",
+   "quote": "It was not clear that the ground software independent verification and validation was accomplished for MCO."
+  },
+  {
+   "id": "c43",
+   "statement": "It had one solar array.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "its single solar-power array"
+  },
+  {
+   "id": "c44",
+   "statement": "The thrusters fired to keep the reaction wheels in their working range.",
+   "source_id": "src1",
+   "page": "Page 17",
+   "quote": "the spacecraft's reaction wheels (or flywheels) within their linear (unsaturated) range"
+  },
+  {
+   "id": "c45",
+   "statement": "The fourth correction was the last one planned.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "the final planned interplanetary Trajectory Correction Maneuver-4 (TCM-4) was computed"
+  },
+  {
+   "id": "c46",
+   "statement": "The navigators did not know the spacecraft's attitude operations well.",
+   "source_id": "src1",
+   "page": "Page 18",
+   "quote": "was not intimately familiar with the attitude operations of the spacecraft"
+  },
+  {
+   "id": "c47",
+   "statement": "They tried to work out the effect of the firings themselves.",
+   "source_id": "src1",
+   "page": "Page 18",
+   "quote": "attempted to model trajectory perturbations on their own"
+  },
+  {
+   "id": "c48",
+   "statement": "Full testing of the small forces software did not appear to have been done.",
+   "source_id": "src1",
+   "page": "Page 25",
+   "quote": "did not appear to be accomplished"
+  },
+  {
+   "id": "c49",
+   "statement": "The chairman of the board said the issue was never resolved.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "But the issue was never resolved."
+  },
+  {
+   "id": "c50",
+   "statement": "It passed behind Mars, as seen from Earth, about five minutes into the burn.",
+   "source_id": "src1",
+   "page": "Page 39",
+   "quote": "passed behind the planet as seen from Earth"
+  },
+  {
+   "id": "c51",
+   "statement": "The board told the next Mars team to be skeptics.",
+   "source_id": "src1",
+   "page": "Page 23",
+   "quote": "encourage the MPL team to be skeptics and raise all concerns"
+  },
+  {
+   "id": "c52",
+   "statement": "It was built to study the weather and climate of Mars.",
+   "source_id": "src1",
+   "page": "Page 39",
+   "quote": "designed to study the weather and climate of Mars"
+  },
+  {
+   "id": "c53",
+   "statement": "The board named the missing metric units as the root cause.",
+   "source_id": "src1",
+   "page": "Page 6",
+   "quote": "the failure to use metric units in the coding of a ground software file"
+  },
+  {
+   "id": "c54",
+   "statement": "The 110 km figure was ready about an hour before the engine burn.",
+   "source_id": "src1",
+   "page": "Page 13",
+   "quote": "Approximately one hour prior to MOI, processing of this more accurate tracking data was completed."
+  },
+  {
+   "id": "c55",
+   "statement": "Arthur Stephenson chaired the board.",
+   "source_id": "src1",
+   "page": "Page 45",
+   "quote": "Mr. Arthur G. Stephenson"
+  }
+ ]
+}

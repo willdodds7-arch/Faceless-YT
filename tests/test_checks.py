@@ -147,3 +147,17 @@ def test_skip_works_on_a_broken_episode(episode):
     assert main(["skip", str(episode), "--reason", "Failed the facts gate twice."]) == 0
     assert status(episode) == "skipped"
     assert check_episode(episode) == []
+
+
+def test_new_episode_starts_as_a_draft(episode):
+    (episode / "state.json").unlink()
+    assert main(["advance", str(episode)]) == 0
+    assert status(episode) == "drafted"
+    assert main(["advance", str(episode)]) == 1  # Without a review it goes no further.
+
+
+def test_broken_new_episode_does_not_start(episode):
+    (episode / "state.json").unlink()
+    (episode / "claims.json").unlink()
+    assert main(["advance", str(episode)]) == 1
+    assert not (episode / "state.json").exists()

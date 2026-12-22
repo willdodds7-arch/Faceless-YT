@@ -1,0 +1,361 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "statement": "The mishap was on Saturday, September 6, 2003.",
+   "source_id": "src1",
+   "page": "Section 5",
+   "quote": "On Saturday, September 6, 2003, during an operation that required repositioning (rotating) the TIROS NOAA N-PRIME spacecraft from a vertical to a horizontal position, the spacecraft slipped from the Turn-Over Cart (TOC) and fell to the floor."
+  },
+  {
+   "id": "c2",
+   "statement": "Members of the crew said it was the smoothest the operation had ever gone.",
+   "source_id": "src1",
+   "page": "Section 5.5",
+   "quote": "This was the smoothest this operation has ever gone."
+  },
+  {
+   "id": "c3",
+   "statement": "The satellite fell at 7:28 am.",
+   "source_id": "src1",
+   "page": "Section 5.5.5",
+   "quote": "The time of 7:28am is established as the time of the incident"
+  },
+  {
+   "id": "c4",
+   "statement": "Nobody was injured.",
+   "source_id": "src1",
+   "page": "Section 3",
+   "quote": "The satellite sustained heavy damage (see Figure 3-2), although no injuries to personnel occurred"
+  },
+  {
+   "id": "c5",
+   "statement": "NASA had spent an estimated $223 million on the satellite.",
+   "source_id": "src1",
+   "page": "Section 4",
+   "quote": "The total cost expended by NASA through fiscal year 2003 on the NOAA N-PRIME spacecraft, the one involved in the current mishap, is estimated at $223 million dollars."
+  },
+  {
+   "id": "c6",
+   "statement": "The adapter plate was not bolted to the cart with its required 24 bolts.",
+   "source_id": "src1",
+   "page": "Section 5",
+   "quote": "was not bolted to the TOC adapter plate with the required 24 bolts"
+  },
+  {
+   "id": "c7",
+   "statement": "The lift went smoothly because the bolts were missing, and nobody realised.",
+   "source_id": "src1",
+   "page": "Table 5-3",
+   "quote": "Most of the crew members were aware of how smoothly the spacecraft mating operations went, but none recognized that it was due to the lack of impediment normally caused by the presence of the 24 adapter mating bolts."
+  },
+  {
+   "id": "c8",
+   "statement": "The job was to shim one instrument, the Microwave Humidity Sounder.",
+   "source_id": "src1",
+   "page": "Section 5",
+   "quote": "The operation scheduled for that day was to shim the Microwave Humidity Sounder (MHS) instrument"
+  },
+  {
+   "id": "c9",
+   "statement": "The satellites carry a search and rescue system credited with more than 17,000 lives saved since 1982.",
+   "source_id": "src1",
+   "page": "Section 4",
+   "quote": "Since 1982, this program is credited with saving more than 17,000 lives by detecting and locating emergency beacons from ships, aircraft, and people in distress."
+  },
+  {
+   "id": "c10",
+   "statement": "Two satellite programs shared a building and a storage area.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "The two programs are currently housed in the same building and share a common Ante Room (storage/staging area) between their respective high bays."
+  },
+  {
+   "id": "c11",
+   "statement": "The other program chose this cart because its own had a red tag.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "The DMSP Program decided to use this TOC for its activities because their own TOC was red-tagged with a problem."
+  },
+  {
+   "id": "c12",
+   "statement": "It began refitting the cart on August 27.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "Activities to reconfigure the TOC for their own configuration began on August 27."
+  },
+  {
+   "id": "c13",
+   "statement": "It stopped part way on finding this cart had a red tag too, and that fixing its own was easier.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "when it was discovered the TIROS TOC was red tagged and it was determined that it would be easier for DMSP to clear the red tag on its own TOC"
+  },
+  {
+   "id": "c14",
+   "statement": "The plate was left sitting on the cart with its 24 bolts out.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "This change in plan left the TIROS adapter ring sitting on the TIROS TOC with its 24 attachment bolts removed."
+  },
+  {
+   "id": "c15",
+   "statement": "Nothing on the cart showed that it was half done.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "No red tag nor any other indication was added to the TIROS TOC to indicate the incomplete configuration"
+  },
+  {
+   "id": "c16",
+   "statement": "The other team was not told, and the rules did not require it, because each user had to check the cart every time.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "the over-riding philosophy was that each user was required to verify or ensure the GSE configuration was appropriate for its own specific use each time it was used"
+  },
+  {
+   "id": "c17",
+   "statement": "The job was pulled forward three working days, to Saturday.",
+   "source_id": "src1",
+   "page": "Section 5.1",
+   "quote": "was moved forward 3 working days to Saturday to take advantage of a schedule opportunity"
+  },
+  {
+   "id": "c18",
+   "statement": "Some of the team were told at quitting time on Friday.",
+   "source_id": "src1",
+   "page": "Section 5.2",
+   "quote": "some team members were notified as late as quitting time the day before the operation that they were to perform the next day"
+  },
+  {
+   "id": "c19",
+   "statement": "One very experienced person declined to take part.",
+   "source_id": "src1",
+   "page": "Section 5.2",
+   "quote": "this concern led to one very experienced individual declining to participate in the Saturday activity"
+  },
+  {
+   "id": "c50",
+   "statement": "Technicians were asked to work on the satellite without released paperwork.",
+   "source_id": "src1",
+   "page": "Section 5.2",
+   "quote": "technicians were requested to perform operations on the flight spacecraft without released paperwork"
+  },
+  {
+   "id": "c51",
+   "statement": "The other NOAA satellite had used the same cart from August 6 to August 26.",
+   "source_id": "src1",
+   "page": "Section 5.4.1",
+   "quote": "was in use by the NOAA N spacecraft from August 6 through August 26"
+  },
+  {
+   "id": "c52",
+   "statement": "The inspector was on another program in another building that morning.",
+   "source_id": "src1",
+   "page": "Section 5.3.3",
+   "quote": "on another program in another building"
+  },
+  {
+   "id": "c20",
+   "statement": "The engineer in charge assured the cart from paperwork, not by looking.",
+   "source_id": "src1",
+   "page": "Section 3",
+   "quote": "did not \"assure\" the turnover cart configuration through physical and visual verification as required by the procedures but rather through an examination of paperwork from a prior operation"
+  },
+  {
+   "id": "c21",
+   "statement": "The engineer had been involved in setting up the cart eight times, always relying on a colleague, who was not there that day.",
+   "source_id": "src1",
+   "page": "Section 5.3.2",
+   "quote": "was involved in eight (8) previous TOC configuration operations, but had always relied on the PQC for those operations to perform the configurations. That person was not working that Saturday."
+  },
+  {
+   "id": "c22",
+   "statement": "The inspector arrived at 6:42 am, when the preparation was basically complete.",
+   "source_id": "src1",
+   "page": "Section 5.3.3",
+   "quote": "He entered the high bay 6:42am. By the time he arrived, the preparations of the TOC and the spacecraft were basically complete"
+  },
+  {
+   "id": "c23",
+   "statement": "The inspector stamped the step without inspecting the cart.",
+   "source_id": "src1",
+   "page": "Section 5.3.3",
+   "quote": "He stamped off the procedure without actually inspecting or witnessing the TOC preparation activities or configuration."
+  },
+  {
+   "id": "c24",
+   "statement": "The practice had been written up many times and apparently tolerated.",
+   "source_id": "src1",
+   "page": "Section 5.3.3",
+   "quote": "This practice apparently was tolerated by management and supervision, as DCMA had written numerous Corrective Action Reports (CARs) addressing stamping violations."
+  },
+  {
+   "id": "c25",
+   "statement": "Safety was not notified, and somebody noted that in the margin.",
+   "source_id": "src1",
+   "page": "Section 5.3.3",
+   "quote": "Safety was not notified of the operation, and a note was entered in the margin of the procedure to that effect"
+  },
+  {
+   "id": "c26",
+   "statement": "The government representative gave a verbal OK by phone.",
+   "source_id": "src1",
+   "page": "Section 5.3.3.3",
+   "quote": "The QAR gave his verbal OK to proceed with the lifting operation and indicated that he would be in as soon as he could."
+  },
+  {
+   "id": "c27",
+   "statement": "He arrived at 8:25, after the fall.",
+   "source_id": "src1",
+   "page": "Section 5.3.3.3",
+   "quote": "He arrived on the scene at 8:25am, after the spacecraft had already fallen."
+  },
+  {
+   "id": "c28",
+   "statement": "The supervisor remarked on empty bolt holes, and the remark was dismissed.",
+   "source_id": "src1",
+   "page": "Section 5.3.2",
+   "quote": "Even as the Technician Supervisor commented that there were empty bolt holes, the rest of the team and the RTE in particular dismissed the comment and did not pursue the issue further."
+  },
+  {
+   "id": "c29",
+   "statement": "The remark seems to have been taken as being about 44 bolts left out on purpose.",
+   "source_id": "src1",
+   "page": "Section 5.3.2",
+   "quote": "seems to have been interpreted (by the RTE) as referring to the 44 of 88 bolts in the payload adapter intentionally not installed"
+  },
+  {
+   "id": "c30",
+   "statement": "Fitting every other bolt was common practice across the industry.",
+   "source_id": "src1",
+   "page": "Section 5.1",
+   "quote": "is common throughout the aerospace industry because the handling stresses and loads are minor compared to the flight loads"
+  },
+  {
+   "id": "c31",
+   "statement": "The crew wiped the plate with alcohol, directly over the empty holes.",
+   "source_id": "src1",
+   "page": "Section 5.5",
+   "quote": "This is significant because this action wiped directly over the missing-bolt holes."
+  },
+  {
+   "id": "c32",
+   "statement": "The bolt heads normally stick up above the plate.",
+   "source_id": "src1",
+   "page": "Section 5.5",
+   "quote": "The heads of these missing bolts normally protrude above the adapter plate surface."
+  },
+  {
+   "id": "c33",
+   "statement": "The technicians worked within inches of where the bolts should have been, several times.",
+   "source_id": "src1",
+   "page": "Section 7",
+   "quote": "failed to notice the missing bolts, even though they were working within inches of where the bolts were supposed to be. This happened several times"
+  },
+  {
+   "id": "c34",
+   "statement": "The upright satellite turned without slipping, held by friction, like a Lazy Susan.",
+   "source_id": "src1",
+   "page": "Section 5.5",
+   "quote": "This activity can be likened to slowly rotating a carousel or \"Lazy Susan\" with an item or items sitting on it with no means of securing other than simple friction."
+  },
+  {
+   "id": "c35",
+   "statement": "It slipped at 13 degrees and fell about three feet, tipping over.",
+   "source_id": "src1",
+   "page": "Section 5",
+   "quote": "it slipped off the TOC and fell approximately three (3) feet to the floor, tipping over in the process"
+  },
+  {
+   "id": "c36",
+   "statement": "It had reached 13 degrees of tilt.",
+   "source_id": "src1",
+   "page": "Section 5",
+   "quote": "As the spacecraft reached 13 degrees of tilt from the vertical"
+  },
+  {
+   "id": "c37",
+   "statement": "Several versions of where the bolts went were heard in interviews.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "Several versions addressing where the missing bolts went after they were removed from the TOC were heard during interviews."
+  },
+  {
+   "id": "c38",
+   "statement": "People were reluctant to speak up unless they were absolutely sure.",
+   "source_id": "src1",
+   "page": "Section 7",
+   "quote": "a strong reluctance to speak up and hold up an operation unless an individual was absolutely sure something was wrong"
+  },
+  {
+   "id": "c39",
+   "statement": "An uncomfortable feeling was not seen as reason enough.",
+   "source_id": "src1",
+   "page": "Section 7",
+   "quote": "Merely having an uncomfortable feeling about the pending operation was not an acceptable reason for speaking up."
+  },
+  {
+   "id": "c40",
+   "statement": "The board wanted it taught that no operation is routine.",
+   "source_id": "src1",
+   "page": "Section 9",
+   "quote": "there is no such thing as a routine operation from the safety perspective"
+  },
+  {
+   "id": "c41",
+   "statement": "The repairs cost NOAA more than $217 million.",
+   "source_id": "src2",
+   "page": "Article body",
+   "quote": "The repairs cost NOAA more than $217 million."
+  },
+  {
+   "id": "c42",
+   "statement": "About three quarters of the components were replaced.",
+   "source_id": "src2",
+   "page": "Article body",
+   "quote": "About 75 percent of the craft's components were replaced with new or spare hardware."
+  },
+  {
+   "id": "c43",
+   "statement": "It lifted off at 2:22 am Pacific time on February 6, 2009.",
+   "source_id": "src3",
+   "page": "Article body",
+   "quote": "lifted off at 2:22 a.m. PST"
+  },
+  {
+   "id": "c44",
+   "statement": "In orbit it was renamed NOAA-19.",
+   "source_id": "src3",
+   "page": "Article body",
+   "quote": "NOAA-N Prime was renamed NOAA-19 after achieving orbit."
+  },
+  {
+   "id": "c45",
+   "statement": "NOAA-19 was retired on August 13, 2025.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "NOAA-19 on August 13, 2025"
+  },
+  {
+   "id": "c46",
+   "statement": "These satellites were designed to last five years.",
+   "source_id": "src4",
+   "page": "Article body",
+   "quote": "Each POES satellite was originally designed to last for five years"
+  },
+  {
+   "id": "c47",
+   "statement": "Tilting the cart all the way took about 45 to 60 minutes.",
+   "source_id": "src1",
+   "page": "Section 5.5.5",
+   "quote": "taking approximately 45 to 60 minutes to rotate from vertical to horizontal"
+  },
+  {
+   "id": "c48",
+   "statement": "One story said the bolts went to the other cart, another said they were in a storage cabinet.",
+   "source_id": "src1",
+   "page": "Section 5.4.2",
+   "quote": "1) the bolts went to the DMSP cart; and 2) that the bolts went into the common area storage cabinet"
+  }
+ ]
+}

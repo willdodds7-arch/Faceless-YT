@@ -16,6 +16,8 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-latest
+    outputs:
+      episode: ${{ steps.pick.outputs.name }}
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
@@ -58,3 +60,24 @@ jobs:
             build/out/qc.json
             build/out/timings.json
             build/out/*-stills
+  keep:
+    # A draft release is visible only to people who can edit the repository. Reviewers fetch the files from it.
+    needs: produce
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: episode
+          path: out
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          EPISODE: ${{ needs.produce.outputs.episode }}
+        run: |
+          cd out
+          tar czf stills.tar.gz ./*-stills
+          gh release create "review-${EPISODE:0:3}-$GITHUB_RUN_ID" --draft --title "Review: $EPISODE, run $GITHUB_RUN_ID" \
+            --notes "Files for review. Not published." ./*.mp4 ./*.srt ./*.jpg qc.json timings.json stills.tar.gz

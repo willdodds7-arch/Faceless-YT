@@ -1,7 +1,7 @@
 {
  "format": "tall",
  "title": "The bolt nobody checked before opening day",
- "duration": 24,
+ "duration": 27,
  "cues": {
   "l0": {
    "start": 0.2,
@@ -450,6 +450,57 @@
      "end": 23.8
     }
    ]
+  },
+  "l8": {
+   "start": 24.2,
+   "end": 26.6,
+   "words": [
+    {
+     "word": "A",
+     "start": 24.2,
+     "end": 24.46
+    },
+    {
+     "word": "free",
+     "start": 24.46,
+     "end": 24.72
+    },
+    {
+     "word": "drawing",
+     "start": 24.72,
+     "end": 24.98
+    },
+    {
+     "word": "with",
+     "start": 24.98,
+     "end": 25.24
+    },
+    {
+     "word": "a",
+     "start": 25.24,
+     "end": 25.5
+    },
+    {
+     "word": "lamp",
+     "start": 25.5,
+     "end": 25.76
+    },
+    {
+     "word": "and",
+     "start": 25.76,
+     "end": 26.02
+    },
+    {
+     "word": "a",
+     "start": 26.02,
+     "end": 26.28
+    },
+    {
+     "word": "switch.",
+     "start": 26.28,
+     "end": 26.54
+    }
+   ]
   }
  },
  "images": {
@@ -634,7 +685,6 @@
     "notes": [
      {
       "text": "Twice the load",
-
       "big": true,
       "tone": "alert"
      },
@@ -793,6 +843,72 @@
    },
    "start": 21,
    "end": 24
+  },
+  {
+   "id": "sc8-sketch",
+   "type": "sketch",
+   "line_ids": [
+    "l8"
+   ],
+   "asset_ids": [
+    "a1"
+   ],
+   "start": 24,
+   "end": 27,
+   "data": {
+    "heading": "Every kind of drawing",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      }
+     ]
+    },
+    "items": [
+     {
+      "kind": "prop",
+      "name": "gswitch",
+      "x": 200,
+      "y": 380,
+      "s": 1.4,
+      "force": [
+       {
+        "at": "l8:drawing",
+        "to": 1
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "lamp",
+      "x": 480,
+      "y": 600,
+      "on": "l8:lamp"
+     },
+     {
+      "kind": "photo",
+      "asset": "a1",
+      "x": 820,
+      "y": 280,
+      "w": 420
+     },
+     {
+      "kind": "note",
+      "text": "a taped note",
+      "x": 1150,
+      "y": 200,
+      "at": 0.5
+     },
+     {
+      "kind": "stamp",
+      "text": "STAMPED",
+      "x": 1040,
+      "y": 620,
+      "at": 1
+     }
+    ]
+   }
   }
  ]
 }

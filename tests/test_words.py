@@ -1,5 +1,8 @@
+import re
+import numpy as np
 import pytest
 
+from channel.narrate import best_take
 from channel.show import build_long, build_short, captions
 from channel.words import align, fill_gaps, normalise
 
@@ -12,6 +15,9 @@ from channel.words import align, fill_gaps, normalise
     ("on September eighth", "on September 8th"),
     ("5.7 seconds", "five point seven seconds"),
     ("It’s an O-ring", "its an o ring"),
+    ("it brakes hard", "it breaks hard"),
+    ("G'day. It's early", "J Day, it's early"),
+    ("G'day", "Gidday"),
 ])
 def test_spoken_forms_agree(written, heard):
     assert normalise(written) == normalise(heard)
@@ -30,6 +36,18 @@ def test_missed_word_lowers_the_match_and_still_gets_a_time():
     assert (matched, total) == (4, 5)
     fill_gaps(words, 0, 2)
     assert all(w["start"] is not None and w["end"] >= w["start"] for w in words)
+
+
+def test_a_garbled_line_is_spoken_again():
+    takes = {1: "the was not required", 2: "the test was not required", 3: "never reached"}
+    asked = []
+
+    def speak(text, seed):
+        asked.append(seed)
+        return np.zeros(24000 + seed, np.float32)
+
+    audio, words = best_take("the test was not required", "", speak, lambda audio, rate: heard(takes[len(audio) - 24000]))
+    assert len(audio) == 24002 and asked == [1, 2] and len(words) == 5
 
 
 def test_added_word_lowers_the_match():
@@ -71,3 +89,46 @@ def test_captions_are_timed_and_short(timed):
     text = captions(timed[1]["lines"])
     assert text.startswith("1\n00:00:00,300 --> ")
     assert max(len(line) for line in text.splitlines()) <= 50
+
+
+def test_private_voice_speaks_poor_lines_again(tmp_path, monkeypatch):
+    from channel import narrate
+
+    monkeypatch.setattr(narrate.pitch, "unsteadiness", lambda audio, rate: 0.0)
+    jobs = [("It fell 80 feet.", "It fell eighty feet.", tmp_path / "a"), ("Nobody looked.", "Nobody looked.", tmp_path / "b")]
+    takes = {("It fell eighty feet.", 1): (1.0, "it fell eighteen feet"), ("It fell eighty feet.", 2): (2.0, "it fell 80 feet"), ("Nobody looked.", 1): (3.0, "nobody looked")}
+    words = dict(takes.values())
+    calls = []
+
+    def speak(texts, seed):
+        calls.append(list(texts))
+        return [np.array([takes[text, seed][0]]) for text in texts]
+
+    narrate.record_private(jobs, speak, lambda audio, rate: heard(words[float(audio[0])]))
+    assert calls == [["Nobody looked.", "It fell eighty feet."], ["It fell eighty feet."]]
+    assert "80" in (tmp_path / "a.json").read_text()
+
+
+def test_captions_never_overlap():
+    words = [{"word": w, "start": i * 0.3, "end": i * 0.3 + 0.3} for i, w in enumerate(["seven"] * 60)]
+    times = re.findall(r"(\S+) --> (\S+)", captions([{"words": words[:30]}, {"words": words[30:]}]))
+    assert len(times) > 2 and all(end <= start for (_, end), (start, _) in zip(times, times[1:]))
+
+
+def test_numbers_written_differently_still_agree_but_wrong_ones_do_not():
+    def missed(text, spoken):
+        _, good, size = align(text, [(w, i, i + 1) for i, w in enumerate(spoken.split())])
+        return size - good
+
+    assert missed("about 223 million dollars on it.", "about $223 million on it.") == 0
+    assert missed("By 7:28, it fell.", "By 7.28, it fell.") == 0
+    assert missed("about 223 million dollars on it.", "about $233 million on it.") > 0
+    assert missed("By 7:28, it fell.", "By 7.38, it fell.") > 0
+    assert missed("It was 7.28 metres.", "It was 7:28 metres.") > 0
+
+
+def test_dates_are_spelled_out_for_the_voice():
+    from channel.narrate import spoken_text
+
+    assert spoken_text("On the 23rd, at 7:28, 193 went.", {}) == "On the twenty-third, at seven twenty-eight, one hundred and ninety-three went."
+    assert spoken_text("The 1st and the 30th.", {}) == "The first and the thirtieth."

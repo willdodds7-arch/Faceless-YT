@@ -33,8 +33,10 @@
             "enum": [
               "fact",
               "analysis",
-              "narration"
-            ]
+              "narration",
+              "story"
+            ],
+            "description": "A story line is Tommy's invented life. It is always made up, so it never cites a claim."
           },
           "claim_ids": {
             "type": "array",

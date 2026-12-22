@@ -12,10 +12,12 @@ on:
         description: Episode folder name (publish only)
       produce_run:
         description: Number of the Produce run that made the reviewed files (publish only)
+      draft_release:
+        description: Or the tag of a draft release holding the reviewed files, for a voice that is kept off GitHub
       publish_at:
         description: When the long video goes public, such as 2027-01-07T15:00:00Z (publish only)
 permissions:
-  contents: read
+  contents: write  # Reading a draft release needs it. Nothing here writes to the repository.
   actions: read
 concurrency:
   group: publish
@@ -35,7 +37,15 @@ jobs:
           python-version: "3.13"
       - run: pip install -e .
       - run: python -m channel account
-      - if: inputs.task == 'publish'
+      - if: inputs.task == 'publish' && inputs.draft_release != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.draft_release }}
+        run: |
+          [[ "$TAG" =~ ^episode-[0-9]{3}$ ]] || { echo "bad draft release name"; exit 1; }
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir build/out
+          for archive in build/out/*.tar; do [ ! -f "$archive" ] || tar xf "$archive" -C build/out; done
+      - if: inputs.task == 'publish' && inputs.draft_release == ''
         uses: actions/download-artifact@v4
         with:
           name: episode
