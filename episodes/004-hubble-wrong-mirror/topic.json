@@ -1,0 +1,32 @@
+{
+ "title": "Hubble: the mirror that was polished perfectly to the wrong shape",
+ "question": "How did two tests spot the flaw in Hubble's mirror, and get ignored?",
+ "summary": "Hubble's main mirror was too flat at its edge because the instrument used to test it was put together with a lens 1.3 mm out of place. Two cruder tests showed the error during manufacture and were set aside because they were less precise.",
+ "event_date": "1990-06-27",
+ "sources": [
+  {
+   "id": "src1",
+   "title": "The Hubble Space Telescope Optical Systems Failure Report",
+   "publisher": "NASA",
+   "url": "https://ntrs.nasa.gov/citations/19910003124"
+  },
+  {
+   "id": "src2",
+   "title": "Hubble's Mirror Flaw",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/"
+  },
+  {
+   "id": "src3",
+   "title": "From Engineering Science to Big Science, Chapter 16: The Hubble Space Telescope Servicing Mission",
+   "publisher": "NASA History",
+   "url": "https://www.nasa.gov/history/SP-4219/Chapter16.html"
+  },
+  {
+   "id": "src4",
+   "title": "Hubble Space Telescope Servicing Missions fact sheet",
+   "publisher": "NASA",
+   "url": "https://science.nasa.gov/wp-content/uploads/2023/04/hst-servicing-missions-fact-sheet.pdf"
+  }
+ ]
+}

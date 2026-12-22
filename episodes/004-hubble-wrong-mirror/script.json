@@ -1,0 +1,682 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "This is a story about a mirror. It's two point four metres across, and it was polished so carefully that you could have gone over it with the best instrument in the building, and found nothing wrong.",
+   "kind": "fact",
+   "claim_ids": [
+    "c1"
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "And I mean that literally. That's exactly what they did. And they found nothing wrong, because the instrument was wrong in exactly the same way.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c10",
+    "c36"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l3",
+   "text": "G'day. In April 1990, the Hubble Space Telescope went up. It was going to see further than anyone had ever seen.",
+   "kind": "fact",
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "It had a rough start, and people were already murmuring that it might be a two billion dollar lemon. Then, two months in, NASA had to call a press conference, and explain that it was blurry.",
+   "kind": "fact",
+   "claim_ids": [
+    "c3",
+    "c50"
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "One history says the poor person making the announcement stuttered over the words. Spherical aberration. I'd have stuttered over them on a good day.",
+   "kind": "fact",
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "A senator called it a techno turkey. It ended up as a joke in a Naked Gun film.",
+   "kind": "fact",
+   "claim_ids": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "I've been blurry in public. It's not nice. But nobody made a film.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l8",
+   "text": "And the mirror was wrong by about a fortieth of the width of a hair. Too flat, out near the edge.",
+   "kind": "fact",
+   "claim_ids": [
+    "c4"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l9",
+   "text": "Now here's what gets me. While they were making Hubble's mirror, two other tests said, it's not right. Two. And both got ignored.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24",
+    "c27"
+   ]
+  },
+  {
+   "id": "l10",
+   "text": "And they weren't ignored by lazy people. They were ignored for a reason that sounds really sensible. So let's find out how you talk yourself out of the truth with good manners and a clipboard.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c28",
+    "c29"
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "I'm Tommy. I've been told the truth by experts, by strangers, and once by a parrot. Didn't listen to any of them.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l12",
+   "text": "So, how do you make a mirror like that? Slowly. You bounce light off it, and see where it's too high. Then you polish that bit, and wear away a tiny whisker of glass. Then you test it again. Over and over.",
+   "kind": "fact",
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "So the polishing isn't really the clever part. The polishing just does what the test tells it. The test is the boss.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "And here's the problem with testing it. This mirror has a very particular curve. You can't just hold it up against a perfect one. So they built a gadget to stand in for the answer.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c9",
+    "c11"
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "It was called a null corrector. Two little mirrors and a lens, in a frame, that sat up above the big one. It bent the light by just the right amount.",
+   "kind": "fact",
+   "claim_ids": [
+    "c11"
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "And if the big mirror was perfect, the light came back as nice, straight stripes. If the stripes were wobbly, keep polishing. So the whole job was, chase the straight stripes.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c11"
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "You see where this is going. If the gadget's wrong, you'll get beautiful straight stripes, off a beautifully wrong mirror.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c10",
+    "c11"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l18",
+   "text": "So they were very, very careful about building the gadget. To space out the parts, they had measuring rods, made of a special metal that hardly changes size when it gets warm.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l19",
+   "text": "And you didn't touch the rod to the lens with your thumb, like I would. You shone a beam of light at the end of the rod, and used the reflection to find exactly where it was.",
+   "kind": "fact",
+   "claim_ids": [
+    "c14"
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "To help you aim, there was a little cap over the end of the rod, with a tiny hole in the middle. The light goes in through the hole, hits the rod, and comes back. Lovely.",
+   "kind": "fact",
+   "claim_ids": [
+    "c15"
+   ]
+  },
+  {
+   "id": "l21",
+   "text": "The top of the cap was painted with a dull coating, so it wouldn't reflect. That way, the only thing that could shine back at you was the rod.",
+   "kind": "fact",
+   "claim_ids": [
+    "c16"
+   ]
+  },
+  {
+   "id": "l22",
+   "text": "Except that a small bit of that coating had chipped off, right beside the hole.",
+   "kind": "fact",
+   "claim_ids": [
+    "c16"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l23",
+   "text": "So it appears the light came back off the cap. Not the rod. And the cap sat a little higher.",
+   "kind": "fact",
+   "claim_ids": [
+    "c17"
+   ]
+  },
+  {
+   "id": "l24",
+   "text": "1.3 millimetres. That's the whole thing. That's not even two bank cards thick. That's how far out one little lens was, inside the gadget they used for testing.",
+   "kind": "fact",
+   "claim_ids": [
+    "c12",
+    "c17"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l25",
+   "text": "And in case you're feeling superior, they set it all up again in 1990, and tried it. And they found it was quite easy to make that mistake. Even probable.",
+   "kind": "fact",
+   "claim_ids": [
+    "c18"
+   ]
+  },
+  {
+   "id": "l26",
+   "text": "But the gadget did complain. When they went to put the lens where the rod told them, the adjusting screws had run out. It wouldn't go that far.",
+   "kind": "fact",
+   "claim_ids": [
+    "c19"
+   ]
+  },
+  {
+   "id": "l27",
+   "text": "Now, that's a very polite way for a machine to say, no.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c19"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l28",
+   "text": "So they made room. They put in some spacers.",
+   "kind": "fact",
+   "claim_ids": [
+    "c20"
+   ]
+  },
+  {
+   "id": "l29",
+   "text": "I've done this. I had a door that wouldn't shut. So I moved the wall.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l30",
+   "text": "And the paperwork for those spacers was either never filed, or it got lost. Nobody could find it, ten years on.",
+   "kind": "fact",
+   "claim_ids": [
+    "c21"
+   ]
+  },
+  {
+   "id": "l31",
+   "text": "So the machine started polishing. And it was a very good machine, and it dutifully made the wrong shape. By April 1981, the final polishing was finished.",
+   "kind": "fact",
+   "claim_ids": [
+    "c46",
+    "c47"
+   ]
+  },
+  {
+   "id": "l32",
+   "text": "And the test said, perfect. It was ten times worse than it was allowed to be, and the test said perfect.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c5",
+    "c10"
+   ]
+  },
+  {
+   "id": "l33",
+   "text": "So let me tell you about the clock.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l34",
+   "text": "My cousin Darryl sold me a clock. He said, Tommy, this is a laboratory clock. It's accurate to one thousandth of a second. And it was. That clock did not lose a thousandth of a second the whole time I had it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l35",
+   "text": "He just hadn't set it.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l36",
+   "text": "So the first morning, I got up, had a shower, and went to work. And it was pitch black. And I thought, gee, the sun's running late.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l37",
+   "text": "My kitchen clock said ten past two. But that's a cheap clock. It's shaped like a chicken. So I took the batteries out, so it wouldn't confuse people.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l38",
+   "text": "I rang Sharelle, to tell her. She said, Tommy, do you know what time it is? I said, yes, Sharelle. To the thousandth of a second.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l39",
+   "text": "I went on like that for three weeks. I had breakfast in the dark. I went to the bank, and I stood outside, and I shook my head at them.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l40",
+   "text": "On the Saturday, I went to a barbecue at the bowls club. I got there at two in the morning. And Wombat was there.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l41",
+   "text": "I said, see? And I felt so good. Somebody else had the right time. But no. Wombat doesn't own a clock. He just goes to things, and waits.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l42",
+   "text": "And that's how I found out. Wombat said, mate, does your chicken say two o'clock as well?",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l43",
+   "text": "So. Let's talk about Hubble's chickens. There were two.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c24",
+    "c27",
+    "c28"
+   ]
+  },
+  {
+   "id": "l44",
+   "text": "The first was another gadget, built to sit underneath, and pretend to be a perfect mirror. If you shone the good instrument at it, you should have got straight stripes.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24"
+   ]
+  },
+  {
+   "id": "l45",
+   "text": "They didn't. The stripes were bent. And no matter how they lined it up, they couldn't get rid of it. So they decided that the pretend mirror must be a bit off.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24",
+    "c25"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l46",
+   "text": "The report is quite dry about this. It says that device was accurate enough to detect the error. And indeed did so.",
+   "kind": "fact",
+   "claim_ids": [
+    "c26"
+   ]
+  },
+  {
+   "id": "l47",
+   "text": "The second was a simpler tester, made only of lenses. They'd used it early on, to rough out the shape. Later they pointed it at the finished mirror, and it saw the same flaw.",
+   "kind": "fact",
+   "claim_ids": [
+    "c27",
+    "c52"
+   ]
+  },
+  {
+   "id": "l48",
+   "text": "That one was dismissed as well. Because it was believed to be less precise than the good one. And therefore, not reliable.",
+   "kind": "fact",
+   "claim_ids": [
+    "c27",
+    "c28"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l49",
+   "text": "And it was less precise. That part's true. But precise and right are not the same thing.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c26",
+    "c28"
+   ]
+  },
+  {
+   "id": "l50",
+   "text": "Darryl's clock was precise. The chicken was right.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l51",
+   "text": "If you're hunting for an error the size of a flea, you need the good ruler. But if someone's left the whole dog on the table, any old ruler will do.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c5",
+    "c26"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l52",
+   "text": "And the report only touches on this, but I reckon it's the big one. Those two rough tests were built differently, and they both said the same thing. When two dodgy witnesses who've never met tell you the same story, it's not dodgy any more.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c24",
+    "c27",
+    "c28"
+   ]
+  },
+  {
+   "id": "l53",
+   "text": "And the only one who disagreed was the best instrument in the building. So they believed the instrument. Because it was the best. And it was the best, because everybody believed it.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c22",
+    "c25",
+    "c29"
+   ]
+  },
+  {
+   "id": "l54",
+   "text": "The board said complete reliance was placed on that one device. And nobody had ever measured it independently, to see if it was put together right.",
+   "kind": "fact",
+   "claim_ids": [
+    "c22",
+    "c23"
+   ]
+  },
+  {
+   "id": "l55",
+   "text": "Part of that was a door. It had a code on the lock, and only certain engineers were allowed in. The quality people weren't even told that the gadget was being built in there.",
+   "kind": "fact",
+   "claim_ids": [
+    "c30"
+   ]
+  },
+  {
+   "id": "l56",
+   "text": "I had a sign on my shed. It said, do not come in. Sharelle knocked, and said, I can smell burning. I said, can you not read?",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l57",
+   "text": "And there were people inside who worried. The report says some of the technical staff were deeply concerned at the time. But there's no sign that it was ever formally raised outside their own division.",
+   "kind": "fact",
+   "claim_ids": [
+    "c31"
+   ]
+  },
+  {
+   "id": "l58",
+   "text": "And there was another way to find out. A second company had made a spare mirror, and tested it in a completely different way. You could have used one to check the other. Nobody did.",
+   "kind": "fact",
+   "claim_ids": [
+    "c34",
+    "c35"
+   ]
+  },
+  {
+   "id": "l59",
+   "text": "Late in the project, an advisory group even said, what if there's one big mistake in here? Do a simple test. And it wasn't seriously considered, mostly because nobody thought a big mistake was likely.",
+   "kind": "fact",
+   "claim_ids": [
+    "c32",
+    "c51"
+   ]
+  },
+  {
+   "id": "l60",
+   "text": "And a full test of the whole telescope would have cost about as much as the optics themselves.",
+   "kind": "fact",
+   "claim_ids": [
+    "c33"
+   ]
+  },
+  {
+   "id": "l61",
+   "text": "But that was a test for the flea. For the dog, they didn't need that one. They needed a cheap one, and somebody willing to believe it.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c32",
+    "c33"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l62",
+   "text": "Now, there's one piece of luck in all this. When investigators went looking in 1990, the gadget was still sitting there. Nobody had touched it since. They got to measure the actual mistake.",
+   "kind": "fact",
+   "claim_ids": [
+    "c36",
+    "c49"
+   ]
+  },
+  {
+   "id": "l63",
+   "text": "And that changed everything. Because now they didn't just know that the mirror was wrong. They knew exactly how wrong. And if you know exactly how wrong something is, you can make a pair of glasses for it.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c12",
+    "c40"
+   ]
+  },
+  {
+   "id": "l64",
+   "text": "For the main camera, they redesigned its replacement. They put the correction inside it, with small mirrors that were wrong in the opposite direction.",
+   "kind": "fact",
+   "claim_ids": [
+    "c37"
+   ]
+  },
+  {
+   "id": "l65",
+   "text": "For Hubble's other instruments, they needed a box the size of a big fridge, that could slide into the telescope, and hold little mirrors in front of each one. The trouble was, how do you get the mirrors into the light?",
+   "kind": "fact",
+   "claim_ids": [
+    "c38"
+   ]
+  },
+  {
+   "id": "l66",
+   "text": "One of the engineers was staying at a hotel in Germany, and got in the shower. And the shower head was on one of those adjustable rods, that you can move around.",
+   "kind": "fact",
+   "claim_ids": [
+    "c39"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l67",
+   "text": "And they looked up, and pictured the mirrors, sitting on the shower head. And that is how they got the glasses onto everything else.",
+   "kind": "fact",
+   "claim_ids": [
+    "c39"
+   ]
+  },
+  {
+   "id": "l68",
+   "text": "The only thing I've ever worked out in a shower is that it was somebody else's hotel room.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l69",
+   "text": "In December 1993, a shuttle crew went up, and fitted the lot. They swapped the solar panels as well.",
+   "kind": "fact",
+   "claim_ids": [
+    "c41"
+   ]
+  },
+  {
+   "id": "l70",
+   "text": "One of the old panels wouldn't roll up, so they threw it overboard. And as the shuttle backed away, it flapped, like a pterodactyl. That's from the official history. I love that person.",
+   "kind": "fact",
+   "claim_ids": [
+    "c42",
+    "c48"
+   ]
+  },
+  {
+   "id": "l71",
+   "text": "And in January 1994, NASA showed the new pictures. Sharp as anything. A senator held them up, and said, the trouble with Hubble is over.",
+   "kind": "fact",
+   "claim_ids": [
+    "c43"
+   ]
+  },
+  {
+   "id": "l72",
+   "text": "It was built to last fifteen years. It's done more than double that. It's made more than one and a half million observations.",
+   "kind": "fact",
+   "claim_ids": [
+    "c44",
+    "c45"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l73",
+   "text": "So here's what I'd take home. When your best instrument and your cheap one disagree, don't ask which one is better. Ask, what would have to be true for the cheap one to be right? And then go and look.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c26",
+    "c28",
+    "c29"
+   ]
+  },
+  {
+   "id": "l74",
+   "text": "And if you ever catch yourself taking the batteries out of the chicken, stop.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c23",
+    "c28"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l75",
+   "text": "Now, Sharelle asked me to take the photos, at her and Glenn's wedding. Which tells you everything about her, really.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l76",
+   "text": "And every single one came out blurry. I told them, it must be the lens. I took it to a shop. The bloke had a look, and he said, there's nothing wrong with this camera, mate.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l77",
+   "text": "And I had a think about it. And I'd been crying.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l78",
+   "text": "Glenn framed one anyway. It's in their hallway. You can't tell who anybody is. He put a little label on it. It says, everyone was there.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l79",
+   "text": "I'm Tommy, and this is Load Path. Go and check your chicken.",
+   "kind": "narration",
+   "claim_ids": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Perfectly polished, perfectly wrong",
+   "line_ids": [
+    "l1",
+    "l2",
+    "l8",
+    "l24"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The best ruler in the building",
+   "line_ids": [
+    "l9",
+    "l47",
+    "l48",
+    "l49",
+    "l51"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Fixed by a shower",
+   "line_ids": [
+    "l65",
+    "l66",
+    "l67"
+   ]
+  }
+ ]
+}

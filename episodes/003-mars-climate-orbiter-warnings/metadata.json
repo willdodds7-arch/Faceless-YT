@@ -1,0 +1,17 @@
+{
+ "title": "Everyone Blames the Units. The Real Mistake Was Worse.",
+ "description": "In September 1999, NASA's Mars Climate Orbiter flew into the atmosphere of Mars. You may know it as the one where somebody mixed up pounds and newtons. But people had noticed something was wrong for months.\n\nThis episode follows the investigation to one question: how do you watch a spacecraft drift towards a planet, and not stop it?\n\nTommy, his mates and his stories are made up. Everything about the spacecraft is real.\n\nSOURCES\nMars Climate Orbiter Mishap Investigation Board Phase I Report (NASA): https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf\nMars Climate Orbiter Team Finds Likely Cause of Loss (NASA Jet Propulsion Laboratory): https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/\nMars Climate Orbiter mission page (NASA Science): https://science.nasa.gov/mission/mars-climate-orbiter/\nWhy the Mars Probe Went Off Course (IEEE Spectrum): https://spectrum.ieee.org/why-the-mars-probe-went-off-course\n\nPICTURES AND FOOTAGE\nMars Climate Orbiter processing and launch: NASA\nGoldstone antenna: NASA/JPL-Caltech\nMars seen by the orbiter: NASA/JPL/MSSS\nMars seen by Hubble: NASA/JPL/STScI\nFrom images.nasa.gov. NASA does not endorse this channel. Drawings are simplified and not to scale.\n\nVOICE\nThe host is a computer generated voice, not a real person speaking live. It is modelled on a real person's voice, with their permission, using Qwen3-TTS (Apache 2.0).",
+ "tags": [
+  "engineering failure",
+  "Mars Climate Orbiter",
+  "NASA",
+  "metric mix up",
+  "investigation report",
+  "spacecraft",
+  "engineering explained"
+ ],
+ "thumbnail_text": "NOT JUST THE UNITS",
+ "thumbnail_scene": "sc11",
+ "contains_realistic_ai_scenes": false,
+ "narration_notice": "The host is a computer generated voice, not a real person speaking live."
+}

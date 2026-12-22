@@ -1,9 +1,11 @@
 """Measure the pitch of the host's voice, and keep it steady from line to line."""
+import os
+
 import numpy as np
 import parselmouth
 from parselmouth.praat import call
 
-TARGET = 85  # Hz. Where the host's voice naturally sits.
+TARGET = 122 if os.environ.get("HOST_VOICE_DIR") else 85  # Hz. Where the private voice, or the stand-in, naturally sits.
 FLOOR, CEILING = 55, 350
 LIMIT = 6  # Semitones. Swings are eased towards this, so nothing squeaks or drops away.
 

@@ -1,0 +1,368 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "statement": "The mirror is 2.4 m across.",
+   "source_id": "src2",
+   "page": "What Happened",
+   "quote": "Its primary mirror is one large 7.9-foot (2.4-meter) diameter disk of Ultra-Low Expansion Glass"
+  },
+  {
+   "id": "c2",
+   "statement": "Hubble launched on April 24, 1990.",
+   "source_id": "src2",
+   "page": "Introduction",
+   "quote": "Launched on April 24, 1990"
+  },
+  {
+   "id": "c3",
+   "statement": "NASA announced the flaw on June 27, 1990.",
+   "source_id": "src2",
+   "page": "Introduction",
+   "quote": "Two months after its launch, on June 27, 1990, NASA announced that the telescope was flawed."
+  },
+  {
+   "id": "c4",
+   "statement": "The mirror was too flat by about 2 micrometres, 1/40 the thickness of a human hair.",
+   "source_id": "src3",
+   "page": "Page 372",
+   "quote": "too flat by about 2 micrometers, or 1/40 the thickness of a human hair"
+  },
+  {
+   "id": "c5",
+   "statement": "The error was ten times the tolerance.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "The error is ten times larger than the specified tolerance."
+  },
+  {
+   "id": "c6",
+   "statement": "The official announcing it stuttered over the words.",
+   "source_id": "src3",
+   "page": "Page 370",
+   "quote": "the official making the first announcement literally stuttered over the words, \"spherical aberration.\""
+  },
+  {
+   "id": "c7",
+   "statement": "A senator called it a technoturkey.",
+   "source_id": "src3",
+   "page": "Page 370",
+   "quote": "calling the Telescope a \"technoturkey,\""
+  },
+  {
+   "id": "c8",
+   "statement": "A comedy film hung a picture of it among famous disasters.",
+   "source_id": "src3",
+   "page": "Page 370",
+   "quote": "An opening scene in the comedy film Naked Gun 2 1/2"
+  },
+  {
+   "id": "c9",
+   "statement": "Polishing wears away tiny amounts, tested again and again.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "there are many repetitive cycles in which the surface is tested by reflecting light from it; the surface is then selectively polished to correct any errors in its shape"
+  },
+  {
+   "id": "c10",
+   "statement": "The test was not set up correctly, so the mirror was polished into the wrong shape.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "The error in the HST's mirror occurred because the optical test used in this process was not set up correctly; thus the surface was polished into the wrong shape."
+  },
+  {
+   "id": "c11",
+   "statement": "The test device, the reflective null corrector, was two small mirrors and a lens.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "the reflective null corrector (RNC), consisted of two small mirrors and a lens"
+  },
+  {
+   "id": "c12",
+   "statement": "The lens was about 1.3 mm too far from the lower mirror.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "the field lens was approximately 1.3mm too far from the lower mirror"
+  },
+  {
+   "id": "c13",
+   "statement": "Metering rods of Invar set the spacing.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "made of Invar, a metal with a small temperature expansion coefficient"
+  },
+  {
+   "id": "c14",
+   "statement": "Light was bounced off the rod end to position it.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "auto-reflecting a focused beam of light off the end of a rod"
+  },
+  {
+   "id": "c15",
+   "statement": "A cap with a small hole was fitted over the rod end to centre the beam.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "had a small aperture in the center to ensure centering of the rod on the beam"
+  },
+  {
+   "id": "c16",
+   "statement": "The cap had a non reflecting coat, and some had broken away beside the hole.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "some of this material had, apparently inadvertently, broken away from a small area around the field cap aperture"
+  },
+  {
+   "id": "c17",
+   "statement": "The light seems to have come off the cap instead of the rod.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "It appears that the operator obtained reflection from the field cap where the nonreflecting material was absent, rather than the rod end, causing the 1.3-mm misspacing."
+  },
+  {
+   "id": "c18",
+   "statement": "A 1990 test showed the mistake was easy, even probable.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "it was quite easy, even probable, to make this error with the configuration used"
+  },
+  {
+   "id": "c19",
+   "statement": "The adjusting screws ran out of travel.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "there was no adjustment left in the screws used for this positioning"
+  },
+  {
+   "id": "c20",
+   "statement": "Spacers were put in to make room.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "More adjustment room was made by inserting spacers between the field lens and the lower mirror mounting plate."
+  },
+  {
+   "id": "c21",
+   "statement": "The paperwork for the spacers was never filed, or lost.",
+   "source_id": "src1",
+   "page": "Chapter VIII",
+   "quote": "was never filed or has been lost in the intervening 10 years"
+  },
+  {
+   "id": "c22",
+   "statement": "Everything relied on that one device.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "Complete reliance was placed on the reflective null corrector (RNC) to determine the shape of the primary mirror."
+  },
+  {
+   "id": "c23",
+   "statement": "Nobody measured its spacings independently.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "no independent measurements were made of the optical-element spacings of the RNC to verify the values"
+  },
+  {
+   "id": "c24",
+   "statement": "A second device mimicked a perfect mirror, and clearly showed the error.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "when so used, it clearly showed the error in the reflective null corrector"
+  },
+  {
+   "id": "c25",
+   "statement": "The error pattern was blamed on that second device.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "could not be aligned out and were incorrectly attributed to the spacing errors in the lens system of the INC"
+  },
+  {
+   "id": "c26",
+   "statement": "It was accurate enough to detect the error, and did.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "it was quite accurate enough to detect the gross error, and indeed did so"
+  },
+  {
+   "id": "c27",
+   "statement": "A third device also showed the error.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "indicated the presence of spherical aberration (see Figure D-2). This information was dismissed"
+  },
+  {
+   "id": "c28",
+   "statement": "It was dismissed because it was believed to be less precise.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "was believed to be less precise than the RNC and therefore not reliable"
+  },
+  {
+   "id": "c29",
+   "statement": "The data were rationalised away.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "were rationalized away due to this mindset"
+  },
+  {
+   "id": "c30",
+   "statement": "The test area was behind a cipher lock, and only certain engineers were allowed in.",
+   "source_id": "src1",
+   "page": "Chapter VIII",
+   "quote": "This area was secured by a cipher lock door, and only metrology engineers from the Wilton facility were allowed access."
+  },
+  {
+   "id": "c31",
+   "statement": "Some technical staff were deeply concerned at the time, and it never formally left the division.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "were deeply concerned at the time that the discrepant optical data might indicate a flaw"
+  },
+  {
+   "id": "c32",
+   "statement": "An advisory group suggested simple tests for a gross error, which were not seriously considered.",
+   "source_id": "src1",
+   "page": "Chapter X",
+   "quote": "Late in the Project an advisory group did call out the risk of gross error and suggested simple tests to check for such errors."
+  },
+  {
+   "id": "c33",
+   "statement": "A full test of the telescope would have cost about as much as the optics.",
+   "source_id": "src1",
+   "page": "Chapter VI",
+   "quote": "The test would have cost on the order of what the OTA itself cost"
+  },
+  {
+   "id": "c34",
+   "statement": "A second company made a backup mirror and tested it a different way.",
+   "source_id": "src1",
+   "page": "Chapter X",
+   "quote": "The Eastrnan Kodak mirror was fabricated and tested using quite different techniques."
+  },
+  {
+   "id": "c35",
+   "statement": "That mirror or its instruments could have served as a cross check.",
+   "source_id": "src1",
+   "page": "Chapter X",
+   "quote": "could also have served as cross-checks for gross error"
+  },
+  {
+   "id": "c36",
+   "statement": "The test device was found where it had been left, unchanged.",
+   "source_id": "src1",
+   "page": "Chapter VII",
+   "quote": "were found in the test chamber, unused and unchanged since the completion of the HST program"
+  },
+  {
+   "id": "c37",
+   "statement": "The replacement camera got corrective optics inside.",
+   "source_id": "src2",
+   "page": "Solving the Problem",
+   "quote": "They redesigned WFPC2 to include internal optics that brought Hubble's blurry data into focus."
+  },
+  {
+   "id": "c38",
+   "statement": "COSTAR was the size of a large refrigerator and acted like eyeglasses.",
+   "source_id": "src2",
+   "page": "Solving the Problem",
+   "quote": "About the size of a large refrigerator, COSTAR acted like a pair of eyeglasses for Hubble's remaining scientific instruments"
+  },
+  {
+   "id": "c39",
+   "statement": "An engineer got the idea for it from an adjustable shower head in a hotel in Germany.",
+   "source_id": "src3",
+   "page": "Page 373",
+   "quote": "The European-style fixtures included a shower-head on an arrangement of adjustable rods."
+  },
+  {
+   "id": "c40",
+   "statement": "An optical element with the reverse prescription could correct it.",
+   "source_id": "src3",
+   "page": "Page 372",
+   "quote": "an optical element with the reverse prescription could correct much of the aberration"
+  },
+  {
+   "id": "c41",
+   "statement": "The repair mission flew in December 1993.",
+   "source_id": "src4",
+   "page": "Servicing Mission 1",
+   "quote": "Servicing Mission 1 (SM1): Dec. 2-13, 1993"
+  },
+  {
+   "id": "c42",
+   "statement": "A discarded solar array flapped like a pterodactyl.",
+   "source_id": "src3",
+   "page": "Servicing mission section",
+   "quote": "as a thruster plume hit the array it bent as if a bird or a pterodactyl flapping its wings"
+  },
+  {
+   "id": "c43",
+   "statement": "The first fixed images were shown on January 13, 1994, and a senator declared the trouble over.",
+   "source_id": "src3",
+   "page": "Page 394",
+   "quote": "the trouble with Hubble is over!"
+  },
+  {
+   "id": "c44",
+   "statement": "Hubble has more than doubled its 15 year life and made more than 1.5 million observations.",
+   "source_id": "src2",
+   "page": "Introduction",
+   "quote": "Hubble has more than doubled its 15-year life expectancy"
+  },
+  {
+   "id": "c45",
+   "statement": "It has made more than one and a half million observations.",
+   "source_id": "src2",
+   "page": "Introduction",
+   "quote": "more than one and a half million observations"
+  },
+  {
+   "id": "c46",
+   "statement": "Polishing was finished in April 1981.",
+   "source_id": "src1",
+   "page": "Chapter IV",
+   "quote": "where polishing was completed in April 1981"
+  },
+  {
+   "id": "c47",
+   "statement": "The polishing machine faithfully made the wrong shape.",
+   "source_id": "src3",
+   "page": "Page 372",
+   "quote": "the computer-controlled polishing machine had dutifully shaped the mirror"
+  },
+  {
+   "id": "c49",
+   "statement": "The device was preserved exactly as it had been.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "This unit had been preserved by the manufacturer exactly as it was during the manufacture of the mirror."
+  },
+  {
+   "id": "c50",
+   "statement": "The telescope was called a possible 2.1 billion dollar lemon.",
+   "source_id": "src3",
+   "page": "Letterman section",
+   "quote": "it may be a $2.1 billion lemon"
+  },
+  {
+   "id": "c51",
+   "statement": "The advice was not taken because nobody thought the risk was real.",
+   "source_id": "src1",
+   "page": "Chapter X",
+   "quote": "This recommendation was not seriously considered, primarily due to total lack of concern that such a risk was reasonable"
+  },
+  {
+   "id": "c52",
+   "statement": "The third device had been used to shape the mirror earlier.",
+   "source_id": "src1",
+   "page": "Chapter IX",
+   "quote": "The primary mirror was ground and polished to an approximate shape, about 1 wavelength rms, using the RvNC for the test."
+  },
+  {
+   "id": "c48",
+   "statement": "One of the old solar arrays would not roll up.",
+   "source_id": "src3",
+   "page": "Servicing mission section",
+   "quote": "One array had refused to roll up into its cassette"
+  }
+ ]
+}

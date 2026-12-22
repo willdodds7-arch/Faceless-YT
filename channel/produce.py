@@ -11,7 +11,7 @@ import numpy as np
 import soundfile as sf
 
 from . import qc, sound
-from .narrate import RATE, narrate
+from .narrate import RATE, VOICE, narrate
 from .show import build_long, build_short, captions
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -100,7 +100,7 @@ def plan(episode, build):
     """Narrate, then work out the timed show for each video."""
     episode, build = Path(episode), Path(build)
     timings_path, key_path = build / "timings.json", build / "narration.key"
-    sources = [episode / "script.json", ROOT / "pronunciations.json", ROOT / "channel" / "narrate.py", ROOT / "channel" / "pitch.py", ROOT / "voices" / "host.wav"]
+    sources = [episode / "script.json", ROOT / "pronunciations.json", ROOT / "channel" / "narrate.py", ROOT / "channel" / "pitch.py", VOICE]
     key = hashlib.sha256(b"".join(p.read_bytes() for p in sources)).hexdigest()
     if key_path.is_file() and key_path.read_text() == key and (build / "narration.wav").is_file():
         timings = json.loads(timings_path.read_text(encoding="utf-8"))

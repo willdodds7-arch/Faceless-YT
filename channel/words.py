@@ -14,6 +14,7 @@ UNITS = {
 def normalise(text):
     """Reduce text to comparable spoken words: '193 mph.' and '193 miles per hour' agree."""
     text = text.lower().replace("’", "'").replace("%", " % ").replace("&", " & ")
+    text = re.sub(r"\b(?:[gj][' -]?|gid)day\b", "gday", text)  # Speech recognition spells G'day many ways.
     text = re.sub(r"\$([\d,.]*\d)( (?:thousand|million|billion))?", r"\1\2 dollars", text)
     text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
     text = re.sub(r"\b([a-z])\.(?=[a-z]\b)", r"\1", text)  # a.m. -> am

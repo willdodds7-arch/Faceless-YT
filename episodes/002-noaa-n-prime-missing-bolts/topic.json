@@ -1,0 +1,32 @@
+{
+ "title": "NOAA N-Prime: the satellite and the 24 missing bolts",
+ "question": "How did a whole crew miss 24 missing bolts?",
+ "summary": "In 2003 the NOAA N-Prime weather satellite slid off its turnover cart because the 24 bolts holding the cart's top plate had been taken out by another program. Several people were within inches of the empty holes, and the paperwork said the cart was ready.",
+ "event_date": "2003-09-06",
+ "sources": [
+  {
+   "id": "src1",
+   "title": "NOAA N-PRIME Mishap Investigation Final Report",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/pdf/65776main_noaa_np_mishap.pdf"
+  },
+  {
+   "id": "src2",
+   "title": "Back from the Brink: Broken Satellite Fixed and Ready to Fly",
+   "publisher": "Space.com",
+   "url": "https://www.space.com/6081-brink-broken-satellite-fixed-ready-fly.html"
+  },
+  {
+   "id": "src3",
+   "title": "NOAA-N Prime Environmental Satellite Successfully Launched",
+   "publisher": "NASA Goddard via ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2009/02/090209081429.htm"
+  },
+  {
+   "id": "src4",
+   "title": "Legacy in Orbit: NOAA Decommissions the POES Satellite Constellation",
+   "publisher": "NOAA NESDIS",
+   "url": "https://www.nesdis.noaa.gov/news/legacy-orbit-noaa-decommissions-the-poes-satellite-constellation"
+  }
+ ]
+}

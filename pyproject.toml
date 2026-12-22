@@ -14,6 +14,7 @@ media = [
   "sherpa-onnx==2.0.4",
   "soundfile>=0.13",
 ]
+voice = ["qwen-tts", "torch"]
 
 [tool.setuptools]
 packages = ["channel"]

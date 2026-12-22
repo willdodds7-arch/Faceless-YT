@@ -31,7 +31,7 @@ def main(argv=None):
     commands = parser.add_subparsers(dest="command", required=True)
     check = commands.add_parser("check", help="validate one or more episodes")
     check.add_argument("folders", nargs="*", type=Path)
-    advance = commands.add_parser("advance", help="move an episode to its next status if it qualifies")
+    advance = commands.add_parser("advance", help="start a new episode, or move one to its next status, if it qualifies")
     advance.add_argument("folder", type=Path)
     skip = commands.add_parser("skip", help="abandon an episode")
     skip.add_argument("folder", type=Path)
@@ -81,6 +81,18 @@ def main(argv=None):
                 print(json.dumps(publish(args.folder, args.build, args.at, youtube), indent=2))
         except YouTubeError as exc:
             return _fail(getattr(args, "folder", "account"), [str(exc)])
+        return 0
+
+    state = args.folder / "state.json"
+    if args.command == "advance" and args.folder.is_dir() and not state.exists():
+        # A new episode. Its files must pass every check for a draft, or it does not start.
+        state.write_text(json.dumps({"episode": args.folder.name, "status": "drafted", "history": []}), encoding="utf-8")
+        _record(args.folder, "drafted", None)
+        errors = check_episode(args.folder)
+        if errors:
+            state.unlink()
+            return _fail(args.folder, errors)
+        print(f"{args.folder}: new > drafted")
         return 0
 
     errors = check_episode(args.folder)

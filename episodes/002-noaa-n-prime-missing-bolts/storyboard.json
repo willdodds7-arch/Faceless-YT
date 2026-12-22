@@ -1,0 +1,3926 @@
+{
+ "scenes": [
+  {
+   "id": "sc1",
+   "type": "sketch",
+   "line_ids": [
+    "l1"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1180,
+      "y": 956,
+      "s": 1.12,
+      "mood": 1
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 800,
+      "y": 958,
+      "who": "technician",
+      "gesture": "thumbsUp",
+      "at": "l1:small"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1560,
+      "y": 958,
+      "who": "engineer",
+      "gesture": "thumbsUp",
+      "at": "l1:crew"
+     },
+     {
+      "kind": "note",
+      "text": "6 September 2003",
+      "x": 1620,
+      "y": 150,
+      "at": "l1:saturday",
+      "size": 70,
+      "rot": 0.03
+     },
+     {
+      "kind": "note",
+      "text": "Sunnyvale, California",
+      "x": 1610,
+      "y": 290,
+      "at": "l1:california",
+      "size": 58,
+      "rot": -0.02
+     },
+     {
+      "kind": "prop",
+      "name": "sun",
+      "x": 900,
+      "y": 190,
+      "s": 0.8,
+      "at": "l1:beautifully"
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l1:small",
+       "gesture": "point"
+      },
+      {
+       "at": "l1:beautifully",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc2",
+   "type": "document",
+   "line_ids": [
+    "l2"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The mood in the room",
+    "label": "NOAA N-Prime Mishap Investigation Report, section 5.5.5",
+    "quote": "This was the smoothest this operation has ever gone.",
+    "highlight": "smoothest",
+    "highlight_at": "l2:smoothest",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l2:thats",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc3",
+   "type": "sketch",
+   "line_ids": [
+    "l3",
+    "l4"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 860,
+      "y": 956,
+      "s": 1.0,
+      "mood": 1,
+      "tilt_at": "l3",
+      "tilt_to": 13,
+      "tilt_dur": 1.4,
+      "slip_at": "l3:lying"
+     },
+     {
+      "kind": "stamp",
+      "text": "7:28 AM",
+      "x": 900,
+      "y": 190,
+      "at": "l3:728",
+      "size": 110,
+      "until": "l4"
+     },
+     {
+      "kind": "stamp",
+      "text": "$223 MILLION",
+      "x": 1400,
+      "y": 210,
+      "at": "l4:223",
+      "size": 100,
+      "rot": 0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "source": "NOAA N-Prime Mishap Investigation Report, sections 3 to 5",
+    "shake_at": "l3:floor",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l3:lying",
+       "gesture": "facepalm",
+       "brows": "worried"
+      },
+      {
+       "at": "l4",
+       "gesture": "dua"
+      },
+      {
+       "at": "l4:but",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc4",
+   "type": "sketch",
+   "line_ids": [
+    "l5",
+    "l6"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "boltplate",
+      "x": 420,
+      "y": 400,
+      "s": 1.25,
+      "fill": "all",
+      "out_at": "l5:none",
+      "out_dur": 0.9
+     },
+     {
+      "kind": "label",
+      "text": "24 bolts",
+      "x": 1040,
+      "y": 170,
+      "at": "l5:24",
+      "display": true,
+      "size": 84
+     },
+     {
+      "kind": "stamp",
+      "text": "NONE",
+      "x": 1040,
+      "y": 340,
+      "at": "l5:none",
+      "size": 130
+     },
+     {
+      "kind": "prop",
+      "name": "bolt",
+      "x": 900,
+      "y": 560,
+      "s": 1.3,
+      "at": "l6:bolts",
+      "bob": 5
+     },
+     {
+      "kind": "note",
+      "text": "in the way",
+      "x": 1140,
+      "y": 620,
+      "at": "l6:way",
+      "size": 76,
+      "rot": 0.03
+     }
+    ],
+    "heading": "What was missing",
+    "source": "NOAA N-Prime Mishap Investigation Report, sections 3 and 5.7",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l5:none",
+       "gesture": "shrug",
+       "brows": "worried"
+      },
+      {
+       "at": "l6",
+       "gesture": "think"
+      },
+      {
+       "at": "l6:thats",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc5",
+   "type": "sketch",
+   "line_ids": [
+    "l7"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 760,
+      "y": 958,
+      "who": "technician",
+      "gesture": "thumbsUp",
+      "at": "l7:trained"
+     },
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1030,
+      "y": 560,
+      "s": 0.8,
+      "lines": [
+       "cart ready"
+      ],
+      "title": "CHECKLIST",
+      "at": "l7:checklist"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1320,
+      "y": 958,
+      "who": "manager",
+      "gesture": "thumbsUp",
+      "at": "l7:supervisor"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1640,
+      "y": 958,
+      "who": "engineer",
+      "gesture": "think",
+      "at": "l7:inspector"
+     },
+     {
+      "kind": "stamp",
+      "text": "24 BOLTS?",
+      "x": 1200,
+      "y": 190,
+      "at": "l7:24",
+      "size": 120
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l7:not",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc6",
+   "type": "sketch",
+   "line_ids": [
+    "l8",
+    "l9",
+    "l10"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "house",
+      "x": 1240,
+      "y": 950,
+      "s": 1.15,
+      "at": "l8",
+      "dark": true
+     },
+     {
+      "kind": "prop",
+      "name": "phone",
+      "x": 830,
+      "y": 560,
+      "s": 0.8,
+      "ring": true,
+      "at": "l9:rang",
+      "until": "l10"
+     },
+     {
+      "kind": "note",
+      "text": "anything different?",
+      "x": 1300,
+      "y": 130,
+      "at": "l9:notice",
+      "size": 76,
+      "rot": -0.03,
+      "until": "l10"
+     },
+     {
+      "kind": "prop",
+      "name": "glass",
+      "x": 1200,
+      "y": 800,
+      "s": 1,
+      "at": "l9:good",
+      "bob": 10,
+      "until": "l10"
+     },
+     {
+      "kind": "stamp",
+      "text": "GONE SINCE TUESDAY",
+      "x": 1240,
+      "y": 200,
+      "at": "l10:tuesday",
+      "size": 88
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l8:spotted",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l9:good",
+       "gesture": "think"
+      },
+      {
+       "at": "l9:no",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l10",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc7",
+   "type": "archive_image",
+   "line_ids": [
+    "l11",
+    "l12"
+   ],
+   "asset_ids": [
+    "a9",
+    "a8",
+    "a10"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a9",
+      "caption": "the real NOAA N-Prime"
+     },
+     {
+      "asset": "a8",
+      "at": "l11:listened",
+      "caption": "in the clean room"
+     },
+     {
+      "asset": "a10",
+      "at": "l12",
+      "caption": "minding its own business"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l11:17000",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l12",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc8",
+   "type": "sketch",
+   "line_ids": [
+    "l13"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "satellite",
+      "x": 420,
+      "y": 780,
+      "s": 1.5,
+      "mood": 0.6
+     },
+     {
+      "kind": "circle",
+      "x": 560,
+      "y": 300,
+      "r": 90,
+      "tone": "alert",
+      "width": 11,
+      "at": "l13:instrument"
+     },
+     {
+      "kind": "label",
+      "text": "this instrument",
+      "x": 1000,
+      "y": 220,
+      "at": "l13:instrument",
+      "note": true,
+      "size": 66,
+      "lx": 790,
+      "ly": 230,
+      "tx": 660,
+      "ty": 280
+     },
+     {
+      "kind": "rect",
+      "x": 880,
+      "y": 470,
+      "w": 260,
+      "h": 22,
+      "fill": "steel",
+      "at": "l13:spacer"
+     },
+     {
+      "kind": "label",
+      "text": "one thin spacer",
+      "x": 1010,
+      "y": 560,
+      "at": "l13:spacer",
+      "note": true,
+      "size": 62
+     }
+    ],
+    "heading": "The job",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l13:thats",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc9",
+   "type": "sketch",
+   "line_ids": [
+    "l14"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1000,
+      "y": 956,
+      "s": 1.1,
+      "bolts": true,
+      "mood": 0.4,
+      "tilt_at": "l14:turnover",
+      "tilt_to": 90,
+      "tilt_dur": 1.6
+     },
+     {
+      "kind": "note",
+      "text": "a turnover cart",
+      "x": 1450,
+      "y": 220,
+      "at": "l14:turnover",
+      "size": 76,
+      "rot": 0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l14:tip",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l14:turnover",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc10",
+   "type": "cutaway",
+   "line_ids": [
+    "l15",
+    "l16"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Two joints",
+    "source": "Simplified drawing, not to scale",
+    "items": [
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 500,
+      "y": 960,
+      "s": 1.3,
+      "bolts": true,
+      "mood": 0.4,
+      "box": [
+       620,
+       4
+      ]
+     },
+     {
+      "kind": "line",
+      "x1": 120,
+      "y1": 962,
+      "x2": 880,
+      "y2": 962,
+      "width": 8
+     },
+     {
+      "kind": "line",
+      "x1": 499,
+      "y1": -140,
+      "x2": 501,
+      "y2": -140,
+      "width": 0.01
+     }
+    ],
+    "notes": [
+     {
+      "text": "1. Satellite to plate",
+      "at": "l15:satellite",
+      "tone": "blue"
+     },
+     {
+      "text": "2. Plate to cart",
+      "at": "l15:cart"
+     },
+     {
+      "text": "Not a cart. A tray.",
+      "big": true,
+      "tone": "alert",
+      "at": "l16:tray"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l16",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l16:tray",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc11",
+   "type": "sketch",
+   "line_ids": [
+    "l17"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 800,
+      "y": 958,
+      "who": "technician",
+      "gesture": "wave"
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1230,
+      "y": 956,
+      "s": 0.95,
+      "sat": false,
+      "bolts": true
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1650,
+      "y": 958,
+      "who": "electrician",
+      "gesture": "wave",
+      "at": "l17:two"
+     },
+     {
+      "kind": "note",
+      "text": "our cart",
+      "x": 820,
+      "y": 250,
+      "at": "l17:cart",
+      "size": 70,
+      "rot": -0.03
+     },
+     {
+      "kind": "note",
+      "text": "also our cart",
+      "x": 1600,
+      "y": 250,
+      "at": "l17:shared",
+      "size": 70,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.4.2",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l17:shared",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc12",
+   "type": "sketch",
+   "line_ids": [
+    "l18"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 900,
+      "y": 958,
+      "who": "wombat",
+      "gesture": "shrug",
+      "s": 1.05,
+      "at": "l18:wombat",
+      "mouth": "grin"
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "fryingpan",
+      "x": 1400,
+      "y": 800,
+      "s": 1.05,
+      "at": "l18:pan"
+     },
+     {
+      "kind": "note",
+      "text": "found in March",
+      "x": 1420,
+      "y": 250,
+      "at": "l18:march",
+      "size": 72,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l18:march",
+       "gesture": "facepalm"
+      },
+      {
+       "at": "l18:tomato",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc13",
+   "type": "sketch",
+   "line_ids": [
+    "l19",
+    "l20"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 870,
+      "y": 956,
+      "s": 0.85,
+      "sat": false,
+      "bolts": true,
+      "tag": true,
+      "until": "l20"
+     },
+     {
+      "kind": "note",
+      "text": "their cart",
+      "x": 870,
+      "y": 330,
+      "at": "l19:theirs",
+      "size": 66,
+      "until": "l20"
+     },
+     {
+      "kind": "prop",
+      "name": "redtag",
+      "x": 1400,
+      "y": 300,
+      "s": 2.3,
+      "at": "l19:tag",
+      "until": "l20"
+     },
+     {
+      "kind": "prop",
+      "name": "boltplate",
+      "x": 1230,
+      "y": 500,
+      "s": 1.35,
+      "fill": "all",
+      "out_at": "l20:take",
+      "out_dur": 2.2,
+      "at": "l20"
+     },
+     {
+      "kind": "stamp",
+      "text": "ALL 24 OUT",
+      "x": 1230,
+      "y": 500,
+      "at": "l20:24",
+      "size": 100
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.4.2",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l19:red",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l20",
+       "gesture": "point"
+      },
+      {
+       "at": "l20:24",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc14",
+   "type": "sketch",
+   "line_ids": [
+    "l21",
+    "l22"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1050,
+      "y": 956,
+      "s": 1.1,
+      "sat": false,
+      "tag": true
+     },
+     {
+      "kind": "circle",
+      "x": 905,
+      "y": 960,
+      "r": 120,
+      "tone": "alert",
+      "width": 11,
+      "at": "l21:red"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1580,
+      "y": 958,
+      "who": "electrician",
+      "gesture": "shrug",
+      "s": 1.05,
+      "at": "l21:somebody"
+     },
+     {
+      "kind": "note",
+      "text": "this one too?",
+      "x": 1480,
+      "y": 240,
+      "at": "l21:tag",
+      "size": 76,
+      "rot": 0.03,
+      "until": "l22"
+     },
+     {
+      "kind": "note",
+      "text": "easier to fix ours",
+      "x": 1450,
+      "y": 240,
+      "at": "l22:easier",
+      "size": 70,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.4.2",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l21:tag",
+       "gesture": "facepalm"
+      },
+      {
+       "at": "l22:fair",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc15",
+   "type": "comparison",
+   "line_ids": [
+    "l23"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "What they left behind",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.4.2. Simplified",
+    "left": {
+     "title": "How it looked",
+     "tone": "blue",
+     "caption": "plate on, ready to go",
+     "items": [
+      {
+       "kind": "prop",
+       "name": "cart",
+       "x": 500,
+       "y": 800,
+       "s": 1.1,
+       "sat": false
+      }
+     ]
+    },
+    "right": {
+     "title": "From above",
+     "tone": "alert",
+     "caption": "24 empty holes",
+     "at": "l23:bolts",
+     "items": [
+      {
+       "kind": "prop",
+       "name": "boltplate",
+       "x": 500,
+       "y": 480,
+       "s": 1.25,
+       "fill": "none"
+      }
+     ]
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l23:bolts",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l23:tray",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc16",
+   "type": "sketch",
+   "line_ids": [
+    "l24"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "boltbag",
+      "x": 300,
+      "y": 380,
+      "s": 1.35,
+      "at": "l24:bolts"
+     },
+     {
+      "kind": "note",
+      "text": "on the other cart?",
+      "x": 930,
+      "y": 220,
+      "at": "l24:other",
+      "size": 70,
+      "rot": -0.02
+     },
+     {
+      "kind": "note",
+      "text": "in the cupboard?",
+      "x": 980,
+      "y": 440,
+      "at": "l24:cupboard",
+      "size": 70,
+      "rot": 0.03
+     }
+    ],
+    "heading": "And the bolts?",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.4.2",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l24:other",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l24:cupboard",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc17",
+   "type": "document",
+   "line_ids": [
+    "l25"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The rule",
+    "label": "NOAA N-Prime Mishap Investigation Report, section 5.4.2",
+    "quote": "each user was required to verify or ensure the GSE configuration was appropriate for its own specific use each time it was used",
+    "highlight": "each time it was used",
+    "highlight_at": "l25:every",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l25:rule",
+       "gesture": "point"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc18",
+   "type": "statement",
+   "line_ids": [
+    "l26"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "Check.",
+    "size": 230,
+    "sub": "The whole thing rests on it.",
+    "sub_at": "l26:rests",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l26:but",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc19",
+   "type": "timeline",
+   "line_ids": [
+    "l27",
+    "l28"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "A job in a hurry",
+    "source": "NOAA N-Prime Mishap Investigation Report, sections 5.1 and 5.2",
+    "even": true,
+    "events": [
+     {
+      "pos": 1,
+      "date": "27 August",
+      "label": "Bolts taken out",
+      "at": "l27",
+      "tone": "alert"
+     },
+     {
+      "pos": 2,
+      "date": "Friday",
+      "label": "Some of the crew are told",
+      "at": "l28:friday",
+      "tone": "blue"
+     },
+     {
+      "pos": 3,
+      "date": "Saturday",
+      "label": "The new date",
+      "at": "l27:saturday",
+      "tone": "alert"
+     },
+     {
+      "pos": 4,
+      "date": "Next week",
+      "label": "The old plan",
+      "at": "l27:wednesday",
+      "tone": "blue"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l28",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l28:no",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc20",
+   "type": "sketch",
+   "line_ids": [
+    "l29"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1150,
+      "y": 958,
+      "who": "sharelle",
+      "gesture": "akimbo",
+      "s": 1.2,
+      "mouth": "flat"
+     },
+     {
+      "kind": "note",
+      "text": "no thanks",
+      "x": 1450,
+      "y": 260,
+      "at": "l29:no",
+      "size": 100,
+      "rot": 0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l29:usually",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc21",
+   "type": "sketch",
+   "line_ids": [
+    "l30",
+    "l31"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1000,
+      "y": 560,
+      "s": 1.35,
+      "title": "LAST TIME",
+      "lines": [
+       "cart ready",
+       "24 bolts in"
+      ],
+      "at": "l30:paperwork"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 780,
+      "y": 980,
+      "who": "engineer",
+      "gesture": "thumbsUp",
+      "s": 1.0,
+      "until": "l30:paperwork"
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1500,
+      "y": 956,
+      "s": 0.95,
+      "sat": false,
+      "at": "l30:cart"
+     },
+     {
+      "kind": "prop",
+      "name": "glass",
+      "x": 1130,
+      "y": 650,
+      "s": 1.2,
+      "at": "l31:right",
+      "bob": 8
+     },
+     {
+      "kind": "stamp",
+      "text": "TRUE. BACK THEN.",
+      "x": 1230,
+      "y": 180,
+      "at": "l31:last",
+      "size": 88
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, sections 3 and 5.4.1",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l30:paperwork",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l31",
+       "gesture": "think"
+      },
+      {
+       "at": "l31:last",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc22",
+   "type": "sketch",
+   "line_ids": [
+    "l32"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 760,
+      "y": 250,
+      "at": "l32:eight",
+      "s": 0.95
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 870,
+      "y": 250,
+      "at": "l32:eight",
+      "s": 0.95
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 980,
+      "y": 250,
+      "at": "l32:eight",
+      "s": 0.95
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1090,
+      "y": 250,
+      "at": "l32:eight",
+      "s": 0.95
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1200,
+      "y": 250,
+      "at": "l32:eight",
+      "s": 0.95
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1310,
+      "y": 250,
+      "at": "l32:eight",
+      "s": 0.95
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1420,
+      "y": 250,
+      "at": "l32:eight",
+      "s": 0.95
+     },
+     {
+      "kind": "prop",
+      "name": "tick",
+      "x": 1530,
+      "y": 250,
+      "at": "l32:eight",
+      "s": 0.95
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 900,
+      "y": 958,
+      "who": "engineer",
+      "gesture": "akimbo",
+      "s": 1.1
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1350,
+      "y": 958,
+      "who": "technician",
+      "gesture": "thumbsUp",
+      "s": 1.1,
+      "at": "l32:colleague",
+      "until": "l32:wasnt"
+     },
+     {
+      "kind": "stamp",
+      "text": "DAY OFF",
+      "x": 1360,
+      "y": 640,
+      "at": "l32:wasnt",
+      "size": 110
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.3.2",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l32:wasnt",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc23",
+   "type": "sketch",
+   "line_ids": [
+    "l33",
+    "l34"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "portaloo",
+      "x": 1180,
+      "y": 950,
+      "s": 1.15
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 780,
+      "y": 958,
+      "who": "darryl",
+      "gesture": "thumbsUp",
+      "s": 1.05,
+      "mouth": "grin",
+      "at": "l34:darryl"
+     },
+     {
+      "kind": "note",
+      "text": "the whole fleet",
+      "x": 1550,
+      "y": 280,
+      "at": "l34:one",
+      "size": 72,
+      "rot": 0.03
+     },
+     {
+      "kind": "prop",
+      "name": "strap",
+      "x": 1600,
+      "y": 800,
+      "s": 1.0,
+      "at": "l34:strap"
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "dua"
+      },
+      {
+       "at": "l34:well",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l34:my",
+       "gesture": "akimbo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc24",
+   "type": "sketch",
+   "line_ids": [
+    "l35",
+    "l36"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1230,
+      "y": 540,
+      "s": 1.6,
+      "title": "MY LIST",
+      "lines": [
+       "snags",
+       "straps",
+       "ice"
+      ],
+      "at": "l35:list"
+     },
+     {
+      "kind": "circle",
+      "x": 1240,
+      "y": 560,
+      "r": 170,
+      "tone": "gold",
+      "width": 10,
+      "at": "l35:tick",
+      "until": "l36"
+     },
+     {
+      "kind": "stamp",
+      "text": "LAST WEEK",
+      "x": 1300,
+      "y": 920,
+      "at": "l36:week",
+      "size": 140
+     }
+    ],
+    "full": true,
+    "backdrop": "desk",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l35:tick",
+       "gesture": "point"
+      },
+      {
+       "at": "l35:good",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l36",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc25",
+   "type": "sketch",
+   "line_ids": [
+    "l37",
+    "l38"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "trailer",
+      "x": 1350,
+      "y": 956,
+      "s": 1.0,
+      "roll": true,
+      "move": [
+       {
+        "at": "l38:roundabout",
+        "dx": -60,
+        "dy": 0,
+        "dur": 0.3
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "portaloo",
+      "x": 1340,
+      "y": 866,
+      "s": 0.85,
+      "engaged": true,
+      "move": [
+       {
+        "at": "l38:roundabout",
+        "dx": 230,
+        "dy": 130,
+        "rotate": 80,
+        "dur": 1.1,
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "car",
+      "x": 760,
+      "y": 905,
+      "s": 0.95
+     },
+     {
+      "kind": "note",
+      "text": "occupied",
+      "x": 1360,
+      "y": 250,
+      "at": "l37:popped",
+      "size": 72,
+      "rot": 0.03,
+      "until": "l38"
+     },
+     {
+      "kind": "note",
+      "text": "\"the smoothest sit I ever had\"",
+      "x": 1250,
+      "y": 230,
+      "at": "l38:smoothest",
+      "size": 66,
+      "rot": -0.02,
+      "until": "l38:roundabout"
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "shake_at": "l38:roundabout",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l37:didnt",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l38:smoothest",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l38:roundabout",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc26",
+   "type": "sketch",
+   "line_ids": [
+    "l39"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "portaloo",
+      "x": 760,
+      "y": 1060,
+      "s": 0.75,
+      "rot": 80
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1300,
+      "y": 958,
+      "who": "wombat",
+      "gesture": "wave",
+      "s": 1.35,
+      "mouth": "smile",
+      "at": "l39:stepped",
+      "style": {
+       "skin": "#4E8FD0",
+       "hair": "#2B5E96",
+       "shirt": "#3D7AB8",
+       "shorts": "#2F5D9B"
+      }
+     },
+     {
+      "kind": "note",
+      "text": "blue until Easter",
+      "x": 1500,
+      "y": 210,
+      "at": "l39:until",
+      "size": 80,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l39:blue",
+       "gesture": "dua"
+      },
+      {
+       "at": "l39:until",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc27",
+   "type": "sketch",
+   "line_ids": [
+    "l40",
+    "l41"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1000,
+      "y": 560,
+      "s": 1.35,
+      "title": "MY LIST",
+      "lines": [
+       "snags",
+       "straps",
+       "ice"
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "a very good list",
+      "x": 1480,
+      "y": 300,
+      "at": "l40:very",
+      "size": 72,
+      "rot": 0.03,
+      "until": "l41"
+     },
+     {
+      "kind": "stamp",
+      "text": "WRONG SATURDAY",
+      "x": 1130,
+      "y": 560,
+      "at": "l40:different",
+      "size": 100,
+      "until": "l41"
+     },
+     {
+      "kind": "note",
+      "text": "the bolts were in  ✓",
+      "x": 1500,
+      "y": 320,
+      "at": "l41:bolts",
+      "size": 62,
+      "rot": 0.02
+     },
+     {
+      "kind": "note",
+      "text": "they still are  ?",
+      "x": 1500,
+      "y": 520,
+      "at": "l41:cant",
+      "size": 62,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "desk",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l40:different",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l41",
+       "gesture": "point"
+      },
+      {
+       "at": "l41:cant",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc28",
+   "type": "sketch",
+   "line_ids": [
+    "l42",
+    "l43"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1320,
+      "y": 956,
+      "s": 0.95,
+      "sat": false
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 850,
+      "y": 958,
+      "who": "manager",
+      "gesture": "think",
+      "s": 1.15,
+      "look": 0.6,
+      "at": "l42:inspector"
+     },
+     {
+      "kind": "stamp",
+      "text": "6:42 AM",
+      "x": 900,
+      "y": 190,
+      "at": "l42:642",
+      "size": 90
+     },
+     {
+      "kind": "note",
+      "text": "already done",
+      "x": 1450,
+      "y": 250,
+      "at": "l43:done",
+      "size": 66,
+      "rot": 0.02,
+      "until": "l43:stamped"
+     },
+     {
+      "kind": "stamp",
+      "text": "INSPECTED",
+      "x": 1410,
+      "y": 330,
+      "at": "l43:stamped",
+      "size": 130
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.3.3",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l43:stop",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l43:stamped",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc29",
+   "type": "sketch",
+   "line_ids": [
+    "l44"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "papers",
+      "x": 420,
+      "y": 740,
+      "n": 44,
+      "dur": 4
+     },
+     {
+      "kind": "stamp",
+      "text": "STAMPED",
+      "x": 420,
+      "y": 270,
+      "at": "l44:stamping",
+      "size": 80
+     },
+     {
+      "kind": "stamp",
+      "text": "STAMPED",
+      "x": 700,
+      "y": 420,
+      "at": "l44:common",
+      "size": 80,
+      "rot": 0.08
+     },
+     {
+      "kind": "stamp",
+      "text": "STAMPED",
+      "x": 980,
+      "y": 300,
+      "at": "l44:already",
+      "size": 80,
+      "rot": -0.1
+     },
+     {
+      "kind": "note",
+      "text": "written up. again.",
+      "x": 1000,
+      "y": 650,
+      "at": "l44:kept",
+      "size": 66
+     }
+    ],
+    "heading": "Not a one-off",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.3.3",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l44:kept",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc30",
+   "type": "sketch",
+   "line_ids": [
+    "l45",
+    "l46"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "sheet",
+      "x": 420,
+      "y": 390,
+      "s": 1.75
+     },
+     {
+      "kind": "note",
+      "text": "safety not notified",
+      "x": 660,
+      "y": 250,
+      "at": "l45:margin",
+      "size": 74,
+      "rot": -0.05
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1160,
+      "y": 800,
+      "who": "engineer",
+      "gesture": "shrug",
+      "at": "l46"
+     },
+     {
+      "kind": "stamp",
+      "text": "ON THE RECORD",
+      "x": 560,
+      "y": 560,
+      "at": "l46:documented",
+      "size": 78
+     }
+    ],
+    "heading": "The safety engineer",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.3.3",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l45:nobody",
+       "gesture": "shrug"
+      },
+      {
+       "at": "l46",
+       "gesture": "clap"
+      },
+      {
+       "at": "l46:pen",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc31",
+   "type": "sketch",
+   "line_ids": [
+    "l47"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "phone",
+      "x": 900,
+      "y": 420,
+      "s": 1.15,
+      "ring": true
+     },
+     {
+      "kind": "note",
+      "text": "yep, go ahead",
+      "x": 1330,
+      "y": 250,
+      "at": "l47:yep",
+      "size": 80,
+      "rot": 0.03
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1250,
+      "y": 956,
+      "s": 0.7,
+      "tilt_at": 0,
+      "tilt_to": 13,
+      "tilt_dur": 0.01,
+      "slip_at": "l47:satellite",
+      "mood": -1,
+      "at": "l47:got"
+     },
+     {
+      "kind": "stamp",
+      "text": "8:25 AM",
+      "x": 870,
+      "y": 690,
+      "at": "l47:825",
+      "size": 90
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.3.3",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l47:825",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc32",
+   "type": "sketch",
+   "line_ids": [
+    "l48"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "phone",
+      "x": 880,
+      "y": 420,
+      "s": 1.0,
+      "ring": true,
+      "at": "l48:darryl",
+      "until": "l48:thats"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1500,
+      "y": 958,
+      "who": "darryl",
+      "gesture": "thumbsUp",
+      "s": 1.15,
+      "mouth": "grin",
+      "at": "l48:mate"
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "caravan",
+      "x": 1000,
+      "y": 950,
+      "s": 0.95,
+      "at": "l48:thats"
+     },
+     {
+      "kind": "note",
+      "text": "sorted",
+      "x": 1000,
+      "y": 480,
+      "at": "l48:caravan",
+      "size": 84,
+      "rot": -0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l48:yep",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l48:thats",
+       "gesture": "facepalm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc33",
+   "type": "sketch",
+   "line_ids": [
+    "l49"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 760,
+      "y": 958,
+      "who": "engineer",
+      "gesture": "shrug",
+      "at": "l49:four",
+      "style": {
+       "glasses": "none"
+      }
+     },
+     {
+      "kind": "prop",
+      "name": "cross",
+      "x": 760,
+      "y": 330,
+      "s": 1.0,
+      "at": "l49:not"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 990,
+      "y": 958,
+      "who": "manager",
+      "gesture": "shrug",
+      "at": "l49:people",
+      "style": {
+       "glasses": "none"
+      }
+     },
+     {
+      "kind": "prop",
+      "name": "cross",
+      "x": 990,
+      "y": 330,
+      "s": 1.0,
+      "at": "l49:not"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1220,
+      "y": 958,
+      "who": "technician",
+      "gesture": "shrug",
+      "at": "l49:job",
+      "style": {
+       "glasses": "none"
+      }
+     },
+     {
+      "kind": "prop",
+      "name": "cross",
+      "x": 1220,
+      "y": 330,
+      "s": 1.0,
+      "at": "l49:not"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 1450,
+      "y": 958,
+      "who": "pilot",
+      "gesture": "shrug",
+      "at": "l49:look",
+      "style": {
+       "glasses": "none"
+      }
+     },
+     {
+      "kind": "prop",
+      "name": "cross",
+      "x": 1450,
+      "y": 330,
+      "s": 1.0,
+      "at": "l49:not"
+     },
+     {
+      "kind": "stamp",
+      "text": "NOBODY LOOKED",
+      "x": 1180,
+      "y": 180,
+      "at": "l49:looked",
+      "size": 110
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l49:not",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc34",
+   "type": "archive_image",
+   "line_ids": [
+    "l50"
+   ],
+   "asset_ids": [
+    "a7",
+    "a3"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a7",
+      "caption": "the same satellite, five years later"
+     },
+     {
+      "asset": "a3",
+      "at": "l50:surely",
+      "caption": "inches away"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l50:well",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc35",
+   "type": "sketch",
+   "line_ids": [
+    "l51",
+    "l52"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "boltplate",
+      "x": 440,
+      "y": 400,
+      "s": 1.3,
+      "fill": "all",
+      "out_at": "l51:straight",
+      "out_dur": 0.5,
+      "wipe_at": "l51:straight",
+      "wipe_dur": 5
+     },
+     {
+      "kind": "label",
+      "text": "24 bolt heads",
+      "x": 1060,
+      "y": 200,
+      "at": "l51:heads",
+      "note": true,
+      "size": 64,
+      "until": "l51:straight"
+     },
+     {
+      "kind": "stamp",
+      "text": "NO BUMPS",
+      "x": 1060,
+      "y": 300,
+      "at": "l51:holes",
+      "size": 92
+     },
+     {
+      "kind": "note",
+      "text": "ooh, lovely",
+      "x": 1080,
+      "y": 520,
+      "at": "l52:ooh",
+      "size": 90,
+      "rot": 0.04
+     }
+    ],
+    "heading": "The wipe",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.5. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l51:straight",
+       "gesture": "facepalm",
+       "brows": "worried"
+      },
+      {
+       "at": "l52",
+       "gesture": "dua"
+      },
+      {
+       "at": "l52:ooh",
+       "gesture": "clap"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc36",
+   "type": "sketch",
+   "line_ids": [
+    "l53",
+    "l54"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 900,
+      "y": 958,
+      "who": "manager",
+      "gesture": "point",
+      "s": 1.2,
+      "mouth": "talk",
+      "look": 0.6
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1430,
+      "y": 956,
+      "s": 0.95,
+      "sat": false
+     },
+     {
+      "kind": "note",
+      "text": "there are empty bolt holes",
+      "x": 1230,
+      "y": 170,
+      "at": "l53:empty",
+      "size": 76,
+      "rot": -0.02
+     },
+     {
+      "kind": "stamp",
+      "text": "NOTED. IGNORED.",
+      "x": 1440,
+      "y": 400,
+      "at": "l54:dismissed",
+      "size": 88
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.3.2",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l53:said",
+       "gesture": "point"
+      },
+      {
+       "at": "l54",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc37",
+   "type": "sketch",
+   "line_ids": [
+    "l55",
+    "l56"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "boltplate",
+      "x": 330,
+      "y": 380,
+      "s": 1.05,
+      "n": 88,
+      "r": 235,
+      "fill": "half",
+      "fillTone": "#D8B24A",
+      "at": "l55:88"
+     },
+     {
+      "kind": "prop",
+      "name": "boltplate",
+      "x": 1010,
+      "y": 380,
+      "s": 1.05,
+      "fill": "none",
+      "at": "l56"
+     },
+     {
+      "kind": "label",
+      "text": "88 holes, half on purpose",
+      "x": 330,
+      "y": 745,
+      "at": "l55:half",
+      "note": true,
+      "size": 56,
+      "w": 640
+     },
+     {
+      "kind": "label",
+      "text": "24 holes, all of them wrong",
+      "x": 1010,
+      "y": 745,
+      "at": "l56:holes",
+      "note": true,
+      "size": 56,
+      "w": 640
+     }
+    ],
+    "heading": "Two sets of holes",
+    "source": "NOAA N-Prime Mishap Investigation Report, sections 5.1 and 5.3.2. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l55:every",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l56",
+       "gesture": "think"
+      },
+      {
+       "at": "l56:same",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc38",
+   "type": "statement",
+   "line_ids": [
+    "l57"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "An empty hole did not look like a problem.",
+    "sub": "It looked like Tuesday.",
+    "sub_at": "l57:tuesday",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l57:tuesday",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc39",
+   "type": "document",
+   "line_ids": [
+    "l58"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "What people told the board",
+    "label": "NOAA N-Prime Mishap Investigation Report, section 7",
+    "quote": "Merely having an uncomfortable feeling about the pending operation was not an acceptable reason for speaking up.",
+    "highlight": "uncomfortable feeling",
+    "highlight_at": "l58:uncomfortable",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l58:uncomfortable",
+       "gesture": "akimbo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc40",
+   "type": "sketch",
+   "line_ids": [
+    "l59"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "clock",
+      "x": 1220,
+      "y": 520,
+      "s": 2.1,
+      "rate": 0.25
+     },
+     {
+      "kind": "note",
+      "text": "uncomfortable since 1994",
+      "x": 1240,
+      "y": 890,
+      "at": "l59:1994",
+      "size": 72,
+      "rot": -0.02
+     },
+     {
+      "kind": "label",
+      "text": "fine",
+      "x": 980,
+      "y": 270,
+      "note": true,
+      "size": 54
+     },
+     {
+      "kind": "label",
+      "text": "not fine",
+      "x": 1500,
+      "y": 270,
+      "note": true,
+      "size": 54
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l59:1994",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc41",
+   "type": "sketch",
+   "line_ids": [
+    "l60"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "satellite",
+      "x": 1230,
+      "y": 300,
+      "s": 1.0,
+      "mood": 1,
+      "until": "l60:joint",
+      "move": [
+       {
+        "at": "l60",
+        "dx": 0,
+        "dy": 370,
+        "dur": 1.8
+       }
+      ]
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1230,
+      "y": 956,
+      "s": 1.0,
+      "sat": false,
+      "until": "l60:joint"
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1230,
+      "y": 956,
+      "s": 1.0,
+      "mood": 1,
+      "at": "l60:joint",
+      "pop": false
+     },
+     {
+      "kind": "stamp",
+      "text": "THIS JOINT: PERFECT",
+      "x": 1230,
+      "y": 160,
+      "at": "l60:perfect",
+      "size": 84
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.5. Simplified",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l60:perfect",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l60:turned",
+       "gesture": "point"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc42",
+   "type": "sketch",
+   "line_ids": [
+    "l61"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "lazysusan",
+      "x": 690,
+      "y": 480,
+      "s": 1.55,
+      "at": "l61:lazy"
+     },
+     {
+      "kind": "note",
+      "text": "held on by: being heavy",
+      "x": 690,
+      "y": 730,
+      "at": "l61:friction",
+      "size": 64
+     }
+    ],
+    "heading": "The board's own comparison",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.5",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "shrug"
+      },
+      {
+       "at": "l61:lazy",
+       "gesture": "point"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc43",
+   "type": "sketch",
+   "line_ids": [
+    "l62"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 1200,
+      "y": 956,
+      "s": 1.1,
+      "mood": 1
+     },
+     {
+      "kind": "note",
+      "text": "it sat  ✓",
+      "x": 1560,
+      "y": 230,
+      "at": "l62:sat",
+      "size": 66
+     },
+     {
+      "kind": "note",
+      "text": "it spun  ✓",
+      "x": 1580,
+      "y": 370,
+      "at": "l62:spun",
+      "size": 66
+     },
+     {
+      "kind": "stamp",
+      "text": "JUST HEAVY",
+      "x": 1590,
+      "y": 640,
+      "at": "l62:heavy",
+      "size": 90
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l62:heavy",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc44",
+   "type": "sketch",
+   "line_ids": [
+    "l63",
+    "l64",
+    "l65"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 860,
+      "y": 956,
+      "s": 1.0,
+      "mood": 0.2,
+      "tilt_at": "l64",
+      "tilt_to": 13,
+      "tilt_dur": 8.6,
+      "slip_at": "l65:let"
+     },
+     {
+      "kind": "arrow",
+      "x1": 1500,
+      "y1": 210,
+      "x2": 1500,
+      "y2": 520,
+      "tone": "blue",
+      "width": 18,
+      "head": 52,
+      "at": "l64:pushing",
+      "until": "l65"
+     },
+     {
+      "kind": "arrow",
+      "x1": 1500,
+      "y1": 520,
+      "x2": 1720,
+      "y2": 520,
+      "tone": "alert",
+      "width": 18,
+      "head": 52,
+      "at": "l64:sideways",
+      "until": "l65"
+     },
+     {
+      "kind": "note",
+      "text": "45 to 60 minutes, all the way",
+      "x": 1450,
+      "y": 150,
+      "at": "l63:hour",
+      "size": 60,
+      "until": "l64:pushing"
+     },
+     {
+      "kind": "stamp",
+      "text": "13 DEGREES",
+      "x": 1500,
+      "y": 230,
+      "at": "l65:13",
+      "size": 100
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "source": "NOAA N-Prime Mishap Investigation Report, sections 5 and 5.5. Simplified",
+    "shake_at": "l65:slid",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l64:five",
+       "gesture": null,
+       "brows": "worried"
+      },
+      {
+       "at": "l64:every",
+       "gesture": "think",
+       "brows": "worried"
+      },
+      {
+       "at": "l65:let",
+       "gesture": "facepalm",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc45",
+   "type": "sketch",
+   "line_ids": [
+    "l66"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "satellite",
+      "x": 1500,
+      "y": 905,
+      "s": 1.12,
+      "rot": 90,
+      "mood": -1
+     },
+     {
+      "kind": "prop",
+      "name": "cart",
+      "x": 900,
+      "y": 956,
+      "s": 1.1,
+      "sat": false
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 700,
+      "y": 958,
+      "who": "engineer",
+      "gesture": "think",
+      "brows": "worried",
+      "mouth": "flat",
+      "s": 0.95
+     },
+     {
+      "kind": "note",
+      "text": "...",
+      "x": 1300,
+      "y": 300,
+      "size": 130
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": null,
+       "brows": "worried"
+      },
+      {
+       "at": "l66:quiet",
+       "gesture": "shrug",
+       "brows": "worried"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc46",
+   "type": "sketch",
+   "line_ids": [
+    "l67"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 170,
+      "y": 250,
+      "s": 0.62,
+      "lines": [
+       "cart ready"
+      ],
+      "title": "PAPER",
+      "at": "l67:paperwork"
+     },
+     {
+      "kind": "stamp",
+      "text": "STAMP",
+      "x": 500,
+      "y": 240,
+      "at": "l67:stamp",
+      "size": 76
+     },
+     {
+      "kind": "prop",
+      "name": "boltplate",
+      "x": 850,
+      "y": 250,
+      "s": 0.62,
+      "fill": "none",
+      "wipe_at": "l67:cloth",
+      "wipe_dur": 6,
+      "at": "l67:cloth"
+     },
+     {
+      "kind": "note",
+      "text": "\"empty holes\"",
+      "x": 1200,
+      "y": 250,
+      "at": "l67:comment",
+      "size": 54,
+      "rot": 0.03
+     },
+     {
+      "kind": "note",
+      "text": "\"the smoothest ever\"",
+      "x": 400,
+      "y": 530,
+      "at": "l67:lift",
+      "size": 62,
+      "rot": -0.02
+     },
+     {
+      "kind": "label",
+      "text": "something not being there",
+      "x": 850,
+      "y": 690,
+      "at": "l67:something",
+      "note": true,
+      "size": 74,
+      "w": 900,
+      "tone": "alert"
+     }
+    ],
+    "heading": "The cart kept telling them",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l67:quietest",
+       "gesture": "think"
+      },
+      {
+       "at": "l67:something",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc47",
+   "type": "statement",
+   "line_ids": [
+    "l68"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "A missing thing does not look like anything.",
+    "size": 110,
+    "sub": "Unless something shows you what was meant to be there.",
+    "sub_at": "l68:unless",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l68:missing",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc48",
+   "type": "sketch",
+   "line_ids": [
+    "l69",
+    "l70"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "shadowboard",
+      "x": 1300,
+      "y": 420,
+      "s": 1.05,
+      "gone_at": "l70:gone"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 800,
+      "y": 1010,
+      "who": "glenn",
+      "gesture": "thumbsUp",
+      "s": 1.0,
+      "mouth": "smile"
+     },
+     {
+      "kind": "circle",
+      "x": 1016,
+      "y": 390,
+      "r": 190,
+      "tone": "alert",
+      "width": 11,
+      "at": "l70:hammer"
+     },
+     {
+      "kind": "note",
+      "text": "hello",
+      "x": 1010,
+      "y": 820,
+      "at": "l70:looking",
+      "size": 84,
+      "rot": -0.04
+     }
+    ],
+    "full": true,
+    "backdrop": "kraft",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l69:outline",
+       "gesture": "pointUp"
+      },
+      {
+       "at": "l70:looking",
+       "gesture": "dua"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc49",
+   "type": "sketch",
+   "line_ids": [
+    "l71"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "drawer",
+      "x": 1220,
+      "y": 560,
+      "s": 1.35
+     },
+     {
+      "kind": "note",
+      "text": "fully organised",
+      "x": 1230,
+      "y": 200,
+      "at": "l71:drawer",
+      "size": 76,
+      "rot": -0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "akimbo"
+      },
+      {
+       "at": "l71:between",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc50",
+   "type": "sketch",
+   "line_ids": [
+    "l72"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "boltplate",
+      "x": 400,
+      "y": 400,
+      "s": 1.25,
+      "fill": "none",
+      "ring_at": "l72:ring"
+     },
+     {
+      "kind": "prop",
+      "name": "boltbag",
+      "x": 1050,
+      "y": 360,
+      "s": 1.35,
+      "at": "l72:bag"
+     },
+     {
+      "kind": "note",
+      "text": "trip over me",
+      "x": 1060,
+      "y": 650,
+      "at": "l72:trip",
+      "size": 72,
+      "rot": 0.03
+     }
+    ],
+    "heading": "Make nothing look like something",
+    "source": "Load Path suggestion, not from the report",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l72:bag",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l72:make",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc51",
+   "type": "sketch",
+   "line_ids": [
+    "l73"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1000,
+      "y": 540,
+      "s": 1.45,
+      "title": "CART",
+      "lines": [
+       "24 bolts in"
+      ],
+      "at": "l73:tick"
+     },
+     {
+      "kind": "note",
+      "text": "looked at: a piece of paper",
+      "x": 1420,
+      "y": 620,
+      "at": "l73:piece",
+      "size": 64,
+      "rot": -0.03
+     },
+     {
+      "kind": "stamp",
+      "text": "PAPER: CHECKED",
+      "x": 1230,
+      "y": 820,
+      "at": "l73:youve",
+      "size": 84
+     }
+    ],
+    "full": true,
+    "backdrop": "desk",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l73:then",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc52",
+   "type": "document",
+   "line_ids": [
+    "l74"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "The recommendation",
+    "label": "NOAA N-Prime Mishap Investigation Report, section 9",
+    "quote": "there is no such thing as a routine operation from the safety perspective",
+    "highlight": "no such thing",
+    "highlight_at": "l74:no",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l74:routine",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc53",
+   "type": "archive_image",
+   "line_ids": [
+    "l75"
+   ],
+   "asset_ids": [
+    "a6",
+    "a1"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a6",
+      "caption": "rebuilt, and wrapped up warm"
+     },
+     {
+      "asset": "a1",
+      "at": "l75:217",
+      "caption": "being tilted again, with everyone watching"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l75:bolts",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc54",
+   "type": "archive_image",
+   "line_ids": [
+    "l76"
+   ],
+   "asset_ids": [
+    "a4",
+    "a5"
+   ],
+   "data": {
+    "shots": [
+     {
+      "asset": "a4",
+      "caption": "going into the rocket"
+     },
+     {
+      "asset": "a5",
+      "at": "l76:222",
+      "from": 10,
+      "dur": 5,
+      "caption": "6 February 2009",
+      "crop": [
+       0.14,
+       0.12,
+       0.86,
+       1
+      ]
+     },
+     {
+      "asset": "a5",
+      "at": "l76:orbit",
+      "from": 30,
+      "dur": 6,
+      "caption": "NASA animation",
+      "crop": [
+       0.14,
+       0.2,
+       0.86,
+       1
+      ]
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l76:correct",
+       "gesture": "cheer"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc55",
+   "type": "timeline",
+   "line_ids": [
+    "l77",
+    "l78"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Not bad for a dropped satellite",
+    "source": "NOAA; NASA",
+    "events": [
+     {
+      "pos": 2003.7,
+      "date": "2003",
+      "label": "Falls on the floor",
+      "tone": "alert",
+      "at": "l77"
+     },
+     {
+      "pos": 2009.1,
+      "date": "2009",
+      "label": "Launch",
+      "tone": "blue",
+      "at": "l77:five"
+     },
+     {
+      "pos": 2014.1,
+      "date": "2014",
+      "label": "Designed to last until",
+      "at": "l77:years"
+     },
+     {
+      "pos": 2025.6,
+      "date": "Aug 2025",
+      "label": "Retired",
+      "tone": "blue",
+      "at": "l77:august"
+     }
+    ],
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l77:sixteen",
+       "gesture": "thumbsUp"
+      },
+      {
+       "at": "l78",
+       "gesture": "shrug"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc56",
+   "type": "sketch",
+   "line_ids": [
+    "l79"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "portaloo",
+      "x": 900,
+      "y": 1010,
+      "s": 0.8,
+      "rot": 78
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "sun",
+      "x": 1500,
+      "y": 300,
+      "s": 1.6,
+      "at": "l79:hope"
+     },
+     {
+      "kind": "note",
+      "text": "best years: pending",
+      "x": 1450,
+      "y": 640,
+      "at": "l79:best",
+      "size": 72,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "sky",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "think"
+      },
+      {
+       "at": "l79:best",
+       "gesture": "cheer"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc57",
+   "type": "comparison",
+   "line_ids": [
+    "l80"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Next time every box is ticked",
+    "left": {
+     "title": "Ask",
+     "tone": "blue",
+     "value": "When?",
+     "caption": "And who was looking?",
+     "at": "l80:ask"
+    },
+    "right": {
+     "title": "Then ask",
+     "tone": "alert",
+     "value": "At what?",
+     "caption": "The thing, or the paper?",
+     "at": "l80:looking"
+    },
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l80:when",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc58",
+   "type": "sketch",
+   "line_ids": [
+    "l81",
+    "l82"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "shadowboard",
+      "x": 1250,
+      "y": 430,
+      "s": 1.12,
+      "mug": true,
+      "mug_at": "l82:yours"
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 760,
+      "y": 1010,
+      "who": "glenn",
+      "gesture": "shrug",
+      "s": 1.0,
+      "mouth": "smile"
+     },
+     {
+      "kind": "circle",
+      "x": 1645,
+      "y": 620,
+      "r": 130,
+      "tone": "gold",
+      "width": 11,
+      "at": "l81:mug",
+      "until": "l82:yours"
+     },
+     {
+      "kind": "note",
+      "text": "that's yours, mate",
+      "x": 1250,
+      "y": 880,
+      "at": "l82:yours",
+      "size": 80,
+      "rot": -0.02
+     }
+    ],
+    "full": true,
+    "backdrop": "evening",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "point"
+      },
+      {
+       "at": "l81:mug",
+       "gesture": "think"
+      },
+      {
+       "at": "l82:yours",
+       "gesture": "dua"
+      },
+      {
+       "at": "l82:noticed",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc59",
+   "type": "sketch",
+   "line_ids": [
+    "l83"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "label",
+      "text": "LOAD PATH",
+      "x": 1240,
+      "y": 330,
+      "display": true,
+      "size": 170,
+      "w": 1300
+     },
+     {
+      "kind": "line",
+      "x1": 760,
+      "y1": 440,
+      "x2": 1720,
+      "y2": 430,
+      "tone": "alert",
+      "width": 16,
+      "at": 0.4
+     },
+     {
+      "kind": "note",
+      "text": "Tommy is made up. The satellite is not.",
+      "x": 1240,
+      "y": 570,
+      "at": "l83:tommy",
+      "size": 60
+     },
+     {
+      "kind": "note",
+      "text": "sources in the description",
+      "x": 1240,
+      "y": 710,
+      "at": "l83:load",
+      "size": 60
+     },
+     {
+      "kind": "prop",
+      "name": "checklist",
+      "x": 1240,
+      "y": 1130,
+      "s": 0.75,
+      "title": "FEELINGS",
+      "lines": [],
+      "at": "l83:write"
+     }
+    ],
+    "full": true,
+    "backdrop": "desert",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l83:uncomfortable",
+       "gesture": "point"
+      },
+      {
+       "at": "l83:somebody",
+       "gesture": "pointUp"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

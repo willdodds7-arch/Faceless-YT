@@ -15,6 +15,8 @@ from channel.words import align, fill_gaps, normalise
     ("5.7 seconds", "five point seven seconds"),
     ("It’s an O-ring", "its an o ring"),
     ("it brakes hard", "it breaks hard"),
+    ("G'day. It's early", "J Day, it's early"),
+    ("G'day", "Gidday"),
 ])
 def test_spoken_forms_agree(written, heard):
     assert normalise(written) == normalise(heard)

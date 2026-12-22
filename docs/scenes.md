@@ -38,7 +38,7 @@ Tommy stands beside every scene and moves his mouth with the voice. `host: false
 
 `rect` (x, y, w, h, r), `circle` (x, y, r), `line` (x1, y1, x2, y2), `path` (d), `arrow` (x1, y1, x2, y2, head), `spring` (x1, y1, x2, y2, turns, coil, squeeze), `label` (x, y, text, w, size; `lx`, `ly`, `tx`, `ty` draw a pointer), `note` (a taped scrap of paper: x, y, text, size, rot), `stamp` (x, y, text, size), `photo` (asset, x, y, w, caption), `clip` (footage on the television: asset, from, dur, x, y, w, caption), and `prop` (name, x, y, s, rot, and its own options).
 
-Props and the people in Tommy's stories are drawn in `scenes/props.js`, where each has a comment on its options. Add new ones there.
+Props and the people in Tommy's stories are drawn in `scenes/props.js`, `scenes/props-2.js` and `scenes/props-3.js`, where each has a comment on its options. Add new ones there.
 
 All take `tone`, `fill`, `width`, `dashed`, `at`, `until`, `bob`, `spin`, and `move`: a list of `{at, dx, dy, rotate, dur or to_at, ease}` around `pivot`.
 
