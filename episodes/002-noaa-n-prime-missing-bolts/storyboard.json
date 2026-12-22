@@ -1209,7 +1209,7 @@
      {
       "pos": 1,
       "date": "27 August",
-      "label": "Bolts taken out",
+      "label": "Work on the cart begins",
       "at": "l27",
       "tone": "alert"
      },
@@ -2440,12 +2440,24 @@
     "shots": [
      {
       "asset": "a7",
-      "caption": "the same satellite, five years later"
+      "caption": "the same satellite, five years later",
+      "crop": [
+       0.24,
+       0,
+       1,
+       1
+      ]
      },
      {
       "asset": "a3",
       "at": "l50:surely",
-      "caption": "inches away"
+      "caption": "inches away",
+      "crop": [
+       0.22,
+       0.35,
+       0.72,
+       0.73
+      ]
      }
     ],
     "host": {
@@ -3546,7 +3558,13 @@
      {
       "asset": "a1",
       "at": "l75:217",
-      "caption": "being tilted again, with everyone watching"
+      "caption": "being tilted again",
+      "crop": [
+       0,
+       0,
+       1,
+       0.72
+      ]
      }
     ],
     "host": {
@@ -3577,7 +3595,13 @@
     "shots": [
      {
       "asset": "a4",
-      "caption": "going into the rocket"
+      "caption": "the nose cone going on",
+      "crop": [
+       0.14,
+       0,
+       0.84,
+       0.8
+      ]
      },
      {
       "asset": "a5",
@@ -3588,20 +3612,20 @@
       "crop": [
        0.14,
        0.12,
-       0.86,
+       0.72,
        1
       ]
      },
      {
       "asset": "a5",
       "at": "l76:orbit",
-      "from": 30,
+      "from": 33.2,
       "dur": 6,
       "caption": "NASA animation",
       "crop": [
        0.14,
-       0.2,
-       0.86,
+       0.12,
+       0.72,
        1
       ]
      }

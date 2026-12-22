@@ -1090,7 +1090,7 @@
    "asset_ids": [],
    "data": {
     "heading": "How often the thrusters fired",
-    "source": "MCO Mishap Investigation Board Phase I Report, page 17",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 6",
     "bars": [
      {
       "label": "Expected",
@@ -1627,7 +1627,7 @@
     ],
     "full": true,
     "backdrop": "kraft",
-    "source": "MCO Mishap Investigation Board Phase I Report, page 13",
+    "source": "MCO Mishap Investigation Board Phase I Report, pages 17 and 18",
     "host": {
      "do": [
       {
@@ -1731,7 +1731,7 @@
     ],
     "full": true,
     "backdrop": "kraft",
-    "source": "MCO Mishap Investigation Board Phase I Report, page 13",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 18",
     "host": {
      "do": [
       {
@@ -1756,7 +1756,7 @@
    "asset_ids": [],
    "data": {
     "heading": "When they knew something was off",
-    "source": "MCO Mishap Investigation Board Phase I Report, page 13",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 18",
     "even": true,
     "events": [
      {
@@ -1918,7 +1918,7 @@
      }
     ],
     "heading": "The blind spot",
-    "source": "MCO Mishap Investigation Board Phase I Report, pages 13 and 18. Simplified",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 18. Simplified",
     "host": {
      "do": [
       {
@@ -2787,7 +2787,7 @@
    "asset_ids": [],
    "data": {
     "heading": "Two questions",
-    "source": "IEEE Spectrum",
+    "source": "IEEE Spectrum, paraphrased",
     "left": {
      "title": "What they were asked",
      "tone": "alert",
@@ -3003,7 +3003,7 @@
      }
     ],
     "heading": "Where the worries went",
-    "source": "MCO Mishap Investigation Board Phase I Report, page 18",
+    "source": "MCO Mishap Investigation Board Phase I Report, page 22",
     "host": {
      "do": [
       {
@@ -3543,7 +3543,7 @@
   },
   {
    "id": "sc48",
-   "type": "archive_image",
+   "type": "sketch",
    "line_ids": [
     "l68"
    ],
@@ -3552,17 +3552,37 @@
     "a8"
    ],
    "data": {
-    "shots": [
+    "items": [
      {
+      "kind": "photo",
       "asset": "a7",
-      "caption": "Mars, taken by the orbiter itself on the way in"
+      "x": 960,
+      "y": 330,
+      "w": 440,
+      "caption": "Mars, by the orbiter itself"
      },
      {
+      "kind": "photo",
       "asset": "a8",
+      "x": 1470,
+      "y": 620,
+      "w": 640,
       "at": "l68:weather",
-      "caption": "the weather in question"
+      "caption": "Mars, seen by Hubble"
+     },
+     {
+      "kind": "note",
+      "text": "tiny, but its own",
+      "x": 960,
+      "y": 680,
+      "at": "l68:first",
+      "size": 64,
+      "rot": -0.03,
+      "until": "l68:weather"
      }
     ],
+    "full": true,
+    "backdrop": "kraft",
     "host": {
      "do": [
       {

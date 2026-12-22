@@ -115,7 +115,7 @@
     "shots": [
      {
       "asset": "a1",
-      "caption": "Hubble leaving the shuttle, April 1990"
+      "caption": "Hubble on the shuttle's arm, April 1990"
      }
     ],
     "host": {
@@ -242,7 +242,7 @@
     ],
     "full": true,
     "backdrop": "kraft",
-    "source": "Servicing mission history, NASA SP-4219, page 370",
+    "source": "Servicing mission history, NASA SP-4219, page 373",
     "host": {
      "do": [
       {
@@ -307,7 +307,7 @@
     ],
     "full": true,
     "backdrop": "evening",
-    "source": "Servicing mission history, NASA SP-4219, page 370",
+    "source": "Servicing mission history, NASA SP-4219, page 373",
     "host": {
      "do": [
       {
@@ -625,7 +625,7 @@
      {
       "asset": "a4",
       "at": "l12:over",
-      "caption": "and again",
+      "caption": "checking it",
       "crop": [
        0,
        0.4,
@@ -2960,7 +2960,7 @@
     "shots": [
      {
       "asset": "a5",
-      "caption": "Hubble's mirror, before it went in"
+      "caption": "Hubble's mirror, the one that flew"
      }
     ],
     "host": {
@@ -3239,7 +3239,7 @@
      }
     ],
     "heading": "The new camera",
-    "source": "NASA, Hubble Servicing Mission 1. Simplified",
+    "source": "NASA Science, Hubble's Mirror Flaw. Simplified",
     "host": {
      "do": [
       {
@@ -3304,7 +3304,7 @@
      }
     ],
     "heading": "Glasses for everything else",
-    "source": "NASA, Hubble Servicing Mission 1. Simplified",
+    "source": "NASA Science, Hubble's Mirror Flaw. Simplified",
     "host": {
      "do": [
       {
@@ -3387,7 +3387,7 @@
     ],
     "full": true,
     "backdrop": "kraft",
-    "source": "Servicing mission history, NASA SP-4219, page 373",
+    "source": "Servicing mission history, NASA SP-4219, page 376",
     "host": {
      "do": [
       {

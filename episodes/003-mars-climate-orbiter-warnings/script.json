@@ -100,7 +100,7 @@
   },
   {
    "id": "l12",
-   "text": "It would study the weather and the climate, and then pass on messages for a lander that was following along behind. A weatherman, and a postie.",
+   "text": "It would study the weather and the climate, and pass on messages for a lander that was following along behind. A weatherman, and a postie.",
    "kind": "fact",
    "claim_ids": [
     "c8",
