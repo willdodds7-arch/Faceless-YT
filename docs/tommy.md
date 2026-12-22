@@ -10,6 +10,8 @@ He is a middle aged Australian who fixes things badly and explains other people'
 | **Glenn** | Sharelle's husband. Came to fix the urn at the wedding. Tommy would like to hate him, but he is lovely, and owns a label maker. |
 | **Wombat** | Best mate. Nobody knows his real name. Total commitment, no planning. |
 | **Darryl** | Cousin. Sells Tommy things. Everything he says about them is technically true. |
+| **Bev** | A guest at the wrong wedding, who danced with Tommy. |
+| **The neighbour** | Owns a rooster that tells the right time. |
 | **Kevin** | The dog. Left through a dog door Tommy fitted upside down, and lives with the neighbours. Visits. |
 
 ## Rules

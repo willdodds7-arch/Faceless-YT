@@ -12,6 +12,8 @@ const CAST = {
   sharelle: { skin: "#E8B48E", hair: "#B5532E", hairStyle: "ponytail", outfit: "dress", shirt: "#FBF4E4", robe: "#FBF4E4", trim: "#8FB3C9" },
   glenn: { skin: "#F0C4A0", hair: "#D8B26A", hairStyle: "short", glasses: "round", outfit: "shirt", shirt: "#A9CDB4", bottoms: "pants", shorts: "#8A7A62" },
   darryl: { skin: "#D08E64", hair: "#3A2A20", hairStyle: "quiff", facialHair: "stubble", glasses: "sun", outfit: "shirt", shirt: "#E8718D", bottoms: "shorts", shorts: "#EADFC8" },
+  bev: { skin: "#EBC0A0", hair: "#CFC8C0", hairStyle: "bun", glasses: "round", outfit: "dress", shirt: "#8E6BB0", robe: "#8E6BB0", trim: "#F3E2A9" },
+  neighbour: { skin: "#B97A52", hair: "#3A2C24", hairStyle: "short", outfit: "tee", shirt: "#9CB7D6", bottoms: "pants", shorts: "#9CB7D6", build: "regular" },
 };
 const shade = (o = 0.16, gap = 9) => ({ color: `rgba(30,20,12,${o})`, gap });
 const over = (s, it, key, dur = 0.8) => (it[key] === undefined ? 0 : soft((s.t - s.time(it[key])) / dur)); // 0 until the moment `key`, then up to 1.

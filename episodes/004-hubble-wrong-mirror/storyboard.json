@@ -1941,6 +1941,81 @@
    }
   },
   {
+   "id": "sc59",
+   "type": "sketch",
+   "line_ids": [
+    "l80"
+   ],
+   "asset_ids": [],
+   "data": {
+    "items": [
+     {
+      "kind": "prop",
+      "name": "house",
+      "x": 1420,
+      "y": 956,
+      "s": 1.0,
+      "dark": true
+     },
+     {
+      "kind": "line",
+      "x1": 0,
+      "y1": 960,
+      "x2": 1920,
+      "y2": 960,
+      "width": 9
+     },
+     {
+      "kind": "prop",
+      "name": "person",
+      "x": 930,
+      "y": 958,
+      "who": "neighbour",
+      "s": 1.1,
+      "gesture": "akimbo",
+      "brows": "worried",
+      "mouth": "flat",
+      "at": "l80:told"
+     },
+     {
+      "kind": "stamp",
+      "text": "3 AM",
+      "x": 1300,
+      "y": 230,
+      "at": "l80:three",
+      "size": 150
+     },
+     {
+      "kind": "note",
+      "text": "the rooster was fine",
+      "x": 1500,
+      "y": 400,
+      "at": "l80:exactly",
+      "size": 80,
+      "rot": 0.03
+     }
+    ],
+    "full": true,
+    "backdrop": "space",
+    "host": {
+     "do": [
+      {
+       "at": 0,
+       "gesture": "wave"
+      },
+      {
+       "at": "l80:rooster",
+       "gesture": "point"
+      },
+      {
+       "at": "l80:mate",
+       "gesture": "thumbsUp"
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "sc28",
    "type": "sketch",
    "line_ids": [
@@ -3019,9 +3094,9 @@
       "s": 1.05,
       "title": "IDEAS",
       "lines": [
-       "do a simple",
-       "test"
-      ]
+       "one simple test"
+      ],
+      "ticked": false
      },
      {
       "kind": "stamp",
@@ -3434,7 +3509,8 @@
    "id": "sc50",
    "type": "sketch",
    "line_ids": [
-    "l68"
+    "l68",
+    "l81"
    ],
    "asset_ids": [],
    "data": {
@@ -3444,7 +3520,7 @@
       "name": "shower",
       "x": 1250,
       "y": 960,
-      "s": 1.3
+      "s": 1.08
      },
      {
       "kind": "line",
@@ -3461,6 +3537,15 @@
       "y": 200,
       "at": "l68:elses",
       "size": 130
+     },
+     {
+      "kind": "note",
+      "text": "eventually",
+      "x": 840,
+      "y": 480,
+      "at": "l81:slowly",
+      "size": 90,
+      "rot": -0.03
      }
     ],
     "full": true,

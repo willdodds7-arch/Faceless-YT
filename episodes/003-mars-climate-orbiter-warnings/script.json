@@ -353,6 +353,12 @@
    "claim_ids": []
   },
   {
+   "id": "l78",
+   "text": "Halfway through, I leaned over to Darryl, and I said, do you know anybody here? He said, don't be rude, Tommy, it's a wedding. So I danced with a lady called Bev. She said, are you with the bride, or the groom? I said, sorry, Bev. Have you got anything on paper?",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
    "id": "l44",
    "text": "And I looked at the cake, and I thought, that's not Glenn's cousin.",
    "kind": "story",
@@ -488,6 +494,12 @@
    "claim_ids": []
   },
   {
+   "id": "l79",
+   "text": "And under that, it said, I mean it, Tommy. And I thought, that's a funny name for a cheese.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
    "id": "l60",
    "text": "And before anybody calls them lazy. That team was running three missions at once. It was short of people. And it hadn't been trained properly on this particular spacecraft.",
    "kind": "fact",
@@ -517,6 +529,12 @@
   {
    "id": "l63",
    "text": "I've never been to Mars. But I have reversed a trailer, and I thought that was routine too.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l80",
+   "text": "There used to be a letterbox at the end of our street.",
    "kind": "story",
    "claim_ids": []
   },
