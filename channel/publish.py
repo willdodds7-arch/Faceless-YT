@@ -100,12 +100,8 @@ def publish(episode, build, first, youtube, now=None, only=None):
     # Last, so that nothing can go public with a part missing.
     for item in items:
         youtube.call("PUT", "videos", {"id": item["id"], "status": item["status"] | {"publishAt": item["publish_at"]}}, part="status")
-    ids = ",".join(item["id"] for item in items)
-    now_held = {video["id"]: video["status"].get("publishAt") for video in youtube.call("GET", "videos", part="status", id=ids)["items"]}
     for item in items:
-        seen = now_held.get(item["id"])
-        if not seen or datetime.fromisoformat(seen) != datetime.fromisoformat(item["publish_at"]):
-            raise YouTubeError(f"YouTube did not confirm the schedule for {item['name']}: {seen}")
+        youtube.wait_until_scheduled(item["id"], item["publish_at"])
 
     record = [{"youtube_id": item["id"], "publish_at": item["publish_at"]} for item in items]
     if only:

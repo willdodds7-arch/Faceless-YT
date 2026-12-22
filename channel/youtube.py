@@ -5,6 +5,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime
 from pathlib import Path
 
 API = "https://www.googleapis.com/youtube/v3/"
@@ -164,3 +165,14 @@ class YouTube:
                 raise YouTubeError(f"YouTube could not process video {video_id}: {status}")
             self._sleep(30)
         raise YouTubeError(f"YouTube was still processing video {video_id} after {minutes} minutes")
+
+    def wait_until_scheduled(self, video_id, publish_at, tries=6):
+        """YouTube can take a few seconds to show a time it has just accepted."""
+        for attempt in range(tries):
+            if attempt:
+                self._sleep(10)
+            found = self.call("GET", "videos", part="status", id=video_id)["items"]
+            seen = found[0]["status"].get("publishAt") if found else None
+            if seen and datetime.fromisoformat(seen) == datetime.fromisoformat(publish_at):
+                return
+        raise YouTubeError(f"YouTube did not confirm the schedule for video {video_id}: {seen}")

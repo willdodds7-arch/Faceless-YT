@@ -177,6 +177,28 @@ def test_a_dropped_upload_continues_where_it_stopped(ready, fake, youtube, held)
     assert fake.files[published["long"]["youtube_id"]] == (ready[1] / "long.mp4").read_bytes()
 
 
+@pytest.mark.parametrize("lag, confirmed", [(2, True), (99, False)])
+def test_a_schedule_that_shows_late_is_waited_for(ready, fake, youtube, monkeypatch, lag, confirmed):
+    real, seen = youtube.call, []
+
+    def late(method, resource, *args, **query):
+        answer = real(method, resource, *args, **query)
+        if (method, resource, query.get("part")) == ("GET", "videos", "status"):
+            seen.append(1)
+            if len(seen) <= lag:
+                for item in answer["items"]:
+                    item["status"].pop("publishAt", None)
+        return answer
+
+    monkeypatch.setattr(youtube, "call", late)
+    if confirmed:
+        publishing.publish(*ready, FIRST, youtube)
+        assert (ready[0] / "published.json").exists()
+    else:
+        with pytest.raises(client.YouTubeError, match="did not confirm"):
+            publishing.publish(*ready, FIRST, youtube)
+
+
 def test_a_public_video_is_never_changed(ready, fake, youtube):
     published = publishing.publish(*ready, FIRST, youtube)
     fake.videos[published["long"]["youtube_id"]]["status"] = {"privacyStatus": "public"}
