@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T10:13:59+00:00",
- "content_hash": "177f1db5eeae1de0c8be025c100f57fa2c004d9234af648185771b9abe434356",
+ "reviewed_at": "2026-12-22T13:30:40+00:00",
+ "content_hash": "e0a5ff07d408de0c339f3f4a86b7bd682ef8eb2d63e4223596c61a7a330f37bb",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause."
+   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause. Since that review only sc19 changed: its recipe card appears a few words earlier. I drew all 54 scenes with estimated word times and they match the words and the sources."
   },
   "original_value": {
    "pass": true,
