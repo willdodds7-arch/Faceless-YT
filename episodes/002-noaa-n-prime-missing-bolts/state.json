@@ -1,6 +1,6 @@
 {
   "episode": "002-noaa-n-prime-missing-bolts",
-  "status": "rendered",
+  "status": "video_passed",
   "history": [
     {
       "status": "drafted",
@@ -13,6 +13,10 @@
     {
       "status": "rendered",
       "at": "2026-12-22T13:17:40+00:00"
+    },
+    {
+      "status": "video_passed",
+      "at": "2026-12-22T13:51:18+00:00"
     }
   ]
 }

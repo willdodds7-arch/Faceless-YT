@@ -1,12 +1,12 @@
 {
  "stage": "video",
- "attempt": 1,
- "reviewed_at": "2026-12-22T13:24:04+00:00",
- "content_hash": "6833ff85d86a08aa017c06ed0024b5a69096a6930cf80f5eb4999a0bcd80cc14",
+ "attempt": 2,
+ "reviewed_at": "2026-12-22T13:51:07+00:00",
+ "content_hash": "4ba6e7b9afd4a14d8e2142141c1bbf0cf4b09ab226358269b089e40d3b182a0b",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The captions match the reviewed script word for word (2,094 words), and the quote cards, dates and figures on screen match their claims. The one wrong drawing, in sc45, is recorded under sound_and_picture."
+   "reason": "The captions match the reviewed script word for word (2,094 words), and the quote cards, dates and figures on screen match their claims. The drawings of the accident now agree with each other and with the report."
   },
   "rights": {
    "pass": true,
@@ -25,11 +25,8 @@
    "reason": "The launch footage is dated and the clip after it is labelled NASA animation. There are no realistic AI-made scenes. The closing card says Tommy is made up, and the description says the voice is computer generated and modelled on a real person with permission."
   },
   "sound_and_picture": {
-   "pass": false,
-   "reason": "sc45 (468.5 to 470.5 seconds) draws the accident wrongly. The blue plate is back on the level cart and the satellite lies on the floor without it. The missing bolts were the ones that hold that plate to the cart, so the plate went with the satellite, as sc3, sc31 and sc44 correctly show. This picture says the other joint failed, the one the episode calls perfect. I missed it in the storyboard at the script review. Everything else passes: hashes match qc.json, my own measurements agree (602.6 seconds, -14.4 LUFS, Shorts -14.3 to -14.6, no clipping), captions do not overlap, and every bolt is gone before sc60 and the ring scenes in Shorts 2 and 3 end. The higher transcript match for Short 1 is fair: a second recogniser also heard 7:28, 223 million and G'day. I checked the sound by measurement and recognition, not by ear.",
-   "failing_quotes": [
-    "sc45 / l66: And then, I imagine, it was very quiet."
-   ]
+   "pass": true,
+   "reason": "The fault from the first attempt is fixed: in sc45 (468.5 to 470.5 seconds) the blue plate lies on the floor with the satellite and the cart is left tilted without it, as in sc3, sc31 and sc44. A comparison of both renders, two frames a second, shows that only sc16, sc37, sc42 and sc45 changed in the long video, and all four match their words. The sound and captions of the long video and Short 2 are identical to the first render, and Shorts 1 and 3 are the same files. All hashes match qc.json. My own measurements agree: 602.6 seconds, -14.4 LUFS, Shorts -14.3 to -14.6, no clipping, and no overlapping captions. I checked the sound by measurement and recognition, not by ear."
   }
  }
 }
