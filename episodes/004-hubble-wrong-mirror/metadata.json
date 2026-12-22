@@ -13,5 +13,30 @@
  "thumbnail_text": "PERFECTLY WRONG",
  "thumbnail_scene": "sc6",
  "contains_realistic_ai_scenes": false,
- "narration_notice": "The host is a computer generated voice, not a real person speaking live."
+ "narration_notice": "The host is a computer generated voice, not a real person speaking live.",
+ "thumbnail_photo": {
+  "asset": "a4",
+  "crop": [
+   0.0,
+   0.4,
+   0.76,
+   1.0
+  ],
+  "marks": [
+   {
+    "kind": "circle",
+    "x": 0.16,
+    "y": 0.36,
+    "rx": 0.145,
+    "ry": 0.22
+   },
+   {
+    "kind": "arrow",
+    "x1": 0.5,
+    "y1": 0.1,
+    "x2": 0.32,
+    "y2": 0.22
+   }
+  ]
+ }
 }
