@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T13:34:18+00:00",
- "content_hash": "e48349507b0d84e7c623b4e80fa1f20887aeb5e92435ac4ce145232ab64ab6e4",
+ "reviewed_at": "2026-12-22T16:19:39+00:00",
+ "content_hash": "d0e986ad664718911adf56b74c7579da5166eac37acd3319d2a49ee98c8ecf6e",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The src1 and src3 quotes were matched with downloaded text, and src2 and src4 were confirmed on their pages. The faults I found at 6bea2ae are fixed: the NASA history pages on screen and in claims.json are now right (373, 374, 375 and 376), and sc47 and sc48 name the source that supports them. The lemon remark in l4 comes before the June announcement, as the history says. l52 says that the report only touches on the point. Since that review only three scenes changed: two notes were added (\"hello\" in sc8, \"the clock\" in sc23) and the flea in sc37 appears sooner. I drew all 58 scenes with estimated word times and they match the words and the sources. Later l80 and l81 were added. They are invented Tommy stories marked as story lines, they state nothing about Hubble, and their drawings (sc59, sc50) match the words. The test nobody did in sc44 is now an empty box, which is right. Last, cues in sc12 and sc13 were retimed. I drew them again and they match the words."
+   "reason": "The src1 and src3 quotes were matched with downloaded text, and src2 and src4 were confirmed on their pages. The faults I found at 6bea2ae are fixed: the NASA history pages on screen and in claims.json are now right (373, 374, 375 and 376), and sc47 and sc48 name the source that supports them. The lemon remark in l4 comes before the June announcement, as the history says. l52 says that the report only touches on the point. Since that review only three scenes changed: two notes were added (\"hello\" in sc8, \"the clock\" in sc23) and the flea in sc37 appears sooner. I drew all 58 scenes with estimated word times and they match the words and the sources. Later l80 and l81 were added. They are invented Tommy stories marked as story lines, they state nothing about Hubble, and their drawings (sc59, sc50) match the words. The test nobody did in sc44 is now an empty box, which is right. Last, cues in sc12 and sc13 were retimed. I drew them again and they match the words. Last, Short 3 gained l68 and l81, which follow its other lines in the full video, so its meaning is unchanged."
   },
   "original_value": {
    "pass": true,
