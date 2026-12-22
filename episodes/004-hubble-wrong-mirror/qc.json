@@ -1,11 +1,11 @@
 {
   "long": {
-    "sha256": "71aa2440040940b83ef0f6f0cb0ca79a9113dc679b4683ccfa45a60ad10c08a4",
-    "duration_seconds": 601.73,
+    "sha256": "fe16c9c33f123067a9f2da5de42be2d39e6669ad5074e2f609d29cb2b3f21c59",
+    "duration_seconds": 600.93,
     "loudness_lufs": -14.4,
     "longest_silence_seconds": 1.24,
     "black_or_frozen_seconds": 0,
-    "transcript_match": 0.9911
+    "transcript_match": 0.9896
   },
   "shorts": [
     {
