@@ -1,0 +1,49 @@
+{
+ "stage": "script",
+ "attempt": 1,
+ "reviewed_at": "2026-12-22T06:35:19+00:00",
+ "content_hash": "640da122147b5d146a1689adc26d1b6bd953cb1c935287ea683daffd36092957",
+ "gates": {
+  "facts": {
+   "pass": false,
+   "reason": "I read all nine source pages through a text-extraction tool, not the original PDF file or its figures, and not Volume II or its appendices. Most claims hold. These do not. (1) l5 'The battery was fine.' and the description's 'No part had broken.' Section 4.2 rates the battery failure modes only 'unlikely or not credible', and its item 6 mentions a 'battery over temperature event during the mission'. Fix: say the board looked at the battery and the charges and ruled them unlikely or not credible as the cause; change sc3's 'Nothing in the capsule had broken.' and the description to match. (2) l78 and sc42: src5 reports the first oxygen and nitrogen ISOTOPIC measurements of the Sun, not the first measurements of those elements. Fix: say 'isotopes', or 'the first measurements of the different forms of oxygen and nitrogen in the Sun'. (3) c33: the quoted words are not in the report. Section 6.3 says heritage hardware (and software) 'are given less scrutiny than new hardware'. sc43 shows the altered wording on screen as a quotation, headed 'The recommendation', though it comes from the discussion. Fix the quote and use Recommendation 9 for the heading or relabel it. l80 itself is supported. (4) l62 and sc34 call the Red Team 'independent'. I found nothing in the report saying so; root cause 3.3 says the JPL SMO gave it 3 days. Fix: 'A separate review team, called the Red Team', or cite a source for independence. (5) l43 and sc23: 'would look almost the same' has no support in c19 or c12, and sc23 draws two identical parts. Section 1.0 says the switch's closure lip 'provides a good orientation reference'. Fix: say the clue was a small lip at one end, and draw it at opposite ends. (6) True lines whose cited claims lack the evidence: l30 (300,000 ft, in src1 section 2.0), l33 (tumbling, in the src1 executive summary), l1 (two helicopters, in src3), l77 (sizable tile pieces, which is c40, not c36). Fix: add or cite the claims. Not failing, but worth tightening: l66 suggests money helped to end the centrifuge test. The report describes budget pressure on decisions but does not tie it to that test, so say so.",
+   "failing_quotes": [
+    "The battery was fine.",
+    "No part had broken.",
+    "In 2011, those samples gave us the first measurements of the oxygen and nitrogen in the Sun.",
+    "The first measurements of oxygen and nitrogen from the Sun",
+    "is given less scrutiny than new hardware",
+    "An independent review team had three days to look through the data.",
+    "Side by side, a good one and a bad one would look almost the same.",
+    "tracking picked up the capsule at around 300,000 feet",
+    "With nothing to steady it, it began to tumble.",
+    "two helicopters were waiting above the Utah desert",
+    "Big pieces of the broken tiles could still be used."
+   ]
+  },
+  "original_value": {
+   "pass": true,
+   "reason": "The report lists root causes one by one. The episode adds its own reading: each check compared the switch with paper or continuity, never with the force it had to feel (l67 to l70, sc37). The animated correct and inverted switches (sc14, sc22) and the shared-design drawing (sc24) are also new."
+  },
+  "not_a_template": {
+   "pass": true,
+   "reason": "This is the first episode, so there are no earlier ones to compare it with."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "a1: the APOD page credits 'USAF 388th Range Sqd., Genesis Mission, NASA', matching assets.json, and shows no separate copyright notice. a2: the file is on NASA's Genesis mission page with no credit or third-party notice; NASA's media guidelines say third-party material is labelled. I read the pages but could not view either image file, so the video review must check both for logos or watermarks."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "No one was hurt, no individual is named, and the engineer in l58 is described by role with the process shown as the cause."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The title and thumbnail promise an upside-down part that passed its checks. l6 to l8 deliver that at about 33 to 45 seconds, estimated at 150 words a minute. The description's 'No part had broken' is failed under facts."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "All scenes are diagrams, text, a map, a NASA photo or a captioned artist's concept, so there are no realistic AI-made scenes to declare. The description says that the narration is computer generated."
+  }
+ }
+}
