@@ -1,6 +1,6 @@
 {
   "episode": "001-genesis-upside-down-switch",
-  "status": "script_passed",
+  "status": "rendered",
   "history": [
     {
       "status": "drafted",
@@ -9,6 +9,10 @@
     {
       "status": "script_passed",
       "at": "2026-12-22T06:39:14+00:00"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-22T11:29:23+00:00"
     }
   ]
 }
