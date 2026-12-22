@@ -1,8 +1,11 @@
 import json
+import shutil
 import subprocess
 from pathlib import Path
 
 import pytest
+
+from channel.checks import check_episode
 
 ROOT = Path(__file__).parent.parent
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -32,3 +35,15 @@ def test_overlapping_labels_are_caught(tmp_path):
     result = audit(path, tmp_path / "out")
     assert result.returncode == 1
     assert "overlap" in result.stderr
+
+
+def test_a_thumbnail_photo_must_be_a_listed_image(tmp_path):
+    episode = tmp_path / "001-example-footbridge"
+    shutil.copytree(FIXTURES / "001-example-footbridge", episode)
+    metadata = json.loads((episode / "metadata.json").read_text())
+    metadata["thumbnail_photo"] = {"asset": "a99", "marks": [{"kind": "circle", "x": 0.5, "y": 0.5, "rx": 0.2, "ry": 0.2}]}
+    (episode / "metadata.json").write_text(json.dumps(metadata))
+    assert "metadata.json: thumbnail_photo must name an image in assets.json" in check_episode(episode)
+    metadata["thumbnail_photo"]["marks"] = []
+    (episode / "metadata.json").write_text(json.dumps(metadata))
+    assert any("thumbnail_photo.marks" in problem for problem in check_episode(episode))

@@ -1,8 +1,8 @@
 {
  "stage": "script",
  "attempt": 2,
- "reviewed_at": "2026-12-22T10:13:58+00:00",
- "content_hash": "f75184d7b11f7f4ec24c6114e413d912a33401d89bed58f259ff4ecb3243c7ae",
+ "reviewed_at": "2026-12-22T20:23:22+00:00",
+ "content_hash": "c8c8069c651520af725f1706954208184e239263604f38496397f14de76879b6",
  "gates": {
   "facts": {
    "pass": true,
@@ -18,7 +18,7 @@
   },
   "rights": {
    "pass": true,
-   "reason": "I viewed every picture and clip with its crop. The faces I flagged are gone: a13 and a14 are replaced, and a4, a12, a15 and a16 are cropped to hands, backs or hardware. Owners and credits match NASA's pages. NASA gives a14 as NASA/Ames Research Center, so the plain NASA credit is correct but could be fuller. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it."
+   "reason": "I viewed every picture and clip with its crop. The faces I flagged are gone: a13 and a14 are replaced, and a4, a12, a15 and a16 are cropped to hands, backs or hardware. Owners and credits match NASA's pages. NASA gives a14 as NASA/Ames Research Center, so the plain NASA credit is correct but could be fuller. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail uses a1, already cleared here: no person is visible in the crop, and the credit is in the description."
   },
   "advertiser_safety": {
    "pass": true,
@@ -26,7 +26,7 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The title and thumbnail promise an approved part that was drawn upside down. l7 says so at word 130, about 52 seconds at 150 words a minute. The video review must confirm this from the real timing."
+   "reason": "Renewed for the new thumbnail; only metadata.json changed. The thumbnail now shows NASA's photo of the crashed capsule (a1), circled in red, with the words DRAWN UPSIDE DOWN. The capsule is what the upside-down switches brought down, and they were inside it. With the title, it promises an approved part that was drawn upside down, and l7 says so within the first minute."
   },
   "disclosure": {
    "pass": true,

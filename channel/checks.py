@@ -153,6 +153,9 @@ def _cross_check(docs, errors):
     cutaways = [s["id"] for s in docs["storyboard"]["scenes"] if s["type"] == "cutaway"]
     if metadata["thumbnail_scene"] not in cutaways:
         errors.append("metadata.json: thumbnail_scene must name a cutaway scene")
+    if picture := metadata.get("thumbnail_photo"):
+        if picture["asset"] not in {a["id"] for a in docs["assets"]["assets"] if a["kind"] == "image"}:
+            errors.append("metadata.json: thumbnail_photo must name an image in assets.json")
 
 
 def _check_review(folder, docs, name, errors):

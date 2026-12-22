@@ -1,8 +1,8 @@
 {
  "stage": "video",
  "attempt": 1,
- "reviewed_at": "2026-12-22T11:47:51+00:00",
- "content_hash": "0d2d9ef530f0737ba8b74cb9f723d8e7f80af77af202d5da48d9c12221a842fb",
+ "reviewed_at": "2026-12-22T20:23:22+00:00",
+ "content_hash": "be2fa53191d056c01e86bee284121d05d29c630cf3d3a14bd4e49445bddf2ee9",
  "gates": {
   "facts": {
    "pass": true,
@@ -10,7 +10,7 @@
   },
   "rights": {
    "pass": true,
-   "reason": "Every photo and clip on screen carries its owner's credit, and the same owners are listed in the description. The pictures are the ones cleared at the script stage. I saw no recognisable faces and no unlisted material."
+   "reason": "Every photo and clip on screen carries its owner's credit, and the same owners are listed in the description. The pictures are the ones cleared at the script stage. I saw no recognisable faces and no unlisted material. The thumbnail photo has no visible person, and its USAF and NASA credit is in the description."
   },
   "advertiser_safety": {
    "pass": true,
@@ -18,7 +18,7 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The thumbnail says DRAWN UPSIDE DOWN and shows the switch inverted, which is what the report found. The reveal comes by 43.3 seconds and the title's promise about checks is stated by 51.9 seconds. Each Short shows what its title says."
+   "reason": "Renewed for the new thumbnail; the videos, captions and qc.json are unchanged. The thumbnail now shows NASA's photo of the crashed capsule (a1), circled in red, with the words DRAWN UPSIDE DOWN. The capsule is what the upside-down switches brought down, and they were inside it. The crash is shown and told in the first 25 seconds, the drawing error comes by 43.3 seconds, and the title's promise about checks by 51.9 seconds. The words and the capsule still read at 320 pixels wide. Each Short shows what its title says."
   },
   "disclosure": {
    "pass": true,
@@ -26,7 +26,7 @@
   },
   "sound_and_picture": {
    "pass": true,
-   "reason": "The files match the hashes in qc.json, and my own measurements agree: 717.3 seconds, -14.4 LUFS, Shorts -14.3 to -14.6, no clipping. A second speech recogniser heard the script with only small mishearings; it writes Sharelle as Cheryl or Sheryl, which is a matter of spelling a rare name. I checked the sound by measurement and recognition, not by ear. Small faults that do not block: caption times overlap by 0.15 seconds in 125 places, and Short 3 has an empty picture area for about four seconds as its last joke starts."
+   "reason": "The files match the hashes in qc.json, and my own measurements agree: 717.3 seconds, -14.4 LUFS, Shorts -14.3 to -14.6, no clipping. A second speech recogniser heard the script with only small mishearings; it writes Sharelle as Cheryl or Sheryl, which is a matter of spelling a rare name. I checked the sound by measurement and recognition, not by ear. The caption overlaps I noted before are fixed: none are left in the full video, and its captions still equal the script. One small fault does not block: Short 3 has an empty picture area for about four seconds as its last joke starts."
   }
  }
 }
