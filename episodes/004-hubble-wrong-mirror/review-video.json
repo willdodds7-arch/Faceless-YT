@@ -26,7 +26,7 @@
   },
   "sound_and_picture": {
    "pass": false,
-   "reason": "At 412.5 seconds the word \"shed\" does not come out clearly. Three speech recognisers were given five cuts each. In those 15 tries \"shed\" was heard three times, \"shirt\" five times and \"shit\" five times, once at 0.87 confidence, and two short cuts were heard as an unfinished word. YouTube also checks speech by machine, so this line must be recorded again. I could not check it by ear. Everything else passes: hashes match qc.json, my own measurements agree (601.7 seconds, -14.4 LUFS, Shorts -14.3 to -14.5, no clipping, no overlapping captions), and the pictures match the words. \"Hadn't set it\" is also usually heard as \"said it\", but the stamp and caption carry the meaning.",
+   "reason": "At 412.5 seconds the word \"shed\" does not come out clearly. Three speech recognisers were given five cuts each. In those 15 tries \"shed\" was heard three times, \"shirt\" six times and \"shit\" four times, once at 0.87 confidence, and two short cuts were heard as an unfinished word. YouTube also checks speech by machine, so this line must be recorded again. I could not check it by ear. Everything else passes: hashes match qc.json, my own measurements agree (601.7 seconds, -14.4 LUFS, Shorts -14.3 to -14.5, no clipping, no overlapping captions), and the pictures match the words. \"Hadn't set it\" is also usually heard as \"said it\", but the stamp and caption carry the meaning.",
    "failing_quotes": [
     "l56: I had a sign on my shed."
    ]
