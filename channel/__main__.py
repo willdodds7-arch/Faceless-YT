@@ -1,0 +1,88 @@
+"""Command line: python -m channel {check,advance,skip,hash} <episode folder>"""
+import argparse
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+from .checks import ORDER, check_episode, content_hash
+
+
+def _record(folder, status, note):
+    path = Path(folder) / "state.json"
+    state = json.loads(path.read_text(encoding="utf-8"))
+    entry = {"status": status, "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    if note:
+        entry["note"] = note
+    state["status"] = status
+    state["history"].append(entry)
+    path.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def _fail(folder, errors):
+    print(f"FAIL {folder}", file=sys.stderr)
+    for error in errors:
+        print(f"  - {error}", file=sys.stderr)
+    return 1
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(prog="python -m channel")
+    commands = parser.add_subparsers(dest="command", required=True)
+    check = commands.add_parser("check", help="validate one or more episodes")
+    check.add_argument("folders", nargs="*", type=Path)
+    advance = commands.add_parser("advance", help="move an episode to its next status if it qualifies")
+    advance.add_argument("folder", type=Path)
+    skip = commands.add_parser("skip", help="abandon an episode")
+    skip.add_argument("folder", type=Path)
+    skip.add_argument("--reason", required=True)
+    digest = commands.add_parser("hash", help="print the content_hash a review must record")
+    digest.add_argument("folder", type=Path)
+    digest.add_argument("stage", choices=["script", "video"])
+    args = parser.parse_args(argv)
+
+    if args.command == "check":
+        folders = args.folders or sorted(p for p in Path("episodes").iterdir() if p.is_dir())
+        failed = 0
+        for folder in folders:
+            errors = check_episode(folder)
+            if errors:
+                failed += _fail(folder, errors)
+            else:
+                print(f"ok   {folder}")
+        return 1 if failed else 0
+
+    if args.command == "hash":
+        print(content_hash(args.folder, args.stage))
+        return 0
+
+    errors = check_episode(args.folder)
+    current = None
+    if (args.folder / "state.json").is_file():
+        try:
+            current = json.loads((args.folder / "state.json").read_text(encoding="utf-8")).get("status")
+        except (json.JSONDecodeError, AttributeError):
+            pass
+
+    if args.command == "skip":
+        if current not in ORDER[:4]:
+            return _fail(args.folder, [f"cannot skip an episode whose status is {current}"])
+        _record(args.folder, "skipped", args.reason)
+        print(f"{args.folder}: {current} > skipped")
+        return 0
+
+    if errors:
+        return _fail(args.folder, errors)
+    if current not in ORDER[:-1]:
+        return _fail(args.folder, [f"cannot advance an episode whose status is {current}"])
+    target = ORDER[ORDER.index(current) + 1]
+    errors = check_episode(args.folder, target)
+    if errors:
+        return _fail(args.folder, [f"not ready for {target}"] + errors)
+    _record(args.folder, target, None)
+    print(f"{args.folder}: {current} > {target}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

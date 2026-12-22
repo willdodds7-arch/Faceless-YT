@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "review-script",
+  "description": "The Critic's verdict on the script. Any edit to the episode afterwards voids it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "stage",
+    "attempt",
+    "reviewed_at",
+    "content_hash",
+    "gates"
+  ],
+  "properties": {
+    "stage": {
+      "const": "script"
+    },
+    "attempt": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "content_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "gates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "facts",
+        "original_value",
+        "not_a_template",
+        "rights",
+        "advertiser_safety",
+        "honest_packaging",
+        "disclosure"
+      ],
+      "properties": {
+        "facts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failing_quotes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            }
+          }
+        },
+        "original_value": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failing_quotes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            }
+          }
+        },
+        "not_a_template": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failing_quotes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            }
+          }
+        },
+        "rights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failing_quotes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            }
+          }
+        },
+        "advertiser_safety": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failing_quotes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            }
+          }
+        },
+        "honest_packaging": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failing_quotes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            }
+          }
+        },
+        "disclosure": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pass",
+            "reason"
+          ],
+          "properties": {
+            "pass": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failing_quotes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

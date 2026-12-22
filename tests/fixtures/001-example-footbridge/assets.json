@@ -1,0 +1,13 @@
+{
+  "assets": [
+    {
+      "id": "a1",
+      "kind": "image",
+      "url": "https://example.com/rod.jpg",
+      "licence": "public-domain",
+      "licence_url": "https://example.com/policy",
+      "credit": "Example Board",
+      "third_party_rights_checked": true
+    }
+  ]
+}

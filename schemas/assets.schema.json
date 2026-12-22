@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "assets",
+  "description": "Rights ledger. Every image, clip and sound is listed here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assets"
+  ],
+  "properties": {
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "url",
+          "licence",
+          "licence_url",
+          "credit",
+          "third_party_rights_checked"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^a[0-9]+$"
+          },
+          "kind": {
+            "enum": [
+              "image",
+              "video",
+              "audio"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "licence": {
+            "enum": [
+              "public-domain",
+              "nasa-media",
+              "pexels",
+              "youtube-audio-library",
+              "cc0",
+              "cc-by",
+              "own-work"
+            ]
+          },
+          "licence_url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "credit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "third_party_rights_checked": {
+            "const": true
+          }
+        }
+      },
+      "minItems": 0
+    }
+  }
+}

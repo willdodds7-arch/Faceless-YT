@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "state",
+  "description": "Where the episode is. Only `python -m channel advance` or `skip` should change it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode",
+    "status",
+    "history"
+  ],
+  "properties": {
+    "episode": {
+      "type": "string",
+      "pattern": "^[0-9]{3}-[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "status": {
+      "enum": [
+        "drafted",
+        "script_passed",
+        "rendered",
+        "video_passed",
+        "scheduled",
+        "live",
+        "skipped"
+      ]
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "status",
+          "at"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "drafted",
+              "script_passed",
+              "rendered",
+              "video_passed",
+              "scheduled",
+              "live",
+              "skipped"
+            ]
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

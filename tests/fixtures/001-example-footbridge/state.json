@@ -1,0 +1,10 @@
+{
+  "episode": "001-example-footbridge",
+  "status": "drafted",
+  "history": [
+    {
+      "status": "drafted",
+      "at": "2026-01-05T09:00:00+00:00"
+    }
+  ]
+}

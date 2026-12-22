@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "metadata",
+  "description": "What YouTube shows. Limits follow the YouTube Data API.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "description",
+    "tags",
+    "thumbnail_text",
+    "contains_realistic_ai_scenes",
+    "narration_notice"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "pattern": "^[^<>]*$"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000,
+      "pattern": "^[^<>]*$"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "thumbnail_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contains_realistic_ai_scenes": {
+      "type": "boolean"
+    },
+    "narration_notice": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

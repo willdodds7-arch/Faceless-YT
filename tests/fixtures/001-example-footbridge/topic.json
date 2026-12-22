@@ -1,0 +1,14 @@
+{
+  "title": "The footbridge that waited",
+  "question": "Why did a sound bridge fail after eleven years?",
+  "summary": "An invented case, used only to test the file formats.",
+  "event_date": "2001-01-15",
+  "sources": [
+    {
+      "id": "src1",
+      "title": "Invented investigation report",
+      "publisher": "Example Board",
+      "url": "https://example.com/report.pdf"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "scenes": [
+    {
+      "id": "sc1",
+      "type": "timeline",
+      "line_ids": [
+        "l1",
+        "l2",
+        "l3"
+      ],
+      "asset_ids": [],
+      "data": {
+        "events": [
+          {
+            "year": 1990,
+            "label": "Opens"
+          },
+          {
+            "year": 2001,
+            "label": "Fails"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sc2",
+      "type": "archive_image",
+      "line_ids": [
+        "l4"
+      ],
+      "asset_ids": [
+        "a1"
+      ],
+      "data": {}
+    },
+    {
+      "id": "sc3",
+      "type": "comparison",
+      "line_ids": [
+        "l5"
+      ],
+      "asset_ids": [],
+      "data": {
+        "left": "One rod",
+        "right": "Two rods"
+      }
+    }
+  ]
+}

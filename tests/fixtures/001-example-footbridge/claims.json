@@ -1,0 +1,25 @@
+{
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The bridge opened eleven years before the failure.",
+      "source_id": "src1",
+      "page": "4",
+      "quote": "The bridge opened eleven years before the failure."
+    },
+    {
+      "id": "c2",
+      "statement": "A hanger rod fractured first.",
+      "source_id": "src1",
+      "page": "5",
+      "quote": "A hanger rod fractured first."
+    },
+    {
+      "id": "c3",
+      "statement": "Two short rods replaced the single rod in the design.",
+      "source_id": "src1",
+      "page": "6",
+      "quote": "Two short rods replaced the single rod in the design."
+    }
+  ]
+}

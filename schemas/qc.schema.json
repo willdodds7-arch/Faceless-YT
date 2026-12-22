@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "qc",
+  "description": "Measurements of the rendered files, written by code.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "long",
+    "shorts"
+  ],
+  "properties": {
+    "long": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sha256",
+        "duration_seconds",
+        "loudness_lufs",
+        "longest_silence_seconds",
+        "black_or_frozen_frames",
+        "transcript_match"
+      ],
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "duration_seconds": {
+          "type": "number",
+          "minimum": 600,
+          "maximum": 720
+        },
+        "loudness_lufs": {
+          "type": "number",
+          "minimum": -15,
+          "maximum": -13
+        },
+        "longest_silence_seconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "black_or_frozen_frames": {
+          "const": 0
+        },
+        "transcript_match": {
+          "type": "number",
+          "minimum": 0.97,
+          "maximum": 1
+        },
+        "youtube_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "shorts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sha256",
+          "duration_seconds",
+          "loudness_lufs",
+          "longest_silence_seconds",
+          "black_or_frozen_frames",
+          "transcript_match"
+        ],
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "duration_seconds": {
+            "type": "number",
+            "minimum": 30,
+            "maximum": 55
+          },
+          "loudness_lufs": {
+            "type": "number",
+            "minimum": -15,
+            "maximum": -13
+          },
+          "longest_silence_seconds": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2
+          },
+          "black_or_frozen_frames": {
+            "const": 0
+          },
+          "transcript_match": {
+            "type": "number",
+            "minimum": 0.97,
+            "maximum": 1
+          },
+          "youtube_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 3,
+      "maxItems": 3
+    }
+  }
+}

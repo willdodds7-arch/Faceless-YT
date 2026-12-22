@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "published",
+  "description": "Written by the Publisher once YouTube confirms the schedule.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "long",
+    "shorts"
+  ],
+  "properties": {
+    "long": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "youtube_id",
+        "publish_at"
+      ],
+      "properties": {
+        "youtube_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publish_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "shorts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "youtube_id",
+          "publish_at"
+        ],
+        "properties": {
+          "youtube_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publish_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "minItems": 3,
+      "maxItems": 3
+    }
+  }
+}

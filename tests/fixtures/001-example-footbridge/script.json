@@ -1,0 +1,69 @@
+{
+  "lines": [
+    {
+      "id": "l1",
+      "text": "For eleven years, the footbridge carried people without complaint.",
+      "kind": "fact",
+      "claim_ids": [
+        "c1"
+      ]
+    },
+    {
+      "id": "l2",
+      "text": "Then one cold morning, a hanger rod snapped.",
+      "kind": "fact",
+      "claim_ids": [
+        "c2"
+      ]
+    },
+    {
+      "id": "l3",
+      "text": "So why did it wait eleven years?",
+      "kind": "narration",
+      "claim_ids": []
+    },
+    {
+      "id": "l4",
+      "text": "The drawing called for one long rod. The builder fitted two short ones.",
+      "kind": "fact",
+      "claim_ids": [
+        "c3"
+      ]
+    },
+    {
+      "id": "l5",
+      "text": "That swap moved the load onto a part nobody had checked.",
+      "kind": "analysis",
+      "claim_ids": [
+        "c2",
+        "c3"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "s1",
+      "title": "One rod or two?",
+      "line_ids": [
+        "l4",
+        "l5"
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Eleven quiet years",
+      "line_ids": [
+        "l1",
+        "l2"
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "The part nobody checked",
+      "line_ids": [
+        "l3",
+        "l5"
+      ]
+    }
+  ]
+}

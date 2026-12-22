@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "storyboard",
+  "description": "What is on screen for every script line.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scenes"
+  ],
+  "properties": {
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "line_ids",
+          "asset_ids",
+          "data"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^sc[0-9]+$"
+          },
+          "type": {
+            "enum": [
+              "timeline",
+              "map",
+              "cutaway",
+              "chart",
+              "document",
+              "archive_image",
+              "comparison"
+            ]
+          },
+          "line_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^l[0-9]+$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "asset_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^a[0-9]+$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "data": {
+            "type": "object"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}
