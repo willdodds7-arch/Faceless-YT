@@ -113,3 +113,15 @@ def test_captions_never_overlap():
     words = [{"word": w, "start": i * 0.3, "end": i * 0.3 + 0.3} for i, w in enumerate(["seven"] * 60)]
     times = re.findall(r"(\S+) --> (\S+)", captions([{"words": words[:30]}, {"words": words[30:]}]))
     assert len(times) > 2 and all(end <= start for (_, end), (start, _) in zip(times, times[1:]))
+
+
+def test_numbers_written_differently_still_agree_but_wrong_ones_do_not():
+    def missed(text, spoken):
+        _, good, size = align(text, [(w, i, i + 1) for i, w in enumerate(spoken.split())])
+        return size - good
+
+    assert missed("about 223 million dollars on it.", "about $223 million on it.") == 0
+    assert missed("By 7:28, it fell.", "By 7.28, it fell.") == 0
+    assert missed("about 223 million dollars on it.", "about $233 million on it.") > 0
+    assert missed("By 7:28, it fell.", "By 7.38, it fell.") > 0
+    assert missed("It was 7.28 metres.", "It was 7:28 metres.") > 0
