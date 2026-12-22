@@ -1,4 +1,4 @@
-"""Command line: python -m channel {check,advance,skip,hash,produce} <episode folder>"""
+"""Command line: python -m channel {check,advance,skip,hash,produce,account,publish} <episode folder>"""
 import argparse
 import json
 import sys
@@ -43,6 +43,11 @@ def main(argv=None):
     build.add_argument("folder", type=Path)
     build.add_argument("--build", type=Path, help="output folder (default build/<episode>)")
     build.add_argument("--stills", action="store_true", help="stop after drawing one still per scene")
+    commands.add_parser("account", help="show which YouTube channel the stored access belongs to")
+    send = commands.add_parser("publish", help="upload a reviewed episode and schedule it")
+    send.add_argument("folder", type=Path)
+    send.add_argument("--build", type=Path, required=True, help="folder with the finished files")
+    send.add_argument("--at", type=datetime.fromisoformat, required=True, help="when the long video goes public")
     args = parser.parse_args(argv)
 
     if args.command == "check":
@@ -58,6 +63,20 @@ def main(argv=None):
 
     if args.command == "hash":
         print(content_hash(args.folder, args.stage))
+        return 0
+
+    if args.command in ("account", "publish"):
+        from .publish import publish
+        from .youtube import YouTube, YouTubeError
+
+        try:
+            youtube = YouTube()
+            if args.command == "account":
+                print(f"signed in to: {youtube.channel()['snippet']['title']}")
+            else:
+                print(json.dumps(publish(args.folder, args.build, args.at, youtube), indent=2))
+        except YouTubeError as exc:
+            return _fail(getattr(args, "folder", "account"), [str(exc)])
         return 0
 
     errors = check_episode(args.folder)
