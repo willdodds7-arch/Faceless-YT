@@ -44,6 +44,10 @@
             },
             "minItems": 0,
             "uniqueItems": true
+          },
+          "beat": {
+            "type": "boolean",
+            "description": "Leave a longer pause after this line."
           }
         }
       },

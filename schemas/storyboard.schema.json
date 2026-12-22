@@ -33,7 +33,8 @@
               "chart",
               "document",
               "archive_image",
-              "comparison"
+              "comparison",
+              "statement"
             ]
           },
           "line_ids": {

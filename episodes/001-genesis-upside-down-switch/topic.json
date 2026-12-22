@@ -1,0 +1,62 @@
+{
+ "title": "Genesis: the switch that was drawn upside down",
+ "question": "How did a sensor drawn upside down pass every check?",
+ "summary": "NASA's Genesis capsule crashed in Utah in 2004 because its four G-switches were designed into the relay cards upside down. Each check compared the part with something other than the force it had to feel.",
+ "event_date": "2004-09-08",
+ "sources": [
+  {
+   "id": "src1",
+   "title": "Genesis Mishap Investigation Board Report, Volume I",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/pdf/149414main_Genesis_MIB.pdf"
+  },
+  {
+   "id": "src2",
+   "title": "NASA Genesis Spacecraft on Final Lap Toward Home",
+   "publisher": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/nasa-genesis-spacecraft-on-final-lap-toward-home/"
+  },
+  {
+   "id": "src3",
+   "title": "NASA Mission Returns With a Piece of the Sun",
+   "publisher": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/nasa-mission-returns-with-a-piece-of-the-sun/"
+  },
+  {
+   "id": "src4",
+   "title": "Genesis mission page",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/mission/genesis/"
+  },
+  {
+   "id": "src5",
+   "title": "Solar wind samples release, June 23, 2011",
+   "publisher": "Los Alamos National Laboratory via ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2011/06/110623161941.htm"
+  },
+  {
+   "id": "src6",
+   "title": "Genesis Scientists Bouncing Back From Hard Landing",
+   "publisher": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/genesis-scientists-bouncing-back-from-hard-landing/"
+  },
+  {
+   "id": "src7",
+   "title": "Genesis Crash Inquiry Helps Stardust Return",
+   "publisher": "Space.com",
+   "url": "https://space.com/1899-genesis-crash-inquiry-helps-stardust-return.html"
+  },
+  {
+   "id": "src8",
+   "title": "NASA's Stardust Sample Return Was 10 Years Ago Today",
+   "publisher": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/nasas-stardust-sample-return-was-10-years-ago-today/"
+  },
+  {
+   "id": "src9",
+   "title": "Flying Saucer Crash Lands in Utah Desert",
+   "publisher": "NASA Astronomy Picture of the Day",
+   "url": "https://science.nasa.gov/image-article/apod-2022-november-13-flying-saucer-crash-lands-in-utah-desert/"
+  }
+ ]
+}

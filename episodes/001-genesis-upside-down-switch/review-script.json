@@ -1,0 +1,36 @@
+{
+ "stage": "script",
+ "attempt": 2,
+ "reviewed_at": "2026-12-22T06:39:14+00:00",
+ "content_hash": "348a1ccfedb00f28b327181ca98d947f4519578012fdfa3f9e6ca1aeeebe3851",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "All six faults from attempt 1 are fixed. I compared every changed line, scene and claim with the sources again: the new quotes in c33, c47, c48, c49 and c50 match src1 and src2 word for word, and l5, l43, l62, l66 and l78 now say no more than the sources do. Lines that did not change were checked in attempt 1. Limits: I read the sources through a text-extraction tool, so I did not see the report's figures, Volume II or its appendices. The count of two switches per box comes from the labels in Figure 1.9, as the tool reported them, not from a sentence in the report."
+  },
+  "original_value": {
+   "pass": true,
+   "reason": "The report lists root causes one by one. The episode adds its own reading: each check compared the switch with paper or continuity, never with the force it had to feel (l67 to l70, sc37). The animated correct and inverted switches (sc14, sc22) and the shared-design drawing (sc24) are also new."
+  },
+  "not_a_template": {
+   "pass": true,
+   "reason": "This is the first episode, so there are no earlier ones to compare it with."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "a1: the APOD page credits 'USAF 388th Range Sqd., Genesis Mission, NASA', matching assets.json, and shows no separate copyright notice. a2: the file is on NASA's Genesis mission page with no credit or third-party notice; NASA's media guidelines say third-party material is labelled. I read the pages but could not view either image file, so the video review must check both for logos or watermarks."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "No one was hurt, no individual is named, and the engineer in l58 is described by role with the process shown as the cause."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The title and thumbnail promise an upside-down part that passed its checks. l6 to l8 deliver that within the first minute, estimated at 150 words a minute. The description no longer says that no part had broken."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "All scenes are diagrams, text, a map, a NASA photo or a captioned artist's concept, so there are no realistic AI-made scenes to declare. The description says that the narration is computer generated."
+  }
+ }
+}

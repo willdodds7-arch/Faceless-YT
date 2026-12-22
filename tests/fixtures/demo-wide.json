@@ -1,0 +1,798 @@
+{
+ "format": "wide",
+ "title": "The bolt nobody checked before opening day",
+ "duration": 24,
+ "cues": {
+  "l0": {
+   "start": 0.2,
+   "end": 2.8,
+   "words": [
+    {
+     "word": "A",
+     "start": 0.2,
+     "end": 0.45999999999999996
+    },
+    {
+     "word": "heavier",
+     "start": 0.45999999999999996,
+     "end": 0.72
+    },
+    {
+     "word": "load",
+     "start": 0.72,
+     "end": 0.98
+    },
+    {
+     "word": "than",
+     "start": 0.98,
+     "end": 1.2399999999999998
+    },
+    {
+     "word": "the",
+     "start": 1.2399999999999998,
+     "end": 1.4999999999999998
+    },
+    {
+     "word": "drawing",
+     "start": 1.4999999999999998,
+     "end": 1.7599999999999998
+    },
+    {
+     "word": "allowed",
+     "start": 1.7599999999999998,
+     "end": 2.0199999999999996
+    },
+    {
+     "word": "was",
+     "start": 2.0199999999999996,
+     "end": 2.28
+    },
+    {
+     "word": "carried",
+     "start": 2.28,
+     "end": 2.54
+    },
+    {
+     "word": "here.",
+     "start": 2.54,
+     "end": 2.8
+    }
+   ]
+  },
+  "l1": {
+   "start": 3.2,
+   "end": 5.8,
+   "words": [
+    {
+     "word": "A",
+     "start": 3.2,
+     "end": 3.46
+    },
+    {
+     "word": "heavier",
+     "start": 3.46,
+     "end": 3.72
+    },
+    {
+     "word": "load",
+     "start": 3.72,
+     "end": 3.98
+    },
+    {
+     "word": "than",
+     "start": 3.98,
+     "end": 4.24
+    },
+    {
+     "word": "the",
+     "start": 4.24,
+     "end": 4.5
+    },
+    {
+     "word": "drawing",
+     "start": 4.5,
+     "end": 4.76
+    },
+    {
+     "word": "allowed",
+     "start": 4.76,
+     "end": 5.02
+    },
+    {
+     "word": "was",
+     "start": 5.02,
+     "end": 5.279999999999999
+    },
+    {
+     "word": "carried",
+     "start": 5.279999999999999,
+     "end": 5.54
+    },
+    {
+     "word": "here.",
+     "start": 5.54,
+     "end": 5.8
+    }
+   ]
+  },
+  "l2": {
+   "start": 6.2,
+   "end": 8.8,
+   "words": [
+    {
+     "word": "A",
+     "start": 6.2,
+     "end": 6.46
+    },
+    {
+     "word": "heavier",
+     "start": 6.46,
+     "end": 6.720000000000001
+    },
+    {
+     "word": "load",
+     "start": 6.720000000000001,
+     "end": 6.98
+    },
+    {
+     "word": "than",
+     "start": 6.98,
+     "end": 7.24
+    },
+    {
+     "word": "the",
+     "start": 7.24,
+     "end": 7.5
+    },
+    {
+     "word": "drawing",
+     "start": 7.5,
+     "end": 7.760000000000001
+    },
+    {
+     "word": "allowed",
+     "start": 7.760000000000001,
+     "end": 8.02
+    },
+    {
+     "word": "was",
+     "start": 8.02,
+     "end": 8.280000000000001
+    },
+    {
+     "word": "carried",
+     "start": 8.280000000000001,
+     "end": 8.540000000000001
+    },
+    {
+     "word": "here.",
+     "start": 8.540000000000001,
+     "end": 8.8
+    }
+   ]
+  },
+  "l3": {
+   "start": 9.2,
+   "end": 11.8,
+   "words": [
+    {
+     "word": "A",
+     "start": 9.2,
+     "end": 9.459999999999999
+    },
+    {
+     "word": "heavier",
+     "start": 9.459999999999999,
+     "end": 9.719999999999999
+    },
+    {
+     "word": "load",
+     "start": 9.719999999999999,
+     "end": 9.98
+    },
+    {
+     "word": "than",
+     "start": 9.98,
+     "end": 10.24
+    },
+    {
+     "word": "the",
+     "start": 10.24,
+     "end": 10.5
+    },
+    {
+     "word": "drawing",
+     "start": 10.5,
+     "end": 10.76
+    },
+    {
+     "word": "allowed",
+     "start": 10.76,
+     "end": 11.02
+    },
+    {
+     "word": "was",
+     "start": 11.02,
+     "end": 11.280000000000001
+    },
+    {
+     "word": "carried",
+     "start": 11.280000000000001,
+     "end": 11.540000000000001
+    },
+    {
+     "word": "here.",
+     "start": 11.540000000000001,
+     "end": 11.8
+    }
+   ]
+  },
+  "l4": {
+   "start": 12.2,
+   "end": 14.8,
+   "words": [
+    {
+     "word": "A",
+     "start": 12.2,
+     "end": 12.459999999999999
+    },
+    {
+     "word": "heavier",
+     "start": 12.459999999999999,
+     "end": 12.719999999999999
+    },
+    {
+     "word": "load",
+     "start": 12.719999999999999,
+     "end": 12.98
+    },
+    {
+     "word": "than",
+     "start": 12.98,
+     "end": 13.24
+    },
+    {
+     "word": "the",
+     "start": 13.24,
+     "end": 13.5
+    },
+    {
+     "word": "drawing",
+     "start": 13.5,
+     "end": 13.76
+    },
+    {
+     "word": "allowed",
+     "start": 13.76,
+     "end": 14.02
+    },
+    {
+     "word": "was",
+     "start": 14.02,
+     "end": 14.280000000000001
+    },
+    {
+     "word": "carried",
+     "start": 14.280000000000001,
+     "end": 14.540000000000001
+    },
+    {
+     "word": "here.",
+     "start": 14.540000000000001,
+     "end": 14.8
+    }
+   ]
+  },
+  "l5": {
+   "start": 15.2,
+   "end": 17.8,
+   "words": [
+    {
+     "word": "A",
+     "start": 15.2,
+     "end": 15.459999999999999
+    },
+    {
+     "word": "heavier",
+     "start": 15.459999999999999,
+     "end": 15.719999999999999
+    },
+    {
+     "word": "load",
+     "start": 15.719999999999999,
+     "end": 15.98
+    },
+    {
+     "word": "than",
+     "start": 15.98,
+     "end": 16.24
+    },
+    {
+     "word": "the",
+     "start": 16.24,
+     "end": 16.5
+    },
+    {
+     "word": "drawing",
+     "start": 16.5,
+     "end": 16.76
+    },
+    {
+     "word": "allowed",
+     "start": 16.76,
+     "end": 17.02
+    },
+    {
+     "word": "was",
+     "start": 17.02,
+     "end": 17.28
+    },
+    {
+     "word": "carried",
+     "start": 17.28,
+     "end": 17.54
+    },
+    {
+     "word": "here.",
+     "start": 17.54,
+     "end": 17.8
+    }
+   ]
+  },
+  "l6": {
+   "start": 18.2,
+   "end": 20.8,
+   "words": [
+    {
+     "word": "A",
+     "start": 18.2,
+     "end": 18.46
+    },
+    {
+     "word": "heavier",
+     "start": 18.46,
+     "end": 18.72
+    },
+    {
+     "word": "load",
+     "start": 18.72,
+     "end": 18.98
+    },
+    {
+     "word": "than",
+     "start": 18.98,
+     "end": 19.24
+    },
+    {
+     "word": "the",
+     "start": 19.24,
+     "end": 19.5
+    },
+    {
+     "word": "drawing",
+     "start": 19.5,
+     "end": 19.76
+    },
+    {
+     "word": "allowed",
+     "start": 19.76,
+     "end": 20.02
+    },
+    {
+     "word": "was",
+     "start": 20.02,
+     "end": 20.28
+    },
+    {
+     "word": "carried",
+     "start": 20.28,
+     "end": 20.54
+    },
+    {
+     "word": "here.",
+     "start": 20.54,
+     "end": 20.8
+    }
+   ]
+  },
+  "l7": {
+   "start": 21.2,
+   "end": 23.8,
+   "words": [
+    {
+     "word": "A",
+     "start": 21.2,
+     "end": 21.46
+    },
+    {
+     "word": "heavier",
+     "start": 21.46,
+     "end": 21.72
+    },
+    {
+     "word": "load",
+     "start": 21.72,
+     "end": 21.98
+    },
+    {
+     "word": "than",
+     "start": 21.98,
+     "end": 22.24
+    },
+    {
+     "word": "the",
+     "start": 22.24,
+     "end": 22.5
+    },
+    {
+     "word": "drawing",
+     "start": 22.5,
+     "end": 22.76
+    },
+    {
+     "word": "allowed",
+     "start": 22.76,
+     "end": 23.02
+    },
+    {
+     "word": "was",
+     "start": 23.02,
+     "end": 23.28
+    },
+    {
+     "word": "carried",
+     "start": 23.28,
+     "end": 23.54
+    },
+    {
+     "word": "here.",
+     "start": 23.54,
+     "end": 23.8
+    }
+   ]
+  }
+ },
+ "images": {
+  "a1": {
+   "path": "tests/fixtures/demo.jpg",
+   "credit": "Example Board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "sc0-timeline",
+   "type": "timeline",
+   "line_ids": [
+    "l0"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Twenty years of small changes",
+    "source": "Invented Board, section 4.1",
+    "events": [
+     {
+      "pos": 1979,
+      "date": "1979",
+      "label": "The builder asks to change one long rod"
+     },
+     {
+      "pos": 1980,
+      "date": "July 1980",
+      "label": "The walkway opens to the public"
+     },
+     {
+      "pos": 1985,
+      "date": "1985",
+      "label": "First cracks are reported",
+      "tone": "alert",
+      "at": 1
+     },
+     {
+      "pos": 1999,
+      "date": "Jan 17, 1999",
+      "label": "The hanger pulls through the box beam",
+      "tone": "alert",
+      "at": 1.5
+     }
+    ]
+   },
+   "start": 0,
+   "end": 3
+  },
+  {
+   "id": "sc1-map",
+   "type": "map",
+   "line_ids": [
+    "l1"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Where it happened",
+    "region": "us",
+    "bounds": [
+     -125,
+     24,
+     -66,
+     50
+    ],
+    "points": [
+     {
+      "lonlat": [
+       -94.6,
+       39.1
+      ],
+      "label": "Kansas City, Missouri"
+     }
+    ],
+    "route": {
+     "points": [
+      [
+       -80.6,
+       28.5
+      ],
+      [
+       -94.6,
+       39.1
+      ],
+      [
+       -113,
+       40
+      ]
+     ],
+     "at": 0.3
+    }
+   },
+   "start": 3,
+   "end": 6
+  },
+  {
+   "id": "sc2-cutaway",
+   "type": "cutaway",
+   "line_ids": [
+    "l2"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "How the load moved",
+    "source": "Invented Board, figure 12",
+    "items": [
+     {
+      "kind": "rect",
+      "x": 250,
+      "y": 120,
+      "w": 500,
+      "h": 70,
+      "fill": "steel"
+     },
+     {
+      "kind": "line",
+      "x1": 500,
+      "y1": 190,
+      "x2": 500,
+      "y2": 620,
+      "width": 14,
+      "at": 0.4
+     },
+     {
+      "kind": "spring",
+      "x1": 350,
+      "y1": 190,
+      "x2": 350,
+      "y2": 500,
+      "squeeze": [
+       {
+        "at": 1,
+        "dy": -120
+       }
+      ]
+     },
+     {
+      "kind": "rect",
+      "x": 250,
+      "y": 620,
+      "w": 500,
+      "h": 70,
+      "fill": "steel",
+      "move": [
+       {
+        "at": 1.4,
+        "dy": 60
+       }
+      ]
+     },
+     {
+      "kind": "arrow",
+      "x1": 620,
+      "y1": 720,
+      "x2": 620,
+      "y2": 900,
+      "tone": "alert",
+      "width": 12,
+      "at": 1
+     },
+     {
+      "kind": "label",
+      "x": 820,
+      "y": 420,
+      "text": "Hanger rod",
+      "w": 300,
+      "lx": 740,
+      "ly": 420,
+      "tx": 510,
+      "ty": 420,
+      "at": 0.6
+     },
+     {
+      "kind": "circle",
+      "x": 500,
+      "y": 620,
+      "r": 46,
+      "tone": "alert",
+      "at": 1.2
+     }
+    ],
+    "notes": [
+     {
+      "text": "Twice the load",
+
+      "big": true,
+      "tone": "alert"
+     },
+     {
+      "text": "The nut now holds the walkway below as well as its own.",
+      "at": 1
+     }
+    ]
+   },
+   "start": 6,
+   "end": 9
+  },
+  {
+   "id": "sc3-comparison",
+   "type": "comparison",
+   "line_ids": [
+    "l3"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "As drawn, as built",
+    "left": {
+     "title": "As drawn",
+     "tone": "blue",
+     "caption": "One rod carries both levels",
+     "items": [
+      {
+       "kind": "rect",
+       "x": 250,
+       "y": 120,
+       "w": 500,
+       "h": 70,
+       "fill": "steel"
+      },
+      {
+       "kind": "line",
+       "x1": 500,
+       "y1": 190,
+       "x2": 500,
+       "y2": 620,
+       "width": 14,
+       "at": 0.4
+      },
+      {
+       "kind": "spring",
+       "x1": 350,
+       "y1": 190,
+       "x2": 350,
+       "y2": 500,
+       "squeeze": [
+        {
+         "at": 1,
+         "dy": -120
+        }
+       ]
+      },
+      {
+       "kind": "rect",
+       "x": 250,
+       "y": 620,
+       "w": 500,
+       "h": 70,
+       "fill": "steel",
+       "move": [
+        {
+         "at": 1.4,
+         "dy": 60
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "title": "As built",
+     "tone": "alert",
+     "value": "2x",
+     "caption": "The upper nut carries both",
+     "at": 1
+    }
+   },
+   "start": 9,
+   "end": 12
+  },
+  {
+   "id": "sc4-chart",
+   "type": "chart",
+   "line_ids": [
+    "l4"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "Budget reserve",
+    "source": "Invented Board",
+    "bars": [
+     {
+      "label": "Reserve at confirmation",
+      "value": 11,
+      "display": "11%",
+      "tone": "blue"
+     },
+     {
+      "label": "Reserve at design review",
+      "value": 7.2,
+      "display": "7.2%",
+      "tone": "alert",
+      "at": 0.8
+     }
+    ]
+   },
+   "start": 12,
+   "end": 15
+  },
+  {
+   "id": "sc5-document",
+   "type": "document",
+   "line_ids": [
+    "l5"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "What the board wrote",
+    "quote": "The unit test did not verify orientation, only continuity, and nobody reading the summary was told of the change.",
+    "highlight": "did not verify orientation, only continuity",
+    "highlight_at": 0.4,
+    "label": "Invented investigation report, section 5.2"
+   },
+   "start": 15,
+   "end": 18
+  },
+  {
+   "id": "sc6-statement",
+   "type": "statement",
+   "line_ids": [
+    "l6"
+   ],
+   "asset_ids": [],
+   "data": {
+    "text": "Every part worked. The spacecraft still fell.",
+    "sub": "The failure was in the drawing."
+   },
+   "start": 18,
+   "end": 21
+  },
+  {
+   "id": "sc7-archive_image",
+   "type": "archive_image",
+   "line_ids": [
+    "l7"
+   ],
+   "asset_ids": [
+    "a1"
+   ],
+   "data": {
+    "caption": "The recovered hanger",
+    "source": ""
+   },
+   "start": 21,
+   "end": 24
+  }
+ ]
+}

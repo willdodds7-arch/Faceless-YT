@@ -1,0 +1,354 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "statement": "Genesis launched on August 8, 2001 to collect solar wind and return it to Earth.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "its purpose was to collect samples of solar wind and return them to Earth"
+  },
+  {
+   "id": "c2",
+   "statement": "It worked about one million miles from Earth, orbiting the L1 point.",
+   "source_id": "src1",
+   "page": "Section 1.0",
+   "quote": "positioned approximately one million miles from the Earth orbiting the Earth-Sun libration point L1"
+  },
+  {
+   "id": "c3",
+   "statement": "No drogue or parachute was seen, and the capsule hit the desert at 9:58:52 MDT on September 8, 2004.",
+   "source_id": "src1",
+   "page": "Section 2.0",
+   "quote": "No drogue or parachute was observed, and the SRC impacted the desert floor at 9:58:52 MDT."
+  },
+  {
+   "id": "c4",
+   "statement": "The capsule struck the ground at 193 mph.",
+   "source_id": "src1",
+   "page": "Section 4.1",
+   "quote": "struck the desert floor at 193 mph (311 kph)"
+  },
+  {
+   "id": "c5",
+   "statement": "Entry was on time and on target.",
+   "source_id": "src1",
+   "page": "Section 2.0",
+   "quote": "Entry occurred on time and at the nominal location to support a landing as designed in the UTTR."
+  },
+  {
+   "id": "c6",
+   "statement": "The helicopter crews included former military aviators and Hollywood stunt pilots.",
+   "source_id": "src2",
+   "page": "Press release body",
+   "quote": "comprised of former military aviators and Hollywood stunt pilots"
+  },
+  {
+   "id": "c7",
+   "statement": "A ground landing could break the wafers or shake them loose.",
+   "source_id": "src3",
+   "page": "Press release body",
+   "quote": "fracture or break away from their mountings"
+  },
+  {
+   "id": "c8",
+   "statement": "Entry was due at 9:55 a.m.; the drogue about two minutes later at 108,000 feet; the parafoil six minutes after that at 20,000 feet. Crews had an 18.5-foot pole and about five chances.",
+   "source_id": "src3",
+   "page": "Press release body",
+   "quote": "will deploy a drogue parachute at 33 kilometers (108,000 feet) altitude."
+  },
+  {
+   "id": "c9",
+   "statement": "Samples were held in hexagonal wafers of silicon, gold, sapphire, diamond and other materials.",
+   "source_id": "src3",
+   "page": "Press release body",
+   "quote": "hexagonal wafers of pure silicon, gold, sapphire, diamond and other materials"
+  },
+  {
+   "id": "c10",
+   "statement": "It was NASA's first sample return since the last Apollo landing in 1972, and the first material collected beyond the Moon.",
+   "source_id": "src3",
+   "page": "Press release body",
+   "quote": "the first material collected beyond the Moon"
+  },
+  {
+   "id": "c11",
+   "statement": "The bulk collectors were exposed for 887 days.",
+   "source_id": "src4",
+   "page": "Mission page",
+   "quote": "the other arrays were exposed from 193 days (coronal mass ejection collector) to 887 days"
+  },
+  {
+   "id": "c12",
+   "statement": "The G-switch is a cylinder smaller than the metal ferrule on a pencil.",
+   "source_id": "src1",
+   "page": "Section 1.0(e)",
+   "quote": "somewhat smaller than the metal ferrule of a common wooden pencil"
+  },
+  {
+   "id": "c13",
+   "statement": "At 3 g the plunger touches a contact; when the load drops below 3 g the contact breaks and the sequencer starts.",
+   "source_id": "src1",
+   "page": "Section 1.0(e)",
+   "quote": "Upon reaching 3 g's, the plunger touches an electrical contact"
+  },
+  {
+   "id": "c14",
+   "statement": "Two switches in each avionics unit must both close, so that one failed switch cannot fire the parachute early. There are two units, each with its own firing circuits.",
+   "source_id": "src1",
+   "page": "Section 1.0(e)",
+   "quote": "The firing circuit is activated by the G-switch sensors, which are ANDed together to preclude a single switch failure from prematurely issuing a fire signal"
+  },
+  {
+   "id": "c15",
+   "statement": "The mortar fires 5.7 seconds after the sequencer starts.",
+   "source_id": "src1",
+   "page": "Table 1",
+   "quote": "Drogue mortar 5.7 Two firing circuits in each of the two avionics boxes."
+  },
+  {
+   "id": "c16",
+   "statement": "The switches did not trigger the sequence because they were the wrong way round on the relay cards.",
+   "source_id": "src1",
+   "page": "Section 4.0",
+   "quote": "the G-switch sensors did not activate the EST due to the improper orientation on the relay cards of SRC-AU boxes"
+  },
+  {
+   "id": "c17",
+   "statement": "The relay cards were designed with the switches inverted compared with Stardust.",
+   "source_id": "src1",
+   "page": "Section 4.1",
+   "quote": "were designed with the G-switch sensors in an inverted orientation"
+  },
+  {
+   "id": "c18",
+   "statement": "Inverted, the masses could not compress their springs.",
+   "source_id": "src1",
+   "page": "Section 4.1",
+   "quote": "made it impossible for the masses in each sensor to compress their restraining springs"
+  },
+  {
+   "id": "c19",
+   "statement": "Drawings, closeout photographs and the flight units showed that the switches were installed as the drawings said.",
+   "source_id": "src1",
+   "page": "Section 4.1",
+   "quote": "board assembly drawings, flight board closeout photographs, and the flight A and B side AU's"
+  },
+  {
+   "id": "c20",
+   "statement": "The board looked at battery faults and found them unlikely or not credible.",
+   "source_id": "src1",
+   "page": "Section 4.2",
+   "quote": "The MIB investigated these possible failure modes and found each to be unlikely or not credible."
+  },
+  {
+   "id": "c21",
+   "statement": "The board found faults in the pyrotechnics not credible.",
+   "source_id": "src1",
+   "page": "Section 4.4",
+   "quote": "The MIB dispositioned these failure mechanisms as not credible."
+  },
+  {
+   "id": "c22",
+   "statement": "A centrifuge test of the switch direction had been planned, then was deleted.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 1.1",
+   "quote": "A centrifuge test to verify the directionality of the G-switch sensors had been planned"
+  },
+  {
+   "id": "c23",
+   "statement": "The deletion was noted in one bullet at two management reviews, and nobody recalled discussing it.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 1.1",
+   "quote": "SRC AU 3-g test approach validated; moved to unit test; separate test not required."
+  },
+  {
+   "id": "c24",
+   "statement": "The unit test checked continuity, not orientation.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 1.1",
+   "quote": "The 'unit test' did not verify orientation, only continuity."
+  },
+  {
+   "id": "c25",
+   "statement": "Managers assumed that a working replacement for the centrifuge test would happen.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 1.1",
+   "quote": "Project Management and Systems Engineering assumed that a functional replacement for a centrifuge test was to occur"
+  },
+  {
+   "id": "c26",
+   "statement": "Orientation was checked by comparing Stardust and Genesis drawings. The engineer was an electrical engineer without the mechanical background to read them.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Causes 2.3 and 2.4",
+   "quote": "The PIE, an electrical engineer, performed the verification without the necessary mechanical engineering background to review complex mechanical drawings."
+  },
+  {
+   "id": "c27",
+   "statement": "The requirement named a direction without saying which coordinate system it used.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 2.1",
+   "quote": "This requirement included the phrase 'descending X axial deceleration,' without a System- or AU-level coordinate system"
+  },
+  {
+   "id": "c28",
+   "statement": "Systems Engineering did not take part in the drawing signoffs, and was not required to.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 3.1",
+   "quote": "No one from Systems Engineering participated or was required to participate in the drawing signoffs."
+  },
+  {
+   "id": "c29",
+   "statement": "The avionics design review was a four hour, 148-page chart review.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 3.2",
+   "quote": "The AU CDR consisted of a 4 hour, 148-page chart review with little technical content."
+  },
+  {
+   "id": "c30",
+   "statement": "The Red Team had three days to review data products.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 3.3",
+   "quote": "gave the Red Team only 3 days to review data products"
+  },
+  {
+   "id": "c31",
+   "statement": "The team believed heritage hardware needed less review.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 4.1",
+   "quote": "heritage hardware meant a lower standard of review and verification was acceptable"
+  },
+  {
+   "id": "c32",
+   "statement": "The test plan did not list the switch as having a critical alignment.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 5.1",
+   "quote": "did not identify the G-switch sensor as having a critical alignment"
+  },
+  {
+   "id": "c33",
+   "statement": "The board recommended giving heritage hardware the same level of review as new designs.",
+   "source_id": "src1",
+   "page": "Section 6.3, Recommendation 9",
+   "quote": "the same level of review as new designs"
+  },
+  {
+   "id": "c34",
+   "statement": "The board recommended reviewing test as you fly plans at every level.",
+   "source_id": "src1",
+   "page": "Section 6.4",
+   "quote": "test as you fly"
+  },
+  {
+   "id": "c35",
+   "statement": "The board expected most science goals to be met.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "most of the Genesis science goals will be met"
+  },
+  {
+   "id": "c36",
+   "statement": "Teams tagged about 15,000 fragments.",
+   "source_id": "src4",
+   "page": "Mission page",
+   "quote": "Teams eventually tagged 15,000 fragments of the return capsule."
+  },
+  {
+   "id": "c37",
+   "statement": "A gold foil collector was found intact.",
+   "source_id": "src6",
+   "page": "Press release body",
+   "quote": "These isotopes will be analyzed using gold foil, which we have also found intact."
+  },
+  {
+   "id": "c38",
+   "statement": "In 2011 Science published the first measurements of oxygen and nitrogen isotopes from the Sun. Nitrogen and oxygen across the solar system differ from Earth's.",
+   "source_id": "src5",
+   "page": "Release body",
+   "quote": "the first oxygen and nitrogen isotopic measurements of the Sun"
+  },
+  {
+   "id": "c39",
+   "statement": "Before Stardust came home, its team re-checked its switch test, blueprints and pre-flight photos.",
+   "source_id": "src7",
+   "page": "Article body",
+   "quote": "Spacecraft blueprints, pre-flight photos, and a re-check of the Stardust g-switch test have been thoroughly gone over"
+  },
+  {
+   "id": "c40",
+   "statement": "The hexagonal wafers appeared to be all or nearly all broken.",
+   "source_id": "src6",
+   "page": "Press release body",
+   "quote": "It appears these are all or nearly all broken, but sizable pieces will be recovered."
+  },
+  {
+   "id": "c41",
+   "statement": "The photograph shows the capsule embedded in the sand.",
+   "source_id": "src9",
+   "page": "Image description",
+   "quote": "the disk from NASA's Genesis Mission embedded in sand"
+  },
+  {
+   "id": "c42",
+   "statement": "Stardust schematics were reused without reconsideration.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 4.1",
+   "quote": "the SRC-AU PIE used Stardust schematics without reconsideration"
+  },
+  {
+   "id": "c43",
+   "statement": "The budget reserve was 11 percent at confirmation and 7.2 percent at the Critical Design Review.",
+   "source_id": "src1",
+   "page": "Section 5.2, Root Cause 6.1",
+   "quote": "Genesis was selected with only 11-percent budget reserve at confirmation and had only 7.2 percent at CDR."
+  },
+  {
+   "id": "c44",
+   "statement": "Stardust had a specific test of its g-switch function.",
+   "source_id": "src7",
+   "page": "Article body",
+   "quote": "Stardust underwent a \"very specific test\" to check g-switch function"
+  },
+  {
+   "id": "c45",
+   "statement": "Stardust launched in February 1999.",
+   "source_id": "src7",
+   "page": "Article body",
+   "quote": "The $212 million Stardust mission blasted off in February 1999"
+  },
+  {
+   "id": "c46",
+   "statement": "Stardust landed under parachute at the same Utah range on January 15, 2006.",
+   "source_id": "src8",
+   "page": "Article body",
+   "quote": "under parachute in the desert salt flats"
+  },
+  {
+   "id": "c47",
+   "statement": "A lip on the case shows which way round the switch is.",
+   "source_id": "src1",
+   "page": "Section 1.0(e)",
+   "quote": "The closure lip provides a good orientation reference"
+  },
+  {
+   "id": "c48",
+   "statement": "Two helicopters were assigned to catch the capsule.",
+   "source_id": "src2",
+   "page": "Press release body",
+   "quote": "The flight crews for the two helicopters assigned for Genesis capture and return"
+  },
+  {
+   "id": "c49",
+   "statement": "Tracking picked up the capsule at about 300,000 feet.",
+   "source_id": "src1",
+   "page": "Section 2.0",
+   "quote": "Entry-phase tracking systems acquired the SRC over Oregon at an altitude of about 300,000 ft"
+  },
+  {
+   "id": "c50",
+   "statement": "With no parachute, the capsule began to tumble.",
+   "source_id": "src1",
+   "page": "Executive Summary",
+   "quote": "the sample return capsule began to tumble"
+  }
+ ]
+}

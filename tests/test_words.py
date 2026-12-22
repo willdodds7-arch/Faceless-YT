@@ -1,0 +1,73 @@
+import pytest
+
+from channel.show import build_long, build_short, captions
+from channel.words import align, fill_gaps, normalise
+
+
+@pytest.mark.parametrize("written, heard", [
+    ("It hit at 193 miles per hour.", "it hit at 193 mph"),
+    ("eleven percent", "11%"),
+    ("$264 million", "264 million dollars"),
+    ("108,000 feet", "108,000 ft"),
+    ("on September eighth", "on September 8th"),
+    ("5.7 seconds", "five point seven seconds"),
+    ("It’s an O-ring", "its an o ring"),
+])
+def test_spoken_forms_agree(written, heard):
+    assert normalise(written) == normalise(heard)
+
+
+def test_different_words_do_not_agree():
+    assert normalise("did open") != normalise("did not open")
+
+
+def heard(text, step=0.5):
+    return [(w, i * step, (i + 1) * step) for i, w in enumerate(text.split())]
+
+
+def test_missed_word_lowers_the_match_and_still_gets_a_time():
+    words, matched, total = align("the test was not required", heard("the test was required"))
+    assert (matched, total) == (4, 5)
+    fill_gaps(words, 0, 2)
+    assert all(w["start"] is not None and w["end"] >= w["start"] for w in words)
+
+
+def test_added_word_lowers_the_match():
+    _, matched, total = align("it did open", heard("it did not open"))
+    assert (matched, total) == (3, 4)
+
+
+@pytest.fixture
+def timed(tmp_path):
+    import json
+    from pathlib import Path
+    sample = Path(__file__).parent / "fixtures" / "001-example-footbridge"
+    clock, lines = 0.3, []
+    for line in json.loads((sample / "script.json").read_text())["lines"]:
+        words = [{"word": w, "start": clock + i * 0.4, "end": clock + (i + 1) * 0.4} for i, w in enumerate(line["text"].split())]
+        lines.append({"id": line["id"], "start": clock, "end": words[-1]["end"], "words": words})
+        clock = words[-1]["end"] + 0.5
+    return sample, {"duration": clock, "lines": lines}, json.loads((sample / "script.json").read_text())["shorts"]
+
+
+def test_long_video_has_no_gaps_between_scenes(timed):
+    sample, timings, _ = timed
+    show = build_long(sample, timings, "assets")
+    assert show["scenes"][0]["start"] == 0
+    assert all(a["end"] == b["start"] for a, b in zip(show["scenes"], show["scenes"][1:]))
+    assert show["scenes"][-1]["end"] == show["duration"]
+
+
+def test_short_keeps_only_its_lines(timed):
+    sample, timings, shorts = timed
+    show, segments = build_short(sample, timings, "assets", shorts[2])  # l3 then l5
+    assert [s["id"] for s in show["scenes"]] == ["sc1", "sc3"]
+    assert len(segments) == 2
+    assert show["cues"]["l1"]["end"] == 0  # Earlier in the scene, so already on screen.
+    assert show["cues"]["l5"]["start"] > show["cues"]["l3"]["end"]
+
+
+def test_captions_are_timed_and_short(timed):
+    text = captions(timed[1]["lines"])
+    assert text.startswith("1\n00:00:00,300 --> ")
+    assert max(len(line) for line in text.splitlines()) <= 50

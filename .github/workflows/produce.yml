@@ -1,0 +1,60 @@
+# Draws, voices and measures an episode, and keeps the files for review. It uploads nothing to YouTube.
+name: Produce
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: Episode folder name, such as 001-genesis-upside-down-switch
+        required: true
+  pull_request:
+    paths: ["episodes/**", "scenes/**", "channel/**", "pronunciations.json", ".github/workflows/produce.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: produce-${{ github.ref }}
+  cancel-in-progress: false  # A render takes most of an hour, so let it finish.
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Choose the episode
+        id: pick
+        env:
+          ASKED: ${{ inputs.episode }}
+        run: |
+          name="${ASKED:-$(ls -d episodes/[0-9]*/ | tail -1 | xargs basename)}"
+          [[ "$name" =~ ^[0-9]{3}-[a-z0-9-]+$ ]] || { echo "bad episode name"; exit 1; }
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -e ".[media]"
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/faceless-yt
+          key: speech-models-${{ hashFiles('channel/models.py') }}
+      - run: python -m channel produce "episodes/$EPISODE" --build build/out
+        env:
+          EPISODE: ${{ steps.pick.outputs.name }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: episode
+          retention-days: 5
+          path: |
+            build/out/*.mp4
+            build/out/*.srt
+            build/out/*.jpg
+            build/out/qc.json
+            build/out/timings.json
+            build/out/*-stills

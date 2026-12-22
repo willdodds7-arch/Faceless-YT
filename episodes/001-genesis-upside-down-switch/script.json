@@ -1,0 +1,746 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "On September eighth, 2004, two helicopters were waiting above the Utah desert to catch a piece of the Sun.",
+   "kind": "fact",
+   "claim_ids": [
+    "c6",
+    "c8",
+    "c48"
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "The capsule they were waiting for was on time, and exactly on course.",
+   "kind": "fact",
+   "claim_ids": [
+    "c5"
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "But no parachute opened.",
+   "kind": "fact",
+   "claim_ids": [
+    "c3"
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "At 9:58 in the morning, it hit the ground at 193 miles per hour.",
+   "kind": "fact",
+   "claim_ids": [
+    "c3",
+    "c4"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l5",
+   "text": "Investigators looked for something that had broken. A flat battery? A faulty explosive charge? They ruled each one unlikely, or not credible.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c20",
+    "c21"
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Four small switches had done exactly what they were built to do.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c19",
+    "c18"
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "They were just drawn upside down.",
+   "kind": "fact",
+   "claim_ids": [
+    "c17"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l8",
+   "text": "This is the story of how a room full of careful people checked that part, again and again, and never asked the one question that mattered.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c24",
+    "c26",
+    "c29",
+    "c30"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l9",
+   "text": "Genesis launched in August 2001. Its job sounded simple. Go outside, hold out your hands, and wait.",
+   "kind": "fact",
+   "claim_ids": [
+    "c1"
+   ]
+  },
+  {
+   "id": "l10",
+   "text": "It flew about a million miles from Earth, to a point where a spacecraft can keep pace with the Earth as it circles the Sun.",
+   "kind": "fact",
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "Out there, away from Earth's magnetic field, the solar wind blows past untouched. It is a thin stream of particles from the outer layer of the Sun.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l12",
+   "text": "Genesis opened its lid, and held out tiles of silicon, gold, sapphire and diamond, so those particles could bury themselves inside.",
+   "kind": "fact",
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "It waited for 887 days.",
+   "kind": "fact",
+   "claim_ids": [
+    "c11"
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "Then it folded up, and headed home with the first material anyone had ever collected from beyond the Moon.",
+   "kind": "fact",
+   "claim_ids": [
+    "c10"
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "Bringing it back was the hard part. Those tiles were brittle, and even a normal landing under a parachute could have shaken them loose.",
+   "kind": "fact",
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "So the plan was that the capsule would never touch the ground.",
+   "kind": "fact",
+   "claim_ids": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "A small parachute would open first, to steady it. Then a wing shaped one, to let it glide.",
+   "kind": "fact",
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "id": "l18",
+   "text": "And a helicopter would fly up to it, with a hook on a long pole, and pick it out of the sky.",
+   "kind": "fact",
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "id": "l19",
+   "text": "The crews included former military pilots, and Hollywood stunt pilots. If you were looking for the risky part of this mission, you would have looked at them.",
+   "kind": "fact",
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "But everything depended on that first small parachute. And the first small parachute depended on something smaller than the metal band on a pencil.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c12",
+    "c16"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l21",
+   "text": "The capsule had no pilot. Nobody on board could pull a cord. It had to feel the moment for itself.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l22",
+   "text": "When you brake hard in a car, your body is thrown forward. A capsule hitting the atmosphere brakes far harder than that.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l23",
+   "text": "So inside the capsule was a tiny tube, with a weight resting on a spring. Engineers call it a g-switch.",
+   "kind": "fact",
+   "claim_ids": [
+    "c12",
+    "c13"
+   ]
+  },
+  {
+   "id": "l24",
+   "text": "As the capsule slows down, the weight presses into the spring. At three times the force of gravity, it touches a contact at the far end.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l25",
+   "text": "That tells the capsule it has truly hit the atmosphere.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l26",
+   "text": "Then the air slows it further, and the force fades. The weight springs back, and the contact breaks.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l27",
+   "text": "That is the signal. 5.7 seconds later, a small mortar fires the first parachute.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13",
+    "c15"
+   ]
+  },
+  {
+   "id": "l28",
+   "text": "It is a lovely piece of design. There is no software to crash, and hardly anything to go wrong.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l29",
+   "text": "It needs only one thing from you. You have to put it in the right way up.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c16"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l30",
+   "text": "On the morning of the landing, tracking picked up the capsule at around 300,000 feet. Everything looked normal.",
+   "kind": "fact",
+   "claim_ids": [
+    "c5",
+    "c49"
+   ]
+  },
+  {
+   "id": "l31",
+   "text": "The first parachute was due at about 108,000 feet.",
+   "kind": "fact",
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "id": "l32",
+   "text": "The capsule went through 108,000 feet. Nothing happened.",
+   "kind": "fact",
+   "claim_ids": [
+    "c3"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l33",
+   "text": "With nothing to steady it, it began to tumble. And it kept falling, all the way down.",
+   "kind": "fact",
+   "claim_ids": [
+    "c3",
+    "c50"
+   ]
+  },
+  {
+   "id": "l34",
+   "text": "The recovery team found it embedded in the sand.",
+   "kind": "fact",
+   "claim_ids": [
+    "c41"
+   ]
+  },
+  {
+   "id": "l35",
+   "text": "Inside, nearly all of those delicate tiles were broken. The team would go on to tag about 15,000 fragments.",
+   "kind": "fact",
+   "claim_ids": [
+    "c36",
+    "c40"
+   ]
+  },
+  {
+   "id": "l36",
+   "text": "NASA set up an investigation board. They looked at the battery. They looked at the explosive charges. None of it explained the crash.",
+   "kind": "fact",
+   "claim_ids": [
+    "c20",
+    "c21"
+   ]
+  },
+  {
+   "id": "l37",
+   "text": "Then they looked at the four little switches, and at the drawings that showed how to fit them.",
+   "kind": "fact",
+   "claim_ids": [
+    "c19"
+   ]
+  },
+  {
+   "id": "l38",
+   "text": "The technicians had fitted them perfectly. They matched the drawing. The drawing was wrong.",
+   "kind": "fact",
+   "claim_ids": [
+    "c19",
+    "c17"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l39",
+   "text": "Turn the switch over, and watch what happens. The force still pushes down. But now the contact is at the top.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c18",
+    "c17"
+   ]
+  },
+  {
+   "id": "l40",
+   "text": "The weight is already sitting at the bottom of the tube. The harder the capsule brakes, the harder it is pinned there.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c18"
+   ]
+  },
+  {
+   "id": "l41",
+   "text": "It can never compress the spring. It can never touch the contact. The capsule never finds out that it has come home.",
+   "kind": "fact",
+   "claim_ids": [
+    "c18"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l42",
+   "text": "And from the outside, nothing looked wrong. It was the right part, in the right place, wired the way the drawing asked.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c19"
+   ]
+  },
+  {
+   "id": "l43",
+   "text": "The clue was a small lip at one end of the case. To use it, you had to know which end it belonged on.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c47"
+   ]
+  },
+  {
+   "id": "l44",
+   "text": "Now, the engineers had planned for things to go wrong. Each box had two switches that had to agree, so one bad switch could not fire the parachute early. And there were two separate boxes.",
+   "kind": "fact",
+   "claim_ids": [
+    "c14"
+   ]
+  },
+  {
+   "id": "l45",
+   "text": "But all four switches came from the same design. So all four were upside down.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c17",
+    "c14"
+   ]
+  },
+  {
+   "id": "l46",
+   "text": "A backup protects you from a part that breaks. It does nothing about an idea that is wrong, because you copy the idea along with the part.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c17",
+    "c14"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l47",
+   "text": "So how does a mistake like that get through? Not because nobody checked. This is what makes the report worth reading.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c24",
+    "c26",
+    "c29"
+   ]
+  },
+  {
+   "id": "l48",
+   "text": "The capsule borrowed heavily from an earlier one, called Stardust. On Stardust, the switches were the right way up.",
+   "kind": "fact",
+   "claim_ids": [
+    "c17",
+    "c31"
+   ]
+  },
+  {
+   "id": "l49",
+   "text": "When the design moved across, the electrical diagram came with it. But a wiring diagram does not show which way up a part sits.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c27",
+    "c42"
+   ]
+  },
+  {
+   "id": "l50",
+   "text": "The written requirement did mention a direction. It said, descending X axial deceleration. It did not say which way X pointed.",
+   "kind": "fact",
+   "claim_ids": [
+    "c27"
+   ]
+  },
+  {
+   "id": "l51",
+   "text": "There was a test that would have caught it. You put the box in a centrifuge, spin it, and see if the switch closes.",
+   "kind": "fact",
+   "claim_ids": [
+    "c22"
+   ]
+  },
+  {
+   "id": "l52",
+   "text": "If it was upside down, you would know straight away. That test was planned.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c22"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l53",
+   "text": "Then it was cancelled. The only trace of that decision was one line on a slide, shown at two management reviews.",
+   "kind": "fact",
+   "claim_ids": [
+    "c23"
+   ]
+  },
+  {
+   "id": "l54",
+   "text": "It said the test had moved to unit test, and a separate test was not required. Later, nobody could remember discussing it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c23"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l55",
+   "text": "The managers read that and assumed the unit test did the same job. It did not.",
+   "kind": "fact",
+   "claim_ids": [
+    "c25",
+    "c24"
+   ]
+  },
+  {
+   "id": "l56",
+   "text": "The unit test only checked that current could flow through the switch. It said nothing about which way up it was.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24"
+   ]
+  },
+  {
+   "id": "l57",
+   "text": "Next, someone compared the new drawings with the old Stardust ones, to make sure they matched.",
+   "kind": "fact",
+   "claim_ids": [
+    "c26"
+   ]
+  },
+  {
+   "id": "l58",
+   "text": "But that job went to an electrical engineer, and these were mechanical drawings. The difference was there on the page, and it was not seen.",
+   "kind": "fact",
+   "claim_ids": [
+    "c26"
+   ]
+  },
+  {
+   "id": "l59",
+   "text": "Nobody from systems engineering, the people whose job is the whole machine, took part in signing off those drawings. The process did not ask them to.",
+   "kind": "fact",
+   "claim_ids": [
+    "c28"
+   ]
+  },
+  {
+   "id": "l60",
+   "text": "And the test plan had a gap of its own. It never marked the switch as a part where direction was critical.",
+   "kind": "fact",
+   "claim_ids": [
+    "c32"
+   ]
+  },
+  {
+   "id": "l61",
+   "text": "The design review for that box took four hours, and went through 148 pages of charts.",
+   "kind": "fact",
+   "claim_ids": [
+    "c29"
+   ]
+  },
+  {
+   "id": "l62",
+   "text": "A review group called the Red Team had three days to look through the data.",
+   "kind": "fact",
+   "claim_ids": [
+    "c30"
+   ]
+  },
+  {
+   "id": "l63",
+   "text": "And running underneath all of it was one comfortable word. Heritage.",
+   "kind": "fact",
+   "claim_ids": [
+    "c31"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l64",
+   "text": "Because the box came from a spacecraft that already worked, people believed it needed less checking. But the box had changed.",
+   "kind": "fact",
+   "claim_ids": [
+    "c31",
+    "c17"
+   ]
+  },
+  {
+   "id": "l65",
+   "text": "The board pointed at money too. When the project was approved, it held eleven percent of its budget in reserve. By the time of the design review, that had fallen to about seven.",
+   "kind": "fact",
+   "claim_ids": [
+    "c43"
+   ]
+  },
+  {
+   "id": "l66",
+   "text": "When the reserve is that thin, every extra test has to earn its place. The report does not say that money ended the centrifuge test. But as far as it shows, nobody thought there was a fault to find.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c43",
+    "c22",
+    "c23"
+   ]
+  },
+  {
+   "id": "l67",
+   "text": "Put those checks side by side, and something jumps out. Each one compared the switch to another piece of paper, or another piece of wire.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c19",
+    "c24",
+    "c26"
+   ]
+  },
+  {
+   "id": "l68",
+   "text": "Does it match the drawing? Yes. Does current flow? Yes. Does it look like the old one? Close enough.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c19",
+    "c24",
+    "c26"
+   ]
+  },
+  {
+   "id": "l69",
+   "text": "Every answer was about whether two things agreed. None of them asked, when the capsule brakes, which way does the weight move?",
+   "kind": "analysis",
+   "claim_ids": [
+    "c19",
+    "c24",
+    "c26"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l70",
+   "text": "That is how a check can pass, and still tell you nothing. It answers a question, just not yours.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c24"
+   ]
+  },
+  {
+   "id": "l71",
+   "text": "Think of a smoke alarm. You can check it matches the picture on the box. You can check the battery is in. Or you can hold some smoke underneath it.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l72",
+   "text": "Only one of those tells you whether it will wake you up.",
+   "kind": "narration",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l73",
+   "text": "For Genesis, the smoke was a push of three g's, in the right direction, for a few seconds. A spinning arm in a laboratory could have given it that.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c13",
+    "c22"
+   ]
+  },
+  {
+   "id": "l74",
+   "text": "There was one more reason to work fast. When Genesis crashed, Stardust was still in space, on its way home, with switches of its own.",
+   "kind": "fact",
+   "claim_ids": [
+    "c45",
+    "c44",
+    "c46"
+   ]
+  },
+  {
+   "id": "l75",
+   "text": "Stardust had been given a specific test of those switches. Now the team went back over that test, the blueprints, and photographs taken before launch.",
+   "kind": "fact",
+   "claim_ids": [
+    "c39",
+    "c44"
+   ]
+  },
+  {
+   "id": "l76",
+   "text": "In January 2006, Stardust came down in the same stretch of desert. Its parachute opened.",
+   "kind": "fact",
+   "claim_ids": [
+    "c46"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l77",
+   "text": "And Genesis was not a total loss either. Big pieces of the broken tiles could still be used. And a gold collector was found intact.",
+   "kind": "fact",
+   "claim_ids": [
+    "c36",
+    "c37",
+    "c40"
+   ]
+  },
+  {
+   "id": "l78",
+   "text": "In 2011, those samples gave us the first measurements of the oxygen and nitrogen isotopes in the Sun. Isotopes are lighter and heavier forms of the same element. And the mix is not the one we have here on Earth.",
+   "kind": "fact",
+   "claim_ids": [
+    "c38"
+   ]
+  },
+  {
+   "id": "l79",
+   "text": "So the mission answered its question, from a wreck.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c38",
+    "c35"
+   ]
+  },
+  {
+   "id": "l80",
+   "text": "The board's advice was not to buy better switches. It was to review borrowed designs as hard as new ones, and to test things the way they will really be used.",
+   "kind": "fact",
+   "claim_ids": [
+    "c33",
+    "c34"
+   ]
+  },
+  {
+   "id": "l81",
+   "text": "If you take one thing from Genesis, take this. When someone tells you a part has been checked, ask them, checked against what?",
+   "kind": "analysis",
+   "claim_ids": [
+    "c24",
+    "c26"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l82",
+   "text": "This has been Load Path. Every claim in this video links to its source in the description.",
+   "kind": "narration",
+   "claim_ids": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The sensor that was drawn upside down",
+   "line_ids": [
+    "l23",
+    "l24",
+    "l39",
+    "l40",
+    "l41"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "One line on a slide cancelled the test",
+   "line_ids": [
+    "l51",
+    "l52",
+    "l53",
+    "l54",
+    "l55",
+    "l56"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Why the backup failed too",
+   "line_ids": [
+    "l5",
+    "l6",
+    "l7",
+    "l44",
+    "l45",
+    "l46"
+   ]
+  }
+ ]
+}

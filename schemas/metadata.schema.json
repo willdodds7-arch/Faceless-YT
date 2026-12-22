@@ -10,7 +10,8 @@
     "tags",
     "thumbnail_text",
     "contains_realistic_ai_scenes",
-    "narration_notice"
+    "narration_notice",
+    "thumbnail_scene"
   ],
   "properties": {
     "title": {
@@ -44,6 +45,11 @@
     "narration_notice": {
       "type": "string",
       "minLength": 1
+    },
+    "thumbnail_scene": {
+      "type": "string",
+      "pattern": "^sc[0-9]+$",
+      "description": "The cutaway scene whose drawing appears on the thumbnail."
     }
   }
 }

@@ -1,6 +1,6 @@
-# Faceless YT
+# Load Path
 
-Pipeline for a YouTube channel that explains engineering failures from official investigation reports: one long video a week and three Shorts made from it.
+Pipeline for Load Path, a YouTube channel that explains engineering failures from official investigation reports: one long video a week and three Shorts made from it.
 
 ## Episode files
 
@@ -18,14 +18,34 @@ Each episode lives in `episodes/<number>-<slug>/`. Formats are in `schemas/`, an
 
 A review stores a fingerprint of what it read. Any later edit to those files voids the review.
 
+## How a video is made
+
+`python -m channel produce` turns an episode folder into finished files in `build/`:
+
+1. The narrator (Kokoro) speaks each script line. Speech recognition then listens back, which times every word and catches misread ones.
+2. Scenes are drawn as SVG in a browser and timed to the words. See `docs/scenes.md`. The run stops if text is cut off or overlaps.
+3. Frames are encoded, mixed with a generated background chord at -14 LUFS, and measured into `qc.json`.
+
+The Produce workflow does the same on GitHub and keeps the files for five days.
+
+## Publishing
+
+The Publish workflow runs from `main`, by hand or by an agent, for an episode whose status is `video_passed`. It takes the reviewed files from a Produce run, uploads all four as private, adds captions and the thumbnail, and only then schedules them. It refuses a file that differs from the one measured in `qc.json`. A second run finds what was already sent and does not send it twice. Set the repository variable `PUBLISHING_PAUSED` to `true` to stop it.
+
+One-time access: `docs/youtube-setup.md`.
+
+Agent instructions are in `.claude/skills/`: `editor`, `critic`, `analyst` and `watchdog`.
+
 ## Commands
 
 ```
-pip install -e ".[dev]"
+pip install -e ".[dev,media]" && npm ci
+python -m channel produce episodes/001-genesis-upside-down-switch --stills  # draw only
 python -m channel check                      # every episode
 python -m channel check episodes/001-example # one episode
 python -m channel advance episodes/001-example
 python -m channel hash episodes/001-example script
+python -m channel account                    # which channel the stored access belongs to
 python -m channel skip episodes/001-example --reason "..."
 pytest
 ```
