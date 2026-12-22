@@ -1115,8 +1115,7 @@
       "name": "boltbag",
       "x": 300,
       "y": 380,
-      "s": 1.35,
-      "at": "l24:bolts"
+      "s": 1.35
      },
      {
       "kind": "note",
@@ -2663,7 +2662,7 @@
       "r": 235,
       "fill": "half",
       "fillTone": "#D8B24A",
-      "at": "l55:88"
+      "at": "l55:reason"
      },
      {
       "kind": "prop",
@@ -2924,6 +2923,15 @@
     "items": [
      {
       "kind": "prop",
+      "name": "cart",
+      "x": 690,
+      "y": 670,
+      "s": 0.72,
+      "mood": 0.4,
+      "until": "l61:lazy"
+     },
+     {
+      "kind": "prop",
       "name": "lazysusan",
       "x": 690,
       "y": 480,
@@ -3142,25 +3150,20 @@
      },
      {
       "kind": "prop",
-      "name": "satellite",
-      "x": 1500,
-      "y": 905,
-      "s": 1.12,
-      "rot": 90,
+      "name": "cart",
+      "x": 960,
+      "y": 940,
+      "s": 0.85,
+      "tilt_at": -1,
+      "tilt_to": 13,
+      "tilt_dur": 0.01,
+      "slip_at": -2,
       "mood": -1
      },
      {
       "kind": "prop",
-      "name": "cart",
-      "x": 900,
-      "y": 956,
-      "s": 1.1,
-      "sat": false
-     },
-     {
-      "kind": "prop",
       "name": "person",
-      "x": 700,
+      "x": 640,
       "y": 958,
       "who": "engineer",
       "gesture": "think",
