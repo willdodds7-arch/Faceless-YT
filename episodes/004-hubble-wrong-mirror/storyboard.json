@@ -799,7 +799,7 @@
        ]
       }
      ],
-     "at": "l16:perfect"
+     "at": "l16:mirror"
     },
     "right": {
      "title": "Keep polishing",
@@ -897,7 +897,7 @@
       "text": "beautifully wrong",
       "x": 1080,
       "y": 520,
-      "at": "l17:wrong",
+      "at": "l17:beautifully",
       "note": true,
       "size": 66,
       "tone": "alert"
@@ -916,7 +916,7 @@
        "gesture": "thumbsUp"
       },
       {
-       "at": "l17:wrong",
+       "at": "l17:beautifully",
        "gesture": "facepalm"
       }
      ]
