@@ -1,8 +1,8 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T13:34:18+00:00",
- "content_hash": "cf26f1be3615092c4f567e903db2e49882a7e4ce9ba17ae6f24a3f40a3e8809c",
+ "reviewed_at": "2026-12-22T20:43:04+00:00",
+ "content_hash": "475a0cb8e8dc63206e91873046501726d6d5358e52b0a4a13d3f797f9dc4a70d",
  "gates": {
   "facts": {
    "pass": true,
@@ -18,7 +18,7 @@
   },
   "rights": {
    "pass": true,
-   "reason": "I opened NASA's record for each picture. The workers in a1, a2 and a5 are masked, turned away or too small to recognise. The logos in a1 and a2 are on the spacecraft, in editorial use, and must not go in the thumbnail or promotion. The JPL-Caltech, MSSS and STScI credits match. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it."
+   "reason": "I opened NASA's record for each picture. The workers in a1, a2 and a5 are masked, turned away or too small to recognise. The logos in a1 and a2 are on the spacecraft, in editorial use, and must not go in the thumbnail or promotion. The JPL-Caltech, MSSS and STScI credits match. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail uses a2, already cleared here. The technicians in it are hooded, masked or turned away. NASA, Lockheed Martin and JPL logos are visible because they are on the real spacecraft, and the description says NASA does not endorse the channel."
   },
   "advertiser_safety": {
    "pass": true,
@@ -26,7 +26,7 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The title says that the units were not the worst mistake. That is a strong claim, but it is NASA's own science chief's view, given in l7 at word 128, about 51 seconds at 150 words a minute, next to the statement that the units were the root cause."
+   "reason": "The title says that the units were not the worst mistake. That is a strong claim, but it is NASA's own science chief's view, given in l7 at word 128, about 51 seconds at 150 words a minute, next to the statement that the units were the root cause. Renewed for the new thumbnail; only metadata.json changed. It shows the real Mars Climate Orbiter before launch (a2), circled as a whole, with the words NOT JUST THE UNITS. An earlier version circled only the dish, which would have blamed a part the report does not."
   },
   "disclosure": {
    "pass": true,

@@ -1,8 +1,8 @@
 {
  "stage": "video",
  "attempt": 1,
- "reviewed_at": "2026-12-22T15:14:25+00:00",
- "content_hash": "0b47c493cc43d0a62f5521bcdac56ec86eb10e3351fa4ea3e1ee2984ab18d827",
+ "reviewed_at": "2026-12-22T20:43:04+00:00",
+ "content_hash": "6b78095663b59fe5f1aec3c4abf26fcf321dadb0a821a48b26ad350f087c8400",
  "gates": {
   "facts": {
    "pass": true,
@@ -10,7 +10,7 @@
   },
   "rights": {
    "pass": true,
-   "reason": "Every photo carries its NASA credit on screen. The workers in the launch photos are covered or turned away, as at the script review."
+   "reason": "Every photo carries its NASA credit on screen. The workers in the launch photos are covered or turned away, as at the script review. The new thumbnail uses a2, already cleared here. The technicians in it are hooded, masked or turned away. NASA, Lockheed Martin and JPL logos are visible because they are on the real spacecraft, and the description says NASA does not endorse the channel."
   },
   "advertiser_safety": {
    "pass": true,
@@ -18,7 +18,7 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The thumbnail says NOT JUST THE UNITS. The video grants at 36 seconds that the units were the root cause, then gives NASA's own view that the failure to detect the error was the problem. Each Short delivers its title."
+   "reason": "The thumbnail says NOT JUST THE UNITS. The video grants at 36 seconds that the units were the root cause, then gives NASA's own view that the failure to detect the error was the problem. Each Short delivers its title. Renewed for the new thumbnail; only metadata.json changed. It shows the real Mars Climate Orbiter before launch (a2), circled as a whole, with the words NOT JUST THE UNITS. An earlier version circled only the dish, which would have blamed a part the report does not. The videos, captions and qc.json are unchanged."
   },
   "disclosure": {
    "pass": true,
