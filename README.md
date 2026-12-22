@@ -30,7 +30,7 @@ The Produce workflow does the same on GitHub and keeps the files for five days. 
 
 ## Publishing
 
-The Publish workflow runs from `main`, by hand or by an agent, for an episode whose status is `video_passed`. It takes the reviewed files from a Produce run, or from a draft release named like `episode-001` when the episode uses a private voice that GitHub does not have, uploads all four as private, adds captions and the thumbnail, and only then schedules them. It refuses a file that differs from the one measured in `qc.json`. A second run finds what was already sent and does not send it twice. Set the repository variable `PUBLISHING_PAUSED` to `true` to stop it.
+The Publish workflow runs from `main`, by hand or by an agent, for an episode whose status is `video_passed`. It takes the reviewed files from a Produce run, or from a draft release tagged like `episode-001` (the files, or one `.tar` of them) when the episode uses a private voice that GitHub does not have, uploads all four as private, adds captions and the thumbnail, and only then schedules them. It refuses a file that differs from the one measured in `qc.json`. A second run finds what was already sent and does not send it twice. Set the repository variable `PUBLISHING_PAUSED` to `true` to stop it.
 
 One-time access: `docs/youtube-setup.md`.
 
