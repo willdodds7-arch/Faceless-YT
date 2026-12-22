@@ -267,7 +267,7 @@
      "title": "One team",
      "tone": "alert",
      "value": "POUNDS",
-     "at": "l6:pounds"
+     "at": "l6:might"
     },
     "right": {
      "title": "The other team",
@@ -799,7 +799,7 @@
      },
      {
       "text": "only on this side",
-      "at": "l14:side"
+      "at": "l14:only"
      },
      {
       "text": "So it leans",
@@ -1210,7 +1210,7 @@
      "tone": "blue",
      "value": "newton seconds",
      "caption": "metric",
-     "at": "l22:newton"
+     "at": "l22:worked"
     },
     "right": {
      "title": "What it got",
@@ -3792,7 +3792,7 @@
      "title": "This",
      "tone": "blue",
      "value": "4 pounds",
-     "at": "l70:pounds"
+     "at": "l70:units"
     },
     "right": {
      "title": "Or this",
