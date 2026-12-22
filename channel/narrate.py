@@ -19,6 +19,7 @@ PRIVATE = os.environ.get("HOST_VOICE_DIR")
 VOICE = Path(PRIVATE) / "recording.wav" if PRIVATE else Path(__file__).resolve().parent.parent / "voices" / "host.wav"
 QWEN = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"  # Apache 2.0. Used with the private voice. Pocket TTS and host.wav stand in without it.
 TAKES = 4 if PRIVATE else 8  # The voice sometimes garbles a word or changes pitch, so a line can be spoken again.
+BATCH = 8  # Lines the private voice speaks at once.
 STEADY = 3.0 if PRIVATE else 1.0  # Stop at a take with every word right and at most this much unsteadiness, in semitones.
 TEMPERATURE = 0.25  # Low, because higher values make the pitch wander.
 RATE = 24000
@@ -68,29 +69,27 @@ def level(audio, target=0.07):
 
 
 def _private_speaker():
-    """Return a function that speaks text in the private voice, on this machine only."""
+    """Return a function that speaks a list of texts in the private voice, on this machine only."""
     import torch
     from qwen_tts import Qwen3TTSModel
 
     torch.set_num_threads(os.cpu_count() or 1)
-    engine = Qwen3TTSModel.from_pretrained(os.environ.get("QWEN_TTS", QWEN), device_map="cpu", dtype=torch.float32)
+    engine = Qwen3TTSModel.from_pretrained(os.environ.get("QWEN_TTS", QWEN), device_map="cpu", dtype=torch.bfloat16)
     words = VOICE.with_suffix(".txt").read_text(encoding="utf-8").strip()
     prompt = engine.create_voice_clone_prompt(ref_audio=str(VOICE), ref_text=words)
 
-    def speak(text, seed):
+    def speak(texts, seed):
         torch.manual_seed(seed)
-        audio, rate = engine.generate_voice_clone(text=text, language="English", voice_clone_prompt=prompt)
+        clips, rate = engine.generate_voice_clone(text=texts, language=["English"] * len(texts), voice_clone_prompt=prompt)
         if rate != RATE:
             raise RuntimeError(f"the voice came back at {rate} Hz, not {RATE}")
-        return trim(np.asarray(audio[0], dtype=np.float32))
+        return [trim(np.asarray(clip, dtype=np.float32)) for clip in clips]
 
     return speak
 
 
 def _speaker():
-    """Return a function that speaks text in the host's voice. A different seed gives a different take."""
-    if PRIVATE:
-        return _private_speaker()
+    """Return a function that speaks text in the stand-in voice. A different seed gives a different take."""
     import sherpa_onnx as sherpa
 
     folder = models.pocket()
@@ -139,25 +138,33 @@ def recogniser(threads=4):
     return hear
 
 
+def _judge(text, audio, hear):
+    """Score a take as (words wrong, unsteadiness), lower being better, or None if it says a wrong number."""
+    heard = hear(audio, RATE)
+    _, good, size = align(text, heard)
+    if numbers(text) != numbers(" ".join(word for word, _, _ in heard)):
+        return None, heard
+    return (size - good, pitch.unsteadiness(audio, RATE)), heard  # The right words matter most, then the steadiest pitch.
+
+
+def _save(stem, audio, heard):
+    sf.write(stem.with_suffix(".wav"), audio, RATE, subtype="FLOAT")
+    stem.with_suffix(".json").write_text(json.dumps(heard), encoding="utf-8")
+
+
 def best_take(text, spoken, speak, hear):
     """Speak a line until every word is heard back at a steady pitch, and keep the best take with every number right."""
     best = (None, None, None)
     for seed in range(1, TAKES + 1):
-        audio = speak(spoken if seed % 2 or PRIVATE else f"... {spoken}", seed)  # A run-up sometimes saves the first word.
-        heard = hear(audio, RATE)
-        _, good, size = align(text, heard)
-        if numbers(text) != numbers(" ".join(word for word, _, _ in heard)):
-            continue
-        wobble = pitch.unsteadiness(audio, RATE)
-        score = (size - good, wobble)  # The right words matter most, then the steadiest pitch.
-        if best[0] is None or score < best[0]:
+        audio = speak(spoken if seed % 2 else f"... {spoken}", seed)  # A run-up sometimes saves the first word.
+        score, heard = _judge(text, audio, hear)
+        if score and (best[0] is None or score < best[0]):
             best = (score, audio, heard)
-        if good == size and wobble <= STEADY:
+        if score and score[0] == 0 and score[1] <= STEADY:
             break
     if best[0] is None:
         raise RuntimeError(f"the voice never said the numbers right in: {text}")
-    # The private voice holds its own pitch, and redrawing it would only cost quality.
-    return level(best[1] if PRIVATE else pitch.steady(best[1], RATE)), best[2]
+    return level(pitch.steady(best[1], RATE)), best[2]
 
 
 def _record(jobs):
@@ -165,8 +172,30 @@ def _record(jobs):
     speak, hear = _speaker(), recogniser(threads=1)
     for text, spoken, stem in jobs:
         audio, heard = best_take(text, spoken, speak, hear)
-        sf.write(stem.with_suffix(".wav"), audio, RATE, subtype="FLOAT")
-        stem.with_suffix(".json").write_text(json.dumps(heard), encoding="utf-8")
+        _save(stem, audio, heard)
+
+
+def record_private(jobs, speak, hear):
+    """Speak lines in the private voice, several at once because that is far faster, and speak the poor ones again.
+
+    The voice holds its own pitch, and redrawing it would only cost quality, so a line keeps its best take as it is.
+    """
+    best, waiting = {}, sorted(jobs, key=lambda job: len(job[1]))  # Lines of one length together waste the least time.
+    for seed in range(1, TAKES + 1):
+        again = []
+        for start in range(0, len(waiting), BATCH):
+            batch = waiting[start:start + BATCH]
+            for job, audio in zip(batch, speak([spoken for _, spoken, _ in batch], seed)):
+                score, heard = _judge(job[0], audio, hear)
+                if score and (job[2] not in best or score < best[job[2]][0]):
+                    best[job[2]] = (score, audio, heard)
+                if score and score[0] == 0 and score[1] <= STEADY or job[2] in best and seed == TAKES:
+                    _save(job[2], level(best[job[2]][1]), best[job[2]][2])
+                else:
+                    again.append(job)
+        waiting = again
+    if waiting:
+        raise RuntimeError("the voice never said the numbers right in: " + " / ".join(text for text, _, _ in waiting))
 
 
 def narrate(episode, build):
@@ -184,12 +213,12 @@ def narrate(episode, build):
         stems.append(stem)
         if not stem.with_suffix(".json").is_file() and all(stem != job[2] for job in jobs):
             jobs.append((line["text"], spoken, stem))
-    if jobs:
+    if jobs and PRIVATE:
+        record_private(jobs, _private_speaker(), recogniser())
+    elif jobs:
         # The speech model barely gains from extra threads, so several processes are much faster.
-        models.parakeet()
-        if not PRIVATE:
-            models.pocket()
-        count = 1 if PRIVATE else min(os.cpu_count() or 1, len(jobs))  # The private voice needs most of the memory, and uses every core.
+        models.pocket(), models.parakeet()
+        count = min(os.cpu_count() or 1, len(jobs))
         with ProcessPoolExecutor(count, mp_context=get_context("spawn")) as pool:
             list(pool.map(_record, [jobs[i::count] for i in range(count)]))
 

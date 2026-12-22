@@ -88,3 +88,21 @@ def test_captions_are_timed_and_short(timed):
     text = captions(timed[1]["lines"])
     assert text.startswith("1\n00:00:00,300 --> ")
     assert max(len(line) for line in text.splitlines()) <= 50
+
+
+def test_private_voice_speaks_poor_lines_again(tmp_path, monkeypatch):
+    from channel import narrate
+
+    monkeypatch.setattr(narrate.pitch, "unsteadiness", lambda audio, rate: 0.0)
+    jobs = [("It fell 80 feet.", "It fell eighty feet.", tmp_path / "a"), ("Nobody looked.", "Nobody looked.", tmp_path / "b")]
+    takes = {("It fell eighty feet.", 1): (1.0, "it fell eighteen feet"), ("It fell eighty feet.", 2): (2.0, "it fell 80 feet"), ("Nobody looked.", 1): (3.0, "nobody looked")}
+    words = dict(takes.values())
+    calls = []
+
+    def speak(texts, seed):
+        calls.append(list(texts))
+        return [np.array([takes[text, seed][0]]) for text in texts]
+
+    narrate.record_private(jobs, speak, lambda audio, rate: heard(words[float(audio[0])]))
+    assert calls == [["Nobody looked.", "It fell eighty feet."], ["It fell eighty feet."]]
+    assert "80" in (tmp_path / "a.json").read_text()
