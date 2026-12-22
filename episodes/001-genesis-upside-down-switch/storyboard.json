@@ -841,9 +841,10 @@
       "from": 19.7,
       "dur": 1.2,
       "at": "l11:particles",
+      "caption": "NASA animation",
       "crop": [
        0.05,
-       0.03,
+       0.2,
        0.95,
        0.97
       ]
@@ -977,7 +978,7 @@
     "shots": [
      {
       "asset": "a2",
-      "caption": "heading for home (artist's concept)"
+      "caption": "Genesis collecting (artist's concept)"
      },
      {
       "asset": "a11",
@@ -1179,10 +1180,10 @@
       "y": 580,
       "w": 980,
       "at": "l18:that",
-      "caption": "the actual plan",
+      "caption": "the actual plan (NASA animation)",
       "crop": [
        0.05,
-       0.03,
+       0.2,
        0.95,
        0.97
       ]
@@ -2574,10 +2575,10 @@
       "dur": 3.6,
       "at": "l35:nearly",
       "crop": [
-       0.05,
-       0.03,
-       0.95,
-       0.97
+       0.08,
+       0.24,
+       0.66,
+       0.98
       ]
      },
      {
@@ -3702,6 +3703,12 @@
       "w": 360,
       "h": 540,
       "caption": "Stardust",
+      "crop": [
+       0.14,
+       0.08,
+       0.94,
+       0.7
+      ],
       "until": "l49:its"
      },
      {
@@ -3939,7 +3946,13 @@
     "shots": [
      {
       "asset": "a12",
-      "caption": "a NASA centrifuge, 1971"
+      "caption": "a NASA centrifuge, 1971",
+      "crop": [
+       0.08,
+       0,
+       0.92,
+       1
+      ]
      }
     ],
     "host": {
@@ -4628,29 +4641,36 @@
    ],
    "asset_ids": [
     "a16",
+    "a14",
     "a22",
-    "a13",
-    "a14"
+    "a13"
    ],
    "data": {
     "shots": [
      {
       "asset": "a16",
-      "caption": "Stardust, before launch"
+      "caption": "Stardust, before launch",
+      "crop": [
+       0.14,
+       0.08,
+       0.94,
+       0.7
+      ]
+     },
+     {
+      "asset": "a14",
+      "at": "l76:came",
+      "caption": "the real Stardust, coming home"
      },
      {
       "asset": "a22",
-      "at": "l76:came",
+      "at": "l76:parachute",
       "caption": "artist's impression"
      },
      {
       "asset": "a13",
-      "at": "l76:opened",
-      "caption": "the real capsule, January 2006"
-     },
-     {
-      "asset": "a14",
-      "at": "l92"
+      "at": "l92",
+      "caption": "the real capsule, in one piece"
      }
     ],
     "host": {
@@ -4706,16 +4726,22 @@
       "from": 20.2,
       "dur": 3.6,
       "crop": [
-       0.05,
-       0.03,
-       0.95,
-       0.97
+       0.08,
+       0.24,
+       0.66,
+       0.98
       ]
      },
      {
       "asset": "a15",
       "at": "l77:gold",
-      "caption": "the Genesis lab, and its gold foil"
+      "caption": "cutting its gold foil, before launch",
+      "crop": [
+       0.2,
+       0.5,
+       0.95,
+       0.83
+      ]
      },
      {
       "asset": "a10",
@@ -4724,7 +4750,7 @@
      },
      {
       "asset": "a1",
-      "at": "l115:hit"
+      "at": "l115:mess"
      }
     ],
     "host": {

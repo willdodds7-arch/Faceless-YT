@@ -54,7 +54,7 @@
   },
   {
    "id": "l6",
-   "text": "Then there were these four little switches. And they had done exactly what they were built to do.",
+   "text": "Then there were these four little switches, the ones that were meant to open the parachute. And they had done exactly what they were built to do.",
    "kind": "analysis",
    "claim_ids": [
     "c19",
@@ -415,7 +415,7 @@
   },
   {
    "id": "l87",
-   "text": "Three years of work, about a million miles from home, and it all came undone in the last few minutes.",
+   "text": "Three years of work, most of it a million miles from home, and it all came undone in the last few minutes.",
    "kind": "fact",
    "claim_ids": [
     "c1",
@@ -667,7 +667,7 @@
   {
    "id": "l58",
    "text": "But the job went to an electrical engineer, and these were mechanical drawings. The difference was right there on the page, and it wasn't seen. That's not a bad engineer. That's the wrong job for a good one.",
-   "kind": "fact",
+   "kind": "analysis",
    "claim_ids": [
     "c26"
    ]
@@ -781,7 +781,7 @@
   },
   {
    "id": "l73",
-   "text": "For Genesis, the right question was a push of three g's, in the right direction, for a few seconds. A spinning arm in a laboratory could have asked it.",
+   "text": "For Genesis, the right question was a push of three g's, in the right direction. A spinning arm in a laboratory could have asked it.",
    "kind": "analysis",
    "claim_ids": [
     "c13",
@@ -853,7 +853,7 @@
    "id": "l115",
    "kind": "story",
    "claim_ids": [],
-   "text": "I think about that a lot. You can hit the ground at 193 miles an hour, in front of everyone, and there can still be something in there worth keeping.",
+   "text": "I think about that a lot. You can make a proper mess of the landing, in front of everyone, and there can still be something in there worth keeping.",
    "beat": true
   },
   {
@@ -931,12 +931,13 @@
    "id": "s3",
    "title": "Why the backup failed too",
    "line_ids": [
+    "l3",
+    "l4",
     "l6",
     "l7",
     "l44",
     "l45",
-    "l107",
-    "l46"
+    "l107"
    ]
   }
  ]

@@ -80,6 +80,7 @@ const TYPES = {
     const e = (s.memo.extent ??= extent(d.items)), k = Math.min(area.w / e.w, b.h / e.h, 1.15);
     ctx.save();
     ctx.translate(area.x + area.w / 2 - (e.x + e.w / 2) * k, b.y + b.h / 2 - (e.y + e.h / 2) * k); ctx.scale(k, k);
+    if (tight) ctx.translate(d.host === false ? -240 : -480, 0); // Shorts: leave out the side where the host would stand.
     d.items.forEach((it, i) => drawItem(s, it, i));
     ctx.restore();
     let top = b.y + 20;
@@ -93,10 +94,11 @@ const TYPES = {
 
   // A free drawing on a 1400 x 800 stage beside the host, or on the whole 1920 x 1080 frame with `full`.
   sketch(s, b, d) {
-    const { ctx } = s, [w, h] = d.full ? [1920, 1080] : [1400, 800], f = d.full ? { x: 0, y: 0, w: G.W, h: G.H } : b, k = Math.min(f.w / w, f.h / h);
+    const { ctx } = s, tight = d.full && s.tall, [w, h] = tight ? [1440, 1080] : d.full ? [1920, 1080] : [1400, 800], f = d.full && !tight ? { x: 0, y: 0, w: G.W, h: G.H } : b, k = Math.min(f.w / w, f.h / h);
     ctx.save();
     const jolt = d.shake_at ? 34 * Math.exp(-Math.max(0, s.t - s.time(d.shake_at)) * 4) * (s.t >= s.time(d.shake_at)) : 0;
     ctx.translate(f.x + (f.w - w * k) / 2 + U.noise1(s.t * 30, 1) * jolt, f.y + (f.h - h * k) / 2 + U.noise1(s.t * 30, 2) * jolt); ctx.scale(k, k);
+    if (tight) ctx.translate(d.host === false ? -240 : -480, 0); // Shorts: leave out the side where the host would stand.
     d.items.forEach((it, i) => drawItem(s, it, i));
     ctx.restore();
   },
@@ -169,7 +171,7 @@ const TYPES = {
     for (const i of [last - 1, last]) {
       const q = shots[i];
       if (!q || (i < last && s.t > s.time(shots[last].at) + 0.25)) continue; // The new print has landed on the old one.
-      const at = s.time(q.at), video = !!q.key, media = video ? { width: 4, height: 2.9 } : s.show.images[q.asset].img;
+      const at = s.time(q.at), video = !!q.key, media = video ? { width: 4, height: 2.9 } : picture(s, q);
       const room = video ? { w: b.w * 0.8, h: b.h * 0.8 } : { w: b.w - 60, h: b.h - 60 }, k = Math.min(room.w / media.width, room.h / media.height), h = q.h || media.height * k, w = Math.min(room.w, media.width * k);
       const it = { ...q, x: b.x + b.w / 2 - (video ? w * 0.05 : 0), y: b.y + b.h / 2 + (video ? 40 : 0), w, h };
       pop(s, at, it.x, it.y, () => (video ? clip(s, it, at) : photo(s, it, at)), { from: 1.25, dur: 0.25 });

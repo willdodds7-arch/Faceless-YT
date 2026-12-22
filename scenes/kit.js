@@ -156,9 +156,17 @@ function cover(ctx, img, x, y, w, h, zoom = 1, focus = [0.5, 0.5]) {
   const k = Math.max(w / img.width, h / img.height) * zoom, iw = img.width * k, ih = img.height * k;
   ctx.drawImage(img, x + clamp(w / 2 - focus[0] * iw, w - iw, 0), y + clamp(h / 2 - focus[1] * ih, h - ih, 0), iw, ih);
 }
+// A picture, or the part of it that `crop` [left, top, right, bottom] keeps, from 0 to 1.
+function picture(s, it) {
+  const asset = s.show.images[it.asset], key = (it.crop || []).join();
+  if (!key) return asset.img;
+  const [x0, y0, x1, y1] = it.crop, cut = (asset.cuts ??= {});
+  if (!cut[key]) { const c = (cut[key] = document.createElement("canvas")); c.width = asset.img.width * (x1 - x0); c.height = asset.img.height * (y1 - y0); c.getContext("2d").drawImage(asset.img, -asset.img.width * x0, -asset.img.height * y0); }
+  return cut[key];
+}
 // A taped print. `h` defaults to the picture's own shape.
 function photo(s, it, at) {
-  const { ctx, t } = s, asset = s.show.images[it.asset], img = asset.img, w = it.w, h = it.h || (w * img.height) / img.width, b = 20;
+  const { ctx, t } = s, asset = s.show.images[it.asset], img = picture(s, it), w = it.w, h = it.h || (w * img.height) / img.width, b = 20;
   ctx.save();
   ctx.translate(it.x, it.y); ctx.rotate(it.rot ?? 0.02 * (seedOf(it.asset) % 2 ? 1 : -1));
   G.tornPaper(ctx, -w / 2 - b, -h / 2 - b, w + 2 * b, h + 2 * b, { fill: C.sheet, seed: seedOf(it.asset), tear: 1.5, edge: null });
