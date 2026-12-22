@@ -1,8 +1,8 @@
 {
  "stage": "video",
- "attempt": 1,
- "reviewed_at": "2026-12-22T16:37:45+00:00",
- "content_hash": "0ec19ea4b7eb5c57b308f4539f0babce848d153d9a8500bd0efa45a7897a1edd",
+ "attempt": 2,
+ "reviewed_at": "2026-12-22T17:25:47+00:00",
+ "content_hash": "75bdecba7943f0ee3725859155bcc596aaea1a1f7dc8ad554c391ef2aaf478b7",
  "gates": {
   "facts": {
    "pass": true,
@@ -14,7 +14,7 @@
   },
   "advertiser_safety": {
    "pass": true,
-   "reason": "The script and pictures are safe: nobody was hurt and nobody is blamed by name. The one word that sounds like a swear word is recorded under sound_and_picture."
+   "reason": "The script and pictures are safe: nobody was hurt and nobody is blamed by name. The word that could be heard as a swear word on the first attempt is now clear."
   },
   "honest_packaging": {
    "pass": true,
@@ -25,11 +25,8 @@
    "reason": "There are no realistic AI-made scenes. The closing card says Tommy is made up and Hubble is not, and the description says the voice is computer generated."
   },
   "sound_and_picture": {
-   "pass": false,
-   "reason": "At 412.5 seconds the word \"shed\" does not come out clearly. Three speech recognisers were given five cuts each. In those 15 tries \"shed\" was heard three times, \"shirt\" six times and \"shit\" four times, once at 0.87 confidence, and two short cuts were heard as an unfinished word. YouTube also checks speech by machine, so this line must be recorded again. I could not check it by ear. Everything else passes: hashes match qc.json, my own measurements agree (601.7 seconds, -14.4 LUFS, Shorts -14.3 to -14.5, no clipping, no overlapping captions), and the pictures match the words. \"Hadn't set it\" is also usually heard as \"said it\", but the stamp and caption carry the meaning.",
-   "failing_quotes": [
-    "l56: I had a sign on my shed."
-   ]
+   "pass": true,
+   "reason": "\"Shed\" at 412.5 seconds is now clear: three speech recognisers were given five cuts each of the finished video and heard \"shed\" all 15 times. I could not check it by ear. Only that line was recorded again. The picture and voice before it match the first version, what follows is the same but 0.8 seconds earlier, and the Shorts and their captions are identical files. Hashes match qc.json, and my own measurements agree (600.9 seconds, -14.4 LUFS, no clipping, no overlapping captions). \"Hadn't set it\" is still usually heard as \"said it\", but the stamp and caption carry the meaning."
   }
  }
 }
