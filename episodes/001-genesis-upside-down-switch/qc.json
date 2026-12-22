@@ -31,6 +31,14 @@
       "longest_silence_seconds": 0.35,
       "black_or_frozen_seconds": 0,
       "transcript_match": 0.9929
+    },
+    {
+      "sha256": "52ff6dbce462a57335e4392fc265393337d457e6bf270ccb08403835bd402314",
+      "duration_seconds": 37.4,
+      "loudness_lufs": -14.3,
+      "longest_silence_seconds": 0.35,
+      "black_or_frozen_seconds": 0,
+      "transcript_match": 0.9921
     }
   ]
 }

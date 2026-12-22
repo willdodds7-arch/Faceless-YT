@@ -48,6 +48,7 @@ def main(argv=None):
     send.add_argument("folder", type=Path)
     send.add_argument("--build", type=Path, required=True, help="folder with the finished files")
     send.add_argument("--at", type=datetime.fromisoformat, required=True, help="when the long video goes public")
+    send.add_argument("--only", help="add just this Short, such as s4, to an episode already published")
     args = parser.parse_args(argv)
 
     if args.command == "check":
@@ -78,7 +79,7 @@ def main(argv=None):
                     return _fail("account", problems)
                 print("uploads, long videos, custom thumbnails and stats are all allowed")
             else:
-                print(json.dumps(publish(args.folder, args.build, args.at, youtube), indent=2))
+                print(json.dumps(publish(args.folder, args.build, args.at, youtube, only=args.only), indent=2))
         except YouTubeError as exc:
             return _fail(getattr(args, "folder", "account"), [str(exc)])
         return 0
