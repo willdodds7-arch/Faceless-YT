@@ -136,15 +136,27 @@ window.audit = async (t) => {
   return [...new Set(problems)].map((p) => `${id}: ${p}`);
 };
 
+// Where the drawings really put ink, found by drawing them small on a spare canvas.
+function drawnBox(s, items) {
+  const k = 0.2, pad = 1500, spare = new OffscreenCanvas((1920 + 2 * pad) * k, (1080 + 2 * pad) * k), ctx = spare.getContext("2d", { willReadFrequently: true });
+  ctx.scale(k, k); ctx.translate(pad, pad); items.forEach((it, i) => drawItem({ ...s, ctx, memo: {} }, it, i));
+  const { data, width, height } = ctx.getImageData(0, 0, spare.width, spare.height);
+  let left = width, top = height, right = 0, bottom = 0;
+  for (let y = 0; y < height; y++) for (let x = 0; x < width; x++) if (data[(y * width + x) * 4 + 3] > 40) { left = Math.min(left, x); right = Math.max(right, x + 1); top = Math.min(top, y); bottom = Math.max(bottom, y + 1); }
+  return { x: left / k - pad, y: top / k - pad, w: Math.max(1, right - left) / k, h: Math.max(1, bottom - top) / k };
+}
+
 // A still for the video's thumbnail: a few big words, one drawing from the storyboard, and the host despairing.
 window.thumbnail = async (words, items) => {
-  if (!items) return "thumbnail_scene must name a cutaway scene";
+  // The scene's own words would only fight the big ones, and end up behind the host.
+  items = items?.filter((it) => !["stamp", "note", "label", "line", "arrow"].includes(it.kind));
+  if (!items?.length) return "thumbnail_scene must name a cutaway scene with a drawing in it";
   await window.load({ format: "wide", cues: {}, scenes: [], images: {} });
   G.setTime(1);
   const ctx = stage, s = { ctx, t: 1e6, show, labels: 1.2, memo: {}, time: () => 0 };
   ctx.fillStyle = "#F7C23C"; ctx.fillRect(0, 0, 1920, 1080);
   G.rays(ctx, 1180, 520, { n: 26, r0: 120, r1: 1900, color: "rgba(255,255,255,0.5)", lw: 60, seed: 3 });
-  const e = extent(items), k = Math.min(620 / e.w, 860 / e.h);
+  const e = drawnBox(s, items), k = Math.min(620 / e.w, 860 / e.h);
   ctx.save(); ctx.translate(1230 - (e.x + e.w / 2) * k, 540 - (e.y + e.h / 2) * k); ctx.scale(k, k); items.forEach((it, i) => drawItem(s, it, i)); ctx.restore();
   Ch.person(ctx, { x: 1650, y: 1330, s: 2.05, pose: "stand", style: HOST, gesture: "facepalm", eyes: "closed", brows: "worried", mouth: "wavy" });
   say(ctx, words, 60, 540, { size: 250, min: 110, width: 900, height: 980, fam: BIG, leading: 1.0, valign: "middle", color: "#fff", stroke: C.ink, strokeW: 34, boil: 0 });

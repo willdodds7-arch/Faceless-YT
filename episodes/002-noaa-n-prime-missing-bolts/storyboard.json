@@ -850,8 +850,7 @@
    "id": "sc13",
    "type": "sketch",
    "line_ids": [
-    "l19",
-    "l20"
+    "l19"
    ],
    "asset_ids": [],
    "data": {
@@ -872,8 +871,7 @@
       "s": 0.85,
       "sat": false,
       "bolts": true,
-      "tag": true,
-      "until": "l20"
+      "tag": true
      },
      {
       "kind": "note",
@@ -881,8 +879,7 @@
       "x": 870,
       "y": 330,
       "at": "l19:theirs",
-      "size": 66,
-      "until": "l20"
+      "size": 66
      },
      {
       "kind": "prop",
@@ -890,27 +887,7 @@
       "x": 1400,
       "y": 300,
       "s": 2.3,
-      "at": "l19:tag",
-      "until": "l20"
-     },
-     {
-      "kind": "prop",
-      "name": "boltplate",
-      "x": 1230,
-      "y": 500,
-      "s": 1.35,
-      "fill": "all",
-      "out_at": "l20:take",
-      "out_dur": 2.2,
-      "at": "l20"
-     },
-     {
-      "kind": "stamp",
-      "text": "ALL 24 OUT",
-      "x": 1230,
-      "y": 500,
-      "at": "l20:24",
-      "size": 100
+      "at": "l19:tag"
      }
     ],
     "full": true,
@@ -925,9 +902,49 @@
       {
        "at": "l19:red",
        "gesture": "pointUp"
-      },
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sc60",
+   "type": "cutaway",
+   "line_ids": [
+    "l20"
+   ],
+   "asset_ids": [],
+   "data": {
+    "heading": "All of them",
+    "source": "NOAA N-Prime Mishap Investigation Report, section 5.4.2",
+    "items": [
+     {
+      "kind": "prop",
+      "name": "boltplate",
+      "x": 500,
+      "y": 450,
+      "s": 1.35,
+      "fill": "all",
+      "out_at": "l20:take",
+      "out_dur": 2.2,
+      "box": [
+       760,
+       760
+      ]
+     }
+    ],
+    "notes": [
+     {
+      "text": "All 24 out",
+      "big": true,
+      "tone": "alert",
+      "at": "l20:24"
+     }
+    ],
+    "host": {
+     "do": [
       {
-       "at": "l20",
+       "at": 0,
        "gesture": "point"
       },
       {
