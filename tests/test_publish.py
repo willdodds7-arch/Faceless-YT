@@ -247,6 +247,74 @@ def test_a_short_with_a_story_says_the_story_is_made_up(ready):
     assert publishing.STORY_NOTICE in items[1]["description"]
 
 
+def remake(episode, build):
+    """Give every video of a passed episode new content, reviewed again."""
+    qc = json.loads((episode / "qc.json").read_text())
+    names = ["long"] + [s["id"] for s in json.loads((episode / "script.json").read_text())["shorts"]]
+    for name, facts in zip(names, [qc["long"], *qc["shorts"]], strict=True):
+        (build / f"{name}.mp4").write_bytes(b"new " + name.encode() * 5000)
+        facts["sha256"] = hashlib.sha256((build / f"{name}.mp4").read_bytes()).hexdigest()
+    (episode / "qc.json").write_text(json.dumps(qc))
+    add_review(episode, "video")
+
+
+def test_a_remake_never_reuses_the_old_upload(ready, fake, youtube):
+    publishing.publish(*ready, FIRST, youtube)
+    remake(*ready)
+    before = json.dumps(fake.videos)
+    with pytest.raises(client.YouTubeError, match="another version"):
+        publishing.publish(*ready, FIRST, youtube)
+    assert json.dumps(fake.videos) == before
+
+
+@pytest.mark.parametrize("bare", [True, False])
+def test_a_remake_replaces_the_scheduled_version(ready, fake, youtube, bare):
+    publishing.publish(*ready, FIRST, youtube)
+    old = set(fake.videos)
+    if bare:  # Uploads made before markers named the file.
+        for video in fake.videos.values():
+            video["snippet"]["tags"] = [re.sub(r"^(loadpath-\d+-\w+)-\w+$", r"\1", t) for t in video["snippet"]["tags"]]
+    remake(*ready)
+    published = publishing.publish(*ready, FIRST, youtube, replace=True)
+    new = {v["youtube_id"] for v in [published["long"], *published["shorts"]]}
+    assert len(old) == len(new) == 4 and not old & new
+    assert all("publishAt" not in fake.videos[i]["status"] and fake.videos[i]["status"]["privacyStatus"] == "private" for i in old)
+    assert all(fake.videos[i]["status"]["publishAt"] for i in new)
+    publishing.publish(*ready, FIRST, youtube, replace=True)
+    assert len(fake.videos) == 8
+
+
+def test_a_short_the_remake_dropped_is_held_back_too(ready, fake, youtube):
+    publishing.publish(*ready, FIRST, youtube)
+    fake.videos["v3"]["snippet"]["tags"] = ["loadpath-" + ready[0].name[:3] + "-s9"]
+    remake(*ready)
+    publishing.publish(*ready, FIRST, youtube, replace=True)
+    assert "publishAt" not in fake.videos["v3"]["status"]
+
+
+def test_a_failed_remake_leaves_the_old_schedule(ready, fake, youtube):
+    publishing.publish(*ready, FIRST, youtube)
+    times = {i: v["status"]["publishAt"] for i, v in fake.videos.items()}
+    remake(*ready)
+    fake.fail["/upload/thumbnails/set"] = 403
+    with pytest.raises(client.YouTubeError, match="told to fail"):
+        publishing.publish(*ready, FIRST, youtube, replace=True)
+    assert all(fake.videos[i]["status"]["publishAt"] == at for i, at in times.items())
+
+
+def test_holding_an_episode_spares_public_videos(ready, fake, youtube):
+    publishing.publish(*ready, FIRST, youtube)
+    mine = publishing.uploads_of(ready[0], youtube)
+    assert len(mine) == 4 and publishing.uploads_of("999-another", youtube) == []
+    fake.videos["v0"]["status"] = {"privacyStatus": "public"}
+    before = json.dumps(fake.videos)
+    with pytest.raises(client.YouTubeError, match="already public"):
+        publishing.hold(youtube, publishing.uploads_of(ready[0], youtube))
+    assert json.dumps(fake.videos) == before
+    publishing.hold(youtube, [v for v in publishing.uploads_of(ready[0], youtube) if v["id"] != "v0"])
+    assert not any("publishAt" in v["status"] for v in fake.videos.values())
+
+
 def test_a_file_that_was_not_reviewed_is_refused(ready, fake, youtube):
     (ready[1] / "s2.mp4").write_bytes(b"something else")
     with pytest.raises(client.YouTubeError, match="s2.mp4 is not the file"):

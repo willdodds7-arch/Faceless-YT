@@ -1,4 +1,4 @@
-"""Command line: python -m channel {check,advance,skip,hash,produce,account,publish} <episode folder>"""
+"""Command line: python -m channel {check,advance,skip,hash,produce,account,publish,hold} <episode folder>"""
 import argparse
 import json
 import sys
@@ -49,6 +49,9 @@ def main(argv=None):
     send.add_argument("--build", type=Path, required=True, help="folder with the finished files")
     send.add_argument("--at", type=datetime.fromisoformat, required=True, help="when the long video goes public")
     send.add_argument("--only", help="add just this Short, such as s4, to an episode already published")
+    send.add_argument("--replace", action="store_true", help="hold back an older uploaded version once this one is ready")
+    stop = commands.add_parser("hold", help="take the publish times off an episode's private videos, without deleting them")
+    stop.add_argument("folder", type=Path)
     args = parser.parse_args(argv)
 
     if args.command == "check":
@@ -66,8 +69,8 @@ def main(argv=None):
         print(content_hash(args.folder, args.stage))
         return 0
 
-    if args.command in ("account", "publish"):
-        from .publish import publish
+    if args.command in ("account", "publish", "hold"):
+        from .publish import hold, publish, uploads_of
         from .youtube import YouTube, YouTubeError
 
         try:
@@ -78,8 +81,10 @@ def main(argv=None):
                 if problems:
                     return _fail("account", problems)
                 print("uploads, long videos, custom thumbnails and stats are all allowed")
+            elif args.command == "hold":
+                hold(youtube, uploads_of(args.folder, youtube))
             else:
-                print(json.dumps(publish(args.folder, args.build, args.at, youtube, only=args.only), indent=2))
+                print(json.dumps(publish(args.folder, args.build, args.at, youtube, only=args.only, replace=args.replace), indent=2))
         except YouTubeError as exc:
             return _fail(getattr(args, "folder", "account"), [str(exc)])
         return 0

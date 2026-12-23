@@ -4,18 +4,22 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: Test the YouTube access, or publish an episode
+        description: Test the YouTube access, publish an episode, or take the publish times off one
         type: choice
-        options: [test access, publish]
+        options: [test access, publish, hold]
         default: test access
       episode:
-        description: Episode folder name (publish only)
+        description: Episode folder name (publish and hold)
       produce_run:
         description: Number of the Produce run that made the reviewed files (publish only)
       draft_release:
         description: Or the tag of a draft release holding the reviewed files, for a voice that is kept off GitHub
       only:
         description: Add just this Short, such as s4, to an episode already published. It goes public at publish_at
+      replace:
+        description: Hold back the version already uploaded and schedule this one in its place
+        type: boolean
+        default: false
       publish_at:
         description: When the long video goes public, such as 2027-01-07T15:00:00Z (publish only)
 permissions:
@@ -59,9 +63,16 @@ jobs:
           EPISODE: ${{ inputs.episode }}
           PUBLISH_AT: ${{ inputs.publish_at }}
           ONLY: ${{ inputs.only }}
+          REPLACE: ${{ inputs.replace && '--replace' || '' }}
         run: |
           [[ "$EPISODE" =~ ^[0-9]{3}-[a-z0-9-]+$ ]] || { echo "bad episode name"; exit 1; }
-          python -m channel publish "episodes/$EPISODE" --build build/out --at "$PUBLISH_AT" --only "$ONLY"
+          python -m channel publish "episodes/$EPISODE" --build build/out --at "$PUBLISH_AT" --only "$ONLY" $REPLACE
+      - if: inputs.task == 'hold'
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          [[ "$EPISODE" =~ ^[0-9]{3}-[a-z0-9-]+$ ]] || { echo "bad episode name"; exit 1; }
+          python -m channel hold "episodes/$EPISODE"
       - if: inputs.task == 'publish'
         uses: actions/upload-artifact@v4
         with:
