@@ -38,7 +38,7 @@ Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The 
 
 ## Items, laid over the top
 
-`photo_full` and `photo_fit` (for tall pictures): `asset`, `focus`, `zoom`, `to_zoom`, `marks` (circle, arrow, text, placed as shares of the picture). `clip_full`: `asset`, `from`, `dur`, `crop`. Also `big`, `chip`, `callout` (`pin` ties it to a place on the stage), `bubble3`, `readout` (a live number from a prop), `bars`, `timecard`, `circle`, `spot`, `rays`, `speed`, `flash`, `shade`, `mono`, and everything in `docs/scenes.md`. Positions are on a 1920 x 1080 frame; `tall` replaces them in Shorts. Credits are added by themselves.
+`photo_full` and `photo_fit` (for tall pictures): `asset`, `focus`, `zoom`, `to_zoom`, `crop`, `marks` (circle, arrow, text, placed as shares of the picture). `snap`: a print dropped on top of the stage while the scene carries on, with `asset`, `x`, `y`, `w`, `rot`, `crop` and `text` (a handwritten caption). `clip_full`: `asset`, `from`, `dur`, `crop`. Also `big`, `chip`, `callout` (`pin` ties it to a place on the stage), `bubble3`, `readout` (a live number from a prop), `bars`, `timecard`, `circle`, `spot`, `rays`, `speed`, `flash`, `shade`, `mono`, and everything in `docs/scenes.md`. Positions are on a 1920 x 1080 frame; `tall` replaces them in Shorts. Credits are added by themselves.
 
 ## Sound
 
@@ -49,6 +49,17 @@ There is no music. `sfx` plays an effect made in `channel/sound.py`: `clang`, `t
 - A new shot every 2 to 5 seconds, cut on the word it illustrates.
 - Go from wide to close as a point lands. Move the camera a little in every shot.
 - Show what is being said. Use Tommy for opinions and jokes, not to stand beside an explanation.
-- Use every real photograph and piece of footage you may use, full frame, early and often. Label anything that is not the thing itself, such as a sister machine.
+- Use lots and lots of real pictures. See below.
 - Let the picture tell the joke a beat before or after the words.
 - Keep words on screen to a few at a time.
+
+## Pictures
+
+This is a standing rule for every episode: a real photograph or piece of footage about every 10 seconds, on the jokes as well as the engineering, and never more than about 25 seconds without one. Episode 2 has over 80 in ten minutes.
+
+- Look for two kinds. Pictures of the case itself: the machine, its sister, the place, the report's own figures. And pictures of whatever the host happens to mention: a phone, a frying pan, a removal van, a row of mailboxes. The more ordinary the thing, the funnier the old photograph.
+- Cut to it on the word it shows and hold it for 1 to 2.5 seconds, longer if there is something to find in it. `photo_full` for most, `photo_fit` for tall ones, `snap` when the scene behind should stay in view.
+- Good free sources: images.nasa.gov, the figures in official reports, and the Library of Congress Farm Security Administration photographs (`https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?q=WORD&fo=json`), where most ordinary things turn up under a one-word search. Open each item's page and read its rights line before listing it.
+- Label anything that is not the thing itself: "the sister satellite, 2005", "not the actual storage area".
+- Crop out any face that could be recognised, and never make a joke of the people in an old photograph. Joke about the objects.
+- Check every picture on a still, in the Shorts as well. A tall frame cuts away most of a wide picture, so give it its own `focus`, `crop` or `kind` under `tall`.

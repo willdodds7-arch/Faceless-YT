@@ -36,6 +36,15 @@ const OVER = {
     const room = s.tall ? [980, 940] : [it.room || 1500, 1000], z = (it.zoom || 1) * lerp(1, it.to_zoom ?? 1.06, u), k = Math.min(room[0] / img.width, room[1] / img.height), w = img.width * k, h = img.height * k, cx = s.tall ? 540 : it.x ?? 960, cy = s.tall ? 850 : it.y ?? 540, r = it.rot ?? 0.012, pop1 = ease.outBack(clamp((s.t - at) / 0.32), 1.2);
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(r * (0.4 + 0.6 * u)); ctx.scale(lerp(0.86, 1, pop1), lerp(0.86, 1, pop1)); ctx.save(); ctx.shadowColor = "rgba(0,0,0,0.5)"; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18; ctx.fillStyle = "#FFFDF6"; ctx.fillRect(-w / 2 - 14, -h / 2 - 14, w + 28, h + 28); ctx.restore(); ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w, h); ctx.save(); ctx.clip(); const f = it.focus || [0.5, 0.5], iw = w * z, ih = h * z, ix = -w / 2 - (iw - w) * f[0], iy = -h / 2 - (ih - h) * f[1]; ctx.drawImage(img, ix, iy, iw, ih); ctx.restore(); marks(s, it, { x: ix, y: iy, w: iw, h: ih }); ctx.restore(); s.credits.push([s.show.images[it.asset], it.credit]);
   },
+  // A print dropped on top of the stage, so the scene carries on around it. asset, x, y, w, rot, crop, focus, text (handwritten under the picture)
+  snap(s, it, at, until) {
+    const { ctx } = s, img = picture(s, it), u = s.t - at, w = it.w || (s.tall ? 800 : 760), h = it.h || (w * img.height) / img.width, foot = it.text ? 84 : 20, k = lerp(1.35, 1, ease.outBack(clamp(u / 0.26), 1.5)), x = it.x ?? (s.tall ? 540 : 1380), y = it.y ?? (s.tall ? 760 : 470);
+    ctx.save(); ctx.globalAlpha *= clamp(u / 0.08); ctx.translate(x, y); ctx.rotate((it.rot ?? 0.04) + 0.012 * clamp(u / Math.max(0.5, until - at))); ctx.scale(k, k);
+    ctx.save(); ctx.shadowColor = "rgba(0,0,0,0.45)"; ctx.shadowBlur = 34; ctx.shadowOffsetY = 16; ctx.fillStyle = "#FFFDF6"; ctx.fillRect(-w / 2 - 20, -h / 2 - 20, w + 40, h + 20 + foot); ctx.restore();
+    ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w, h); ctx.save(); ctx.clip(); ctx.imageSmoothingQuality = "high"; cover(ctx, img, -w / 2, -h / 2, w, h, lerp(1.02, 1.08, clamp(u / Math.max(0.5, until - at)))); ctx.restore();
+    if (it.text) say(ctx, it.text, 0, h / 2 + 44, { size: 54, min: 30, width: w * 0.94, fam: NOTE, align: "center", valign: "middle", color: INK, boil: 0 });
+    ctx.restore(); s.credits.push([s.show.images[it.asset], it.credit]);
+  },
   // Footage filling the frame.
   clip_full(s, it, at, until) { const { ctx } = s, reel = s.show.clips[it.key], n = Math.min(reel.frames.length - 1, Math.max(0, Math.floor((s.t - at) * reel.fps * (it.rate || 1)))), f = reel.frames[n], [x0, y0, x1, y1] = it.crop || [0.02, 0.02, 0.98, 0.98], c = G.scratch("reel", Math.round(f.width * (x1 - x0)), Math.round(f.height * (y1 - y0))); c.getContext("2d").drawImage(f, -f.width * x0, -f.height * y0); const m = lay(s, { to_zoom: (it.zoom || 1) * 1.03, ...it }, c.width, c.height, at, until); ctx.imageSmoothingQuality = "high"; ctx.drawImage(c, m.x, m.y, m.w, m.h); marks(s, it, m); s.credits.push([reel, it.credit]); },
   big: (s, it, at) => big(s, it, at),

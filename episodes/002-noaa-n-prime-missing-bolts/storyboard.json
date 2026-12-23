@@ -1,8 +1,8 @@
 {
  "scenes": [
-  {"id": "sc1", "type": "stage", "line_ids": ["l1"], "asset_ids": [], "data": {
+  {"id": "sc1", "type": "stage", "line_ids": ["l1"], "asset_ids": ["a9"], "data": {
     "set": "cleanroom",
-    "clock": "6:00",
+    "clock": "6:45",
     "clock_x": -2.4,
     "cam": [
      {"look": [0, 1.2, 1.6], "w": 2.35, "yaw": -8, "pitch": 2, "blur": 0.8, "to": {"w": 2.2, "yaw": -3}},
@@ -20,13 +20,15 @@
      {"name": "cart", "id": "cart", "sit": 1.5, "bolts": 0, "mood": "happy", "x": 0.1, "keys": [{"at": "l1:small", "dur": 3.6, "sit": 0.02}, {"at": "l1:beautifully", "mood": "love", "dur": 0.01}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a9", "crop": [0, 0.1, 1, 0.55], "to_zoom": 1.1, "at": "l1:weather", "until": "l1:weather", "until_after": 1.7},
+     {"kind": "chip", "text": "the real one", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l1:weather", "until": "l1:weather", "until_after": 1.7},
      {"kind": "big", "text": "SEPTEMBER 2003", "x": 960, "y": 930, "size": 120, "tall": {"x": 540, "y": 1230}, "at": "l1:september", "until": "l1:small"}
     ],
     "sfx": [
      {"name": "sparkle", "at": "l1:beautifully"}
     ]
   }},
-  {"id": "sc2", "type": "stage", "line_ids": ["l2"], "asset_ids": [], "data": {
+  {"id": "sc2", "type": "stage", "line_ids": ["l2"], "asset_ids": ["a40"], "data": {
     "set": "desk",
     "cam": [
      {"look": [0, 0, 0], "w": 3.9, "yaw": -7, "pitch": 74, "to": {"w": 3.4, "yaw": 0}, "tw": 0.72},
@@ -38,6 +40,9 @@
     ],
     "cast": [
      {"who": "host", "x": 1.35, "z": 0.75, "at": "l2:real", "s": 0.62, "act": "smug"}
+    ],
+    "items": [
+     {"kind": "snap", "asset": "a40", "crop": [0.08, 0.05, 0.93, 0.62], "x": 1330, "y": 520, "w": 820, "rot": 0.05, "tall": {"x": 540, "y": 1000, "w": 720}, "at": "l2:real"}
     ]
   }},
   {"id": "sc3", "type": "stage", "line_ids": ["l3", "l4"], "asset_ids": ["a10", "a11", "a14"], "data": {
@@ -65,7 +70,7 @@
      {"name": "kaching", "at": "l4:223"}
     ]
   }},
-  {"id": "sc4", "type": "stage", "line_ids": ["l5", "l6"], "asset_ids": [], "data": {
+  {"id": "sc4", "type": "stage", "line_ids": ["l5", "l6"], "asset_ids": ["a13"], "data": {
     "set": "studio",
     "color": "#E9A23B",
     "cam": [
@@ -82,6 +87,7 @@
      {"who": "host", "x": 1.45, "z": 0.4, "at": "l6", "act": "pointL", "do": [{"at": "l6:favourite", "act": "explain"}, {"at": "l6:thats", "act": "pointUp"}, {"at": "l6:bolts", "act": "shrug"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a13", "to_zoom": 1.06, "tall": {"kind": "photo_fit"}, "at": "l6:terrible", "until": "l6:thats"},
      {"kind": "readout", "of": "p", "param": "bolts", "x": 1560, "y": 250, "size": 260, "color": "#FFE14A", "at": "l5:supposed", "until": "l5:none"},
      {"kind": "big", "text": "NONE", "x": 960, "y": 210, "size": 250, "color": "#FFE14A", "at": "l5:none", "until": "l6"}
     ],
@@ -89,7 +95,7 @@
      {"name": "crickets", "after": 0.35, "at": "l5:none"}
     ]
   }},
-  {"id": "sc5", "type": "stage", "line_ids": ["l7"], "asset_ids": [], "data": {
+  {"id": "sc5", "type": "stage", "line_ids": ["l7"], "asset_ids": ["a85"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -110,6 +116,8 @@
      {"who": "techb", "x": 3.0, "z": 0.5, "act": "rest", "do": [{"at": "l7:not", "act": "think"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a85", "crop": [0.13, 0.12, 1, 0.95], "to_zoom": 1.12, "at": "l7:room", "until": "l7:not"},
+     {"kind": "chip", "text": "a different job, same kind of room", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l7:room", "until": "l7:not"},
      {"kind": "chip", "text": "A CHECKLIST", "x": 960, "y": 880, "align": "center", "size": 72, "at": "l7:checklist", "until": "l7:supervisor"},
      {"kind": "chip", "text": "A SUPERVISOR", "x": 960, "y": 880, "align": "center", "size": 72, "at": "l7:supervisor", "until": "l7:inspector"},
      {"kind": "chip", "text": "AN INSPECTOR", "x": 960, "y": 880, "align": "center", "size": 72, "at": "l7:inspector", "until": "l7:not"},
@@ -130,7 +138,7 @@
      {"kind": "big", "text": "TOMMY", "x": 1450, "y": 760, "size": 130, "rot": -0.05, "at": "l8:tommy", "until": "l8:and"}
     ]
   }},
-  {"id": "sc7", "type": "stage", "line_ids": ["l9", "l10"], "asset_ids": [], "data": {
+  {"id": "sc7", "type": "stage", "line_ids": ["l9", "l10"], "asset_ids": ["a41", "a42"], "data": {
     "set": "lounge",
     "gone_at": 0,
     "cam": [
@@ -142,6 +150,8 @@
      {"who": "host", "x": 0, "z": 1.7, "held": "handset", "act": "phone", "do": [{"at": "l9:notice", "held": "handset", "with": {"hands": [[-92, -186], [98, -424]], "grip": ["relax", "fist"], "brow": 0.7, "look": [0.7, -0.5]}, "act": "listen"}, {"at": "l9:good", "act": "squint"}, {"at": "l9:look", "act": "listenL"}, {"at": "l9:around", "act": "listen"}, {"at": "l9:said", "after": 0.0, "act": "thumb"}, {"at": "l9:no", "act": "proud"}, {"at": "l10", "held": "handset", "act": "phone"}, {"at": "l10:tuesday", "act": "freeze"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a42", "crop": [0.09, 0.36, 0.93, 0.82], "zoom": 1.0, "to_zoom": 1.1, "at": "l10:moved", "until": "l10:moved", "until_after": 1.5},
+     {"kind": "photo_fit", "asset": "a41", "crop": [0.1, 0.07, 0.92, 0.92], "to_zoom": 1.08, "at": "l9:rang", "until": "l9:rang", "until_after": 1.3},
      {"kind": "bubble3", "text": "Notice anything different about the house?", "x": 1400, "y": 260, "tx": 1900, "ty": 420, "w": 680, "size": 84, "tall": {"x": 640, "y": 560, "tx": 1040, "ty": 640, "w": 520}, "at": "l9:do", "until": "l9:had"},
      {"kind": "bubble3", "text": "Nope.", "x": 1420, "y": 330, "tx": 1120, "ty": 480, "size": 130, "tall": false, "at": "l9:no", "until": "l10"},
      {"kind": "bubble3", "text": "Tommy, I moved out on Tuesday.", "x": 1400, "y": 260, "tx": 1900, "ty": 420, "w": 640, "size": 84, "tall": false, "at": "l10:tommy", "until": "l10:tuesday"}
@@ -162,12 +172,13 @@
      {"kind": "clip_full", "asset": "a31", "dur": 2, "crop": [0.07, 0.06, 0.93, 0.94], "from": 90.6, "at": "l11:beacons", "until": "l11:ships"},
      {"kind": "clip_full", "asset": "a31", "dur": 1.6, "crop": [0.07, 0.06, 0.93, 0.94], "from": 106.7, "at": "l11:ships", "until": "l11:planes"},
      {"kind": "clip_full", "asset": "a31", "dur": 1.6, "crop": [0.07, 0.06, 0.93, 0.94], "from": 94.2, "at": "l11:planes", "until": "l11:lost"},
-     {"kind": "clip_full", "asset": "a31", "dur": 2.6, "crop": [0.07, 0.06, 0.93, 0.94], "from": 27.4, "at": "l11:lost", "until": "l11:by"},
-     {"kind": "clip_full", "asset": "a31", "dur": 5, "crop": [0.07, 0.06, 0.93, 0.94], "from": 62.2, "at": "l11:by"},
+     {"kind": "clip_full", "asset": "a31", "dur": 1.8, "crop": [0.07, 0.06, 0.93, 0.94], "from": 14.8, "at": "l11:lost", "until": "l11:by"},
+     {"kind": "clip_full", "asset": "a31", "dur": 5, "crop": [0.07, 0.06, 0.93, 0.94], "from": 18.2, "at": "l11:by"},
+     {"kind": "chip", "text": "a hurricane seen from orbit, 2024", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l11:watched", "until": "l11:listened"},
      {"kind": "big", "text": "17,000 LIVES", "x": 960, "y": 560, "size": 210, "color": "#FFE14A", "at": "l11:17000"}
     ]
   }},
-  {"id": "sc9", "type": "stage", "line_ids": ["l12"], "asset_ids": [], "data": {
+  {"id": "sc9", "type": "stage", "line_ids": ["l12"], "asset_ids": ["a60"], "data": {
     "set": "cleanroom",
     "cam": [
      {"look": [0, 1.7, 0], "w": 6.4, "yaw": -14, "pitch": 4, "to": {"w": 5.6, "yaw": -6}},
@@ -179,9 +190,12 @@
     "cast": [
      {"who": "host", "x": -1.75, "z": 0.6, "until": "l12:minding", "act": "present", "do": [{"at": "l12:standing", "act": "thumb"}]},
      {"who": "techa", "x": 2.5, "z": -1.4, "held": "cloth", "until": "l12:minding", "act": "wipe"}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a60", "crop": [0, 0.12, 1, 0.6], "zoom": 1.0, "to_zoom": 1.08, "to_focus": [0.5, 0.7], "at": "l12:standing", "until": "l12:minding"}
     ]
   }},
-  {"id": "sc10", "type": "stage", "line_ids": ["l13"], "asset_ids": [], "data": {
+  {"id": "sc10", "type": "stage", "line_ids": ["l13"], "asset_ids": ["a61"], "data": {
     "set": "cleanroom",
     "cam": [
      {"look": [0, 1.6, 0], "w": 5.6, "yaw": 16, "pitch": 4, "to": {"w": 5.0}},
@@ -197,6 +211,8 @@
      {"who": "host", "x": 1.6, "z": 1.25, "at": "l13:thats", "act": "shrug", "do": [{"at": "l13:job", "act": "flat"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a61", "crop": [0, 0.2, 1, 0.62], "to_zoom": 1.12, "at": "l13", "until": "l13:one"},
+     {"kind": "chip", "text": "the same satellite, 5 years later", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l13", "until": "l13:one"},
      {"kind": "callout", "text": "this one instrument", "pin": [0.79, 1.5, 0.25], "x": 1430, "y": 180, "at": "l13:one", "until": "l13:thats"},
      {"kind": "callout", "text": "a thin spacer", "pin": [0.48, 1.6, 0.3], "x": 560, "y": 880, "at": "l13:spacer", "until": "l13:thats"}
     ]
@@ -215,13 +231,13 @@
      {"who": "techa", "x": -1.75, "z": 0.5, "act": "akimbo", "do": [{"at": "l14:dont", "x": -1.12, "act": "push"}, {"at": "l14:satellite", "after": 3.2}]}
     ],
     "items": [
-     {"kind": "photo_full", "asset": "a23", "focus": [0.45, 0.3], "zoom": 1.0, "to_zoom": 1.1, "at": "l14:down", "until": "l14:and"},
+     {"kind": "photo_full", "asset": "a23", "focus": [0.45, 0.3], "zoom": 1.0, "to_zoom": 1.1, "at": "l14:down", "until": "l14:down", "until_after": 1.35},
      {"kind": "chip", "text": "the sister satellite, NOAA-N", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l14:down", "until": "l14:and"},
      {"kind": "photo_full", "asset": "a15", "focus": [0.55, 0.6], "zoom": 1.02, "to_zoom": 1.14, "marks": [{"kind": "circle", "at": "l14:turnover", "x": 0.66, "y": 0.8, "rx": 0.34, "ry": 0.17}], "at": "l14:use"},
      {"kind": "chip", "text": "the turnover cart, holding the sister satellite", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l14:use"}
     ]
   }},
-  {"id": "sc12", "type": "stage", "line_ids": ["l15"], "asset_ids": [], "data": {
+  {"id": "sc12", "type": "stage", "line_ids": ["l15"], "asset_ids": ["a22", "a62"], "data": {
     "set": "cleanroom",
     "cam": [
      {"look": [0, 0.7, 0], "w": 4.8, "yaw": -20, "pitch": 18, "to": {"yaw": -8}},
@@ -238,8 +254,11 @@
      {"who": "techb", "x": -2.6, "z": 0.7, "at": "l15:then", "act": "akimbo", "do": [{"at": "l15:lies", "act": "thumb"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a22", "crop": [0, 0.05, 1, 0.95], "to_zoom": 1.1, "at": "l15:whole"},
+     {"kind": "chip", "text": "the sister satellite, lying down", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l15:whole"},
      {"kind": "callout", "text": "big trolley", "pin": [0.8, 0.42, 0.55], "x": 1450, "y": 860, "at": "l15:trolley", "until": "l15:satellite"},
-     {"kind": "callout", "text": "round plate", "pin": [0.3, 0.98, 0.2], "x": 1380, "y": 230, "at": "l15:round", "until": "l15:satellite"}
+     {"kind": "callout", "text": "round plate", "pin": [0.3, 0.98, 0.2], "x": 1380, "y": 230, "at": "l15:round", "until": "l15:satellite"},
+     {"kind": "snap", "asset": "a62", "x": 1400, "y": 460, "w": 880, "rot": 0.04, "text": "the sister satellite, going onto its ring", "at": "l15:satellite", "until": "l15:cart"}
     ]
   }},
   {"id": "sc13", "type": "stage", "line_ids": ["l16"], "asset_ids": [], "data": {
@@ -266,7 +285,7 @@
      {"name": "boing", "at": "l16:tray"}
     ]
   }},
-  {"id": "sc14", "type": "stage", "line_ids": ["l17"], "asset_ids": [], "data": {
+  {"id": "sc14", "type": "stage", "line_ids": ["l17"], "asset_ids": ["a43"], "data": {
     "set": "store",
     "cam": [
      {"look": [0, 1.2, -0.5], "w": 8.2, "yaw": -10, "pitch": 9, "to": {"yaw": 4, "w": 7.4}},
@@ -281,11 +300,13 @@
      {"who": "other", "x": 1.0, "z": 0.6, "act": "crossed", "do": [{"at": "l17:lived", "act": "listenL"}, {"at": "l17:shared", "act": "smug"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a43", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.12, "at": "l17:shared"},
+     {"kind": "chip", "text": "not the actual storage area", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l17:shared"},
      {"kind": "chip", "text": "OUR SATELLITE", "x": 560, "y": 120, "align": "center", "size": 54, "at": "l17:two", "until": "l17:shared"},
      {"kind": "chip", "text": "THE OTHER PROGRAM", "x": 1360, "y": 120, "align": "center", "size": 54, "at": "l17:programs", "until": "l17:shared"}
     ]
   }},
-  {"id": "sc15", "type": "stage", "line_ids": ["l18"], "asset_ids": [], "data": {
+  {"id": "sc15", "type": "stage", "line_ids": ["l18"], "asset_ids": ["a44", "a45", "a81"], "data": {
     "set": "yard",
     "house_x": -2.6,
     "cam": [
@@ -304,6 +325,9 @@
      {"name": "panplant", "x": 1.95, "z": 1.75, "s": 0.95, "ry": -25, "at": "l18:march", "pop": false, "grow": 0, "keys": [{"at": "l18:tomato", "grow": 1, "dur": 0.7, "ease": "elastic"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a81", "crop": [0.07, 0.09, 0.93, 0.91], "focus": [0.55, 0.6], "to_zoom": 1.3, "at": "l18:frying", "until": "l18:frying", "until_after": 1.5},
+     {"kind": "photo_full", "asset": "a45", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.1, "at": "l18:share", "until": "l18:going"},
+     {"kind": "photo_full", "asset": "a44", "crop": [0.08, 0.2, 0.92, 0.9], "zoom": 1.0, "to_zoom": 1.2, "focus": [0.5, 0.55], "at": "l18:tomato"},
      {"kind": "big", "text": "WOMBAT", "x": 560, "y": 860, "size": 130, "rot": -0.04, "at": "l18:wombat", "until": "l18:we"},
      {"kind": "timecard", "text": "March", "until_after": 0.1, "at": "l18:march", "until": "l18:garden"}
     ],
@@ -311,7 +335,7 @@
      {"name": "boing", "at": "l18:tomato"}
     ]
   }},
-  {"id": "sc16", "type": "stage", "line_ids": ["l19"], "asset_ids": [], "data": {
+  {"id": "sc16", "type": "stage", "line_ids": ["l19"], "asset_ids": ["a47"], "data": {
     "set": "store",
     "cam": [
      {"look": [0.6, 1.1, -0.2], "w": 4.8, "yaw": -12, "pitch": 8},
@@ -326,10 +350,11 @@
      {"who": "other", "x": 2.1, "z": 0.4, "act": "pointL", "do": [{"at": "l19:dont", "act": "facepalm"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a47", "crop": [0.12, 0.14, 0.9, 0.86], "focus": [0.4, 0.45], "zoom": 1.0, "to_zoom": 1.5, "at": "l19:means", "until": "l19:dont"},
      {"kind": "big", "text": "DON'T USE", "x": 960, "y": 170, "size": 170, "color": "#FF6A5A", "at": "l19:dont"}
     ]
   }},
-  {"id": "sc60", "type": "cutaway", "line_ids": ["l20"], "asset_ids": [], "data": {
+  {"id": "sc60", "type": "cutaway", "line_ids": ["l20"], "asset_ids": ["a48", "a49"], "data": {
     "set": "store",
     "cam": [
      {"look": [0.3, 1.1, -0.1], "w": 5.0, "yaw": 12, "pitch": 8},
@@ -343,12 +368,14 @@
      {"who": "other", "x": -1.75, "z": 0.45, "act": "thumb", "do": [{"at": "l20:swapping", "held": "spanner", "act": "hold"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a49", "crop": [0.1, 0.12, 0.95, 0.92], "focus": [0.65, 0.5], "zoom": 1.1, "to_zoom": 1.25, "at": "l20:swapping", "until": "l20:and"},
+     {"kind": "photo_full", "asset": "a48", "crop": [0.07, 0.09, 0.93, 0.91], "zoom": 1.0, "to_zoom": 1.12, "at": "l20:take", "until": "l20:all"},
      {"kind": "big", "text": "LATE AUGUST", "x": 960, "y": 900, "size": 130, "at": "l20:late", "until": "l20:swapping"},
-     {"kind": "readout", "of": "c", "param": "bolts", "x": 1600, "y": 220, "size": 240, "color": "#FFE14A", "at": "l20:take"},
+     {"kind": "readout", "of": "c", "param": "bolts", "x": 1600, "y": 220, "size": 240, "color": "#FFE14A", "at": "l20:all"},
      {"kind": "big", "text": "ALL 24", "x": 960, "y": 920, "size": 170, "at": "l20:all"}
     ]
   }},
-  {"id": "sc17", "type": "stage", "line_ids": ["l21", "l22"], "asset_ids": [], "data": {
+  {"id": "sc17", "type": "stage", "line_ids": ["l21", "l22"], "asset_ids": ["a46", "a50"], "data": {
     "set": "store",
     "cam": [
      {"look": [-0.6, 1.15, 0.2], "w": 3.6, "yaw": -6, "pitch": 5},
@@ -364,11 +391,15 @@
      {"who": "other", "x": -1.7, "z": 0.45, "held": "spanner", "act": "squint", "do": [{"at": "l21:red", "act": "shock"}, {"at": "l22:worked", "act": "think"}, {"at": "l22:go", "x": -6.5, "speed": 1.9, "act": "shrug"}]},
      {"who": "host", "x": 2.2, "z": 1.0, "at": "l22:fair", "act": "thumb", "do": [{"at": "l22:done", "act": "sheepish"}]}
     ],
+    "items": [
+     {"kind": "photo_full", "asset": "a50", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.12, "at": "l22:fix", "until": "l22:fair"},
+     {"kind": "snap", "asset": "a46", "crop": [0.08, 0.15, 0.93, 0.92], "x": 1330, "y": 470, "w": 900, "rot": -0.04, "text": "not this kind of tag", "at": "l21:as", "until": "l22"}
+    ],
     "sfx": [
      {"name": "boom", "at": "l21:red"}
     ]
   }},
-  {"id": "sc18", "type": "stage", "line_ids": ["l23", "l24"], "asset_ids": [], "data": {
+  {"id": "sc18", "type": "stage", "line_ids": ["l23", "l24"], "asset_ids": ["a51"], "data": {
     "set": "store",
     "light": {"power": 1.5, "fill": 0.85, "key": "#BFD0FF"},
     "cam": [
@@ -386,6 +417,7 @@
      {"name": "bag", "x": 0, "z": 0.6, "at": "l24", "text": "24", "s": 1.5, "keys": [{"at": "l24:other", "x": -1.9, "z": 0.5, "dur": 0.5}, {"at": "l24:cupboard", "x": 1.9, "z": 0.35, "dur": 0.5}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a51", "crop": [0.07, 0.09, 0.93, 0.91], "zoom": 1.0, "to_zoom": 1.12, "at": "l24:cupboard"},
      {"kind": "callout", "text": "just a faulty jack", "pin": [-0.4, 0.5, 0.32], "x": 1400, "y": 250, "at": "l23:tag", "until": "l23:nobody"},
      {"kind": "chip", "text": "no new tag. no note.", "x": 960, "y": 80, "align": "center", "size": 60, "at": "l23:nobody", "until": "l23:way"},
      {"kind": "big", "text": "NOW A TRAY", "x": 960, "y": 180, "size": 170, "color": "#FFE14A", "at": "l23:tray", "until": "l24"},
@@ -394,7 +426,7 @@
      {"kind": "big", "text": "THE CUPBOARD?", "x": 1400, "y": 930, "size": 90, "at": "l24:cupboard"}
     ]
   }},
-  {"id": "sc19", "type": "stage", "line_ids": ["l25"], "asset_ids": [], "data": {
+  {"id": "sc19", "type": "stage", "line_ids": ["l25"], "asset_ids": ["a52"], "data": {
     "set": "desk",
     "cam": [
      {"look": [0.4, 0.5, 0.3], "w": 4.2, "yaw": -6, "pitch": 34},
@@ -406,6 +438,9 @@
     ],
     "cast": [
      {"who": "host", "x": 1.55, "z": 0.5, "until": "l25:rule", "s": 0.7, "act": "shrug"}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a52", "crop": [0.08, 0.2, 0.94, 0.62], "to_zoom": 1.1, "at": "l25:told", "until": "l25:told", "until_after": 1.4}
     ]
   }},
   {"id": "sc20", "type": "stage", "line_ids": ["l26"], "asset_ids": [], "data": {
@@ -414,7 +449,7 @@
     "cam": [
      {"look": [0, 1.2, 0.2], "w": 2.8, "yaw": -5, "pitch": 3},
      {"look": [1.2, 1.25, 0], "w": 2.2, "yaw": 4, "pitch": 3, "after": -0.3, "at": "l26:last"},
-     {"look": [0, 2.0, 0], "w": 8.0, "yaw": -16, "pitch": 2, "to": {"yaw": 0}, "at": "l26:whole"},
+     {"look": [0, 2.0, 0], "w": 8.0, "yaw": -16, "pitch": 2, "to": {"yaw": 0}, "at": "l26:but"},
      {"look": [0, 0.55, 0], "w": 3.4, "yaw": 0, "pitch": 2, "blend": 0.9, "to": {"w": 2.3}, "at": "l26:one"}
     ],
     "props": [
@@ -439,7 +474,7 @@
      {"name": "card", "draw": "week", "w": 3.0, "h": 1.55, "rx": -90, "rz": -2, "y": 0.02, "move_at": "l27:pulled"}
     ]
   }},
-  {"id": "sc22", "type": "stage", "line_ids": ["l28"], "asset_ids": [], "data": {
+  {"id": "sc22", "type": "stage", "line_ids": ["l28"], "asset_ids": ["a53"], "data": {
     "set": "cleanroom",
     "light": {"key": "#FFC58A", "power": 2.2, "fill": 1.3},
     "cam": [
@@ -457,7 +492,8 @@
     "items": [
      {"kind": "chip", "text": "FRIDAY, QUITTING TIME", "x": 960, "y": 60, "align": "center", "size": 60, "at": "l28:quitting", "until": "l28:and"},
      {"kind": "chip", "text": "PAPERWORK: NOT RELEASED YET", "x": 960, "y": 60, "align": "center", "size": 60, "at": "l28:paperwork", "until": "l28:one"},
-     {"kind": "bubble3", "text": "No thanks.", "x": 520, "y": 330, "pin": [1.5, 1.75, 0.8], "size": 130, "at": "l28:no"}
+     {"kind": "bubble3", "text": "No thanks.", "x": 520, "y": 330, "pin": [1.5, 1.75, 0.8], "size": 130, "at": "l28:no"},
+     {"kind": "snap", "asset": "a53", "crop": [0.07, 0.09, 0.93, 0.91], "x": 1330, "y": 560, "w": 840, "rot": 0.04, "at": "l28:paperwork", "until": "l28:one"}
     ]
   }},
   {"id": "sc23", "type": "stage", "line_ids": ["l29"], "asset_ids": [], "data": {
@@ -503,12 +539,12 @@
      {"name": "scratch", "at": "l30:last"}
     ]
   }},
-  {"id": "sc25", "type": "stage", "line_ids": ["l31"], "asset_ids": [], "data": {
+  {"id": "sc25", "type": "stage", "line_ids": ["l31"], "asset_ids": ["a48"], "data": {
     "set": "desk",
     "cam": [
-     {"look": [-0.7, 0, 0], "w": 3.2, "yaw": -6, "pitch": 70},
+     {"look": [-0.7, 0, 0], "w": 3.2, "yaw": -6, "pitch": 70, "tall": {"look": [-0.7, 0, 0.42], "w": 3.4}},
      {"look": [0.95, 0.55, 0.4], "w": 2.0, "yaw": 2, "pitch": 16, "at": "l31:gets"},
-     {"look": [-0.6, 0, 0.05], "w": 2.5, "yaw": 3, "pitch": 80, "to": {"w": 2.2}, "tw": 0.82, "at": "l31:last"}
+     {"look": [-0.6, 0, 0.05], "w": 2.5, "yaw": 3, "pitch": 80, "to": {"w": 2.2}, "tw": 0.82, "tall": {"look": [-0.68, 0, 0.42], "w": 2.6, "to": {"w": 2.45}}, "at": "l31:last"}
     ],
     "props": [
      {"name": "card", "draw": "list", "w": 1.5, "h": 1.7, "rx": -90, "rz": 4, "x": -0.7, "y": 0.02, "title": "CART", "rows": [{"text": "plate"}, {"text": "24 bolts"}, {"text": "ready"}], "foot": "from the last time"}
@@ -517,10 +553,11 @@
      {"who": "host", "x": 1.0, "z": 0.45, "s": 0.6, "act": "explain", "do": [{"at": "l31:gets", "act": "think"}]}
     ],
     "items": [
-     {"kind": "circle", "x": 890, "y": 580, "rx": 400, "ry": 92, "tall": false, "at": "l31:bolts"}
+     {"kind": "circle", "x": 690, "y": 375, "rx": 310, "ry": 84, "tall": false, "at": "l31:bolts"},
+     {"kind": "snap", "asset": "a48", "crop": [0.12, 0.12, 0.9, 0.88], "x": 1560, "y": 640, "w": 640, "rot": 0.05, "tall": {"x": 600, "y": 1010, "w": 560}, "at": "l31:bolts"}
     ]
   }},
-  {"id": "sc26", "type": "stage", "line_ids": ["l32"], "asset_ids": [], "data": {
+  {"id": "sc26", "type": "stage", "line_ids": ["l32"], "asset_ids": ["a77"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -539,7 +576,8 @@
     "items": [
      {"kind": "big", "text": "8 TIMES BEFORE", "x": 960, "y": 170, "size": 140, "color": "#FFE14A", "at": "l32:eight", "until": "l32:but"},
      {"kind": "chip", "text": "the one who always set it up", "x": 1340, "y": 70, "align": "center", "size": 52, "at": "l32:always", "until": "l32:and"},
-     {"kind": "chip", "text": "NOT IN TODAY", "x": 1330, "y": 420, "align": "center", "size": 64, "rot": -0.05, "at": "l32:wasnt"}
+     {"kind": "chip", "text": "NOT IN TODAY", "x": 1330, "y": 420, "align": "center", "size": 64, "rot": -0.05, "at": "l32:wasnt"},
+     {"kind": "snap", "asset": "a77", "crop": [0.14, 0.16, 0.88, 0.585], "x": 1380, "y": 520, "w": 760, "rot": 0.04, "at": "l32:wasnt"}
     ]
   }},
   {"id": "sc27", "type": "stage", "line_ids": ["l33"], "asset_ids": ["a24"], "data": {
@@ -559,7 +597,7 @@
      {"name": "flush", "after": 0.1, "gain": 0.8, "at": "l33:toilet"}
     ]
   }},
-  {"id": "sc28", "type": "stage", "line_ids": ["l34"], "asset_ids": [], "data": {
+  {"id": "sc28", "type": "stage", "line_ids": ["l34"], "asset_ids": ["a54", "a55"], "data": {
     "set": "yard",
     "house_x": -3.4,
     "cam": [
@@ -583,11 +621,14 @@
      {"who": "host", "x": -1.4, "z": 1.4, "held": "strap", "at": "l34:job", "act": "thumb", "do": [{"at": "l34:strap", "act": "hold"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a54", "crop": [0.06, 0.07, 0.95, 0.93], "zoom": 1.0, "to_zoom": 1.12, "tall": {"focus": [0.32, 0.7], "zoom": 1.0}, "at": "l34:portable", "until": "l34:well"},
+     {"kind": "photo_full", "asset": "a55", "crop": [0.07, 0.09, 0.93, 0.91], "zoom": 1.0, "to_zoom": 1.12, "focus": [0.5, 0.45], "tall": {"kind": "photo_fit"}, "at": "l34:strap"},
+     {"kind": "chip", "text": "a real photo. Missouri, 1938", "x": 1860, "y": 40, "align": "right", "size": 40, "tall": {"x": 540, "y": 420, "align": "center"}, "at": "l34:strap"},
      {"kind": "chip", "text": "cousin Darryl", "x": 500, "y": 860, "align": "center", "size": 60, "at": "l34", "until": "l34:portable"},
      {"kind": "big", "text": "...ONE", "x": 560, "y": 220, "size": 190, "color": "#FFE14A", "tall": {"x": 540, "y": 520}, "at": "l34:one", "until": "l34:it"}
     ]
   }},
-  {"id": "sc29", "type": "stage", "line_ids": ["l35", "l36"], "asset_ids": [], "data": {
+  {"id": "sc29", "type": "stage", "line_ids": ["l35", "l36"], "asset_ids": ["a56", "a71"], "data": {
     "set": "yard",
     "house_x": -4.2,
     "cam": [
@@ -608,6 +649,8 @@
      {"who": "host", "x": 0, "z": 1.1, "until": "l35:off", "act": "proud", "do": [{"at": "l35:list", "held": "list", "act": "read"}, {"at": "l35:handwriting", "held": "nothing", "act": "smug"}, {"at": "l35:good", "act": "thumb"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a71", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.12, "at": "l35:straps", "until": "l35:straps", "until_after": 1.3},
+     {"kind": "photo_full", "asset": "a56", "crop": [0.06, 0.2, 0.95, 0.88], "zoom": 1.05, "focus": [0.2, 0.5], "to_focus": [0.8, 0.5], "tall": {"focus": [0.6, 0.5], "to_focus": [0.95, 0.5]}, "at": "l35:off", "until": "l36"},
      {"kind": "mono", "at": "l36"}
     ],
     "sfx": [
@@ -658,7 +701,7 @@
      {"name": "crash", "after": 0.25, "at": "l38:roundabout"}
     ]
   }},
-  {"id": "sc32", "type": "stage", "line_ids": ["l39"], "asset_ids": [], "data": {
+  {"id": "sc32", "type": "stage", "line_ids": ["l39"], "asset_ids": ["a57"], "data": {
     "set": "road",
     "speed": 0,
     "cam": [
@@ -675,6 +718,7 @@
      {"who": "host", "x": -1.6, "z": 1.0, "act": "shock", "do": [{"at": "l39:very", "act": "horror"}, {"at": "l39:until", "act": "facepalm"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a57", "crop": [0.07, 0.09, 0.93, 0.91], "focus": [0.52, 0.55], "zoom": 1.2, "to_zoom": 1.45, "at": "l39", "until": "l39:stepped"},
      {"kind": "big", "text": "BLUE", "x": 960, "y": 880, "tall": {"x": 540, "y": 1230}, "size": 230, "color": "#7CC8F5", "at": "l39:blue", "until": "l39:all"},
      {"kind": "big", "text": "UNTIL EASTER", "x": 960, "y": 900, "tall": {"x": 540, "y": 1180}, "size": 150, "color": "#7CC8F5", "at": "l39:until"}
     ],
@@ -724,7 +768,7 @@
      {"name": "shutter", "at": "l41:photograph"}
     ]
   }},
-  {"id": "sc35", "type": "stage", "line_ids": ["l42"], "asset_ids": [], "data": {
+  {"id": "sc35", "type": "stage", "line_ids": ["l42"], "asset_ids": ["a78"], "data": {
     "set": "cleanroom",
     "clock": "6:42",
     "clock_x": 0.2,
@@ -736,7 +780,7 @@
      {"look": [0.9, 1.3, 0.9], "w": 2.9, "yaw": -5, "pitch": 3, "after": 0.1, "at": "l42:walked"}
     ],
     "props": [
-     {"name": "cart", "x": -1.6, "z": -0.7, "bolts": 0, "mood": "happy"}
+     {"name": "cart", "x": -1.6, "z": -0.7, "bolts": 0, "sat": false}
     ],
     "cast": [
      {"who": "inspector", "x": 5.4, "z": 0.9, "held": "stamp", "act": "thumb", "do": [{"at": "l42:inspector", "x": 1.0, "speed": 1.05}, {"at": "l42:walked", "act": "wave"}, {"at": "l42:642", "act": "akimbo"}]},
@@ -744,6 +788,7 @@
      {"who": "lead", "x": -0.35, "z": 0.7, "held": "clipboard", "act": "read", "do": [{"at": "l42:walked", "act": "wave"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a78", "crop": [0.08, 0.1, 0.94, 0.92], "to_zoom": 1.2, "focus": [0.5, 0.4], "at": "l42:walked"},
      {"kind": "big", "text": "NEXT SAFETY NET", "x": 960, "y": 880, "size": 130, "at": "l42:safety", "until": "l42:they"}
     ]
   }},
@@ -779,7 +824,7 @@
      {"name": "stamp", "gain": 1.3, "at": "l43:stamped"}
     ]
   }},
-  {"id": "sc37", "type": "stage", "line_ids": ["l44"], "asset_ids": [], "data": {
+  {"id": "sc37", "type": "stage", "line_ids": ["l44"], "asset_ids": ["a40"], "data": {
     "set": "desk",
     "cam": [
      {"look": [0.95, 0.55, 0.5], "w": 2.1, "yaw": -3, "pitch": 14, "to": {"w": 1.9}},
@@ -810,9 +855,12 @@
      {"who": "host", "x": 0.95, "z": 0.5, "s": 0.62, "until": "l44:person", "act": "explain", "do": [{"at": "l44:one", "act": "shrug"}]},
      {"who": "official", "x": -0.95, "z": 0.5, "s": 0.62, "at": "l44:government", "until": "l44:written", "act": "crossed"},
      {"who": "host", "x": 1.05, "z": 0.5, "s": 0.62, "at": "l44:kept", "act": "crossed"}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a40", "crop": [0.08, 0.05, 0.95, 0.78], "to_zoom": 1.08, "at": "l44:already", "until": "l44:numerous"}
     ]
   }},
-  {"id": "sc38", "type": "stage", "line_ids": ["l45", "l46"], "asset_ids": [], "data": {
+  {"id": "sc38", "type": "stage", "line_ids": ["l45", "l46"], "asset_ids": ["a58", "a84"], "data": {
     "set": "desk",
     "cam": [
      {"look": [0, 0.3, 0], "w": 4.2, "yaw": 7, "pitch": 66},
@@ -826,11 +874,15 @@
     "cast": [
      {"who": "host", "x": 1.05, "z": 0.6, "s": 0.72, "at": "l45:nobody", "until": "l45:someone", "act": "shrug", "do": [{"at": "l45:told", "act": "listen"}]}
     ],
+    "items": [
+     {"kind": "photo_full", "asset": "a84", "crop": [0.36, 0.05, 0.95, 0.9], "to_zoom": 1.1, "at": "l46", "until": "l46:beautifully"},
+     {"kind": "snap", "asset": "a58", "crop": [0.07, 0.09, 0.93, 0.91], "x": 1450, "y": 600, "w": 760, "rot": 0.05, "at": "l45:procedure", "until": "l45:nobody"}
+    ],
     "sfx": [
      {"name": "sparkle", "after": 0.1, "at": "l46:beautifully"}
     ]
   }},
-  {"id": "sc39", "type": "stage", "line_ids": ["l47"], "asset_ids": ["a11"], "data": {
+  {"id": "sc39", "type": "stage", "line_ids": ["l47"], "asset_ids": ["a11", "a41"], "data": {
     "set": "studio",
     "color": "#7A6AA8",
     "cam": [
@@ -843,12 +895,13 @@
      {"who": "rep", "x": 1.0, "z": 0, "held": [{"what": "mug", "hand": 0}], "act": "flat", "do": [{"at": "l47:rang", "held": ["handset", {"what": "mug", "hand": 0}], "act": "phone"}, {"at": "l47:yep", "with": {"hands": [[-92, -186], [98, -424]], "grip": ["relax", "fist"], "smile": 0.8, "brow": 0.6}, "act": "thumb"}]}
     ],
     "items": [
+     {"kind": "photo_fit", "asset": "a41", "crop": [0.1, 0.07, 0.92, 0.92], "to_zoom": 1.08, "rot": -0.02, "at": "l47:rang", "until": "l47:rang", "until_after": 1.3},
      {"kind": "bubble3", "text": "Yep, go ahead.", "x": 520, "y": 270, "tx": 830, "ty": 520, "size": 110, "w": 520, "at": "l47:yep", "until": "l47:and"},
      {"kind": "photo_full", "asset": "a11", "focus": [0.62, 0.6], "zoom": 1.0, "to_zoom": 1.15, "at": "l47:got"},
      {"kind": "big", "text": "8:25", "x": 960, "y": 190, "size": 230, "color": "#FF6A4A", "at": "l47:825"}
     ]
   }},
-  {"id": "sc40", "type": "stage", "line_ids": ["l48"], "asset_ids": [], "data": {
+  {"id": "sc40", "type": "stage", "line_ids": ["l48"], "asset_ids": ["a59"], "data": {
     "set": "yard",
     "house_x": -3.6,
     "time": "evening",
@@ -865,10 +918,11 @@
      {"who": "darryl", "x": 3.6, "z": 0.6, "at": "l48:caravan", "act": "cheer"}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a59", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.12, "at": "l48:thats"},
      {"kind": "bubble3", "text": "You happy for me to sort it?", "x": 1400, "y": 270, "tx": 1900, "ty": 450, "size": 88, "w": 620, "at": "l48:mate", "until": "l48:yep"}
     ]
   }},
-  {"id": "sc41", "type": "stage", "line_ids": ["l49"], "asset_ids": [], "data": {
+  {"id": "sc41", "type": "stage", "line_ids": ["l49"], "asset_ids": ["a86"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -885,13 +939,17 @@
      {"who": "techb", "x": 0.8, "z": 1, "until": "l49:looked", "act": "shrug"},
      {"who": "rep", "x": 2.4, "z": 1, "held": "handset", "until": "l49:looked", "act": "phone"}
     ],
+    "items": [
+     {"kind": "photo_full", "asset": "a86", "crop": [0, 0.35, 1, 0.98], "to_zoom": 1.1, "at": "l49:looked"},
+     {"kind": "chip", "text": "the sister satellite, 2005", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l49:looked"}
+    ],
     "sfx": [
      {"name": "crickets", "after": 0.1, "at": "l49:cart"}
     ]
   }},
   {"id": "sc42", "type": "stage", "line_ids": ["l50"], "asset_ids": ["a3", "a7"], "data": {
     "items": [
-     {"kind": "photo_full", "asset": "a7", "focus": [0.5, 0.6], "zoom": 1.0, "to_zoom": 1.12, "until": "l50:surely"},
+     {"kind": "photo_full", "asset": "a7", "crop": [0.26, 0.36, 1, 0.98], "focus": [0.4, 0.6], "zoom": 1.0, "to_zoom": 1.12, "until": "l50:surely"},
      {"kind": "photo_full", "asset": "a3", "focus": [0.5, 0.62], "zoom": 1.05, "to_zoom": 1.2, "at": "l50:surely", "until": "l50:well"},
      {"kind": "chip", "text": "the same satellite, 5 years later", "x": 1860, "y": 40, "align": "right", "size": 40, "until": "l50:well"}
     ],
@@ -904,7 +962,7 @@
      {"who": "host", "x": 0, "z": 0, "act": "smug", "do": [{"at": "l50:this", "act": "pointUp"}, {"at": "l50:good", "act": "cheer"}]}
     ]
   }},
-  {"id": "sc43", "type": "stage", "line_ids": ["l51", "l52"], "asset_ids": [], "data": {
+  {"id": "sc43", "type": "stage", "line_ids": ["l51", "l52"], "asset_ids": ["a76"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -925,7 +983,8 @@
     "items": [
      {"kind": "chip", "text": "normally: 24 bolt heads in the way", "x": 960, "y": 70, "align": "center", "size": 54, "at": "l51:heads", "until": "l51:that"},
      {"kind": "chip", "text": "that morning: nothing in the way", "x": 960, "y": 70, "align": "center", "size": 54, "at": "l51:straight", "until": "l52"},
-     {"kind": "bubble3", "text": "Ooh, lovely. Easier than usual.", "x": 1330, "y": 260, "pin": [0.1, 1.1, 0.6], "size": 92, "w": 640, "at": "l52:ooh"}
+     {"kind": "bubble3", "text": "Ooh, lovely. Easier than usual.", "x": 1330, "y": 260, "pin": [0.1, 1.1, 0.6], "size": 92, "w": 640, "at": "l52:ooh"},
+     {"kind": "snap", "asset": "a76", "crop": [0.05, 0.04, 0.93, 0.6], "x": 1400, "y": 470, "w": 700, "rot": 0.05, "at": "l52", "until": "l52:and"}
     ]
   }},
   {"id": "sc44", "type": "stage", "line_ids": ["l53", "l54"], "asset_ids": [], "data": {
@@ -952,7 +1011,7 @@
      {"name": "slide", "after": 0.1, "at": "l54:nobody"}
     ]
   }},
-  {"id": "sc45", "type": "stage", "line_ids": ["l55"], "asset_ids": [], "data": {
+  {"id": "sc45", "type": "stage", "line_ids": ["l55"], "asset_ids": ["a7"], "data": {
     "set": "studio",
     "color": "#D8A33C",
     "cam": [
@@ -968,12 +1027,14 @@
      {"who": "host", "x": 0.2, "z": 0, "until": "l55:another", "act": "explain", "do": [{"at": "l55:cracker", "act": "cheer"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a7", "crop": [0.3, 0.47, 0.68, 0.64], "zoom": 1.0, "to_zoom": 1.12, "tall": {"crop": [0.26, 0.36, 1, 0.98], "focus": [0.3, 0.5]}, "at": "l55:ring", "until": "l55:88"},
+     {"kind": "chip", "text": "the ring at the bottom, 5 years later", "x": 1860, "y": 40, "align": "right", "size": 40, "tall": {"x": 540, "y": 420, "align": "center"}, "at": "l55:ring", "until": "l55:88"},
      {"kind": "big", "text": "88 HOLES", "x": 960, "y": 150, "size": 170, "at": "l55:88", "until": "l55:and"},
      {"kind": "big", "text": "44 BOLTS", "x": 960, "y": 150, "size": 170, "color": "#FFE14A", "at": "l55:half", "until": "l55:every"},
      {"kind": "chip", "text": "empty on purpose", "x": 960, "y": 80, "align": "center", "size": 66, "at": "l55:supposed"}
     ]
   }},
-  {"id": "sc46", "type": "stage", "line_ids": ["l56"], "asset_ids": [], "data": {
+  {"id": "sc46", "type": "stage", "line_ids": ["l56"], "asset_ids": ["a62"], "data": {
     "set": "studio",
     "color": "#6C8FB3",
     "cam": [
@@ -990,6 +1051,8 @@
      {"who": "lead", "x": 1.15, "z": 0.2, "act": "listenL", "do": [{"at": "l56:yes", "act": "thumb"}, {"at": "l56:same", "act": "flat"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a62", "crop": [0.3, 0.3, 0.8, 0.98], "to_zoom": 1.12, "at": "l56:holes", "until": "l56:holes", "until_after": 1.8},
+     {"kind": "chip", "text": "the ring on the sister satellite", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l56:holes", "until": "l56:holes", "until_after": 1.8},
      {"kind": "chip", "text": "the 24 that mattered", "x": 430, "y": 60, "align": "center", "size": 52, "tall": {"x": 275, "y": 470, "size": 34}, "at": "l56:both"},
      {"kind": "chip", "text": "the 44 meant to be empty", "x": 1490, "y": 60, "align": "center", "size": 52, "tall": {"x": 800, "y": 470, "size": 34}, "at": "l56:both"}
     ]
@@ -1011,7 +1074,7 @@
      {"kind": "timecard", "text": "Tuesday", "color": "#B8452A", "after": -0.05, "at": "l57:tuesday"}
     ]
   }},
-  {"id": "sc48", "type": "stage", "line_ids": ["l58"], "asset_ids": [], "data": {
+  {"id": "sc48", "type": "stage", "line_ids": ["l58"], "asset_ids": ["a79"], "data": {
     "set": "desk",
     "cam": [
      {"look": [-0.1, 0.1, 0], "w": 4.0, "yaw": 6, "pitch": 70},
@@ -1023,6 +1086,9 @@
     ],
     "cast": [
      {"who": "techb", "x": 1.15, "z": 0.6, "s": 0.7, "at": "l58:people", "until": "l58:uncomfortable", "act": "flat", "do": [{"at": "l58:stop", "act": "pointUp"}, {"at": "l58:absolutely", "act": "sheepish"}, {"at": "l58:wrong", "act": "sad"}]}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a79", "crop": [0.16, 0.12, 0.955, 0.9], "to_zoom": 1.1, "at": "l58:stop", "until": "l58:unless"}
     ]
   }},
   {"id": "sc49", "type": "stage", "line_ids": ["l59"], "asset_ids": [], "data": {
@@ -1043,7 +1109,7 @@
      {"name": "boom", "at": "l59:1994"}
     ]
   }},
-  {"id": "sc50", "type": "stage", "line_ids": ["l60"], "asset_ids": [], "data": {
+  {"id": "sc50", "type": "stage", "line_ids": ["l60"], "asset_ids": ["a63"], "data": {
     "set": "cleanroom",
     "cam": [
      {"look": [0.2, 2.3, 0], "w": 8.4, "yaw": 12, "pitch": 8},
@@ -1059,10 +1125,12 @@
      {"who": "techb", "x": 2.6, "z": 0.7, "act": "akimbo", "do": [{"at": "l60:turned", "act": "push"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a63", "crop": [0, 0, 1, 0.72], "focus": [0.5, 0.2], "to_focus": [0.5, 0.8], "at": "l60:down", "until": "l60:in"},
+     {"kind": "chip", "text": "the sister satellite, 2005", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l60:down", "until": "l60:in"},
      {"kind": "big", "text": "THIS JOINT: PERFECT", "x": 960, "y": 890, "size": 110, "color": "#9BE08A", "at": "l60:perfect", "until": "l60:then"}
     ]
   }},
-  {"id": "sc51", "type": "stage", "line_ids": ["l61"], "asset_ids": [], "data": {
+  {"id": "sc51", "type": "stage", "line_ids": ["l61"], "asset_ids": ["a73"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -1078,11 +1146,13 @@
      {"who": "host", "x": 6.1, "z": 1.7, "at": "l61:board", "act": "explain", "do": [{"at": "l61:middle", "with": {"turn": -0.5, "look": [-0.8, 0]}, "act": "present"}, {"at": "l61:sauces", "act": "shrug"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a73", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.12, "at": "l61:spinning", "until": "l61:spinning", "until_after": 1.7},
+     {"kind": "chip", "text": "a bigger one", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l61:spinning", "until": "l61:spinning", "until_after": 1.7},
      {"kind": "callout", "text": "held by friction. and nothing else.", "pin": [0.35, 1.0, 0.55], "x": 1240, "y": 860, "at": "l61:friction", "until": "l61:board"},
      {"kind": "big", "text": "LAZY SUSAN", "x": 960, "y": 160, "size": 150, "color": "#FFE14A", "at": "l61:lazy", "until": "l61:you"}
     ]
   }},
-  {"id": "sc52", "type": "stage", "line_ids": ["l62"], "asset_ids": [], "data": {
+  {"id": "sc52", "type": "stage", "line_ids": ["l62"], "asset_ids": ["a72"], "data": {
     "set": "cleanroom",
     "cam": [
      {"look": [0, 2.0, 0], "w": 8.0, "yaw": -14, "pitch": 4, "to": {"yaw": 8}},
@@ -1097,12 +1167,13 @@
      {"who": "techb", "x": 2.4, "z": 0.6, "act": "thumb"}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a72", "crop": [0.07, 0.08, 0.93, 0.9], "zoom": 1.0, "to_zoom": 1.15, "focus": [0.5, 0.2], "at": "l62:just"},
      {"kind": "big", "text": "PASSED A TEST", "x": 960, "y": 930, "size": 120, "color": "#9BE08A", "at": "l62:passed", "until": "l62:everything"},
      {"kind": "bubble3", "text": "I'm bolted down.", "x": 1430, "y": 270, "pin": [0.2, 2.8, 0.45], "size": 110, "w": 560, "at": "l62:im", "until": "l62:and"},
      {"kind": "big", "text": "JUST HEAVY", "x": 960, "y": 170, "size": 170, "color": "#FFE14A", "at": "l62:just"}
     ]
   }},
-  {"id": "sc53", "type": "stage", "line_ids": ["l63", "l64", "l65"], "asset_ids": [], "data": {
+  {"id": "sc53", "type": "stage", "line_ids": ["l63", "l64", "l65"], "asset_ids": ["a23"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -1126,6 +1197,8 @@
      {"who": "techb", "x": 5.2, "z": 0.2, "act": "thumb", "do": [{"at": "l65:let", "quick": true, "x": 5.9, "act": "horror"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a23", "crop": [0, 0.15, 1, 0.75], "to_zoom": 1.12, "at": "l63:tilt", "until": "l63:lying"},
+     {"kind": "chip", "text": "the sister satellite, being tilted", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l63:tilt", "until": "l63:lying"},
      {"kind": "chip", "text": "45 to 60 minutes, start to finish", "x": 960, "y": 900, "align": "center", "size": 56, "at": "l63:hour", "until": "l64"},
      {"kind": "readout", "of": "c", "param": "tilt", "unit": "°", "x": 1610, "y": 230, "size": 230, "color": "#FFE14A", "at": "l64", "until": "l65:slid"}
     ],
@@ -1137,7 +1210,7 @@
      {"name": "clang", "after": -0.03, "gain": 1.15, "at": "l65:feet"}
     ]
   }},
-  {"id": "sc54", "type": "stage", "line_ids": ["l66"], "asset_ids": [], "data": {
+  {"id": "sc54", "type": "stage", "line_ids": ["l66"], "asset_ids": ["a14"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -1150,6 +1223,9 @@
      {"who": "techa", "x": -2.3, "z": 0.8, "act": "horror"},
      {"who": "lead", "x": -3.0, "z": 0.3, "held": "clipboard", "act": "freeze"},
      {"who": "techb", "x": 5.6, "z": 0.6, "act": "facepalm"}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a14", "to_zoom": 1.05, "at": "l66:imagine"}
     ]
   }},
   {"id": "sc55", "type": "stage", "line_ids": ["l67"], "asset_ids": ["a15", "a16"], "data": {
@@ -1185,7 +1261,7 @@
      {"kind": "bubble3", "text": "Empty bolt holes?", "at": "l67:comment", "until": "l67:lift", "x": 560, "y": 250}
     ]
   }},
-  {"id": "sc56", "type": "stage", "line_ids": ["l68"], "asset_ids": [], "data": {
+  {"id": "sc56", "type": "stage", "line_ids": ["l68"], "asset_ids": ["a75"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -1206,10 +1282,12 @@
      {"who": "lead", "x": 0.5, "z": -1.9, "held": "clipboard", "at": "l68:they", "until": "l68:missing", "act": "read"}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a75", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.12, "at": "l68:missing", "until": "l68:you"},
+     {"kind": "chip", "text": "real glass tools, 1940s", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l68:missing", "until": "l68:you"},
      {"kind": "chip", "text": "within inches", "x": 960, "y": 80, "align": "center", "size": 70, "at": "l68:inches", "until": "l68:missing"}
     ]
   }},
-  {"id": "sc57", "type": "stage", "line_ids": ["l69", "l70"], "asset_ids": [], "data": {
+  {"id": "sc57", "type": "stage", "line_ids": ["l69", "l70"], "asset_ids": ["a74"], "data": {
     "set": "garage",
     "gone": "hammer",
     "gone_at": "l70",
@@ -1225,11 +1303,12 @@
      {"who": "sharelle", "x": -0.9, "z": 0.2, "until": "l69:garage", "act": "listenL", "do": [{"at": "l69:husband", "act": "thumb"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a74", "crop": [0.42, 0.04, 0.955, 0.5], "to_zoom": 1.1, "at": "l69:tools", "until": "l69:tools", "until_after": 1.6},
      {"kind": "big", "text": "GLENN", "x": 560, "y": 900, "size": 130, "rot": -0.04, "at": "l69", "until": "l69:garage"},
      {"kind": "bubble3", "text": "...", "x": 1350, "y": 250, "tx": 1100, "ty": 450, "size": 120, "at": "l70:hole"}
     ]
   }},
-  {"id": "sc58", "type": "stage", "line_ids": ["l71"], "asset_ids": [], "data": {
+  {"id": "sc58", "type": "stage", "line_ids": ["l71"], "asset_ids": ["a64", "a65"], "data": {
     "set": "studio",
     "color": "#6C5A8E",
     "cam": [
@@ -1244,13 +1323,15 @@
      {"who": "host", "x": -1.0, "z": 0.2, "act": "proud", "do": [{"at": "l71:somethings", "act": "think"}, {"at": "l71:god", "with": {"look": [0, -1], "nod": -0.6}, "act": "cheer"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a65", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.12, "at": "l71:got", "until": "l71:missing"},
+     {"kind": "photo_full", "asset": "a64", "crop": [0.07, 0.09, 0.93, 0.91], "zoom": 1.0, "to_zoom": 1.2, "at": "l71:missing", "until": "l71:between"},
      {"kind": "rays", "x": 960, "y": -120, "alpha0": 0.4, "at": "l71:between"}
     ],
     "sfx": [
      {"name": "choir", "after": 0.2, "at": "l71:between"}
     ]
   }},
-  {"id": "sc59", "type": "stage", "line_ids": ["l72"], "asset_ids": [], "data": {
+  {"id": "sc59", "type": "stage", "line_ids": ["l72"], "asset_ids": ["a48"], "data": {
     "set": "cleanroom",
     "hook": false,
     "cam": [
@@ -1269,11 +1350,12 @@
      {"who": "host", "x": -3.4, "z": 0.75, "at": "l72:thing", "until": "l72:make", "act": "thumb", "do": [{"at": "l72:thing", "x": -1.75, "speed": 2.6}, {"at": "l72:trip", "quick": true, "after": 0.35, "act": "shock"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a48", "crop": [0.15, 0.2, 0.85, 0.85], "to_zoom": 1.12, "at": "l72:hang", "until": "l72:in"},
      {"kind": "chip", "text": "an idea of ours, not from the report", "x": 960, "y": 60, "align": "center", "size": 44, "at": "l72:give", "until": "l72:paint"},
      {"kind": "rays", "x": 960, "y": 560, "alpha0": 0.22, "at": "l72:make"}
     ]
   }},
-  {"id": "sc61", "type": "stage", "line_ids": ["l73"], "asset_ids": [], "data": {
+  {"id": "sc61", "type": "stage", "line_ids": ["l73"], "asset_ids": ["a80"], "data": {
     "set": "desk",
     "cam": [
      {"look": [-0.2, 0, 0], "w": 3.7, "yaw": 5, "pitch": 74, "to": {"w": 3.1}},
@@ -1287,6 +1369,7 @@
      {"who": "host", "x": 1.35, "z": 0.6, "s": 0.72, "at": "l73:answer", "until": "l73:havent", "act": "explain", "do": [{"at": "l73:piece", "act": "think"}]}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a80", "crop": [0.07, 0.1, 0.95, 0.86], "to_zoom": 1.12, "at": "l73:piece", "until": "l73:piece", "until_after": 1.3},
      {"kind": "bubble3", "text": "A piece of paper?", "x": 520, "y": 300, "tx": 780, "ty": 480, "size": 96, "at": "l73:piece", "until": "l73:then"},
      {"kind": "big", "text": "looked at: a bolt?", "x": 960, "y": 880, "size": 110, "at": "l73:write", "until": "l73:answer"},
      {"kind": "big", "text": "YOU CHECKED THE PAPER", "x": 960, "y": 900, "size": 120, "color": "#FFE14A", "after": 1.0, "at": "l73:checked"}
@@ -1295,7 +1378,7 @@
      {"name": "buzzer", "after": 1.0, "at": "l73:checked"}
     ]
   }},
-  {"id": "sc62", "type": "stage", "line_ids": ["l74"], "asset_ids": [], "data": {
+  {"id": "sc62", "type": "stage", "line_ids": ["l74"], "asset_ids": ["a66"], "data": {
     "set": "desk",
     "cam": [
      {"look": [0, 0.05, 0], "w": 3.9, "yaw": -6, "pitch": 70},
@@ -1303,9 +1386,12 @@
     ],
     "props": [
      {"name": "card", "draw": "quote", "w": 2.5, "h": 1.5, "rx": -90, "rz": 2, "y": 0.02, "quote": "there is no such thing as a routine operation from the safety perspective", "label": "NOAA N-Prime Mishap Investigation Report, section 9", "highlight": "no such thing", "highlight_at": "l74:no", "size": 48}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a66", "to_zoom": 1.12, "at": "l74:routine"}
     ]
   }},
-  {"id": "sc63", "type": "stage", "line_ids": ["l75"], "asset_ids": ["a18", "a19", "a20"], "data": {
+  {"id": "sc63", "type": "stage", "line_ids": ["l75"], "asset_ids": ["a18", "a19", "a20", "a67"], "data": {
     "set": "studio",
     "color": "#D8A33C",
     "cam": [
@@ -1318,8 +1404,9 @@
      {"who": "host", "x": -0.35, "z": 0, "act": "present", "do": [{"at": "l75:set", "act": "shrug"}]}
     ],
     "items": [
-     {"kind": "photo_full", "asset": "a20", "focus": [0.5, 0.35], "zoom": 1.0, "to_focus": [0.5, 0.55], "credit": "Photo: NASA", "until": "l75:about"},
-     {"kind": "photo_full", "asset": "a18", "focus": [0.5, 0.4], "zoom": 1.05, "to_zoom": 1.2, "at": "l75:about", "until": "l75:replaced"},
+     {"kind": "photo_full", "asset": "a67", "crop": [0, 0.15, 1, 0.75], "to_zoom": 1.12, "at": "l75:fix", "until": "l75:quarters"},
+     {"kind": "photo_full", "asset": "a20", "focus": [0.5, 0.35], "zoom": 1.0, "to_focus": [0.5, 0.55], "credit": "Photo: NASA", "until": "l75:fix"},
+     {"kind": "photo_full", "asset": "a18", "focus": [0.5, 0.4], "zoom": 1.05, "to_zoom": 1.2, "at": "l75:quarters", "until": "l75:replaced"},
      {"kind": "photo_full", "asset": "a19", "focus": [0.6, 0.35], "zoom": 1.0, "to_zoom": 1.12, "at": "l75:replaced", "until": "l75:thats"},
      {"kind": "big", "text": "ABOUT 75% REPLACED", "x": 960, "y": 900, "size": 150, "at": "l75:quarters", "until": "l75:217"},
      {"kind": "big", "text": "$217 MILLION+", "x": 960, "y": 880, "size": 190, "w": 1800, "color": "#FFE14A", "at": "l75:217", "until": "l75:thats"},
@@ -1329,9 +1416,10 @@
      {"name": "kaching", "after": 0.3, "at": "l75:expensive"}
     ]
   }},
-  {"id": "sc64", "type": "stage", "line_ids": ["l76"], "asset_ids": ["a4", "a5", "a30"], "data": {
+  {"id": "sc64", "type": "stage", "line_ids": ["l76"], "asset_ids": ["a4", "a5", "a30", "a68"], "data": {
     "items": [
-     {"kind": "photo_full", "asset": "a4", "focus": [0.5, 0.35], "zoom": 1.0, "to_zoom": 1.1, "until": "l76:222"},
+     {"kind": "photo_full", "asset": "a68", "crop": [0, 0.05, 1, 0.8], "focus": [0.5, 0.3], "to_focus": [0.5, 0.7], "at": "l76:2009", "until": "l76:222"},
+     {"kind": "photo_full", "asset": "a4", "focus": [0.5, 0.35], "zoom": 1.0, "to_zoom": 1.1, "until": "l76:2009"},
      {"kind": "clip_full", "asset": "a5", "dur": 6.2, "crop": [0.14, 0.12, 0.72, 1], "from": 11.4, "at": "l76:222", "until": "l76:orbit"},
      {"kind": "chip", "text": "6 February 2009, 2:22 am", "x": 960, "y": 60, "align": "center", "size": 54, "at": "l76:222", "until": "l76:finally"},
      {"kind": "big", "text": "THE CORRECT DIRECTION", "x": 960, "y": 900, "size": 120, "color": "#9BE08A", "at": "l76:correct", "until": "l76:orbit"},
@@ -1357,7 +1445,7 @@
      {"kind": "photo_full", "asset": "a11", "focus": [0.62, 0.6], "zoom": 1.05, "to_zoom": 1.3}
     ]
   }},
-  {"id": "sc67", "type": "stage", "line_ids": ["l79"], "asset_ids": [], "data": {
+  {"id": "sc67", "type": "stage", "line_ids": ["l79"], "asset_ids": ["a69"], "data": {
     "set": "space",
     "turn": 5,
     "light": {"fill": 2.4, "sky": "#A9B8E8", "ground": "#5A6490"},
@@ -1370,9 +1458,12 @@
     ],
     "cast": [
      {"who": "host", "x": -1.9, "z": 0.4, "y": 0.6, "rz": 9, "until": "l79:still", "act": "think", "do": [{"at": "l79:dropped", "act": "sad"}, {"at": "l79:everybody", "act": "sheepish"}]}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a69", "crop": [0, 0.05, 1, 0.65], "to_zoom": 1.12, "at": "l79:best"}
     ]
   }},
-  {"id": "sc68", "type": "stage", "line_ids": ["l80"], "asset_ids": [], "data": {
+  {"id": "sc68", "type": "stage", "line_ids": ["l80"], "asset_ids": ["a70"], "data": {
     "set": "studio",
     "color": "#4C7EA8",
     "cam": [
@@ -1385,9 +1476,12 @@
     ],
     "cast": [
      {"who": "host", "x": -0.55, "z": 0.15, "act": "explain", "do": [{"at": "l80:ticked", "act": "smug"}, {"at": "l80:when", "act": "present"}, {"at": "l80:who", "act": "count"}, {"at": "l80:what", "act": "present"}]}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a70", "crop": [0.08, 0.04, 0.92, 0.55], "focus": [0.5, 0.3], "to_zoom": 1.15, "at": "l80:when", "until": "l80:when", "until_after": 1.3}
     ]
   }},
-  {"id": "sc69", "type": "stage", "line_ids": ["l81", "l82"], "asset_ids": [], "data": {
+  {"id": "sc69", "type": "stage", "line_ids": ["l81", "l82"], "asset_ids": ["a82"], "data": {
     "set": "garage",
     "mug": true,
     "cam": [
@@ -1402,9 +1496,12 @@
     "cast": [
      {"who": "host", "x": -4.2, "z": 0.7, "held": "ladder", "do": [{"at": "l81:over", "x": -0.15, "speed": 2.3}, {"at": "l81:giving", "act": "present"}, {"at": "l81:noticed", "held": "nothing", "act": "squint"}, {"at": "l82", "held": "nothing", "act": "point"}, {"at": "l82:yours", "act": "freeze"}, {"at": "l82:noticed", "with": {"smile": 0.5, "lid": 0.3, "look": [-0.4, 0], "nod": 0.1}, "act": "sad"}]},
      {"who": "glenn", "x": -1.25, "z": 0.5, "act": "thumb", "do": [{"at": "l81:back", "act": "listen"}, {"at": "l82:goes", "act": "listen"}, {"at": "l82:thats", "act": "thumb"}]}
+    ],
+    "items": [
+     {"kind": "photo_full", "asset": "a82", "crop": [0.07, 0.09, 0.93, 0.91], "focus": [0.35, 0.5], "to_zoom": 1.2, "at": "l81:ladder", "until": "l81:ladder", "until_after": 1.4}
     ]
   }},
-  {"id": "sc70", "type": "stage", "line_ids": ["l83"], "asset_ids": [], "data": {
+  {"id": "sc70", "type": "stage", "line_ids": ["l83"], "asset_ids": ["a83"], "data": {
     "set": "yard",
     "time": "evening",
     "house_x": 2.6,
@@ -1424,6 +1521,7 @@
      {"who": "darryl", "x": -1.7, "z": 0.3, "act": "cheer"}
     ],
     "items": [
+     {"kind": "photo_full", "asset": "a83", "crop": [0.07, 0.09, 0.93, 0.91], "to_zoom": 1.12, "at": "l83:say", "until": "l83:somebody"},
      {"kind": "big", "text": "LOAD PATH", "x": 960, "y": 920, "size": 150, "at": "l83:load", "until": "l83:if"}
     ]
   }}

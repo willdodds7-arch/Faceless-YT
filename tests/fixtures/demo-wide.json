@@ -949,7 +949,9 @@
    "line_ids": [
     "l9"
    ],
-   "asset_ids": [],
+   "asset_ids": [
+    "a1"
+   ],
    "data": {
     "set": "cleanroom",
     "clock": "6:42",
@@ -1018,6 +1020,13 @@
       "at": "l9:there",
       "x": 1500,
       "y": 220
+     },
+     {
+      "kind": "snap",
+      "asset": "a1",
+      "at": "l9:there",
+      "w": 520,
+      "text": "a real one"
      }
     ],
     "sfx": [
