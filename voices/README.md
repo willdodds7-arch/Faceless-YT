@@ -1,6 +1,6 @@
 # Host voice
 
-The host's own voice belongs to a real person who agreed to its use on this channel only. The recording and anything made from it stay out of this repository. Set `HOST_VOICE_DIR` to a private folder holding `recording.wav` (10 to 25 clean seconds) and `recording.txt` (the exact words), install `pip install -e ".[voice]"`, and `produce` speaks in that voice with [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) (Apache 2.0) on the local machine. It needs about 11 GB of memory, and around an hour for a ten minute episode. Never send the recording to an outside service, and delete it if its owner asks.
+The host's own voice belongs to a real person who agreed to its use on this channel only. The recording and anything made from it stay out of this repository. Set `HOST_VOICE_DIR` to a private folder holding `recording.wav` (10 to 25 clean seconds) and `recording.txt` (the exact words), install `pip install -e ".[voice]"`, and `produce` speaks in that voice with [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) (Apache 2.0) on the local machine. `source scripts/setup.sh` does the installing. It needs about 11 GB of memory, and around an hour for a ten minute episode. Never send the recording to an outside service, and delete it if its owner asks.
 
 Without that folder, a stand-in voice is used for tests and previews.
 
