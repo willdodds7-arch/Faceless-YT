@@ -7,6 +7,14 @@ const CAST = {
   manager: { skin: "#E8B894", hair: "#8C8C8C", hairStyle: "short", outfit: "suit", robe: "#3F4A66", trim: "#C8452F", bottoms: "pants", shorts: "#2F3850", build: "broad" },
   pilot: { skin: "#C98A62", hair: "#4A2E1E", hairStyle: "quiff", glasses: "sun", facialHair: "mustache", outfit: "shirt", shirt: "#6E7F45", bottoms: "pants", shorts: "#4B5733", build: "broad" },
   electrician: { skin: "#E3A77C", hair: "#C9803F", hairStyle: "ponytail", outfit: "tee", shirt: "#F28A3A", bottoms: "pants", shorts: "#3A4C63" },
+  // The clean room crew. Nobody here is a real person.
+  lead: { outfit: "bunny", shirt: "#F4F6F7", skin: "#C98A62", glasses: "round", trim: "#3D7AB8", hair: "#2B211E" },
+  supervisor: { outfit: "bunny", shirt: "#F4F6F7", skin: "#E8B894", trim: "#F2B84B", hair: "#8C5A2B", build: "broad", facialHair: "mustache" },
+  techa: { outfit: "bunny", shirt: "#F4F6F7", skin: "#8D5A3B", trim: "#5B8E5A", hair: "#1E1713" },
+  techb: { outfit: "bunny", shirt: "#F4F6F7", skin: "#F0C4A0", trim: "#5B8E5A", hair: "#B5532E", build: "slim" },
+  inspector: { outfit: "bunny", shirt: "#F4F6F7", skin: "#B97A52", trim: "#C8321E", hair: "#2B211E", build: "regular" },
+  rep: { skin: "#E8B894", hair: "#8C8C8C", hairStyle: "short", outfit: "suit", robe: "#6B7280", trim: "#3D7AB8", shorts: "#565D6B", bottoms: "pants" },
+  other: { skin: "#D99A6C", hair: "#4A2E1E", hairStyle: "quiff", outfit: "shirt", shirt: "#D98A5E", bottoms: "pants", shorts: "#3E4656" },
   // Tommy's invented mates and family. See docs/tommy.md.
   wombat: { skin: "#D99A6C", hair: "#6B4A2B", hairStyle: "short", facialHair: "beard", outfit: "tee", shirt: "#7A5BA6", bottoms: "shorts", shorts: "#4A5A6A", build: "broad" },
   sharelle: { skin: "#E8B48E", hair: "#B5532E", hairStyle: "ponytail", outfit: "dress", shirt: "#FBF4E4", robe: "#FBF4E4", trim: "#8FB3C9" },

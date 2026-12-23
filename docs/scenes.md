@@ -14,6 +14,7 @@ Anything with an `at` appears at that moment. It can be:
 
 | Type | Data |
 | --- | --- |
+| `stage` | The 3D stage, which is the house style: see `docs/stage.md` |
 | `statement` | `text`, optional `sub`, `sub_at`, `size`, `tone` |
 | `timeline` | `events`: `pos` (number), `date`, `label`, `tone`, `at`. `even: true` ignores scale |
 | `map` | `region` (`us` or `world`), `bounds` [west, south, east, north], `points`: `lonlat`, `label`, `at`; optional `route`: `points`, `at`, `dur`, `icon` (a prop that travels along it) |
@@ -42,6 +43,6 @@ Props and the people in Tommy's stories are drawn in `scenes/props.js`, `scenes/
 
 All take `tone`, `fill`, `width`, `dashed`, `at`, `until`, `bob`, `spin`, and `move`: a list of `{at, dx, dy, rotate, dur or to_at, ease}` around `pivot`.
 
-Stamps, crashes and scene changes get a sound effect at the same moment (`channel/sound.py`).
+Stamps and crashes get a sound effect at the same moment (`channel/sound.py`). There is no music.
 
 Preview with `python -m channel produce episodes/<episode> --stills`. It stops if text is cut off or overlaps, and leaves a still of every scene in `build/`.

@@ -1,0 +1,54 @@
+# The 3D stage
+
+A `stage` scene is a small paper theatre: solid sets and props, flat cut-out people, one light with shadows, and a camera. This is the house style from episode 2 on. `scenes/stage/` holds the code; episode 2's `storyboard.json` is the worked example.
+
+Timing works as in `docs/scenes.md`: `at` and `until` take `"l12"`, `"l12:word"` or seconds after the scene starts. Most things also take `after`, a number of seconds to add.
+
+```json
+{"id": "sc7", "type": "stage", "line_ids": ["l9"], "asset_ids": [], "data": {
+  "set": "lounge",
+  "cam": [{"look": [0, 1.4, 1.7], "w": 2, "blur": 1}, {"at": "l9:tuesday", "look": [0, 1.9, -0.6], "w": 9.6}],
+  "cast": [{"who": "host", "z": 1.7, "act": "phone", "held": "handset", "do": [{"at": "l9:tuesday", "act": "freeze"}]}],
+  "items": [{"kind": "big", "text": "TUESDAY", "at": "l9:tuesday", "x": 960, "y": 200}],
+  "sfx": [{"name": "trombone", "at": "l9:tuesday", "after": 0.5}]
+}}
+```
+
+Leave out `set` and only the `items` are drawn, for photographs and footage that fill the frame. A `cutaway` that names a `set` is played on the stage as well.
+
+## Space
+
+Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The back wall is about 4 behind the middle.
+
+## Sets
+
+`cleanroom` (`clock` as text or `[{text, at}]`, `clock_x`, `clock_y`, `hook`), `store`, `studio` (`color`), `desk` (look down on it: pitch 70 to 80), `yard` (`time` day, evening or night, `house_x`), `road` (`speed`), `lounge` (`gone_at`), `garage` (`gone`, `gone_at`, `mug`), `space` (`turn`). `light` changes `key`, `sky`, `ground`, `fill`, `power` and `from`. Add new places to `sets.js`.
+
+## Camera
+
+`cam` is a list of shots, each a hard cut from its `at`: `look` [x, y, z], `w` (metres across the picture there), `yaw`, `pitch`, `roll`, `blur` (soft background), `to` (where the shot has drifted by its end), `blend` (seconds to move from the shot before, instead of cutting). In Shorts `w` is multiplied by `tw` (0.62 unless given) and a shot's `tall` fields replace the wide ones. `shake`: `[{at, amp, decay}]`. `punch`: `[{at, by, dur}]`.
+
+## Cast
+
+`who` is a name in `CAST` (`scenes/props.js`). `act` is the first pose and `do` the later ones: `[{at, act, with, held, x, z, y, speed}]`. A new `x` or `z` makes them walk there. `with` changes parts of a pose. The poses are in `ACTS` (`puppet.js`) and the things they can hold in `HELD`. Only Tommy speaks, and his mouth follows the narration.
+
+## Props
+
+`name` picks a model from `models.js` or `models-2.js`, where each has a comment on its options. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`.
+
+## Items, laid over the top
+
+`photo_full` and `photo_fit` (for tall pictures): `asset`, `focus`, `zoom`, `to_zoom`, `marks` (circle, arrow, text, placed as shares of the picture). `clip_full`: `asset`, `from`, `dur`, `crop`. Also `big`, `chip`, `callout` (`pin` ties it to a place on the stage), `bubble3`, `readout` (a live number from a prop), `bars`, `timecard`, `circle`, `spot`, `rays`, `speed`, `flash`, `shade`, `mono`, and everything in `docs/scenes.md`. Positions are on a 1920 x 1080 frame; `tall` replaces them in Shorts. Credits are added by themselves.
+
+## Sound
+
+There is no music. `sfx` plays an effect made in `channel/sound.py`: `clang`, `trombone`, `crickets`, `boing`, `scratch`, `boom`, `stamp`, `kaching`, `ding`, `sparkle`, `buzzer`, `pop`, `whoosh`, `slide`, `shutter`, `flush`, `creak`, `choir`, `crash`. Keep them sparse, about two or three a minute, each on a joke or a fact that should land. Never use a famous meme clip: it belongs to somebody.
+
+## Directing
+
+- A new shot every 2 to 5 seconds, cut on the word it illustrates.
+- Go from wide to close as a point lands. Move the camera a little in every shot.
+- Show what is being said. Use Tommy for opinions and jokes, not to stand beside an explanation.
+- Use every real photograph and piece of footage you may use, full frame, early and often. Label anything that is not the thing itself, such as a sister machine.
+- Let the picture tell the joke a beat before or after the words.
+- Keep words on screen to a few at a time.

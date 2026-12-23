@@ -23,8 +23,8 @@ A review stores a fingerprint of what it read. Any later edit to those files voi
 `python -m channel produce` turns an episode folder into finished files in `build/`:
 
 1. The host, a computer generated Australian voice (see `voices/README.md`), speaks each script line. Speech recognition listens back, which times every word, and garbled lines are spoken again.
-2. Scenes are hand drawn style animations, photos and footage, drawn in a browser and timed to the words. See `docs/scenes.md`. The run stops if text is cut off or overlaps.
-3. Frames are encoded, mixed with generated music and sound effects at -14 LUFS, and measured into `qc.json`.
+2. Scenes are 3D paper cut-out animations, photos and footage, drawn in a browser and timed to the words. See `docs/stage.md` and `docs/scenes.md`. The run stops if text is cut off or overlaps.
+3. Frames are encoded, mixed with generated sound effects at -14 LUFS, and measured into `qc.json`.
 
 The Produce workflow does the same on GitHub and keeps the files for five days. It also puts them in a draft release, which only people who can edit the repository can see, for the Critic to review.
 

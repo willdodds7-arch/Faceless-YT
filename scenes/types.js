@@ -2,6 +2,15 @@
 const cards = { fill: C.sheet, tear: 2.5 };
 
 const TYPES = {
+  // The 3D stage. See docs/stage.md. Without a `set` only the overlay is drawn, for photographs and footage that fill the frame.
+  stage(s, b, d) {
+    const { ctx } = s;
+    s.end = s.scene.end;
+    ctx.fillStyle = "#15110F"; ctx.fillRect(0, 0, G.W, G.H);
+    if (d.set) { if (Stage.now?.id !== s.id) { Stage.now?.theatre.dispose(); Stage.now = { id: s.id, theatre: new Theatre(s, d) }; } Stage.now.theatre.draw(ctx); }
+    overlay(s, d);
+  },
+
   statement(s, b, d) {
     const { ctx, tall } = s, size = Math.min(d.size || 118, tall ? 110 : 170);
     const o = { size, min: 48, width: b.w * 0.92, height: b.h * (d.sub ? 0.62 : 0.86), fam: BIG, leading: 1.1, align: "center" };

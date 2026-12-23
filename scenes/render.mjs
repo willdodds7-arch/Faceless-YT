@@ -20,7 +20,7 @@ const executablePath = process.env.CHROMIUM_PATH || undefined;
 const [width, height] = show.format === "tall" ? [1080, 1920] : [1920, 1080];
 
 async function open() {
-  const browser = await chromium.launch({ executablePath, args: ["--allow-file-access-from-files"] });
+  const browser = await chromium.launch({ executablePath, args: ["--allow-file-access-from-files", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
   const page = await browser.newPage({ viewport: { width, height } });
   page.on("pageerror", (e) => console.error("page:", e.message));
   await page.goto(pathToFileURL(join(here, "player.html")).href);
