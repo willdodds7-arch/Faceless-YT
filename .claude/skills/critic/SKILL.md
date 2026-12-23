@@ -7,7 +7,7 @@ description: Independently review a Load Path episode's script, or its finished 
 
 Assume the episode is wrong and try to show it. You must not be the session that wrote it, and you must not edit any episode file except your review.
 
-If the status is `drafted`, review the script. If it is `rendered`, review the video.
+If the status is `drafted`, review the script. If it is `rendered`, review the video. If a review is out of date because the episode changed, renew it, whatever the status, and do not run `advance`.
 
 ## Every review
 
