@@ -35,11 +35,11 @@ The owner wants real effort in each episode, spread over several nights. After t
 
 Set the machine up with `source scripts/setup.sh`. Run long jobs in the background, wait for them, and do one heavy job at a time: narration needs about 11 GB of memory.
 
-Keep big files out of the repository. Copy the build folder to `/mnt/project-files/build/<number>/` (voiced lines, pictures, videos, `qc.json`), and copy it back at the start of the next run.
+Keep big files out of the repository. Copy the build folder to `/mnt/project-files/build/<number>/` (voiced lines, pictures, videos, `qc.json`), and copy it back at the start of the next run. That folder adds a small tag to every video and sound file saved in it, which changes the file's fingerprint. So also save the finished videos, captions, thumbnail and `qc.json` there as `final.tar`, which is left alone.
 
 ## Check
 
-Follow the Critic skill. You must not be the run that made the episode. Review the script if the status is `drafted`, the video if it is `rendered`, and both if either review is out of date. Take the files from `/mnt/project-files/build/<number>/` and check that their fingerprints match `qc.json`. If nothing is waiting, stop.
+Follow the Critic skill. You must not be the run that made the episode. Review the script if the status is `drafted`, the video if it is `rendered`, and both if either review is out of date. Unpack `/mnt/project-files/build/<number>/final.tar` and check that their fingerprints match `qc.json`. If nothing is waiting, stop.
 
 ## Post
 
@@ -48,10 +48,10 @@ The owner agreed to approve each of the first four episodes, and that later ones
 1. Find the next episode due. If it has passed both reviews and is on `main`, give the owner the long video, the Shorts and the thumbnail.
    - Up to episode 4, ask whether to post it, once, and wait for a yes. A remake counts as a new episode.
    - From episode 5, schedule it straight away and say when it goes out. The owner needs at least a full day to watch it and stop it. If that is no longer possible, use the next week's slot.
-2. Schedule it:
+2. Unpack `/mnt/project-files/build/<number>/final.tar` into `build/final`, then schedule it:
 
    ```
-   python -m channel publish episodes/<episode> --build /mnt/project-files/build/<number> --at <2 am Thursday, with its time zone>
+   python -m channel publish episodes/<episode> --build build/final --at <2 am Thursday, with its time zone>
    ```
 
    This needs the three `YOUTUBE_` values from `docs/youtube-setup.md` in the session's environment. Add `--replace` if an older version is already scheduled. It is safe to run again. YouTube accepts about ten uploads a day from this channel, so a refusal for that reason waits a day.
