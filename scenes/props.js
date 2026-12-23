@@ -14,6 +14,7 @@ const CAST = {
   techb: { outfit: "bunny", shirt: "#F4F6F7", skin: "#F0C4A0", trim: "#5B8E5A", hair: "#B5532E", build: "slim" },
   inspector: { outfit: "bunny", shirt: "#F4F6F7", skin: "#B97A52", trim: "#C8321E", hair: "#2B211E", build: "regular" },
   rep: { skin: "#E8B894", hair: "#8C8C8C", hairStyle: "short", outfit: "suit", robe: "#6B7280", trim: "#3D7AB8", shorts: "#565D6B", bottoms: "pants" },
+  official: { skin: "#8D5A3B", hair: "#1E1713", hairStyle: "bun", glasses: "round", outfit: "suit", robe: "#2F4A3C", shirt: "#F4F6F7" },
   other: { skin: "#D99A6C", hair: "#4A2E1E", hairStyle: "quiff", outfit: "shirt", shirt: "#D98A5E", bottoms: "pants", shorts: "#3E4656" },
   // Tommy's invented mates and family. See docs/tommy.md.
   wombat: { skin: "#D99A6C", hair: "#6B4A2B", hairStyle: "short", facialHair: "beard", outfit: "tee", shirt: "#7A5BA6", bottoms: "shorts", shorts: "#4A5A6A", build: "broad" },

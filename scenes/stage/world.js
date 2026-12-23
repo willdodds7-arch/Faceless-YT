@@ -195,5 +195,10 @@ class Theatre {
       show(near, cut * 1.002, 1); ctx.drawImage(r.domElement, 0, 0, G.W, G.H);
     } else { show(near, far, 1); ctx.drawImage(r.domElement, 0, 0, G.W, G.H); }
   }
-  dispose() { this.scene.traverse((o) => { o.geometry?.dispose(); if (o.material) [].concat(o.material).forEach((m) => m.dispose()); }); for (const a of this.cast) a.texture?.dispose(); }
+// Everything a scene put in graphics memory goes, its shadow map included, or a long video runs out. A shared texture is sent up again when next used.
+  dispose() {
+    this.scene.traverse((o) => { o.geometry?.dispose(); for (const m of o.material ? [].concat(o.material) : []) { m.map?.dispose(); m.dispose(); } });
+    for (const a of this.cast) a.texture?.dispose();
+    this.key.dispose(); Stage.renderer.renderLists.dispose();
+  }
 }

@@ -85,7 +85,7 @@ function host(scene) {
 
 // Shorts carry burned-in captions: a few words at a time, the spoken one highlighted.
 function captions(t, y = 1110) {
-  const line = Object.values(show.cues).find((c) => t >= c.start - 0.05 && t < c.end + 0.3);
+  const line = Object.values(show.cues).find((c) => c.end > c.start && t >= c.start - 0.05 && t < c.end + 0.3);
   if (!line) return;
   const groups = [];
   for (const w of line.words) { const last = groups.at(-1); if (!last || last.length >= 4 || /[.,;:?!]$/.test(last.at(-1).word)) groups.push([w]); else last.push(w); }
