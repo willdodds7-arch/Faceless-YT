@@ -1,6 +1,6 @@
 # Give the pipeline access to YouTube
 
-Do this once, in a browser. Never paste these values into a chat, an issue or a file: they go straight from Google into GitHub's secrets.
+Do this once, in a browser. Never paste these values into a chat, an issue or a file: they go straight from Google into the settings pages named here.
 
 Before you start, the channel must exist and its phone number must be verified, or custom thumbnails are refused.
 
@@ -35,5 +35,9 @@ In the repository, open Settings, then Secrets and variables, then Actions, and 
 | `YOUTUBE_REFRESH_TOKEN` | Refresh token |
 
 To test, open Actions, then Publish, then Run workflow with **test access**. It prints the channel's name and changes nothing.
+
+## 4. Let the weekly run post by itself
+
+The host's voice never goes through GitHub's machines, so the weekly run posts from its own cloud session. Add the same three names and values as environment variables in the project's cloud environment settings. They reach the next session that starts. Anyone who can use that environment can read them.
 
 To withdraw access at any time, remove the project under [your Google account's connections](https://myaccount.google.com/connections).
