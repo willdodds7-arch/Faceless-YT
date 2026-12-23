@@ -61,5 +61,5 @@ This is a standing rule for every episode: a real photograph or piece of footage
 - Cut to it on the word it shows and hold it for 1 to 2.5 seconds, longer if there is something to find in it. `photo_full` for most, `photo_fit` for tall ones, `snap` when the scene behind should stay in view.
 - Good free sources: images.nasa.gov, the figures in official reports, and the Library of Congress Farm Security Administration photographs (`https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?q=WORD&fo=json`), where most ordinary things turn up under a one-word search. Open each item's page and read its rights line before listing it.
 - Label anything that is not the thing itself: "the sister satellite, 2005", "not the actual storage area".
-- Crop out any face that could be recognised, and never make a joke of the people in an old photograph. Joke about the objects.
+- Crop out any face that could be recognised. Enlarge the people in full-size frames to check, at the start and the end of the move, because small stills hide them. Never make a joke of the people in an old photograph. Joke about the objects.
 - Check every picture on a still, in the Shorts as well. A tall frame cuts away most of a wide picture, so give it its own `focus`, `crop` or `kind` under `tall`.

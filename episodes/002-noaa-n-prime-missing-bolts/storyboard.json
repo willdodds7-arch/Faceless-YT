@@ -116,7 +116,7 @@
      {"who": "techb", "x": 3.0, "z": 0.5, "act": "rest", "do": [{"at": "l7:not", "act": "think"}]}
     ],
     "items": [
-     {"kind": "photo_full", "asset": "a85", "crop": [0.13, 0.12, 1, 0.95], "to_zoom": 1.12, "at": "l7:room", "until": "l7:not"},
+     {"kind": "photo_full", "asset": "a85", "crop": [0.31, 0.2, 0.85, 0.95], "to_zoom": 1.12, "at": "l7:room", "until": "l7:not"},
      {"kind": "chip", "text": "a different job, same kind of room", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l7:room", "until": "l7:not"},
      {"kind": "chip", "text": "A CHECKLIST", "x": 960, "y": 880, "align": "center", "size": 72, "at": "l7:checklist", "until": "l7:supervisor"},
      {"kind": "chip", "text": "A SUPERVISOR", "x": 960, "y": 880, "align": "center", "size": 72, "at": "l7:supervisor", "until": "l7:inspector"},
@@ -254,11 +254,11 @@
      {"who": "techb", "x": -2.6, "z": 0.7, "at": "l15:then", "act": "akimbo", "do": [{"at": "l15:lies", "act": "thumb"}]}
     ],
     "items": [
-     {"kind": "photo_full", "asset": "a22", "crop": [0, 0.05, 1, 0.95], "to_zoom": 1.1, "at": "l15:whole"},
+     {"kind": "photo_full", "asset": "a22", "crop": [0, 0.05, 0.82, 0.95], "to_zoom": 1.1, "at": "l15:whole"},
      {"kind": "chip", "text": "the sister satellite, lying down", "x": 1860, "y": 40, "align": "right", "size": 40, "at": "l15:whole"},
      {"kind": "callout", "text": "big trolley", "pin": [0.8, 0.42, 0.55], "x": 1450, "y": 860, "at": "l15:trolley", "until": "l15:satellite"},
      {"kind": "callout", "text": "round plate", "pin": [0.3, 0.98, 0.2], "x": 1380, "y": 230, "at": "l15:round", "until": "l15:satellite"},
-     {"kind": "snap", "asset": "a62", "x": 1400, "y": 460, "w": 880, "rot": 0.04, "text": "the sister satellite, going onto its ring", "at": "l15:satellite", "until": "l15:cart"}
+     {"kind": "snap", "asset": "a62", "crop": [0.36, 0, 0.84, 0.72], "x": 1400, "y": 460, "w": 880, "rot": 0.04, "text": "the sister satellite, going onto its ring", "at": "l15:satellite", "until": "l15:cart"}
     ]
   }},
   {"id": "sc13", "type": "stage", "line_ids": ["l16"], "asset_ids": [], "data": {
@@ -1406,7 +1406,7 @@
     "items": [
      {"kind": "photo_full", "asset": "a67", "crop": [0, 0.15, 1, 0.75], "to_zoom": 1.12, "at": "l75:fix", "until": "l75:quarters"},
      {"kind": "photo_full", "asset": "a20", "focus": [0.5, 0.35], "zoom": 1.0, "to_focus": [0.5, 0.55], "credit": "Photo: NASA", "until": "l75:fix"},
-     {"kind": "photo_full", "asset": "a18", "focus": [0.5, 0.4], "zoom": 1.05, "to_zoom": 1.2, "at": "l75:quarters", "until": "l75:replaced"},
+     {"kind": "photo_full", "asset": "a18", "focus": [0.5, 0.4], "zoom": 1.0, "to_zoom": 1.1, "at": "l75:quarters", "until": "l75:replaced", "crop": [0.275, 0.28, 0.765, 0.7]},
      {"kind": "photo_full", "asset": "a19", "focus": [0.6, 0.35], "zoom": 1.0, "to_zoom": 1.12, "at": "l75:replaced", "until": "l75:thats"},
      {"kind": "big", "text": "ABOUT 75% REPLACED", "x": 960, "y": 900, "size": 150, "at": "l75:quarters", "until": "l75:217"},
      {"kind": "big", "text": "$217 MILLION+", "x": 960, "y": 880, "size": 190, "w": 1800, "color": "#FFE14A", "at": "l75:217", "until": "l75:thats"},
