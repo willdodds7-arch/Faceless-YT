@@ -47,7 +47,8 @@ def plan(episode, build, first, only=None):
         if hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]:
             raise YouTubeError(f"{path.name} is not the file that was measured and reviewed")
         item["path"] = path
-        item["marker"] = f"loadpath-{number}-{item['name']}"
+        item["place"] = f"loadpath-{number}-{item['name']}"
+        item["marker"] = f"{item['place']}-{item['sha256'][:10]}"
         item["publish_at"] = (first + timedelta(days=day)).astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
         item["snippet"] = {"title": item["title"], "description": item["description"], "categoryId": EDUCATION,
                            "tags": _tags(metadata["tags"] + [item["marker"]]), "defaultLanguage": "en", "defaultAudioLanguage": "en"}
@@ -56,8 +57,31 @@ def plan(episode, build, first, only=None):
     return items
 
 
-def publish(episode, build, first, youtube, now=None, only=None):
+def hold(youtube, videos):
+    """Take the publish time off private videos. They stay on the channel, private, and nothing is deleted."""
+    videos = list(videos)
+    for video in videos:
+        if video["status"]["privacyStatus"] != "private":
+            raise YouTubeError(f"{video['id']} is already public, so it cannot be held back")
+    for video in videos:
+        if video["status"].get("publishAt"):
+            kept = {key: video["status"][key] for key in ("selfDeclaredMadeForKids", "containsSyntheticMedia") if key in video["status"]}
+            youtube.call("PUT", "videos", {"id": video["id"], "status": kept | {"privacyStatus": "private"}}, part="status")
+            youtube.wait_until_scheduled(video["id"], None)
+            print(f"held back {video['id']}: {video['snippet']['title']}")
+
+
+def uploads_of(episode, youtube):
+    """Every upload on the channel that carries one of this episode's marker tags."""
+    marker = f"loadpath-{Path(episode).name[:3]}-"
+    return [video for video in youtube.recent_uploads() if any(tag.startswith(marker) for tag in video["snippet"].get("tags", []))]
+
+
+def publish(episode, build, first, youtube, now=None, only=None, replace=False):
     """Safe to run again: a video already uploaded is found by its marker tag and not sent twice.
+
+    The marker names the exact file. If the channel holds another version of a video, nothing happens unless `replace` is set,
+    which holds the old version back once the new one is ready.
 
     `only` adds one Short to an episode that is already scheduled or public, and touches nothing else.
     """
@@ -77,12 +101,19 @@ def publish(episode, build, first, youtube, now=None, only=None):
         if names[len(published["shorts"]):] != [only]:
             raise YouTubeError(f"{only} is not the one Short still missing from published.json")
     items = plan(episode, build, first, only)
-    held = {tag: video for video in youtube.recent_uploads() for tag in video["snippet"].get("tags", [])}
+    held = {tag: video for video in uploads_of(episode, youtube) for tag in video["snippet"]["tags"]}
+    found = {item["marker"]: held.get(item["marker"]) for item in items}
+    current = {video["id"] for video in found.values() if video}
+    # A whole new version replaces every older video of the episode, even a Short it no longer has.
+    old = {video["id"]: video for tag, video in held.items() if video["id"] not in current and (
+        not only or tag == items[0]["place"] or tag.startswith(items[0]["place"] + "-"))}
+    for video in [*filter(None, found.values()), *old.values()]:
+        if video["status"]["privacyStatus"] != "private":
+            raise YouTubeError(f"{video['id']} is already public, so nothing was changed")
     for item in items:
-        found = held.get(item["marker"])
-        if found and found["status"]["privacyStatus"] != "private":
-            raise YouTubeError(f"{item['marker']} is already public, so nothing was changed")
-        item["id"] = found["id"] if found else None
+        item["id"] = found[item["marker"]] and found[item["marker"]]["id"]
+    if old and not replace:
+        raise YouTubeError(f"another version is already uploaded ({', '.join(old)}), so nothing was changed. Use --replace")
     for item in items:
         if not item["id"]:
             item["id"] = youtube.upload_video(item["path"], {"snippet": item["snippet"], "status": item["status"]})
@@ -97,6 +128,7 @@ def publish(episode, build, first, youtube, now=None, only=None):
         youtube.call("POST", "thumbnails/set", (build / "thumbnail.jpg").read_bytes(), base=UPLOAD,
                      content_type="image/jpeg", videoId=items[0]["id"])
 
+    hold(youtube, old.values())
     # Last, so that nothing can go public with a part missing.
     for item in items:
         youtube.call("PUT", "videos", {"id": item["id"], "status": item["status"] | {"publishAt": item["publish_at"]}}, part="status")
