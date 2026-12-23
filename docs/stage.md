@@ -22,7 +22,11 @@ Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The 
 
 ## Sets
 
-`cleanroom` (`clock` as text or `[{text, at}]`, `clock_x`, `clock_y`, `clock_tall: false` to leave it out of a Short, `hook`), `store`, `studio` (`color`), `desk` (look down on it: pitch 70 to 80), `yard` (`time` day, evening or night, `house_x`), `road` (`speed`), `lounge` (`gone_at`), `garage` (`gone`, `gone_at`, `mug`), `space` (`turn`). `light` changes `key`, `sky`, `ground`, `fill`, `power` and `from`. Add new places to `sets.js`.
+`cleanroom` (`clock` as text or `[{text, at}]`, `clock_x`, `clock_y`, `clock_tall: false` to leave it out of a Short, `hook`), `store`, `studio` (`color`), `desk` (look down on it: pitch 70 to 80), `yard` (`time` day, evening or night, `house_x`), `road` (`speed`), `lounge` (`gone_at`), `garage` (`gone`, `gone_at`, `mug`), `space` (`turn`). `light` changes `key`, `sky`, `ground`, `fill`, `power` and `from`. 
+
+From episode 3, in `sets-2.js`: `deep` (open space, stars all round), `mars` (low over the planet), `nav` (the navigators' room), `tent` (a wedding) and `carseat` (three across the front of a car, seen through the windscreen, with `sea` left or right). To cut to a sheet or a screen on its own, put it where the set does not reach, such as `y` 22 in `deep` and `mars`, or `y` 5.2 in `nav`, and point a shot at it.
+
+Add new places to `sets-2.js`.
 
 ## Camera
 
@@ -34,7 +38,7 @@ Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The 
 
 ## Props
 
-`name` picks a model from `models.js` or `models-2.js`, where each has a comment on its options. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`.
+`name` picks a model from `models.js`, `models-2.js` or `models-3.js`, where each has a comment on its options. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`, `trend`, `route`, `email`, `signal`.
 
 ## Items, laid over the top
 
