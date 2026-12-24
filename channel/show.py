@@ -21,7 +21,7 @@ def _frozen(line, at):
     return {"start": at, "end": at, "words": [{"word": w["word"], "start": at, "end": at} for w in line["words"]]}
 
 
-CLIP_FPS = 12
+CLIP_FPS = 30
 
 
 def _shots(value):

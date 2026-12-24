@@ -59,6 +59,11 @@
           },
           "third_party_rights_checked": {
             "const": true
+          },
+          "pdf_image": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The object number of a picture inside the PDF at `url`."
           }
         }
       },

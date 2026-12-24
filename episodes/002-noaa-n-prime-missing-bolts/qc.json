@@ -1,44 +1,44 @@
 {
   "long": {
-    "sha256": "3f34d87b22c9e4bf2b2f328227a20f14488e4eee7bb843568651dbfcf212eeaa",
+    "sha256": "58eccec59e52cd95b5f0c346e784149f35faa69e49d2238921b3cddaff90e29e",
     "duration_seconds": 602.55,
-    "loudness_lufs": -14.4,
+    "loudness_lufs": -14.5,
     "longest_silence_seconds": 1.0,
     "black_or_frozen_seconds": 0,
-    "transcript_match": 0.9888
+    "transcript_match": 0.9883
   },
   "shorts": [
     {
-      "sha256": "dab6777401999acc7df724559f0556ffe501d5571e8562664cb9b1fabad883fd",
+      "sha256": "b0d12db9047243262fdb26403fc39ccf68a67a03f336065eac6aacc863e9df0f",
       "duration_seconds": 33.77,
-      "loudness_lufs": -14.3,
+      "loudness_lufs": -14.4,
       "longest_silence_seconds": 0.51,
       "black_or_frozen_seconds": 0,
       "transcript_match": 0.9821
     },
     {
-      "sha256": "5eeac5be0086a248598925e74043119a84f3025514d7bd63e75f210408ba3db5",
+      "sha256": "d1525bb7914361de9531f3e13a3de1c37c263fad3cad06d350f03d3bf98b63e0",
       "duration_seconds": 40.0,
-      "loudness_lufs": -14.5,
-      "longest_silence_seconds": 0.35,
-      "black_or_frozen_seconds": 0,
-      "transcript_match": 1.0
-    },
-    {
-      "sha256": "a65d721cddf0a21108f7b6e340e3bed31403e7c97e381272d805aebf3ae6e961",
-      "duration_seconds": 35.27,
       "loudness_lufs": -14.6,
       "longest_silence_seconds": 0.35,
       "black_or_frozen_seconds": 0,
       "transcript_match": 1.0
     },
     {
-      "sha256": "61337eb9b881adde96d4323bf924d0f18a5cb8dd1ba65ecd284c0fd85760f594",
-      "duration_seconds": 45.16,
-      "loudness_lufs": -14.5,
+      "sha256": "fdf278b3672c358d6f931ec5ddc4e2079f59e01d7afcd31f683567a41d7d35ca",
+      "duration_seconds": 35.27,
+      "loudness_lufs": -14.8,
       "longest_silence_seconds": 0.35,
       "black_or_frozen_seconds": 0,
-      "transcript_match": 0.9937
+      "transcript_match": 1.0
+    },
+    {
+      "sha256": "762f0aa1ea40c0bfed46ca210eed59f939d0db06619da83ab02cfe14fb64ae7d",
+      "duration_seconds": 45.16,
+      "loudness_lufs": -14.6,
+      "longest_silence_seconds": 0.35,
+      "black_or_frozen_seconds": 0,
+      "transcript_match": 0.981
     }
   ]
 }
