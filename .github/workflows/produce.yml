@@ -1,4 +1,6 @@
-# Draws, voices and measures an episode, and keeps the files for review. It uploads nothing to YouTube.
+# On a pull request, draws a still of every scene and fails if text is cut off or overlaps.
+# Run by hand, it also renders and measures the whole episode and keeps the files for review.
+# GitHub does not have the host's voice, so the videos that go out are rendered elsewhere. It uploads nothing to YouTube.
 name: Produce
 on:
   workflow_dispatch:
@@ -7,7 +9,7 @@ on:
         description: Episode folder name, such as 001-genesis-upside-down-switch
         required: true
   pull_request:
-    paths: ["episodes/**", "scenes/**", "channel/**", "pronunciations.json", ".github/workflows/produce.yml"]
+    paths: ["episodes/*/script.json", "episodes/*/storyboard.json", "episodes/*/assets.json", "scenes/**", "channel/**", "pronunciations.json", ".github/workflows/produce.yml"]
 permissions:
   contents: read
 concurrency:
@@ -21,6 +23,8 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -34,7 +38,9 @@ jobs:
         env:
           ASKED: ${{ inputs.episode }}
         run: |
-          name="${ASKED:-$(ls -d episodes/[0-9]*/ | tail -1 | xargs basename)}"
+          # The episode asked for, or the last one the pull request changes, or the newest.
+          changed=$(git diff --name-only HEAD^1 -- episodes | grep -oE '^episodes/[0-9][^/]*' | sort -u | tail -1 || true)
+          name="${ASKED:-$(basename "${changed:-$(ls -d episodes/[0-9]*/ | tail -1)}")}"
           [[ "$name" =~ ^[0-9]{3}-[a-z0-9-]+$ ]] || { echo "bad episode name"; exit 1; }
           echo "name=$name" >> "$GITHUB_OUTPUT"
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
@@ -45,8 +51,9 @@ jobs:
         with:
           path: ~/.cache/faceless-yt
           key: speech-models-${{ hashFiles('channel/models.py') }}
-      - run: python -m channel produce "episodes/$EPISODE" --build build/out
+      - run: python -m channel produce "episodes/$EPISODE" --build build/out $STILLS
         env:
+          STILLS: ${{ github.event_name == 'pull_request' && '--stills' || '' }}
           EPISODE: ${{ steps.pick.outputs.name }}
       - uses: actions/upload-artifact@v4
         if: always()
@@ -63,7 +70,7 @@ jobs:
   keep:
     # A draft release is visible only to people who can edit the repository. Reviewers fetch the files from it.
     needs: produce
-    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: write
