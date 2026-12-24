@@ -7,49 +7,50 @@ from pathlib import Path
 
 CACHE = Path(os.environ.get("FACELESS_YT_CACHE", Path.home() / ".cache" / "faceless-yt"))
 
-SHERPA = "https://github.com/k2-fsa/sherpa-onnx/releases/download/"
 POCKET = "sherpa-onnx-pocket-tts-2026-01-26"
-PARAKEET = "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8"
+POCKET_URL = f"https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{POCKET}.tar.bz2"
+POCKET_SHA = "cb2eab02aa70db813129d6d601cd5134ab0fcf55b557d0ee12460f2332200321"
 
-FILES = {
-    f"{POCKET}.tar.bz2": (SHERPA + "tts-models/", "cb2eab02aa70db813129d6d601cd5134ab0fcf55b557d0ee12460f2332200321"),
-    f"{PARAKEET}.tar.bz2": (SHERPA + "asr-models/", "6fc4426b54aa549a0019b8a75b8dea59164e71790a37ac56a045ad57f915f714"),
+# Fetched at a fixed revision, because the makers replaced the release file of the same name on 24 December 2026.
+PARAKEET = "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8"
+PARAKEET_URL = f"https://huggingface.co/csukuangfj/{PARAKEET}/resolve/84b478d541cdbf0c296a7ab5f1e20a6f8f998114/"
+PARAKEET_FILES = {
+    "encoder.int8.onnx": "92a10bd9c23936ea0566c29f963bc57c2a5df4261b6a8921c39abea66557ca8b",
+    "decoder.int8.onnx": "4d097bae3bac5c96018d5293ba39f1b657296102b142affda40378f38b020f41",
+    "joiner.int8.onnx": "77a29f3e5ac7d37074e0af465391b80f314015d5b97f0f90c6c7767f1d56f428",
+    "tokens.txt": "ec182b70dd42113aff6c5372c75cac58c952443eb22322f57bbd7f53977d497d",
 }
 
 
-def fetch(name):
-    """Return the local path of a model file, downloading it if needed."""
-    path = CACHE / name
+def fetch(url, path, expected):
+    """Download a file unless it is already there. Refuse it if its checksum is not the expected one."""
     if path.is_file():
         return path
-    base, expected = FILES[name]
-    CACHE.mkdir(parents=True, exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     partial = path.with_name(path.name + ".part")
     digest = hashlib.sha256()
-    with urllib.request.urlopen(base + name) as response, partial.open("wb") as out:
+    with urllib.request.urlopen(url) as response, partial.open("wb") as out:
         while chunk := response.read(1 << 20):
             digest.update(chunk)
             out.write(chunk)
     if digest.hexdigest() != expected:
         partial.unlink()
-        raise RuntimeError(f"{name}: downloaded file does not match its expected checksum")
+        raise RuntimeError(f"{path.name}: downloaded file does not match its expected checksum")
     partial.rename(path)
     return path
 
 
-def _unpacked(name):
-    folder = CACHE / name
-    if not folder.is_dir():
-        with tarfile.open(fetch(f"{name}.tar.bz2")) as archive:
-            archive.extractall(CACHE, filter="data")
-    return folder
-
-
 def parakeet():
     """Return the folder of the speech recognition model."""
-    return _unpacked(PARAKEET)
+    for name, expected in PARAKEET_FILES.items():
+        fetch(PARAKEET_URL + name, CACHE / PARAKEET / name, expected)
+    return CACHE / PARAKEET
 
 
 def pocket():
     """Return the folder of the speech model."""
-    return _unpacked(POCKET)
+    folder = CACHE / POCKET
+    if not folder.is_dir():
+        with tarfile.open(fetch(POCKET_URL, CACHE / f"{POCKET}.tar.bz2", POCKET_SHA)) as archive:
+            archive.extractall(CACHE, filter="data")
+    return folder

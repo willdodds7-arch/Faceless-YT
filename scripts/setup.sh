@@ -19,8 +19,8 @@ _loadpath_setup() (
   "$LOADPATH_VENV/bin/python" - "$QWEN_TTS" <<'PY'
 import sys
 from huggingface_hub import snapshot_download
-from channel.narrate import QWEN
-snapshot_download(QWEN, local_dir=sys.argv[1])
+from channel.narrate import QWEN, QWEN_REVISION
+snapshot_download(QWEN, revision=QWEN_REVISION, local_dir=sys.argv[1])
 PY
 )
 
