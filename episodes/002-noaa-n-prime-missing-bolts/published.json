@@ -1,0 +1,24 @@
+{
+  "long": {
+    "youtube_id": "CbC4thCmLyY",
+    "publish_at": "2026-12-30T15:00:00Z"
+  },
+  "shorts": [
+    {
+      "youtube_id": "wXQ2g095tO4",
+      "publish_at": "2026-12-31T15:00:00Z"
+    },
+    {
+      "youtube_id": "4BCaocq52vI",
+      "publish_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "youtube_id": "SyyjTcj8Os8",
+      "publish_at": "2027-01-02T15:00:00Z"
+    },
+    {
+      "youtube_id": "tzaAJ_Sw6_s",
+      "publish_at": "2027-01-03T15:00:00Z"
+    }
+  ]
+}
