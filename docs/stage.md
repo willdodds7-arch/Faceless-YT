@@ -38,7 +38,7 @@ Add new places to `sets-2.js`.
 
 ## Props
 
-`name` picks a model from `models.js`, `models-2.js` or `models-3.js`, where each has a comment on its options. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`, `trend`, `route`, `email`, `signal`.
+`name` picks a model from `models.js`, `models-2.js` or `models-3.js`, where each has a comment on its options. In Shorts a `tall` part replaces the fields it names. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`, `trend`, `route`, `email`, `signal`.
 
 ## Items, laid over the top
 
