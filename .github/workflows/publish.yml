@@ -48,7 +48,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.draft_release }}
         run: |
-          [[ "$TAG" =~ ^episode-[0-9]{3}$ ]] || { echo "bad draft release name"; exit 1; }
+          [[ "$TAG" =~ ^episode-[0-9]{3}(-v[0-9]+)?$ ]] || { echo "bad draft release name"; exit 1; }
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir build/out
           for archive in build/out/*.tar; do [ ! -f "$archive" ] || tar xf "$archive" -C build/out; done
       - if: inputs.task == 'publish' && inputs.draft_release == ''
