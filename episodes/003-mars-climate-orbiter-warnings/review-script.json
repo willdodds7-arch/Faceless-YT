@@ -1,36 +1,36 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T21:20:48+00:00",
- "content_hash": "d0f3506a057ee91ac11440845ab93c288dd78e197bb6b6d4d87abbfef0f8fc6e",
+ "reviewed_at": "2026-12-24T13:50:43+00:00",
+ "content_hash": "3668d00192d7e7a7d71d581e34215dc7251567e0fb985dec4d87cabae70daa78",
  "gates": {
   "facts": {
-   "pass": true,
-   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause. Since that review only sc19 changed: its recipe card appears a few words earlier. I drew all 54 scenes with estimated word times and they match the words and the sources. Later l78, l79 and l80 were added. They are invented Tommy stories marked as story lines, they state nothing about the mission, and their drawings (sc55, sc41, sc45) match the words. Last, cues in sc3, sc11, sc17 and sc50 were retimed. I drew them again and they match the words. The fourth Short reuses story lines already reviewed and states nothing about the real case."
+   "pass": false,
+   "reason": "First review of the 3D remake. The words are right; four scenes are not. (1) l4 'fired its engine to slow down' (sc4, and the first Short) and l64 'It's meant to burn, slow the spacecraft down' (sc67): the orbiter travels right to left and the flame points right, behind it, which would speed it up. A braking burn points forward. Fix: turn the orbiter so the nozzle and flame lead, on the left, in both scenes. (2) l21 'it changes where you end up' (sc21, about 150 s): the path marked 'planned' runs straight into Mars and the path marked 'actual' misses it. The plan was to pass 226 km above Mars and the real path was too low (c24, c28), so this is the accident backwards. Fix: draw 'planned' passing just clear of the planet and 'actual' bending in to the edge of it. (3) l57 'The team used email instead' (sc58): invented emails to 'the navigators' ('Is it just me?', 'Not just you.', 'Any news?', 'Anyone?') appear over a fact line with no label. The report says only that email was used (c31). They read as real messages between real people. Fix: blank the text, or label them on screen as made up. The email in sc31 does paraphrase c19, but should carry the same label. (4) l53 'There'd been a big meeting about it' (sc54): a photograph of a 1942 meeting in Connecticut (a95) appears with no label. Fix: label it as a different meeting, 1942, or drop it. What passed: the script and claims are unchanged. The src2 and src3 quotes match downloaded copies of the pages. NASA's report (src1) and IEEE Spectrum (src4) are blocked from this machine's network, so I read them through a text-extraction tool that returned stored copies: the figures, times, pages and quotes it returned agree with the claims, but parts came back as paraphrase, so not every src1 quote was matched word for word. The quote cards and page numbers in the new storyboard match."
   },
   "original_value": {
    "pass": true,
-   "reason": "The board lists causes. The episode's own points are to watch the direction of the numbers and not each number (l50, l51, sc35), and that the same evidence gives the opposite answer when the question is turned round (l55, l56, sc39)."
+   "reason": "The board lists causes. The episode's own points are to watch the direction of the numbers and not each number (l50, l51, sc52), and that the same evidence gives the opposite answer when the question is turned round (l55, l56, sc56, sc57)."
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001, 002 and 004. It opens on four falling numbers, starts from an answer viewers may already know, and has a different middle story (the wrong wedding). The closing callback to Glenn is shared and should vary in later episodes."
+   "reason": "Compared with 001, 002 and 004. It opens on four falling numbers over Mars, starts from an answer viewers may already know, and has its own middle story (the wrong wedding). It shares the 3D stage and old photographs with 002, but the sets, props and scene order are different. The closing callback to Glenn is shared and should vary in later episodes."
   },
   "rights": {
    "pass": true,
-   "reason": "I opened NASA's record for each picture. The workers in a1, a2 and a5 are masked, turned away or too small to recognise. The logos in a1 and a2 are on the spacecraft, in editorial use, and must not go in the thumbnail or promotion. The JPL-Caltech, MSSS and STScI credits match. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail uses a2, already cleared here. The technicians in it are hooded, masked or turned away. NASA, Lockheed Martin and JPL logos are visible because they are on the real spacecraft, and the description says NASA does not endorse the channel."
+   "reason": "I looked up the record of all 80 pictures. The 27 NASA pictures match their labels and credits, with no third-party notice. The 53 Library of Congress pictures are all from the Farm Security Administration/Office of War Information collection: 50 say 'No known restrictions'. a58, a65 and a88 have no rights line in the catalogue search; their full records say the collection is in the public domain and free to reuse. Credits are on screen and in the description. NASA, JPL and Lockheed Martin logos are visible only because they are on the real spacecraft. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
-   "reason": "No one was hurt, no one is blamed by name, and l60 explains the overstretched team fairly."
+   "reason": "No one was hurt, no one is blamed by name, and l60 explains the overstretched team fairly. I enlarged the photographs with people in them: the technicians are masked, turned away or tiny. a95 is the weakest: two or three men at the far end face the camera beside a line about an unresolved meeting. If it stays, crop them out."
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The title says that the units were not the worst mistake. That is a strong claim, but it is NASA's own science chief's view, given in l7 at word 128, about 51 seconds at 150 words a minute, next to the statement that the units were the root cause. Renewed for the new thumbnail; only metadata.json changed. It shows the real Mars Climate Orbiter before launch (a2), circled as a whole, with the words NOT JUST THE UNITS. An earlier version circled only the dish, which would have blamed a part the report does not. Renewed for the new fourth Short, \"Five hours at the wrong wedding\": it is what the title says and makes sense without the episode. It opens on the wedding and the drive, so nothing from the episode is needed, and ends on the Christmas card."
+   "reason": "Title and thumbnail are unchanged; only the picture credits in metadata.json are new. l7 gives NASA's own science chief's view that the failure to detect the error was the problem by about 46 seconds, next to the statement that the units were the root cause."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
+   "reason": "Scenes are drawings and real photographs. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy, his mates and his stories are made up."
   }
  }
 }
