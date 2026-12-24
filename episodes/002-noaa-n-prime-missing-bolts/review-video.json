@@ -1,32 +1,32 @@
 {
  "stage": "video",
  "attempt": 2,
- "reviewed_at": "2026-12-22T21:20:48+00:00",
- "content_hash": "290a07c2f49e8e207ab67a6d14125355dd131bb6975ed27f90c3cd73e5e4febe",
+ "reviewed_at": "2026-12-23T13:35:39+00:00",
+ "content_hash": "323a6ac6707029adba9c20d5894f3d548dcb0bcf4635f210f3913154a6f2a922",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The captions match the reviewed script word for word (2,094 words), and the quote cards, dates and figures on screen match their claims. The drawings of the accident now agree with each other and with the report. The fourth Short states nothing about the real case."
+   "reason": "Remake: I watched the long video and all four Shorts at one frame a second, with closer looks where needed, against the captions and the report. The quote cards, 6:42, 7:28, 8:25, 13 degrees, 45 to 60 minutes, 24 bolts and 44 of 88 all agree with it. The drawings show the mechanism correctly: the plate leaves the cart with the satellite, as in NASA's photo. The narration is the one already passed. The first version showed the lift at 6:00 and the satellite on the cart at 6:42; both are corrected."
   },
   "rights": {
    "pass": true,
-   "reason": "Every photo and clip carries its NASA credit on screen. The launch clip shows no trace of the NASA logo at the right edge, and I saw no recognisable faces. The new thumbnail photo (a11) is credited to NASA/Bill Ingalls. Wikimedia Commons lists it as public domain because NASA made it, and NASA's own report prints it as Figure 3-1. The credit is in the description and nobody is in the picture. The thumbnail was made from the smaller copy in that report; I could not download the larger listed file to compare them, because Wikimedia was limiting requests."
+   "reason": "Remake: a13 to a16 come from NASA's publicly released report. NASA replaced contractor material in that report with \"Proprietary Information\"; these figures carry no such mark and no copyright or courtesy note, though the report does not say who took them. I looked up all 37 Library of Congress photos (a40 to a59, a64, a65, a70 to a84). All are Farm Security Administration or Office of War Information pictures, and their photographers are credited in the description. a75 has no restriction listed, and a51's caution is the collection's standard wording. The NASA pictures and films were opened on images.nasa.gov, match their labels, and carry no third-party notice. Credits are on screen with every photo and clip. Recognisable faces took two rounds to remove, because I missed two of them in the first. I enlarged the people in full-size frames, and the last four photos (42, 97, 102 and 543 seconds) are now clear. Workers still in view are masked, in goggles, turned away or too small to recognise."
   },
   "advertiser_safety": {
    "pass": true,
-   "reason": "Nobody was hurt, nothing is graphic, and the people in the real case appear only as cartoon roles."
+   "reason": "Nobody was hurt, nothing is graphic, and the people in the real case appear only as cartoon roles. No real worker's face appears beside the mistake, and the jokes with old photographs are about objects, not the people in them."
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "Renewed for the new thumbnail; only metadata.json and assets.json changed. It shows the real satellite on the floor (Figure 3-1 of NASA's report), with 24 BOLTS MISSING and a red circle on the plate that those bolts should have held to the cart (c6). The first 32 seconds say all of this, and the title's promise follows by 44 seconds. The videos, captions and qc.json are unchanged. Each Short delivers its title. Renewed for the new fourth Short, \"Wombat was still in the toilet\": it is what the title says and makes sense without the episode. It opens on the toilet, explains the trailer job and the old tick, and ends on the list for a different Saturday."
+   "reason": "Remake: the thumbnail shows the real satellite on the floor (NASA/Bill Ingalls), with 24 BOLTS MISSING and a red circle on the plate those bolts should have held (c6). The first 33 seconds say all of this, and the title's promise follows by 48 seconds. Each Short delivers its title and makes sense alone."
   },
   "disclosure": {
    "pass": true,
-   "reason": "The launch footage is dated and the clip after it is labelled NASA animation. There are no realistic AI-made scenes. The closing card says Tommy is made up, and the description says the voice is computer generated and modelled on a real person with permission. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
+   "reason": "Remake: footage, animation and photos are labelled as such, the launch is dated, and pictures of the sister satellite, a later year or a different job say so. There are no realistic AI-made scenes. The old closing card is gone, so the statement that Tommy and his stories are made up, and that the voice is computer generated and modelled on a real person with permission, is now only in the description."
   },
   "sound_and_picture": {
    "pass": true,
-   "reason": "The fault from the first attempt is fixed: in sc45 (468.5 to 470.5 seconds) the blue plate lies on the floor with the satellite and the cart is left tilted without it, as in sc3, sc31 and sc44. A comparison of both renders, two frames a second, shows that only sc16, sc37, sc42 and sc45 changed in the long video, and all four match their words. The sound and captions of the long video and Short 2 are identical to the first render, and Shorts 1 and 3 are the same files. All hashes match qc.json. My own measurements agree: 602.6 seconds, -14.4 LUFS, Shorts -14.3 to -14.6, no clipping, and no overlapping captions. I checked the sound by measurement and recognition, not by ear. Fourth Short: 45.2 seconds, -14.5 LUFS, no clipping, no overlapping captions, captions equal to the script, a second speech recogniser heard the story correctly apart from names and small slips, and I viewed it every two seconds. The other videos are the files already passed, except Short 3. Short 3 was rendered again for the new layout of sc27; I viewed it again, it measures 35.3 seconds and -14.6 LUFS, and its captions are the same file. One caption in the full video and Short 1 now ends about a second before \"million\" is spoken (near 22 seconds in the full video), a small fault."
+   "reason": "Remake: this version passed after two rounds of fixes sent straight to its maker, not recorded as separate failed attempts. All file hashes match qc.json. My own measurements on the first version were -14.5 LUFS for the long video and -14.4 to -14.8 for the Shorts, with no clipping; the sound has not changed since. There is no music: the pauses between lines are silent. The storyboard has 26 sound effects in ten minutes, and a speech recogniser followed the narration through them. No captions overlap, and the early caption near 22 seconds is fixed. Comparing the last two versions six times a second, only the four recropped photos changed, and the Shorts are the same files. I checked the sound by measurement and recognition, not by ear. Small faults left: in the long video a photo credit lingers over the next drawing near 125 seconds, and in Short 4 the title covers part of a list heading near 40 seconds."
   }
  }
 }

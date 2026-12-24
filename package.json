@@ -6,6 +6,7 @@
     "d3-array": "3.2.5",
     "d3-geo": "3.1.2",
     "playwright": "1.63.0",
+    "three": "0.188.0",
     "topojson-client": "3.1.0",
     "us-atlas": "3.0.1",
     "world-atlas": "2.0.2"

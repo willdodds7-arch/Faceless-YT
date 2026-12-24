@@ -3,6 +3,9 @@ let show, stage, scenes = [];
 const FORMATS = { wide: [1920, 1080], tall: [1080, 1920] };
 const GESTURES = ["point", "akimbo", "shrug", "point", "think", "pointUp", "akimbo"];
 
+// A cutaway can be played on the 3D stage too, by naming a set.
+const onStage = (scene) => scene.type === "stage" || !!scene.data.set;
+
 function place(scene) {
   const tall = show.format === "tall", d = scene.data;
   if (tall) return { x: 60, y: 350, w: 960, h: 640 }; // The host stands below, clear of the title and the captions.
@@ -25,6 +28,7 @@ function build(scene, index) {
       return hit.start;
     },
   };
+  s.scene = scene;
   return { ...scene, data, index, s, box: place(scene) };
 }
 
@@ -53,8 +57,15 @@ window.load = async (data) => {
   await Promise.all([[BIG, "Bungee-Regular", "400"], [HAND, "PatrickHand-Regular", "400"], [NOTE, "Caveat-Bold", "700"], [TYPE, "Inter-700", "700"]].map(async ([name, file, weight]) => { const f = new FontFace(name, `url(engine/fonts/${file}.ttf)`, { weight }); document.fonts.add(f); await f.load(); }));
   G.initTextures();
   scenes = (show.scenes || []).map(build);
+  if (scenes.some(onStage)) await startStage();
 };
 
+// How loud the voice is, the word being said, and the shape the mouth makes for it.
+function speechAt(s, t) {
+  const level = (show.mouth || [])[Math.floor(t * 30)] || 0, line = Object.values(show.cues).find((c) => t >= c.start - 0.05 && t < c.end + 0.1), words = line?.words || [];
+  s.word = words.findLast((w) => t >= w.start) || null; s.line = line;
+  return { level, shape: speech(words, t, level) };
+}
 const mouthAt = (t) => { const o = (show.mouth || [])[Math.floor(t * 30)] || 0; return { open: Math.min(1, o * 1.1), wide: 0.4 + 0.3 * U.noise1(t * 7, 3), talking: o > 0.12 }; };
 
 // The host presents every scene. `host: {do: [{at, gesture, eyes, brows, look}], x, y, s}`, or `host: false` for the whole frame.
@@ -73,8 +84,8 @@ function host(scene) {
 }
 
 // Shorts carry burned-in captions: a few words at a time, the spoken one highlighted.
-function captions(t) {
-  const line = Object.values(show.cues).find((c) => t >= c.start - 0.05 && t < c.end + 0.3);
+function captions(t, y = 1110) {
+  const line = Object.values(show.cues).find((c) => c.end > c.start && t >= c.start - 0.05 && t < c.end + 0.3);
   if (!line) return;
   const groups = [];
   for (const w of line.words) { const last = groups.at(-1); if (!last || last.length >= 4 || /[.,;:?!]$/.test(last.at(-1).word)) groups.push([w]); else last.push(w); }
@@ -85,8 +96,8 @@ function captions(t) {
   let size = 82;
   while (wide(words.length) > 920) size--;
   const left = 540 - wide(words.length) / 2;
-  words.forEach((w, i) => G.text(stage, w, left + wide(i), 1110, { size, fam: TYPE, weight: 700, color: i === now ? "#FFD84D" : "#fff", stroke: C.ink, strokeW: 18, boil: 0 }));
-  note(stage, words.join(" "), left, 1110 - size * 0.75, 1080 - left, 1110 + size * 0.15);
+  words.forEach((w, i) => G.text(stage, w, left + wide(i), y, { size, fam: TYPE, weight: 700, color: i === now ? "#FFD84D" : "#fff", stroke: C.ink, strokeW: 18, boil: 0 }));
+  note(stage, words.join(" "), left, y - size * 0.75, 1080 - left, y + size * 0.15);
 }
 
 function heading(scene) {
@@ -98,7 +109,9 @@ function heading(scene) {
 
 function paint(scene, t) {
   const { s, data } = scene, ctx = stage;
-  s.t = t; s.mouth = mouthAt(t);
+  s.t = t;
+  if (onStage(scene)) { s.mouth = speechAt(s, t); TYPES.stage(s, scene.box, data); heading(scene); return; }
+  s.mouth = mouthAt(t);
   const backdrop = data.backdrop || (scene.type === "archive_image" ? "kraft" : scene.type === "document" ? "desk" : "paper");
   if (!BACKDROPS[backdrop]) throw new Error(`scene ${scene.id}: unknown backdrop ${backdrop}`);
   cached(ctx, `${backdrop}-${show.format}`, BACKDROPS[backdrop]);
@@ -114,12 +127,12 @@ window.seek = async (t) => {
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
   paint(scene, t);
   const u = (t - scene.start) / WIPE;
-  if (scene !== scenes[0] && u < 1) { // A sheet of paper is pulled away to show the new scene.
+  if (scene !== scenes[0] && u < 1 && (!onStage(scene) || scene.data.enter === "sheet")) { // A sheet of paper is pulled away to show the new scene.
     const x = -G.W * 0.05 + G.W * 1.15 * ease.inOutQuad(clamp(u));
     G.poly(ctx, [[x, -40], [G.W * 1.3, -40], [G.W * 1.3, G.H + 40], [x + 70, G.H + 40]], { fill: C.gold, lw: 9, seed: 77, step: 60, hatch: { color: "rgba(150,90,20,0.2)", gap: 20 } });
   }
-  if (show.format === "tall") captions(t);
-  G.post(ctx, t, { paper: 0.4, vignette: 0.22, grain: 0.04 });
+  if (show.format === "tall") captions(t, onStage(scene) ? 1420 : undefined);
+  G.post(ctx, t, onStage(scene) ? { paper: 0, vignette: 0.2, grain: 0.03 } : { paper: 0.4, vignette: 0.22, grain: 0.04 });
   return scene.id;
 };
 window.frame = async (t) => { await window.seek(t); return stage.canvas.toDataURL("image/jpeg", 0.92).slice(23); };
@@ -162,8 +175,10 @@ window.thumbnail = async (words, items, photo) => {
     const e = drawnBox(s, items), k = Math.min(620 / e.w, 860 / e.h);
     ctx.save(); ctx.translate(1230 - (e.x + e.w / 2) * k, 540 - (e.y + e.h / 2) * k); ctx.scale(k, k); items.forEach((it, i) => drawItem(s, it, i)); ctx.restore();
   }
-  const host = photo ? { x: 1690, y: 1330, s: 1.6 } : { x: 1650, y: 1330, s: 2.05 }, width = photo ? 760 : 900;
-  Ch.person(ctx, { ...host, pose: "stand", style: HOST, gesture: "facepalm", eyes: "closed", brows: "worried", mouth: "wavy" });
+  const at = photo ? { x: 1610, y: 1530, s: 2.0 } : { x: 1620, y: 1560, s: 2.4 }, width = photo ? 760 : 900, cut = G.makeCanvas(PUPPET.w * at.s, PUPPET.h * at.s), c = cut.getContext("2d"), pose = blend(blend(REST, {}, 0), { ...REST, ...ACTS.horror }, 1);
+  c.scale(at.s, at.s); c.translate(-PUPPET.left, -PUPPET.top); drawPuppet(c, HOST, pose, { open: 0, wide: 0.5, round: 0, on: 0 }, 1, []);
+  const x0 = at.x + PUPPET.left * at.s, y0 = at.y + PUPPET.top * at.s;
+  ctx.save(); ctx.filter = "brightness(0) invert(1)"; for (let i = 0; i < 16; i++) ctx.drawImage(cut, x0 + 14 * Math.cos(i * 0.393), y0 + 14 * Math.sin(i * 0.393)); ctx.restore(); ctx.drawImage(cut, x0, y0);
   say(ctx, words, 60, 540, { size: 250, min: 110, width, height: 980, fam: BIG, leading: 1.0, valign: "middle", color: "#fff", stroke: C.ink, strokeW: 34, boil: 0 });
   G.post(ctx, 1, { vignette: 0.15 });
   return "";

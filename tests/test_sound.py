@@ -1,28 +1,43 @@
 import json
 
 import numpy as np
+import pytest
 
 from channel import sound
 from channel.produce import mouth
 from channel.show import build_long
 
-SHOW = {"format": "wide", "duration": 12, "cues": {"l1": {"start": 1, "end": 3, "words": [{"word": "It's", "start": 1, "end": 1.4}, {"word": "WRONG.", "start": 2, "end": 3}]}},
-        "scenes": [{"id": "sc1", "start": 0, "data": {"items": [{"kind": "stamp", "text": "NO", "at": "l1:wrong"}, {"kind": "prop", "name": "impact", "at": 5}]}},
-                   {"id": "sc2", "start": 8, "data": {}}]}
+RATE = 24000
+SHOW = {"format": "wide", "duration": 12, "cues": {"l1": {"start": 1, "end": 3, "words": [{"word": "It's", "start": 1, "end": 1.4}, {"word": "WRONG.", "start": 2, "end": 3}]},
+                                                 "l2": {"start": 1e9, "end": 1e9, "words": [{"word": "Never", "start": 1e9, "end": 1e9}]}},
+        "scenes": [{"id": "sc1", "start": 0, "end": 5, "data": {"sfx": [{"name": "boing", "at": "l1:wrong", "after": 0.5}, {"name": "ding", "at": "l2:never"}], "items": [{"kind": "stamp", "at": "l1:wrong"}]}},
+                   {"id": "sc2", "start": 5, "end": 12, "data": {"items": [{"kind": "prop", "name": "impact"}]}}]}
 
 
-def test_effects_land_with_the_picture():
-    assert sound.cues(SHOW) == [(2.1, "stamp"), (5, "boom"), (8, "swish")]
+def test_effects_land_on_their_words_and_left_out_lines_stay_silent():
+    assert sound.cues(SHOW) == [(2.1, "stamp", 1), (2.5, "boing", 1), (5, "boom", 1)]
 
 
-def test_music_drops_under_the_voice():
-    rate = 24000
-    voice = np.zeros(12 * rate, np.float32)
-    voice[6 * rate:] = 0.1 * np.sin(np.arange(6 * rate) * 0.1)
-    backing = sound.backing(voice, {**SHOW, "scenes": [{"id": "sc1", "start": 0, "data": {}}]}, rate)
-    level = lambda a: np.sqrt(np.mean(a ** 2))
-    assert len(backing) == len(voice)
-    assert level(backing[7 * rate: 9 * rate]) < 0.6 * level(backing[2 * rate: 4 * rate])
+def test_there_is_nothing_under_the_voice_but_the_effects():
+    voice = np.zeros(12 * RATE, np.float32)
+    voice[: 8 * RATE] = 0.2 * np.sin(np.arange(8 * RATE) / 20)
+    out = sound.effects(voice, SHOW, RATE)
+    assert np.abs(out[: int(2.1 * RATE)]).max() == 0
+    assert np.abs(out[int(2.5 * RATE): int(2.9 * RATE)]).max() > 0.05
+    assert np.abs(out[8 * RATE:]).max() == 0
+
+
+@pytest.mark.parametrize("name", sound.EFFECTS)
+def test_every_effect_makes_a_short_clean_sound(name):
+    made = sound.EFFECTS[name][0](RATE)
+    assert 0.05 * RATE < made.size < 4 * RATE
+    assert np.isfinite(made).all() and np.abs(made).max() > 0
+
+
+def test_an_unknown_effect_is_an_error():
+    scene = {"id": "sc1", "start": 0, "end": 5, "data": {"sfx": [{"name": "kazoo", "at": 1}]}}
+    with pytest.raises(ValueError, match="kazoo"):
+        sound.cues({**SHOW, "scenes": [scene]})
 
 
 def test_mouth_opens_with_the_voice():

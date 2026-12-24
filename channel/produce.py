@@ -26,8 +26,16 @@ def run(*command):
     return result.stderr + result.stdout
 
 
+def _from_pdf(document, xref):
+    """One picture out of a PDF, by its object number."""
+    import pymupdf
+
+    with pymupdf.open(stream=document, filetype="pdf") as pdf:
+        return pdf.extract_image(xref)["image"]
+
+
 def fetch_assets(episode, folder):
-    """Download each listed asset once."""
+    """Download each listed asset once. A `pdf_image` is a picture inside the PDF at `url`."""
     folder.mkdir(parents=True, exist_ok=True)
     for asset in json.loads((episode / "assets.json").read_text(encoding="utf-8"))["assets"]:
         path = folder / asset["id"]
@@ -35,10 +43,10 @@ def fetch_assets(episode, folder):
             continue
         request = urllib.request.Request(asset["url"], headers={"User-Agent": "Mozilla/5.0 (compatible; asset-fetch/1.0)"})
         with urllib.request.urlopen(request, timeout=60) as response:
-            kind = response.headers.get_content_type()
-            if not kind.startswith(asset["kind"]):
-                raise RuntimeError(f"{asset['id']}: expected {asset['kind']}, got {kind} from {asset['url']}")
-            path.write_bytes(response.read())
+            kind, wanted = response.headers.get_content_type(), "application/pdf" if "pdf_image" in asset else asset["kind"]
+            if not kind.startswith(wanted):
+                raise RuntimeError(f"{asset['id']}: expected {wanted}, got {kind} from {asset['url']}")
+            path.write_bytes(_from_pdf(response.read(), asset["pdf_image"]) if "pdf_image" in asset else response.read())
 
 
 def cut_clips(show, folder):
@@ -66,10 +74,10 @@ def mouth(voice, fps=30):
     return [round(float(v), 2) for v in np.clip((loud / level - 0.08) * 1.1, 0, 1)]
 
 
-def mix(voice, show, path, seed):
-    """Lay the music and effects under the voice, then bring the mix to broadcast loudness."""
+def mix(voice, show, path):
+    """Add the sound effects to the voice, then bring the mix to broadcast loudness."""
     raw = path.with_suffix(".raw.wav")
-    sf.write(raw, voice + sound.backing(voice, show, RATE, seed), RATE, subtype="FLOAT")
+    sf.write(raw, voice + sound.effects(voice, show, RATE), RATE, subtype="FLOAT")
     # A real voice has sharp peaks, which would stop the loudness step short of its target, so even them out first.
     even = "acompressor=threshold=0.08:ratio=3:attack=3:release=120:knee=6"
     target = f"{even},loudnorm=I={LOUDNESS}:TP=-1.5:LRA=11"
@@ -144,9 +152,9 @@ def produce(episode, build, check_only=False):
     audit(build, [name for name, _, _ in videos])
     if check_only:
         return
-    for seed, (name, show, voice) in enumerate(videos):
+    for name, show, voice in videos:
         audio, silent, out = build / f"{name}.wav", build / f"{name}.silent.mp4", build / f"{name}.mp4"
-        mix(voice, show, audio, seed)
+        mix(voice, show, audio)
         run("node", RENDER, build / f"{name}.show.json", "video", silent)
         run("ffmpeg", "-y", "-i", silent, "-i", audio, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out)
         silent.unlink()
