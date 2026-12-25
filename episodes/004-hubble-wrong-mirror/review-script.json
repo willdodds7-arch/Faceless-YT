@@ -1,36 +1,36 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T21:20:48+00:00",
- "content_hash": "babd4ee84e775c4a8fecc33bab732ff34c41ccfae654517399316f7274709940",
+ "reviewed_at": "2026-12-25T14:01:26+00:00",
+ "content_hash": "bde0e8a9625b051a7078a972dde59c8976ab20a466ac7498c3cd84a3e1250ebc",
  "gates": {
   "facts": {
-   "pass": true,
-   "reason": "The src1 and src3 quotes were matched with downloaded text, and src2 and src4 were confirmed on their pages. The faults I found at 6bea2ae are fixed: the NASA history pages on screen and in claims.json are now right (373, 374, 375 and 376), and sc47 and sc48 name the source that supports them. The lemon remark in l4 comes before the June announcement, as the history says. l52 says that the report only touches on the point. Since that review only three scenes changed: two notes were added (\"hello\" in sc8, \"the clock\" in sc23) and the flea in sc37 appears sooner. I drew all 58 scenes with estimated word times and they match the words and the sources. Later l80 and l81 were added. They are invented Tommy stories marked as story lines, they state nothing about Hubble, and their drawings (sc59, sc50) match the words. The test nobody did in sc44 is now an empty box, which is right. Last, cues in sc12 and sc13 were retimed. I drew them again and they match the words. Last, Short 3 gained l68 and l81, which follow its other lines in the full video, so its meaning is unchanged. The fourth Short reuses story lines already reviewed and states nothing about the real case."
+   "pass": false,
+   "reason": "First paper review of the 3D remake. The words are right; one scene is not. In sc58 (l57, about 427 s) the screen says 'IT NEVER LEFT THE ROOM' under three worried staff. The report says 'There are no indications that these concerns were formally expressed outside this Division' (chapter IX, c31). The narration is careful ('no sign that it was ever formally raised outside their own division'); the big text turns a missing record about real people into a certainty. Fix: 'NEVER FORMALLY RAISED', or 'NO SIGN IT WAS RAISED'. While there, soften sc55 (l54): 'NEVER CHECKED' and 'nobody checked this' are looser than the report's 'no independent measurements were made', so 'NO SECOND CHECK' is safer. In sc60 the pattern labelled 'they already had one' appears over the advisory group's suggested test; the report does not say that the group meant that test, so say 'one test already disagreed'. The rest holds: the quotes match the downloaded text; the light path, the lens that sat too low, the cap above the rod, the spacers and the mirror's edge agree with the report's figures 4-2 and 7-2 to 7-5; and each figure from the report is labelled as what it is. I drew the long video and all four Shorts with the saved narration times and looked at a frame about every two seconds."
   },
   "original_value": {
    "pass": true,
-   "reason": "The report treats the rejected tests one at a time. The episode's own points are that two differently built rough tests agreeing is strong evidence (l52, marked as its own reading in sc38), and that a coarse tool is enough for a large error (l51, sc37)."
+   "reason": "The report treats the rejected tests one at a time. The episode's own points are that two differently built rough tests agreeing is strong evidence (l52), and that a coarse tool is enough for a large error (l51)."
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001, 002 and 003. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The closing callback to Glenn is shared and should vary in later episodes."
+   "reason": "Compared with 001, 002 and 003. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The 3D stage and old photographs are shared; the sets, props and scene order are not. The closing callback to Glenn is shared and should vary in later episodes."
   },
   "rights": {
    "pass": true,
-   "reason": "The IMAX picture, which NASA credits to NASA, the Smithsonian Institution and Lockheed, is replaced by S31-76-026, a crew photo with no third-party credit in its NASA record. I viewed every picture with its crop: people are masked, in helmets or out of frame. The STScI credit is given. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail uses a4, already cleared here: the engineers' faces are cropped out and the NASA credit is in the description."
+   "reason": "I opened the record of all 21 NASA pictures and all 35 Library of Congress pictures. The NASA credits match and none names a third-party owner. The Library pictures are from the Farm Security Administration/Office of War Information collection, made by the US government: the records say 'No known restrictions', except those of a few pictures by its own photographers, where that line is blank. The rest are figures from NASA's own report. The people in the old photographs are cropped to hands or backs, or are too small to recognise, and the mirror technicians are masked. Credits are on screen and in the description. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
-   "reason": "No one was hurt. The official who stuttered and the senators are unnamed and treated kindly, and the fault is put on the reliance on one device."
+   "reason": "No one was hurt. The official who stuttered and the senators are unnamed and treated kindly, and the fault is put on the reliance on one device. The jokes are about objects, not the people in the photographs."
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "Renewed for the new thumbnail; only metadata.json changed. It shows Hubble's primary mirror at Perkin-Elmer, as NASA's caption says (a4), with PERFECTLY WRONG and a red circle at the edge. The first 17 seconds say the mirror passed a test that was wrong in the same way, and by 58 seconds the script says it was too flat near the edge. Renewed for the new fourth Short, \"The most precise wrong clock in Australia\": it is what the title says and makes sense without the episode. It explains the clock before the joke turns on it. Sharelle and Wombat are not introduced, but the lines work without knowing them."
+   "reason": "Title and thumbnail are unchanged; only the picture credits in metadata.json are new. The first 17 seconds say the mirror passed a test that was wrong in the same way."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
+   "reason": "Scenes are drawings and real photographs, and the enlarged gaps are labelled as drawn far bigger than life. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
   }
  }
 }

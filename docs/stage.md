@@ -22,7 +22,13 @@ Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The 
 
 ## Sets
 
-`cleanroom` (`clock` as text or `[{text, at}]`, `clock_x`, `clock_y`, `clock_tall: false` to leave it out of a Short, `hook`), `store`, `studio` (`color`), `desk` (look down on it: pitch 70 to 80), `yard` (`time` day, evening or night, `house_x`), `road` (`speed`), `lounge` (`gone_at`), `garage` (`gone`, `gone_at`, `mug`), `space` (`turn`). `light` changes `key`, `sky`, `ground`, `fill`, `power` and `from`. Add new places to `sets.js`.
+`cleanroom` (`clock` as text or `[{text, at}]`, `clock_x`, `clock_y`, `clock_tall: false` to leave it out of a Short, `hook`), `store`, `studio` (`color`), `desk` (look down on it: pitch 70 to 80), `yard` (`time` day, evening or night, `house_x`), `road` (`speed`), `lounge` (`gone_at`), `garage` (`gone`, `gone_at`, `mug`), `space` (`turn`). `light` changes `key`, `sky`, `ground`, `fill`, `power` and `from`. 
+
+From episode 3, in `sets-2.js`: `deep` (open space, stars all round), `mars` (low over the planet), `nav` (the navigators' room), `tent` (a wedding) and `carseat` (three across the front of a car, seen through the windscreen, with `sea` left or right). To cut to a sheet or a screen on its own, put it where the set does not reach, such as `y` 22 in `deep` and `mars`, or `y` 5.2 in `nav`, and point a shot at it.
+
+From episode 4, in `sets-3.js`: `lab` (a dim test room, `lamp: false` for no pool of light), `kitchen` (Tommy's, at night unless `day: true`, or `night_until` a cue) and `bath` (a hotel bathroom). A sheet can be shown alone at `y` 6.4 in `lab`.
+
+Add new places to `sets-3.js`.
 
 ## Camera
 
@@ -34,11 +40,11 @@ Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The 
 
 ## Props
 
-`name` picks a model from `models.js` or `models-2.js`, where each has a comment on its options. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`.
+`name` picks a model from `models.js`, `models-2.js`, `models-3.js` or `models-4.js`, where each has a comment on its options. In Shorts a `tall` part replaces the fields it names. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`, `trend`, `route`, `email`, `signal`, `stripes` (what a mirror tester shows), `blurry` (a wedding photo).
 
 ## Items, laid over the top
 
-`photo_full` and `photo_fit` (for tall pictures): `asset`, `focus`, `zoom`, `to_zoom`, `crop`, `marks` (circle, arrow, text, placed as shares of the picture). `snap`: a print dropped on top of the stage while the scene carries on, with `asset`, `x`, `y`, `w`, `rot`, `crop` and `text` (a handwritten caption). `clip_full`: `asset`, `from`, `dur`, `crop`. Also `big`, `chip`, `callout` (`pin` ties it to a place on the stage), `bubble3`, `readout` (a live number from a prop), `bars`, `timecard`, `circle`, `spot`, `rays`, `speed`, `flash`, `shade`, `mono`, and everything in `docs/scenes.md`. Positions are on a 1920 x 1080 frame; `tall` replaces them in Shorts. Credits are added by themselves.
+`photo_full` and `photo_fit` (for tall pictures): `asset`, `focus`, `zoom`, `to_zoom`, `crop`, `marks` (circle, arrow, text, placed as shares of the picture). `snap`: a print dropped on top of the stage while the scene carries on, with `asset`, `x`, `y`, `w`, `rot`, `crop` and `text` (a handwritten caption). `clip_full`: `asset`, `from`, `dur`, `crop`. Also `big`, `chip`, `callout` (`pin` ties it to a place on the stage), `bubble3`, `readout` (a live number from a prop), `bars` (`numbers: false` hides the values), `timecard`, `circle`, `spot`, `rays`, `speed`, `flash`, `shade`, `mono`, and everything in `docs/scenes.md`. Positions are on a 1920 x 1080 frame; `tall` replaces them in Shorts. Credits are added by themselves.
 
 ## Sound
 
