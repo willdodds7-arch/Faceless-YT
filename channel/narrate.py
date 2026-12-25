@@ -18,6 +18,7 @@ from .words import align, fill_gaps, normalise, share_times
 PRIVATE = os.environ.get("HOST_VOICE_DIR")
 VOICE = Path(PRIVATE) / "recording.wav" if PRIVATE else Path(__file__).resolve().parent.parent / "voices" / "host.wav"
 QWEN = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"  # Apache 2.0. Used with the private voice. Pocket TTS and host.wav stand in without it.
+QWEN_REVISION = "fd4b254389122332181a7c3db7f27e918eec64e3"  # A fixed version, so that the voice cannot change by itself.
 TAKES = 4 if PRIVATE else 8  # The voice sometimes garbles a word or changes pitch, so a line can be spoken again.
 BATCH = 8  # Lines the private voice speaks at once.
 PACE = 260  # Words a minute. The private voice sometimes gabbles, and faster than this is hard to follow.
@@ -77,7 +78,7 @@ def _private_speaker():
     from qwen_tts import Qwen3TTSModel
 
     torch.set_num_threads(os.cpu_count() or 1)
-    engine = Qwen3TTSModel.from_pretrained(os.environ.get("QWEN_TTS", QWEN), device_map="cpu", dtype=torch.bfloat16)
+    engine = Qwen3TTSModel.from_pretrained(os.environ.get("QWEN_TTS", QWEN), revision=QWEN_REVISION, device_map="cpu", dtype=torch.bfloat16)
     words = VOICE.with_suffix(".txt").read_text(encoding="utf-8").strip()
     prompt = engine.create_voice_clone_prompt(ref_audio=str(VOICE), ref_text=words)
 
