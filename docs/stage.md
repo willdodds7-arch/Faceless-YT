@@ -40,7 +40,7 @@ Add new places to `sets-3.js`.
 
 ## Props
 
-`name` picks a model from `models.js`, `models-2.js`, `models-3.js` or `models-4.js`, where each has a comment on its options. In Shorts a `tall` part replaces the fields it names. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`, `trend`, `route`, `email`, `signal`, `stripes` (what a mirror tester shows), `blurry` (a wedding photo).
+`name` picks a model from `models.js`, `models-2.js`, `models-3.js` or `models-4.js`, where each has a comment on its options. In Shorts a `tall` part replaces the fields it names. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`, `trend`, `route`, `email`, `signal`, `stripes` (what a mirror tester shows), `blurry` (a wedding photo), `starpair` (one star before and after the repair).
 
 ## Items, laid over the top
 

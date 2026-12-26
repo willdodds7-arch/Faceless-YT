@@ -583,6 +583,15 @@
    "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
    "credit": "Library of Congress",
    "third_party_rights_checked": true
+  },
+  {
+   "id": "a101",
+   "kind": "video",
+   "url": "https://images-assets.nasa.gov/video/GSFC_20190423_HST_m13176_TTSM1/GSFC_20190423_HST_m13176_TTSM1~large.mp4",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA's Goddard Space Flight Center",
+   "third_party_rights_checked": true
   }
  ]
 }
