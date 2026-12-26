@@ -1,0 +1,32 @@
+{
+ "title": "Skylab: the shield that nearly killed the space station it was protecting",
+ "question": "How did a shield meant to protect a space station nearly destroy it?",
+ "summary": "In 1973 Skylab's meteoroid shield tore off 63 seconds after launch, took one solar wing with it, jammed the other, and left the station overheating. Everyone had presumed that the shield would be tight to the tank, so nobody asked in a coordinated way what the wind would do if it was not. A sunshade invented with fishing rods, and a spacewalk with a cable cutter, saved the station.",
+ "event_date": "1973-05-14",
+ "sources": [
+  {
+   "id": "src1",
+   "title": "The Initial Flight Anomalies of Skylab 1, by the NASA Investigation Board (reprinted in Readings in Systems Engineering, SP-6102)",
+   "publisher": "NASA",
+   "url": "https://ntrs.nasa.gov/citations/19930015503"
+  },
+  {
+   "id": "src2",
+   "title": "Living and Working in Space: A History of Skylab (SP-4208)",
+   "publisher": "NASA History",
+   "url": "https://ntrs.nasa.gov/citations/19840017669"
+  },
+  {
+   "id": "src3",
+   "title": "Oral history 2, Jack A. Kinzler, 16 January 1998",
+   "publisher": "NASA Johnson Space Center Oral History Project",
+   "url": "https://www.nasa.gov/wp-content/uploads/2025/08/kinzlerja-1-16-98.pdf"
+  },
+  {
+   "id": "src4",
+   "title": "Oral history, Joseph P. Kerwin, 12 May 2000",
+   "publisher": "NASA Johnson Space Center Oral History Project",
+   "url": "https://www.nasa.gov/wp-content/uploads/2025/08/kerwinjp-5-12-00.pdf"
+  }
+ ]
+}
