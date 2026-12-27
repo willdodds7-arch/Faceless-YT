@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 2,
- "reviewed_at": "2026-12-26T13:57:24+00:00",
- "content_hash": "9c56ec12926bed87309cf8a36601929a94e14759800e4d312ef45d550d83b29c",
+ "reviewed_at": "2026-12-27T13:52:18+00:00",
+ "content_hash": "f1d43df89a2c334ae7af92c151075d0eef2156b6ba05170c63a31a9781924b83",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "Second paper review of the 3D remake. The labels are fixed: sc58 says 'NO SIGN IT WAS RAISED' while the narration adds 'formally' and 'outside their own division' (chapter IX, c31); sc55 says 'NO SECOND CHECK' and 'no independent measurement' (c23); sc60 says 'one test already disagreed'. script.json and claims.json are unchanged. I downloaded all four sources and every quote matches by script. I read the report's passages on the rod, cap and spacers, quality assurance, the two ignored tests, the advisory group and the cost of a full test against the lines that use them. The dates on the test pictures (February 1981, May 1981, 1982) match the report's list of figures. I drew the long video and all four Shorts with the saved narration times and looked at a frame about every two seconds; the text check is clean. Not faults, but worth a look: in sc73 the senator holds the M100 galaxy, while the history says the pictures held up were from the Faint Object Camera, so a plain print would be safer; in sc75 a real test picture is labelled 'the cheap one', which echoes the narration, but the report says less precise, not cheap."
+   "reason": "Renewed after the scenes changed; script.json and claims.json are the same. I downloaded all four sources and every quote matches by script. I read the report's passages on the rod, cap, screws and spacers, the locked room and quality staff, the two dismissed tests, the worried staff, the cost of a full test and the backup mirror, and the history's passages on the announcement, the shower and the senator, against the lines that use them. The new labels hold: the held-up pictures in sc73 are the before and after COSTAR pair the history describes, and sc75 now says 'the rough one'."
   },
   "original_value": {
    "pass": true,
@@ -14,23 +14,23 @@
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001, 002 and 003. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The stage and old photographs are shared; the sets, props and scene order are not. The closing callback to Glenn is shared and should vary in later episodes."
+   "reason": "Compared with 001, 002 and 003. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The closing callback to Glenn is shared and should vary in later episodes."
   },
   "rights": {
    "pass": true,
-   "reason": "assets.json is unchanged since the last review, which opened the records of all 21 NASA and 35 Library of Congress pictures. I opened the 21 NASA records again: the credits match, none names a third-party owner, and the labels on screen fit the records. The Library's catalogue was failing tonight, so for its pictures I rely on that review. The rest are figures from NASA's own report. The voice rests on the project owner's word, as before."
+   "reason": "The new clip, a101, is from NASA Goddard's Hubble Tool Time episode 2. Its page credits outside owners only for the music, and the sound is not used. The parts shown are the mirror, the 1993 repair, the discarded panel and the pictures held up; the presenters and the senator's face are cropped out. I opened the NASA record of all 21 NASA pictures: the credits match and none names a third-party owner. I found the Library of Congress record of 33 of its 35 pictures: 30 say no known restrictions, and a60, a74 and a96 were made for the US Office of War Information. The catalogue did not answer for a62 and a87, so those two rest on the earlier review. The rest are figures from NASA's own report. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
-   "reason": "No one was hurt. The official who stuttered and the senators are unnamed and treated kindly, and the fault is put on the reliance on one device."
+   "reason": "No one was hurt. The official who stuttered, the engineer and the senators are unnamed and treated kindly, and the fault is put on the reliance on one device."
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "Title and thumbnail text are unchanged. The first 17 seconds say the mirror passed a test that was wrong in the same way."
+   "reason": "The first 17 seconds say the mirror passed a test that was wrong in the same way, which is the title and the thumbnail."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings and real photographs, and the enlarged gaps are labelled as drawn far bigger than life. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
+   "reason": "Scenes are drawings, real photographs and real footage, and the enlarged gaps are labelled as drawn far bigger than life. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
   }
  }
 }
