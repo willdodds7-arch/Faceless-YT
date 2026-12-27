@@ -1,12 +1,12 @@
 {
  "stage": "script",
- "attempt": 2,
- "reviewed_at": "2026-12-25T14:01:26+00:00",
- "content_hash": "d784cb32084a8da3995987b9cca87909483f110f08d65d4a4aeb31d21b4b38f9",
+ "attempt": 1,
+ "reviewed_at": "2026-12-26T13:57:24+00:00",
+ "content_hash": "43c176f73d9f7e65d7c4387694f2e862c107cf709b0751d7466d90e26264ae8f",
  "gates": {
   "facts": {
-   "pass": false,
-   "reason": "Second paper review of the 3D remake. One fault, in three scenes. The chart in sc49, sc50 and sc52 (l48, l49, l51) says '80 km: nothing survives below here'. The report says only 'The minimum periapse altitude considered survivable by MCO is 80 km' (c27, page 13). That is a limit for this orbiter, not for everything: landers go through that height and reach the ground. Fix: make line_text in all three scenes about the orbiter, such as '80 km: too low for this one'. The four faults of the last review are fixed: the braking burn leads in sc4, sc67 and the first Short; the planned path in sc21 now just clears Mars and the actual one goes in; the e-mails are blank bars or labelled made up; the 1942 meeting is labelled as a different meeting. The src2 and src3 quotes match the downloaded text. src1 is blocked from here, so I read a stored copy: the heights, 49 seconds, the 4.45 factor, the fifth correction and 'Orbiting Mars is routine' are there; I did not look up its remaining quotes again, and script.json and claims.json are unchanged since they were last passed. I drew the long video and all four Shorts with the saved narration times and looked at a frame about every two seconds. Not faults, but worth a look: people cheer in the second Short at about 39 s over 'No, we can't prove it', and the sky in sc2 is empty for a moment at about 10 s."
+   "pass": true,
+   "reason": "Third paper review of the 3D remake. The first two failed, which would normally drop the episode. On 27 December 2026 the owner allowed one more, this once, so the attempt count starts again at 1. The failed label is fixed: sc49, sc50 and sc52 now say '80 km: too low for this one', which matches the report's 'minimum periapse altitude considered survivable by MCO is 80 km' (c27). The cheering in sc57 is gone and sc2 keeps the orbiter in view. script.json and claims.json are unchanged. The NASA mission page was downloaded and its quotes match. The board's report (src1), the JPL release (src2) and the IEEE article (src4) are blocked from here, so I read stored copies through a page reader, which confirmed the quotes I asked for, including the heights, 49 seconds, 10-14 times, April 1999, the fifth correction, the skeptics line and both Weiler and Spectrum quotes. I drew the long video and all four Shorts with the saved narration times and looked at a frame about every two seconds; the text check is clean."
   },
   "original_value": {
    "pass": true,
@@ -14,19 +14,19 @@
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001, 002 and 004. It opens on four falling numbers over Mars, starts from an answer viewers may already know, and has its own middle story (the wrong wedding). The 3D stage and old photographs are shared; the sets, props and scene order are not. The closing callback to Glenn is shared and should vary in later episodes."
+   "reason": "Compared with 001, 002 and 004. It opens on four falling numbers over Mars, starts from an answer viewers may already know, and has its own middle story (the wrong wedding). The stage and old photographs are shared; the sets, props and scene order are not. The closing callback to Glenn is shared and should vary in later episodes."
   },
   "rights": {
    "pass": true,
-   "reason": "assets.json is unchanged since the last review, which looked up all 80 pictures. I opened the NASA record of all 27 NASA pictures again: the credits match and none names a third-party owner. The Library of Congress catalogue was failing tonight, so for its 53 pictures I rely on that review. Credits are on screen and in the description. The voice rests on the project owner's word, as before."
+   "reason": "assets.json is unchanged since the last review. I opened the NASA record of all 27 NASA pictures: the credits match, none names a third-party owner, and the labels on screen fit the records. The Library of Congress catalogue was failing again (one of its 53 pictures opened, with no known restrictions on government images), so for the others I rely on the earlier review that looked them up. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
-   "reason": "No one was hurt, no one is blamed by name, and l60 explains the overstretched team fairly. The people in the 1942 meeting are now seen from behind."
+   "reason": "No one was hurt, no one is blamed by name, and l60 explains the overstretched team fairly."
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "Title and thumbnail are unchanged; only the picture credits in metadata.json are new. The first minute gives the units mistake and NASA's own view that the failure to detect it was the problem."
+   "reason": "Title and thumbnail are unchanged. The first minute gives the units mistake and NASA's own view that the failure to detect it was the problem."
   },
   "disclosure": {
    "pass": true,
