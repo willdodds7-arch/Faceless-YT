@@ -592,6 +592,24 @@
    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
    "credit": "NASA's Goddard Space Flight Center",
    "third_party_rights_checked": true
+  },
+  {
+   "id": "a102",
+   "kind": "image",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d13000/8d13400/8d13478v.jpg",
+   "licence": "public-domain",
+   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a103",
+   "kind": "image",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d30000/8d30500/8d30514v.jpg",
+   "licence": "public-domain",
+   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Library of Congress",
+   "third_party_rights_checked": true
   }
  ]
 }
