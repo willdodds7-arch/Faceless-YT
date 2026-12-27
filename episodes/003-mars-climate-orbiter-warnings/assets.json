@@ -199,15 +199,6 @@
    "third_party_rights_checked": true
   },
   {
-   "id": "a27",
-   "kind": "image",
-   "url": "https://images-assets.nasa.gov/image/PIA26681/PIA26681~orig.jpg",
-   "licence": "nasa-media",
-   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-   "credit": "NASA/GSFC/Solar Dynamics Observatory",
-   "third_party_rights_checked": true
-  },
-  {
    "id": "a28",
    "kind": "image",
    "url": "https://images-assets.nasa.gov/image/PIA23214/PIA23214~orig.jpg",
@@ -229,15 +220,6 @@
    "id": "a30",
    "kind": "image",
    "url": "https://images-assets.nasa.gov/image/PIA25495/PIA25495~orig.jpg",
-   "licence": "nasa-media",
-   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-   "credit": "NASA/JPL-Caltech",
-   "third_party_rights_checked": true
-  },
-  {
-   "id": "a31",
-   "kind": "image",
-   "url": "https://images-assets.nasa.gov/image/PIA13352/PIA13352~orig.jpg",
    "licence": "nasa-media",
    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
    "credit": "NASA/JPL-Caltech",
@@ -718,6 +700,24 @@
    "licence": "public-domain",
    "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
    "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a99",
+   "kind": "video",
+   "url": "https://images-assets.nasa.gov/video/GSFC_20160212_SDO_m12144_Year6/GSFC_20160212_SDO_m12144_Year6~medium.mp4",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA's Goddard Space Flight Center/SDO",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a100",
+   "kind": "video",
+   "url": "https://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~medium.mp4",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA/JPL-Caltech/ASU/MSSS/University of Arizona",
    "third_party_rights_checked": true
   }
  ]
