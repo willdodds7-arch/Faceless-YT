@@ -44,6 +44,14 @@ Object.assign(CARDS, {
     const n = 17; for (let i = -n; i <= n; i++) { const pts = []; for (let k = 0; k <= 40; k++) { const u = -1 + k / 20, y = (i / n) * 1.6, q = u * u + y * y * 0.6; pts.push([x0 + u * r, y0 + r * (y + b * 0.3 * (q * q - 1.05 * q) * (y >= 0 ? 1.5 : 1.1) + (v.wobble || 0) * 0.05 * Math.sin(u * 5 + i))]); } curve(c, pts, "#7CF0A8", r * 0.052); }
     c.restore(); c.beginPath(); c.arc(x0, y0, r, 0, 7); c.lineWidth = 5; c.strokeStyle = "#7CF0A8"; c.stroke(); blob(c, x0, y0, r * 0.23, r * 0.23, "#0E1420", 5);
   },
+  // One star twice, before and after the repair: a spread-out burr on the left, a point on the right.
+  starpair(c, v, w, h) {
+    panel(c, 3, 3, w - 6, h - 6, "#15161C", 7, 8); const r = h * 0.34, y = h * 0.44;
+    for (const x of [w * 0.27, w * 0.73]) { c.fillStyle = "#05060B"; c.fillRect(x - w * 0.21, y - r * 1.12, w * 0.42, r * 2.24); }
+    c.lineWidth = 3; for (let i = 0; i < 130; i++) { const a = U.hash(i, 1) * 6.283, q = r * (0.45 + 0.55 * U.hash(i, 2)); c.strokeStyle = `rgba(235,240,255,${0.12 + 0.3 * U.hash(i, 3)})`; c.beginPath(); c.moveTo(w * 0.27 + Math.cos(a) * r * 0.1, y + Math.sin(a) * r * 0.1); c.lineTo(w * 0.27 + Math.cos(a) * q, y + Math.sin(a) * q); c.stroke(); }
+    for (const [x, q] of [[w * 0.27, r * 0.2], [w * 0.73, r * 0.13]]) { c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, q, 0, 7); c.fill(); }
+    for (const [x, word] of [[w * 0.27, "before"], [w * 0.73, "after"]]) say(c, word, x, h * 0.9, { size: 34, width: 200, align: "center", valign: "middle", fam: TYPE, color: "#fff", boil: 0 });
+  },
   // Glenn's framed wedding photo, a bit out of focus. label: the words on its little label.
   blurry(c, v, w, h) { panel(c, 3, 3, w - 6, h - 6, "#7A4B2C", 7, 8); c.save(); c.beginPath(); c.rect(34, 34, w - 68, h - 68); c.clip(); c.filter = "blur(11px)"; c.fillStyle = "#BFD9C4"; c.fillRect(0, 0, w, h); c.fillStyle = "#8FAE74"; c.fillRect(0, h * 0.68, w, h); [["#3F4A66", "#E8B894"], ["#FBF4E4", "#E8B48E"], ["#A9CDB4", "#F0C4A0"], ["#7A5BA6", "#D99A6C"], ["#E8718D", "#D08E64"], ["#8E6BB0", "#EBC0A0"]].forEach(([a, b], i) => { const x = 85 + i * ((w - 170) / 5), y = h * (0.42 + 0.05 * (i % 2)); c.fillStyle = a; c.beginPath(); c.ellipse(x, y + h * 0.3, 42, h * 0.24, 0, 0, 7); c.fill(); c.fillStyle = b; c.beginPath(); c.arc(x, y, 32, 0, 7); c.fill(); }); c.filter = "none"; c.restore(); if (v.label && (v.label_on ?? 1) > 0.5) { panel(c, w / 2 - 170, h - 60, 340, 46, "#FFFDF4", 4, 6); say(c, v.label, w / 2, h - 38, { size: 32, width: 320, align: "center", valign: "middle", fam: TYPE, color: INK, boil: 0 }); } },
 });
