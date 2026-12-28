@@ -205,10 +205,11 @@
   },
   {
    "id": "l26",
-   "text": "The fishing rods became aluminium ones, and the whole thing took six days. If something looked like it would work, they built it, and did the details later.",
+   "text": "The fishing rods became aluminium ones, and in about ten days, the whole thing was on a rocket. If something looked like it would work, they built it, and did the details later.",
    "kind": "fact",
    "claim_ids": [
     "c22",
+    "c72",
     "c23",
     "c24"
    ]
@@ -278,7 +279,7 @@
   },
   {
    "id": "l35",
-   "text": "On the 7th of June, two of the astronauts went outside, to free Skylab's stuck wing. All that was holding it shut was a strip of metal, about a centimetre wide. They had a cable cutter, on the end of a very long pole.",
+   "text": "On the 7th of June, two of the astronauts went outside, to free Skylab's stuck wing. What was pinning it was a strip of metal, about a centimetre wide. They had a cable cutter, on the end of a very long pole.",
    "kind": "fact",
    "claim_ids": [
     "c33",
@@ -304,10 +305,12 @@
   },
   {
    "id": "l38",
-   "text": "They cut the strip. They got under a rope, and heaved. And the wing let go. And so did they. Off they both went, to the end of their lines. And when they turned around, the wing was wide open. He said it was the prettiest sight he'd ever seen.",
+   "text": "They cut the strip. But the hinge had frozen as well. So they got under a rope, and heaved. And the wing let go. And so did they. Off they both went, to the end of their lines. And when they turned around, the wing was wide open. He said it was the prettiest sight he'd ever seen.",
    "kind": "fact",
    "claim_ids": [
-    "c37"
+    "c37",
+    "c73",
+    "c74"
    ],
    "beat": true
   },
@@ -525,11 +528,12 @@
   },
   {
    "id": "l66",
-   "text": "So now go back to that workshop floor. This next bit is me, not the report. One of these things had six years, and a stack of reviews. The other one had six days, and a floor.",
+   "text": "So now go back to that workshop floor. This next bit is me, not the report. One of these things had six years, and a stack of reviews. The other one had about ten days, and a floor.",
    "kind": "analysis",
    "claim_ids": [
     "c47",
-    "c22"
+    "c22",
+    "c72"
    ]
   },
   {

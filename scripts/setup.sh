@@ -18,9 +18,24 @@ _loadpath_setup() (
   npm ci --silent --no-audit --no-fund
   "$LOADPATH_VENV/bin/python" - "$QWEN_TTS" <<'PY'
 import sys
+import time
+from pathlib import Path
 from huggingface_hub import snapshot_download
 from channel.narrate import QWEN, QWEN_REVISION
-snapshot_download(QWEN, revision=QWEN_REVISION, local_dir=sys.argv[1])
+
+# When the site is busy, the download can stop part way, or hand back a half-empty folder as if it had finished.
+folder = Path(sys.argv[1])
+weights = [folder / "model.safetensors", folder / "speech_tokenizer" / "model.safetensors"]
+for wait in (15, 30, 60, 120, 240, 0):
+    try:
+        snapshot_download(QWEN, revision=QWEN_REVISION, local_dir=folder, max_workers=2)
+    except Exception as error:
+        print(f"voice model: {error}".splitlines()[0])
+    if all(path.is_file() for path in weights):
+        break
+    time.sleep(wait)
+else:
+    sys.exit("the voice model did not download")
 PY
 )
 

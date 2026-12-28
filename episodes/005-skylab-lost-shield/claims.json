@@ -149,10 +149,10 @@
   },
   {
    "id": "c22",
-   "statement": "The sunshade took six days from concept to completion.",
-   "source_id": "src3",
-   "page": "Page 13-10",
-   "quote": "we went through six days from concept to completion"
+   "statement": "He began designing the sunshade the morning after the launch, which was 15 May.",
+   "source_id": "src2",
+   "page": "Page 263",
+   "quote": "morning after the launch he began designing possible solutions"
   },
   {
    "id": "c23",
@@ -496,6 +496,27 @@
    "source_id": "src1",
    "page": "Page 192",
    "quote": "The meteoroid shield then ripped apart from top to bottom at the longitudinal joint adjacent to SAS-1"
+  },
+  {
+   "id": "c72",
+   "statement": "The finished sunshade was stowed on the rocket at 3 am on launch day, 25 May, ten days after he began.",
+   "source_id": "src2",
+   "page": "Page 269",
+   "quote": "The schedule was altered when the parasol's delivery became problematic; propellants were loaded three hours early and final stowage delayed until 3:00 a.m."
+  },
+  {
+   "id": "c73",
+   "statement": "As well as the strip, the wing's hinge had frozen and had to be broken free.",
+   "source_id": "src4",
+   "page": "Page 12-44",
+   "quote": "what we had to do was not only cut the scrap, but then break up that hinge which had frozen"
+  },
+  {
+   "id": "c74",
+   "statement": "Freeing the frozen damper was harder than cutting the strip.",
+   "source_id": "src2",
+   "page": "Page 276",
+   "quote": "Kerwin cut the restraining strap without much trouble, but releasing the frozen damper proved more difficult."
   }
  ]
 }

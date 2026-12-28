@@ -190,15 +190,6 @@
    "third_party_rights_checked": true
   },
   {
-   "id": "a31",
-   "kind": "image",
-   "url": "https://images-assets.nasa.gov/image/7040508/7040508~large.jpg",
-   "licence": "nasa-media",
-   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-   "credit": "NASA",
-   "third_party_rights_checked": true
-  },
-  {
    "id": "a32",
    "kind": "image",
    "url": "https://images-assets.nasa.gov/image/S73-26047/S73-26047~large.jpg",
@@ -645,6 +636,25 @@
    "licence": "public-domain",
    "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
    "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a105",
+   "kind": "image",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c30000/8c30500/8c30586v.jpg",
+   "licence": "public-domain",
+   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a106",
+   "kind": "image",
+   "url": "https://ntrs.nasa.gov/api/citations/19840017669/downloads/19840017669.pdf",
+   "pdf_image": 842,
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
    "third_party_rights_checked": true
   }
  ]
