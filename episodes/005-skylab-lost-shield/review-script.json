@@ -1,0 +1,41 @@
+{
+ "stage": "script",
+ "attempt": 1,
+ "reviewed_at": "2026-12-28T14:01:43+00:00",
+ "content_hash": "d58fa3c6d9eeaafb8ba813233b57eea340bbaeba8c4f74a813877e0cd21c4dc6",
+ "gates": {
+  "facts": {
+   "pass": false,
+   "reason": "The quotes of all 71 claims are in the sources: src2 to src4 matched by script, and src1 read from the page images because its text layer is garbled. Two statements still fail. (1) 'Six days' (l26, l66, 6 DAYS in sc26 and sc66, the description, c22) is one man's memory in 1998, told as fact, and the episode's own history (src2, about pages 263 to 269) disagrees. He began the morning after the launch, 15 May, and showed it by the 16th; it was approved on the 19th; the rods, springs, canopy and frame were still being changed in the second week, and a last part arrived just before it was packed at 3 am on the 25th. NASA's captions for a1, a2 and a6 show it still being made and checked on 23 May, and Kerwin (src4) says 'by ten days, we were ready'. Fix: say about ten days in the lines, labels, description and claim, which still makes the point against six years; or keep six days only as what the man who built it remembered, and do not rest the contrast in l66 on it. (2) l35 says a strip of metal was all that held the wing shut (also in the third Short). src2 (pages 272 to 273) says the wing's hydraulic damper had frozen too, that the rope was planned to break it, and that it was harder to free than the strip. c33 does not support 'all'. Fix: 'What was pinning it was a strip of metal', and say in l38 that the hinge had frozen as well, which is why they heaved on the rope. Three labels need correcting too. sc23 a31, 'the real rods, on a table', is a meeting in Huntsville about the rival twin-pole shade, not his fishing rods. sc26 a32, 'the real thing, being sewn', is captioned only as a sail-like shade for possible use, not the umbrella. sc38 a22, 'NASA painting of the real thing', was painted on 6 June, the day before the spacewalk, so call it a painting of the plan.",
+   "failing_quotes": [
+    "The fishing rods became aluminium ones, and the whole thing took six days.",
+    "The other one had six days, and a floor.",
+    "All that was holding it shut was a strip of metal, about a centimetre wide."
+   ]
+  },
+  "original_value": {
+   "pass": true,
+   "reason": "The report says the shield was not considered in a coordinated way. The episode's own points are that 'tight' began as an instruction and turned into a description (l63), and that the umbrella was approved by people who had watched it work while the shield was approved on a word (l67). Both are told as Tommy's opinion, and l67 is fair about how much easier the umbrella had it. The second must survive the change to 'six days'."
+  },
+  "not_a_template": {
+   "pass": true,
+   "reason": "Compared with 001 to 004. It opens in a hardware shop, tells the rescue before the cause, and has a different middle story (the shed and the tarp). It is the fifth space story in a row, and it closes on Glenn again, which earlier reviews asked to vary; change one of them in the next episode."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "I opened NASA's record for each NASA picture and film: all are credited to NASA and none names a third-party owner. The report and history pages are NASA publications. I opened the Library of Congress record of all 38 photos, and each says no known restrictions; a100 is a government-made sign, which is the case its note covers. The voice rests on the project owner's word, as before."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "Nobody was hurt. The engineers and astronauts are unnamed, and the fault is put on how the work was divided, not on a person."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The first lines give the shears, the fishing rods and the shield that nearly finished the station, and the umbrella arrives as the title and thumbnail promise. The description repeats 'six days' and must change with the lines above."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "Scenes are drawings, real photographs and real footage, with stand-ins labelled 'not the actual' and Tommy's opinion marked. There are no realistic AI-made scenes. The description and notice say that the voice is computer generated and that Tommy and his stories are made up."
+  }
+ }
+}

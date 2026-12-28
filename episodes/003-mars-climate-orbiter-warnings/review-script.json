@@ -1,24 +1,24 @@
 {
  "stage": "script",
  "attempt": 1,
- "reviewed_at": "2026-12-22T21:20:48+00:00",
- "content_hash": "d0f3506a057ee91ac11440845ab93c288dd78e197bb6b6d4d87abbfef0f8fc6e",
+ "reviewed_at": "2026-12-26T13:57:24+00:00",
+ "content_hash": "43c176f73d9f7e65d7c4387694f2e862c107cf709b0751d7466d90e26264ae8f",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The quotes were confirmed in the board's report and on the JPL, NASA Science and IEEE Spectrum pages, through a text-extraction tool rather than a downloaded copy. The faults I found at 6bea2ae are fixed: the on-screen pages are now 6, 17 and 18, 18, 18 and 22, claim c31 says page 22, and l12 no longer puts the science before the relay work. l7 says plainly that the units were the root cause. Since that review only sc19 changed: its recipe card appears a few words earlier. I drew all 54 scenes with estimated word times and they match the words and the sources. Later l78, l79 and l80 were added. They are invented Tommy stories marked as story lines, they state nothing about the mission, and their drawings (sc55, sc41, sc45) match the words. Last, cues in sc3, sc11, sc17 and sc50 were retimed. I drew them again and they match the words. The fourth Short reuses story lines already reviewed and states nothing about the real case."
+   "reason": "Third paper review of the 3D remake. The first two failed, which would normally drop the episode. On 27 December 2026 the owner allowed one more, this once, so the attempt count starts again at 1. The failed label is fixed: sc49, sc50 and sc52 now say '80 km: too low for this one', which matches the report's 'minimum periapse altitude considered survivable by MCO is 80 km' (c27). The cheering in sc57 is gone and sc2 keeps the orbiter in view. script.json and claims.json are unchanged. The NASA mission page was downloaded and its quotes match. The board's report (src1), the JPL release (src2) and the IEEE article (src4) are blocked from here, so I read stored copies through a page reader, which confirmed the quotes I asked for, including the heights, 49 seconds, 10-14 times, April 1999, the fifth correction, the skeptics line and both Weiler and Spectrum quotes. I drew the long video and all four Shorts with the saved narration times and looked at a frame about every two seconds; the text check is clean."
   },
   "original_value": {
    "pass": true,
-   "reason": "The board lists causes. The episode's own points are to watch the direction of the numbers and not each number (l50, l51, sc35), and that the same evidence gives the opposite answer when the question is turned round (l55, l56, sc39)."
+   "reason": "The board lists causes. The episode's own points are to watch the direction of the numbers and not each number (l50, l51, sc52), and that the same evidence gives the opposite answer when the question is turned round (l55, l56)."
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001, 002 and 004. It opens on four falling numbers, starts from an answer viewers may already know, and has a different middle story (the wrong wedding). The closing callback to Glenn is shared and should vary in later episodes."
+   "reason": "Compared with 001, 002 and 004. It opens on four falling numbers over Mars, starts from an answer viewers may already know, and has its own middle story (the wrong wedding). The stage and old photographs are shared; the sets, props and scene order are not. The closing callback to Glenn is shared and should vary in later episodes."
   },
   "rights": {
    "pass": true,
-   "reason": "I opened NASA's record for each picture. The workers in a1, a2 and a5 are masked, turned away or too small to recognise. The logos in a1 and a2 are on the spacecraft, in editorial use, and must not go in the thumbnail or promotion. The JPL-Caltech, MSSS and STScI credits match. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail uses a2, already cleared here. The technicians in it are hooded, masked or turned away. NASA, Lockheed Martin and JPL logos are visible because they are on the real spacecraft, and the description says NASA does not endorse the channel."
+   "reason": "assets.json is unchanged since the last review. I opened the NASA record of all 27 NASA pictures: the credits match, none names a third-party owner, and the labels on screen fit the records. The Library of Congress catalogue was failing again (one of its 53 pictures opened, with no known restrictions on government images), so for the others I rely on the earlier review that looked them up. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
@@ -26,11 +26,11 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The title says that the units were not the worst mistake. That is a strong claim, but it is NASA's own science chief's view, given in l7 at word 128, about 51 seconds at 150 words a minute, next to the statement that the units were the root cause. Renewed for the new thumbnail; only metadata.json changed. It shows the real Mars Climate Orbiter before launch (a2), circled as a whole, with the words NOT JUST THE UNITS. An earlier version circled only the dish, which would have blamed a part the report does not. Renewed for the new fourth Short, \"Five hours at the wrong wedding\": it is what the title says and makes sense without the episode. It opens on the wedding and the drive, so nothing from the episode is needed, and ends on the Christmas card."
+   "reason": "Title and thumbnail are unchanged. The first minute gives the units mistake and NASA's own view that the failure to detect it was the problem."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
+   "reason": "Scenes are drawings and real photographs. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy, his mates and his stories are made up."
   }
  }
 }
