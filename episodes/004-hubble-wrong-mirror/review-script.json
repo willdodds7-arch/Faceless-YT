@@ -1,36 +1,36 @@
 {
  "stage": "script",
- "attempt": 1,
- "reviewed_at": "2026-12-22T21:20:48+00:00",
- "content_hash": "babd4ee84e775c4a8fecc33bab732ff34c41ccfae654517399316f7274709940",
+ "attempt": 2,
+ "reviewed_at": "2026-12-28T14:01:43+00:00",
+ "content_hash": "9f8207452f0dc7aa91ac4d5ff2f0e454c5ebfe881a5f4e23cd58839bb5aecca1",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The src1 and src3 quotes were matched with downloaded text, and src2 and src4 were confirmed on their pages. The faults I found at 6bea2ae are fixed: the NASA history pages on screen and in claims.json are now right (373, 374, 375 and 376), and sc47 and sc48 name the source that supports them. The lemon remark in l4 comes before the June announcement, as the history says. l52 says that the report only touches on the point. Since that review only three scenes changed: two notes were added (\"hello\" in sc8, \"the clock\" in sc23) and the flea in sc37 appears sooner. I drew all 58 scenes with estimated word times and they match the words and the sources. Later l80 and l81 were added. They are invented Tommy stories marked as story lines, they state nothing about Hubble, and their drawings (sc59, sc50) match the words. The test nobody did in sc44 is now an empty box, which is right. Last, cues in sc12 and sc13 were retimed. I drew them again and they match the words. Last, Short 3 gained l68 and l81, which follow its other lines in the full video, so its meaning is unchanged. The fourth Short reuses story lines already reviewed and states nothing about the real case."
+   "reason": "Renewed after assets.json and the scenes sc4, sc58 and sc78 changed; script.json and claims.json are the same. I matched the quotes of all 52 claims by script with the four downloaded sources and read the passages around them, and the lines follow from them. The changed scenes add no new facts."
   },
   "original_value": {
    "pass": true,
-   "reason": "The report treats the rejected tests one at a time. The episode's own points are that two differently built rough tests agreeing is strong evidence (l52, marked as its own reading in sc38), and that a coarse tool is enough for a large error (l51, sc37)."
+   "reason": "The report treats the rejected tests one at a time. The episode's own points are that two differently built rough tests agreeing is strong evidence (l52), and that a coarse tool is enough for a large error (l51)."
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001, 002 and 003. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The closing callback to Glenn is shared and should vary in later episodes."
+   "reason": "Compared with 001, 002, 003 and 005. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The closing callback to Glenn is shared and should vary in later episodes."
   },
   "rights": {
    "pass": true,
-   "reason": "The IMAX picture, which NASA credits to NASA, the Smithsonian Institution and Lockheed, is replaced by S31-76-026, a crew photo with no third-party credit in its NASA record. I viewed every picture with its crop: people are masked, in helmets or out of frame. The STScI credit is given. The voice credit is new: the Qwen3-TTS Base model card states Apache 2.0, and the description says that the voice is computer generated and modelled on a real person with permission. That permission rests on the project owner's word; I have not seen it and cannot check it. The new thumbnail uses a4, already cleared here: the engineers' faces are cropped out and the NASA credit is in the description."
+   "reason": "Two pictures are new. a102 is a Library of Congress photo of a suggestion box in Detroit, 1942 (record 2017844543), with no known restrictions; the crop shows hands and the words on the box. a103 is the same file as a70, listed twice, with a different crop. I opened the records of all 37 Library of Congress entries this time, including a62 and a87, which did not answer before: they say no known restrictions, except a60, a74 and a96, which have a blank rights note and were made for the US Office of War Information. The NASA pictures' credits match and none names a third-party owner. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
-   "reason": "No one was hurt. The official who stuttered and the senators are unnamed and treated kindly, and the fault is put on the reliance on one device."
+   "reason": "No one was hurt. The official who stuttered, the engineer and the senators are unnamed and treated kindly, and the fault is put on the reliance on one device."
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "Renewed for the new thumbnail; only metadata.json changed. It shows Hubble's primary mirror at Perkin-Elmer, as NASA's caption says (a4), with PERFECTLY WRONG and a red circle at the edge. The first 17 seconds say the mirror passed a test that was wrong in the same way, and by 58 seconds the script says it was too flat near the edge. Renewed for the new fourth Short, \"The most precise wrong clock in Australia\": it is what the title says and makes sense without the episode. It explains the clock before the joke turns on it. Sharelle and Wombat are not introduced, but the lines work without knowing them."
+   "reason": "The first 17 seconds say the mirror passed a test that was wrong in the same way, which is the title and the thumbnail."
   },
   "disclosure": {
    "pass": true,
-   "reason": "Scenes are drawings, NASA photos, and NASA footage, with animation and artist's concepts labelled where they appear. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
+   "reason": "Scenes are drawings, real photographs and real footage, and the enlarged gaps are labelled as drawn far bigger than life. There are no realistic AI-made scenes to declare. The description and notice say that the voice is computer generated, and that Tommy and his stories are made up."
   }
  }
 }
