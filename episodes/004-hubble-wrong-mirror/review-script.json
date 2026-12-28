@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 2,
- "reviewed_at": "2026-12-27T13:52:18+00:00",
- "content_hash": "f1d43df89a2c334ae7af92c151075d0eef2156b6ba05170c63a31a9781924b83",
+ "reviewed_at": "2026-12-28T14:01:43+00:00",
+ "content_hash": "9f8207452f0dc7aa91ac4d5ff2f0e454c5ebfe881a5f4e23cd58839bb5aecca1",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "Renewed after the scenes changed; script.json and claims.json are the same. I downloaded all four sources and every quote matches by script. I read the report's passages on the rod, cap, screws and spacers, the locked room and quality staff, the two dismissed tests, the worried staff, the cost of a full test and the backup mirror, and the history's passages on the announcement, the shower and the senator, against the lines that use them. The new labels hold: the held-up pictures in sc73 are the before and after COSTAR pair the history describes, and sc75 now says 'the rough one'."
+   "reason": "Renewed after assets.json and the scenes sc4, sc58 and sc78 changed; script.json and claims.json are the same. I matched the quotes of all 52 claims by script with the four downloaded sources and read the passages around them, and the lines follow from them. The changed scenes add no new facts."
   },
   "original_value": {
    "pass": true,
@@ -14,11 +14,11 @@
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001, 002 and 003. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The closing callback to Glenn is shared and should vary in later episodes."
+   "reason": "Compared with 001, 002, 003 and 005. It opens on the mirror itself, explains the test before the fault, and ends with the repair, with a different middle story (two clocks). The closing callback to Glenn is shared and should vary in later episodes."
   },
   "rights": {
    "pass": true,
-   "reason": "The new clip, a101, is from NASA Goddard's Hubble Tool Time episode 2. Its page credits outside owners only for the music, and the sound is not used. The parts shown are the mirror, the 1993 repair, the discarded panel and the pictures held up; the presenters and the senator's face are cropped out. I opened the NASA record of all 21 NASA pictures: the credits match and none names a third-party owner. I found the Library of Congress record of 33 of its 35 pictures: 30 say no known restrictions, and a60, a74 and a96 were made for the US Office of War Information. The catalogue did not answer for a62 and a87, so those two rest on the earlier review. The rest are figures from NASA's own report. The voice rests on the project owner's word, as before."
+   "reason": "Two pictures are new. a102 is a Library of Congress photo of a suggestion box in Detroit, 1942 (record 2017844543), with no known restrictions; the crop shows hands and the words on the box. a103 is the same file as a70, listed twice, with a different crop. I opened the records of all 37 Library of Congress entries this time, including a62 and a87, which did not answer before: they say no known restrictions, except a60, a74 and a96, which have a blank rights note and were made for the US Office of War Information. The NASA pictures' credits match and none names a third-party owner. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,

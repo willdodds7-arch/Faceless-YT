@@ -1,16 +1,16 @@
 {
  "stage": "video",
- "attempt": 1,
- "reviewed_at": "2026-12-27T13:52:18+00:00",
- "content_hash": "a493da0baa72e5d60cd462fea54f8922ff10dc4e4643ffca7341fd7917d748e1",
+ "attempt": 2,
+ "reviewed_at": "2026-12-28T14:01:43+00:00",
+ "content_hash": "053085bff08516b8f1798b479716e3eb9be2135233c76f38d10f307d4acb88a9",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "First review of the remade video, so the attempt count starts at 1. The captions match the script word for word in the long video and all four Shorts. I looked at a frame from every second of all five. The dates, figures and quote cards match their claims, and the drawings of the test device, the chipped cap, the spacers and the flat edge agree with the report's own figures shown beside them."
+   "reason": "The captions match the script word for word in the long video and all four Shorts. I looked at a frame from every 2 seconds of the long video and every 1.5 seconds of each Short, and every half second around the scenes that changed. Dates, figures, labels and quote cards match their claims."
   },
   "rights": {
    "pass": true,
-   "reason": "Every photo and clip carries its credit on screen. People in them are masked, helmeted, turned away or cropped to their hands."
+   "reason": "Every photo and clip carries its credit on screen, including the two new ones. People in them are masked, helmeted, turned away or cropped to their hands."
   },
   "advertiser_safety": {
    "pass": true,
@@ -18,18 +18,15 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The thumbnail shows Hubble's real mirror with PERFECTLY WRONG and a ring at the edge, and by 58 seconds the video says it was too flat near the edge. Each Short delivers its title."
+   "reason": "The thumbnail shows Hubble's real mirror with PERFECTLY WRONG and a ring at the edge, and the video says in its first minute that it was too flat near the edge. Each Short delivers its title."
   },
   "disclosure": {
    "pass": true,
    "reason": "There are no realistic AI-made scenes. The description says that Tommy and his stories are made up and that the voice is computer generated."
   },
   "sound_and_picture": {
-   "pass": false,
-   "reason": "A record-scratch effect covers the line that says what went wrong. In sc4 it starts at 33.27 seconds, on top of 'that it was blurry' (33.17 to 34.18). The recogniser never heard 'blurry' in 20 cuts of the finished video, and heard it in all 15 cuts of the narration alone. Fix: in sc4, give the scratch a gain of about 0.3, or start it after the word with 'after': 0.5. I mixed a gain of 0.5 and a start at 34.1 seconds, and the word was heard every time. Then render the long video again; no Short uses this line. This was judged by recogniser and measurement, not by ear. Everything else passes: the fingerprints match qc.json, and my own measurements agree with it (speech match 0.9891 long, 0.9815, 1.0, 0.9828 and 0.9842 Shorts; -14.2 to -14.6 LUFS; nothing black or frozen; no clipping). The other misheard words are misheard in the narration alone too, or are small slips.",
-   "failing_quotes": [
-    "NASA had to call a press conference, and explain that it was blurry."
-   ]
+   "pass": true,
+   "reason": "The last failure is fixed: the recogniser now hears 'blurry' in all 28 cuts I made around that line, and heard it in none before. The files' fingerprints match qc.json, and my own measurements agree with it: speech match 0.9901 long, and 0.9815, 1.0, 0.9828 and 0.9842 for the Shorts; -14.2 to -14.6 LUFS; longest silence in the long video 1.24 seconds; nothing black or frozen. The words still misheard are small slips, such as spacers and spaces. This was judged by recogniser and measurement, not by ear."
   }
  }
 }
