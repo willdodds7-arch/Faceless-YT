@@ -1,5 +1,15 @@
-// More places for the 3D stage: the room where the mirror was tested, Tommy's kitchen, and a hotel bathroom. The same shape as sets.js.
+// More places for the 3D stage: a workshop, the room where the mirror was tested, Tommy's kitchen, and a hotel bathroom. The same shape as sets.js.
 Object.assign(SETS, {
+  // A big hall with yellow lines on the floor, where things are built and tried out. `beam: false` leaves out the crane.
+  workshop: {
+    light: { key: "#FFF0D2", sky: "#DCE8E4", ground: "#8A7A54", fill: 1.5, power: 2.4, from: [-4, 9, 7], reach: 9 },
+    build(scene, s, d) {
+      ground(scene, paint2d("floor-workshop", 512, 512, (c) => { c.fillStyle = "#A88F5A"; c.fillRect(0, 0, 512, 512); speckle(c, 512, 512, (h) => (h > 0.5 ? "rgba(255,240,200,0.12)" : "rgba(60,40,10,0.12)"), 1300, 5); stroke2(c, [[0, 0], [512, 0]], "#F6C93A", 18); stroke2(c, [[0, 0], [0, 512]], "#F6C93A", 18); }), 44, 24);
+      wall(scene, 40, 12, 0, 6, -6, paint2d("wall-workshop", 2400, 720, (c) => { c.fillStyle = "#7E9A8E"; c.fillRect(0, 0, 2400, 720); for (let x = 0; x < 2400; x += 60) stroke2(c, [[x, 0], [x, 720]], "rgba(30,50,45,0.2)", 5); c.fillStyle = "#5F7A70"; c.fillRect(0, 560, 2400, 160); for (let i = 0; i < 6; i++) { c.fillStyle = "#CFE3DC"; c.fillRect(90 + i * 400, 90, 220, 110); stroke2(c, [[200 + i * 400, 90], [200 + i * 400, 200]], "#4F6A60", 8); } }));
+      for (const x of [-6.4, 6.4]) { for (const k of [-0.4, 0.4]) at(box(0.12, 7, 0.12, "#D9A23C"), x + k, 3.5, -4.6, scene); for (let i = 0; i < 6; i++) { const q = at(box(1.35, 0.08, 0.08, "#D9A23C"), x, 0.7 + i * 1.1, -4.6, scene); q.rotation.z = i % 2 ? 0.9 : -0.9; } }
+      if (d.beam !== false) at(box(18, 0.4, 0.4, "#D9A23C"), 0, 6.6, -4.4, scene);
+    },
+  },
   // The dim room where the mirror was made and tested. `lamp: false` leaves out the pool of light on the wall.
   lab: {
     light: { key: "#FFE9C4", sky: "#B9D0E0", ground: "#4A5560", fill: 1.35, power: 2.5, from: [-4, 8, 6] },

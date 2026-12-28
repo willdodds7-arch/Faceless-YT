@@ -2,7 +2,7 @@
 
 A `stage` scene is a small paper theatre: solid sets and props, flat cut-out people, one light with shadows, and a camera. This is the house style from episode 2 on. `scenes/stage/` holds the code; episode 2's `storyboard.json` is the worked example.
 
-Timing works as in `docs/scenes.md`: `at` and `until` take `"l12"`, `"l12:word"` or seconds after the scene starts. Most things also take `after`, a number of seconds to add.
+Timing works as in `docs/scenes.md`: `at` and `until` take `"l12"`, `"l12:word"` or seconds after the scene starts. Most things also take `after`, a number of seconds to add. A cue finds the first time the line says that word, so pick a word it says only once.
 
 ```json
 {"id": "sc7", "type": "stage", "line_ids": ["l9"], "asset_ids": [], "data": {
@@ -26,6 +26,8 @@ Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The 
 
 From episode 3, in `sets-2.js`: `deep` (open space, stars all round), `mars` (low over the planet), `nav` (the navigators' room), `tent` (a wedding) and `carseat` (three across the front of a car, seen through the windscreen, with `sea` left or right). To cut to a sheet or a screen on its own, put it where the set does not reach, such as `y` 22 in `deep` and `mars`, or `y` 5.2 in `nav`, and point a shot at it.
 
+From episode 5, in `sets-3.js`: `workshop` (a big hall with yellow lines on the floor, `beam: false` leaves out the crane).
+
 From episode 4, in `sets-3.js`: `lab` (a dim test room, `lamp: false` for no pool of light), `kitchen` (Tommy's, at night unless `day: true`, or `night_until` a cue) and `bath` (a hotel bathroom). A sheet can be shown alone at `y` 6.4 in `lab`.
 
 Add new places to `sets-3.js`.
@@ -40,7 +42,7 @@ Add new places to `sets-3.js`.
 
 ## Props
 
-`name` picks a model from `models.js`, `models-2.js`, `models-3.js` or `models-4.js`, where each has a comment on its options. In Shorts a `tall` part replaces the fields it names. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`, `trend`, `route`, `email`, `signal`, `stripes` (what a mirror tester shows), `blurry` (a wedding photo), `starpair` (one star before and after the repair).
+`name` picks a model from `models.js`, `models-2.js`, `models-3.js`, `models-4.js` or `models-5.js`, where each has a comment on its options. In Shorts a `tall` part replaces the fields it names. All take `x`, `y`, `z`, `rx`, `ry`, `rz` (degrees), `s`, `at`, `until`, `pop: false` (no bounce on arrival), `bob`, and `keys`: `[{at, after, dur, ease, <any option>: value}]`, which change over time. `card` shows a real photograph with `asset`, or a sheet from `CARDS` with `draw`: `list`, `quote`, `form`, `week`, `words`, `trend`, `route`, `email`, `signal`, `stripes` (what a mirror tester shows), `blurry` (a wedding photo), `starpair` (one star before and after the repair).
 
 ## Items, laid over the top
 
@@ -68,4 +70,5 @@ This is a standing rule for every episode: a real photograph or piece of footage
 - Good free sources: images.nasa.gov, the figures in official reports, and the Library of Congress Farm Security Administration photographs (`https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?q=WORD&fo=json`), where most ordinary things turn up under a one-word search. Open each item's page and read its rights line before listing it.
 - Label anything that is not the thing itself: "the sister satellite, 2005", "not the actual storage area".
 - Crop out any face that could be recognised. Enlarge the people in full-size frames to check, at the start and the end of the move, because small stills hide them. Never make a joke of the people in an old photograph. Joke about the objects.
+- Watch a clip through at the seconds you use, not just its first frame. A film about one spacecraft may cut to another.
 - Check every picture on a still, in the Shorts as well. A tall frame cuts away most of a wide picture, so give it its own `focus`, `crop` or `kind` under `tall`.
