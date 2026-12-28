@@ -1,0 +1,696 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "In May 1973, an engineer at NASA went looking for some tree trimming shears. At a hardware store. They were for a space station.",
+   "kind": "fact",
+   "claim_ids": [
+    "c1"
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "In Houston, another man at NASA sent into town for some fishing rods. Also for the space station.",
+   "kind": "fact",
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "The station was called Skylab. It was part of a two and a half billion dollar program. And it had got into space, and started to cook.",
+   "kind": "fact",
+   "claim_ids": [
+    "c4",
+    "c3"
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "And it hadn't been hit by anything. What nearly finished it off was its shield. The bit they'd put on to protect it.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c3",
+    "c44"
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "So, how does the thing that's meant to protect you turn into the thing you needed protecting from?",
+   "kind": "narration",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l6",
+   "text": "I'm Tommy. I once fell off a chair putting up a smoke alarm. So this one's personal.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l7",
+   "text": "Skylab was America's first space station. They took a rocket stage, the kind that helped send people to the Moon, left the engine out, and turned the inside into a house and a laboratory.",
+   "kind": "fact",
+   "claim_ids": [
+    "c68",
+    "c5"
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "It went up first, with nobody in it. Three astronauts were meant to follow it the next day.",
+   "kind": "fact",
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "That's how I like to arrive at Christmas. After the house has settled.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l10",
+   "text": "So, the 14th of May. Half past one in the afternoon. Up it goes, and it looks lovely. And there's one odd little message. It says the shield has already opened.",
+   "kind": "fact",
+   "claim_ids": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "It wasn't meant to do that until it was in orbit. But nothing else came through, so the people at the launch site decided it was a dodgy signal.",
+   "kind": "fact",
+   "claim_ids": [
+    "c8",
+    "c39"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l12",
+   "text": "It was not a dodgy signal. 63 seconds up, at about the speed of sound, the shield had come off.",
+   "kind": "fact",
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "On its way out, it broke the latches on one of the two big solar wings. About nine minutes later, the exhaust from a rocket stage blew that wing off completely.",
+   "kind": "fact",
+   "claim_ids": [
+    "c10"
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "And a strip of the shield caught on the other wing, and pinned it shut. So one wing's gone, and one's stuck.",
+   "kind": "fact",
+   "claim_ids": [
+    "c11"
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "That was nearly half the electricity. And the shield had a second job. It was also the sunshade.",
+   "kind": "fact",
+   "claim_ids": [
+    "c12",
+    "c66"
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "Without it, the engineers worked out, it could get to 77 degrees inside. Celsius. That's not a space station. That's a slow cooker.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "And the two problems hated each other. Turn towards the Sun, and you get power, and you bake. Turn away, and you cool down, and the lights go out.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c14"
+   ]
+  },
+  {
+   "id": "l18",
+   "text": "I've stayed in that caravan park.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l19",
+   "text": "So they put the crew's launch off by five days. Then by another five. The people working on it in Alabama called it the 11 years in May.",
+   "kind": "fact",
+   "claim_ids": [
+    "c16",
+    "c15"
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "They needed something to keep the Sun off. And no idea was too silly. Spray paint. Balloons. Window curtains. Somebody at NASA said wallpaper, and somebody else at NASA went and looked into it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c17"
+   ]
+  },
+  {
+   "id": "l21",
+   "text": "Now, the man who ran the workshop in Houston wasn't on the list of people they'd asked. But he had a think about it anyway. The commander of that crew was his neighbour.",
+   "kind": "fact",
+   "claim_ids": [
+    "c18",
+    "c19"
+   ]
+  },
+  {
+   "id": "l22",
+   "text": "And he knew there was a little opening in Skylab's wall, for a camera. Eight inches square. He thought, you could poke something out through that.",
+   "kind": "fact",
+   "claim_ids": [
+    "c20"
+   ]
+  },
+  {
+   "id": "l23",
+   "text": "So he took his fishing rods, the ones that slide out. And some springs, and a big bit of parachute silk. And he packed it all into a can.",
+   "kind": "fact",
+   "claim_ids": [
+    "c2",
+    "c21"
+   ]
+  },
+  {
+   "id": "l24",
+   "text": "Then he got the important people to come and stand around, on the workshop floor. He pulled it up on some threads. He let it down. And it opened out, flat, all by itself. And they said, that's it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c21"
+   ]
+  },
+  {
+   "id": "l25",
+   "text": "It was an umbrella. They were going to save a space station with an umbrella. And I want you to remember that floor, because we're coming back to it.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c21"
+   ]
+  },
+  {
+   "id": "l26",
+   "text": "The fishing rods became aluminium ones, and the whole thing took six days. If something looked like it would work, they built it, and did the details later.",
+   "kind": "fact",
+   "claim_ids": [
+    "c22",
+    "c23",
+    "c24"
+   ]
+  },
+  {
+   "id": "l27",
+   "text": "That's how I do everything. It's nice to see it done by somebody who can.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l28",
+   "text": "On the 25th of May, three astronauts went up to fix it. And one of them said that under the seats, it was a sea of brown rope. Umbrellas, sails, poles. They looked like they were going camping.",
+   "kind": "fact",
+   "claim_ids": [
+    "c25"
+   ]
+  },
+  {
+   "id": "l29",
+   "text": "First, they had a go at the stuck wing. One leaned out of the hatch, with a shepherd's crook on a pole. Another one held his legs.",
+   "kind": "fact",
+   "claim_ids": [
+    "c26"
+   ]
+  },
+  {
+   "id": "l30",
+   "text": "And he pulled. And the wing didn't come up. The two spacecraft came together instead.",
+   "kind": "fact",
+   "claim_ids": [
+    "c27"
+   ]
+  },
+  {
+   "id": "l31",
+   "text": "I tried to pull Wombat out of a hedge once. That's how we both got to know the hedge.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l32",
+   "text": "The commander's report to Houston was, we ain't going to do it with the tools we got.",
+   "kind": "fact",
+   "claim_ids": [
+    "c28"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l33",
+   "text": "So the next day, they went inside. It was like a desert in there. And they pushed the umbrella out through the little hole. It came out crooked. It covered about two thirds of what it was meant to.",
+   "kind": "fact",
+   "claim_ids": [
+    "c29",
+    "c30"
+   ]
+  },
+  {
+   "id": "l34",
+   "text": "And it worked. Overnight, the outside dropped by 55 degrees. Inside, it was on its way to about 26. That is a lovely day.",
+   "kind": "fact",
+   "claim_ids": [
+    "c32",
+    "c31"
+   ]
+  },
+  {
+   "id": "l35",
+   "text": "On the 7th of June, two of the astronauts went outside, to free Skylab's stuck wing. All that was holding it shut was a strip of metal, about a centimetre wide. They had a cable cutter, on the end of a very long pole.",
+   "kind": "fact",
+   "claim_ids": [
+    "c33",
+    "c34"
+   ]
+  },
+  {
+   "id": "l36",
+   "text": "And they couldn't get it. Because in space, if you push the pole, the pole pushes you. The one with the pole was at it for more than half an hour, with his heart going at 150.",
+   "kind": "fact",
+   "claim_ids": [
+    "c35",
+    "c34"
+   ]
+  },
+  {
+   "id": "l37",
+   "text": "Then they worked it out. There was a bolt with a ring on it, and he tied himself to that, nice and short, so he could stand up straight. And he said it was like standing in your garden at home. Two minutes later, the job was done.",
+   "kind": "fact",
+   "claim_ids": [
+    "c36"
+   ]
+  },
+  {
+   "id": "l38",
+   "text": "They cut the strip. They got under a rope, and heaved. And the wing let go. And so did they. Off they both went, to the end of their lines. And when they turned around, the wing was wide open. He said it was the prettiest sight he'd ever seen.",
+   "kind": "fact",
+   "claim_ids": [
+    "c37"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l39",
+   "text": "So that's the good bit. Everybody loves the good bit. But somebody still had to ask why the shield came off.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l40",
+   "text": "Now, the shield was there because of space dust. Tiny specks, going incredibly fast. So they wrapped the station in a thin sheet of aluminium. It's thinner than a bank card. In orbit, it would spring out, about 13 centimetres, and the specks would hit that first.",
+   "kind": "fact",
+   "claim_ids": [
+    "c38",
+    "c39"
+   ]
+  },
+  {
+   "id": "l41",
+   "text": "It was a sensible idea. Although NASA later worked out the chance of being hit was about one in a hundred. And if it was a small hole, the crew could just patch it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c40"
+   ]
+  },
+  {
+   "id": "l42",
+   "text": "I understand this completely. Because my shed had a leak.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l43",
+   "text": "It was one drip. I put a bucket under it, and the bucket was doing a wonderful job. But I thought, no. This shed deserves protection.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l44",
+   "text": "So I got a tarp off Darryl, and I put it over the whole shed. And I tied it down tight. And Wombat came over, and gave it a slap, and he said, that's not going anywhere.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l45",
+   "text": "Then Darryl gave it a slap. That's not going anywhere. Then the man who reads the water meter. Eleven people slapped that tarp, and every single one of them said it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l46",
+   "text": "Now, I'd left a little gap at the bottom. For the hose. And that night, the wind got up.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l47",
+   "text": "In the morning, I went out, and there was the mower. And the workbench. And the bucket, with about a cup of water in it. All exactly where I'd left them. There was just no shed.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l48",
+   "text": "My neighbour rang. He said, Tommy, your shed's here. He said, Kevin's already moved in.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l49",
+   "text": "And I'll say this for that tarp. It was still on.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l50",
+   "text": "So. Let's talk about the gap for the hose.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l51",
+   "text": "There was a long, hollow cover running up the side of Skylab's shield, over some wiring. They called it a tunnel. And the bottom end was meant to be sealed.",
+   "kind": "fact",
+   "claim_ids": [
+    "c41"
+   ]
+  },
+  {
+   "id": "l52",
+   "text": "The people who did the sums on the air pressure had counted on that. Completely sealed. But when it was built, it wasn't. There was a bad fit, a seal that was open, and some open channels underneath.",
+   "kind": "fact",
+   "claim_ids": [
+    "c42",
+    "c43"
+   ]
+  },
+  {
+   "id": "l53",
+   "text": "The report calls it a failure to communicate. The people with the sums, the people with the drawings, and the people with the spanners had each done their bit. Nobody had laid the bits side by side.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c42"
+   ]
+  },
+  {
+   "id": "l54",
+   "text": "So the rocket speeds up, and air pushes in at the bottom. And it builds up. So it lifts the front edge of the shield. And just outside that edge, there's a wind going at the speed of sound.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c44",
+    "c9"
+   ]
+  },
+  {
+   "id": "l55",
+   "text": "From the hinge letting go, to the shield tearing off for good, took about one second.",
+   "kind": "fact",
+   "claim_ids": [
+    "c45",
+    "c46",
+    "c71"
+   ]
+  },
+  {
+   "id": "l56",
+   "text": "So nothing hit it. It filled up with air, from underneath, like a tarp.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c44"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l57",
+   "text": "Now you'd think, didn't anybody check? Oh, they checked. They checked it for six years. The report has a very dry line about that. There was thus no shortage of reviews.",
+   "kind": "fact",
+   "claim_ids": [
+    "c47",
+    "c48"
+   ]
+  },
+  {
+   "id": "l58",
+   "text": "But mostly, they looked at whether it would open properly once it got to space. They tested that. Whether it would stay on, on the way there, was, and this is a quote, simply not considered in any coordinated manner.",
+   "kind": "fact",
+   "claim_ids": [
+    "c48",
+    "c49",
+    "c65"
+   ]
+  },
+  {
+   "id": "l59",
+   "text": "Six years of people giving it a slap, and saying, that's not going anywhere.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c47",
+    "c49"
+   ]
+  },
+  {
+   "id": "l60",
+   "text": "And part of the reason is one word. The design said that Skylab's shield would be tight to the tank. And if it's tight, there's no gap. So there's no wind under it, and nothing to ask about.",
+   "kind": "fact",
+   "claim_ids": [
+    "c50",
+    "c49"
+   ]
+  },
+  {
+   "id": "l61",
+   "text": "So was it tight? Well, at the launch site, 32 technicians wrestled it on. NASA's own history says it was like fastening a corset around a sleeping elephant.",
+   "kind": "fact",
+   "claim_ids": [
+    "c51"
+   ]
+  },
+  {
+   "id": "l62",
+   "text": "There were bulges, and gaps, two centimetres wide. They measured it. 62 percent of it was touching. So they pumped up the station, like a tyre, and got 95. And that was accepted.",
+   "kind": "fact",
+   "claim_ids": [
+    "c52",
+    "c54",
+    "c53",
+    "c55"
+   ]
+  },
+  {
+   "id": "l63",
+   "text": "And I reckon that's most of the story. At the start, tight was an instruction. Make this tight. And some time in the next six years, it turned into a description. This is tight.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c50",
+    "c54"
+   ]
+  },
+  {
+   "id": "l64",
+   "text": "I had a mug that said, world's best husband. That was also an instruction.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l65",
+   "text": "And there was nobody whose whole job it was to notice. The solar wings had their own full time engineer. The shield didn't. It was counted as just another piece of the structure.",
+   "kind": "fact",
+   "claim_ids": [
+    "c56",
+    "c57"
+   ]
+  },
+  {
+   "id": "l66",
+   "text": "So now go back to that workshop floor. This next bit is me, not the report. One of these things had six years, and a stack of reviews. The other one had six days, and a floor.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c47",
+    "c22"
+   ]
+  },
+  {
+   "id": "l67",
+   "text": "And to be fair to the shield, the umbrella had it easy. It went up folded in a box. But the people who said yes to the umbrella had watched it work. The people who said yes to the shield were mostly saying yes to a word.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c21",
+    "c50",
+    "c25"
+   ]
+  },
+  {
+   "id": "l68",
+   "text": "The investigators got close to that. They said engineers have a natural tendency to believe that a drawing is the real world. And that if you spend all your time on paperwork, you can stop asking, how does it work?",
+   "kind": "fact",
+   "claim_ids": [
+    "c58",
+    "c59"
+   ]
+  },
+  {
+   "id": "l69",
+   "text": "And what did they suggest, if anyone built another one? One option was, leave the shield off. Give it a good coat of something, and trust the wall.",
+   "kind": "fact",
+   "claim_ids": [
+    "c60"
+   ]
+  },
+  {
+   "id": "l70",
+   "text": "The bucket. The bucket was fine.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l71",
+   "text": "Skylab did all right in the end. Three crews lived in it, and the last one stayed 84 days. Then, in July 1979, it came down. It was meant to land in the ocean. And a fair bit of it landed in Western Australia.",
+   "kind": "fact",
+   "claim_ids": [
+    "c69",
+    "c70",
+    "c61",
+    "c62"
+   ]
+  },
+  {
+   "id": "l72",
+   "text": "Nobody was hurt. And a 17 year old found some in his back yard, and got on a plane to San Francisco, with no passport and a shaving kit, because a newspaper there was offering ten thousand dollars. And he got it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c63",
+    "c64",
+    "c67"
+   ]
+  },
+  {
+   "id": "l73",
+   "text": "We don't get a lot of space stations. We were very good about it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l74",
+   "text": "So here's what I'd take home. When somebody tells you a thing is tight, or sealed, or safe, ask them, is that a measurement? Or is that just what we asked for?",
+   "kind": "analysis",
+   "claim_ids": [
+    "c50",
+    "c54"
+   ]
+  },
+  {
+   "id": "l75",
+   "text": "I told Sharelle once that a shelf was level. She said, did you measure it? I said, Sharelle, it's a level shelf. That's what I built. So we put the eggs on it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l76",
+   "text": "And then we had a very level floor, with eggs.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l77",
+   "text": "And before you add something to keep a thing safe, ask what it'll do on a windy day. Because then you've got two things up there, not one.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c44"
+   ]
+  },
+  {
+   "id": "l78",
+   "text": "I've got the shed back. We carried it home, me and Wombat and Darryl and the neighbour, one on each corner. Kevin rode in it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l79",
+   "text": "And I put a new tarp on. And Glenn came round to see it. And I waited for him to slap it. But he didn't. He lay down on the grass, in his good trousers, and he looked underneath.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l80",
+   "text": "He said, Tommy, what happens when the wind gets in here? And nobody had ever asked me that. And he took a tent peg out of his pocket. He'd put a label on it. It said, peg.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l81",
+   "text": "I'm Tommy, and this is Load Path. Thanks for coming. If you've got something you're sure about, go and have a look underneath it.",
+   "kind": "narration",
+   "claim_ids": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The umbrella that saved a space station",
+   "line_ids": [
+    "l1",
+    "l2",
+    "l3",
+    "l23",
+    "l24"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The most dangerous word in the drawing",
+   "line_ids": [
+    "l60",
+    "l61",
+    "l62",
+    "l63"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "If you push the pole, the pole pushes you",
+   "line_ids": [
+    "l35",
+    "l36",
+    "l37"
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "That's not going anywhere",
+   "line_ids": [
+    "l43",
+    "l44",
+    "l45",
+    "l46",
+    "l47",
+    "l48",
+    "l49"
+   ]
+  }
+ ]
+}

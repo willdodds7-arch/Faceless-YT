@@ -1,0 +1,501 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "statement": "The search for tools to cut the debris away began with tree-trimming shears from a hardware store.",
+   "source_id": "src2",
+   "page": "Page 269",
+   "quote": "started with tree-trimming shears from a Huntsville hardware store and then called the A. B. Chance Company of Centralia, Missouri, maker of tools for power companies"
+  },
+  {
+   "id": "c2",
+   "statement": "For his demonstration, the sunshade's inventor ordered telescoping fishing rods from a shop in Houston and used parachute silk.",
+   "source_id": "src3",
+   "page": "Page 13-19",
+   "quote": "get us a twenty-foot-square piece of parachute silk, and then I sent downtown to Houston and ordered up some fiberglass fishing rods that were telescoping"
+  },
+  {
+   "id": "c3",
+   "statement": "One minute into the flight the shield ripped away, leaving the workshop exposed to the Sun's heat and disabling its solar panels. The program cost $2.5 billion.",
+   "source_id": "src2",
+   "page": "Page 251",
+   "quote": "One minute into the flight the meteoroid shield-which also served as the primary means of thermal control-ripped away, leaving the workshop exposed to searing solar heat and in the process disabling its solar panels."
+  },
+  {
+   "id": "c4",
+   "statement": "The repair saved a $2.5 billion program.",
+   "source_id": "src2",
+   "page": "Page 251",
+   "quote": "saved the $2.5 billion program"
+  },
+  {
+   "id": "c5",
+   "statement": "The workshop was a converted upper stage of the kind used in the Apollo program, 48 feet long and 22 feet across, without engines.",
+   "source_id": "src1",
+   "page": "Page 182",
+   "quote": "The orbital workshop has no engines, except attitude control thrusters, and has been modified internally to provide a large orbiting space laboratory and living quarters for the crew."
+  },
+  {
+   "id": "c6",
+   "statement": "Skylab was launched unmanned, with the crew to follow about a day later.",
+   "source_id": "src1",
+   "page": "Page 182",
+   "quote": "About 24 hours after the first launch, the manned Skylab 2 (SL-2) launch would take place"
+  },
+  {
+   "id": "c7",
+   "statement": "Skylab launched at 1:30 p.m. on 14 May 1973.",
+   "source_id": "src2",
+   "page": "Page 249",
+   "quote": "At 1:30 p.m. on 14 May, the workshop cleared the launch tower"
+  },
+  {
+   "id": "c8",
+   "statement": "A report that the shield had deployed early was dismissed as a false signal.",
+   "source_id": "src2",
+   "page": "Page 253",
+   "quote": "When nothing more was heard, officials at the launch site dismissed the indication as a false telemetry signal."
+  },
+  {
+   "id": "c9",
+   "statement": "At about 63 seconds many measurements showed the loss of the shield, at about 28,600 feet and about Mach 1.",
+   "source_id": "src1",
+   "page": "Page 185",
+   "quote": "At this time, the vehicle was at about 28,600 feet altitude and at a velocity of about Mach 1."
+  },
+  {
+   "id": "c10",
+   "statement": "The shield broke one solar wing's tie-downs, and a rocket stage's exhaust later tore that wing off.",
+   "source_id": "src1",
+   "page": "Page 197",
+   "quote": "The SAS-2 wing tie downs were broken by the action of the meteoroid shield at 63 seconds. Subsequent loss of the SAS-2 wing was caused by retro-rocket plume impingement on the partially deployed wing at 593 seconds."
+  },
+  {
+   "id": "c11",
+   "statement": "A strap of metal from the shield jammed the other wing.",
+   "source_id": "src1",
+   "page": "Page 190",
+   "quote": "It was a strap of metal of this special joint that became embedded in the SAS-1 cover and prevented automatic deployment of SAS-1 in orbit."
+  },
+  {
+   "id": "c12",
+   "statement": "Skylab lost nearly half its electrical power.",
+   "source_id": "src2",
+   "page": "Page 255",
+   "quote": "If the workshop solar panels were indeed gone, Skylab had lost nearly half of its electrical power."
+  },
+  {
+   "id": "c13",
+   "statement": "Engineers calculated that the workshop could reach 77 degrees Celsius inside.",
+   "source_id": "src2",
+   "page": "Page 255",
+   "quote": "Huntsville engineers figured that workshop temperatures would go as high as 77°C internally and 165°C on the outside"
+  },
+  {
+   "id": "c14",
+   "statement": "Pointing at the Sun gave power but heated the workshop, so fixing one problem worsened the other.",
+   "source_id": "src2",
+   "page": "Page 257",
+   "quote": "anything that reduced the effect of one malfunction increased the effects of the other"
+  },
+  {
+   "id": "c15",
+   "statement": "Huntsville officials called the period the 11 years in May.",
+   "source_id": "src2",
+   "page": "Page 257",
+   "quote": "referred to the period as \"the 11 years in May.\""
+  },
+  {
+   "id": "c16",
+   "statement": "The crew's launch was delayed by five days, and then by another five.",
+   "source_id": "src2",
+   "page": "Page 258",
+   "quote": "that launch was delayed another five days"
+  },
+  {
+   "id": "c17",
+   "statement": "Ideas for a sunshade included spray paint, wallpaper, balloons and window curtains.",
+   "source_id": "src2",
+   "page": "Page 260",
+   "quote": "ranging from spray paint and wallpaper to balloons, window curtains, and extensible metal panels"
+  },
+  {
+   "id": "c18",
+   "statement": "The head of the Houston workshop division was not among those first asked for ideas, and was a neighbour of the crew's commander.",
+   "source_id": "src2",
+   "page": "Page 263",
+   "quote": "had not been among the officials initially contacted for ideas"
+  },
+  {
+   "id": "c19",
+   "statement": "He had a personal interest in saving the mission for the commander, his friend and neighbour.",
+   "source_id": "src2",
+   "page": "Page 263",
+   "quote": "a personal interest in saving the mission for his close friend and neighbor, Pete Conrad"
+  },
+  {
+   "id": "c20",
+   "statement": "There was an opening eight inches square in Skylab's side that normally held a camera.",
+   "source_id": "src3",
+   "page": "Page 13-9",
+   "quote": "there's an aperture, an eight-inch-square opening directly on the"
+  },
+  {
+   "id": "c21",
+   "statement": "He hung threads over a crane hook, pulled the rods out of a can, and let the springs lay the shade out on the floor. The audience said, that's it.",
+   "source_id": "src3",
+   "page": "Page 13-19",
+   "quote": "the springs that were mounted to the four corner telescoping tubes, they forced it to lay out like so, and it came out of here, and it laid it right out on the floor like that. And you talk about impressive. They said, \"That's it!\""
+  },
+  {
+   "id": "c22",
+   "statement": "The sunshade took six days from concept to completion.",
+   "source_id": "src3",
+   "page": "Page 13-10",
+   "quote": "we went through six days from concept to completion"
+  },
+  {
+   "id": "c23",
+   "statement": "The fibreglass fishing poles were replaced with aluminium rods for the flight version.",
+   "source_id": "src2",
+   "page": "Page 266",
+   "quote": "The fiberglass fishing poles were replaced by stronger aluminum rods"
+  },
+  {
+   "id": "c24",
+   "statement": "If something looked as if it would work, they built it and designed the details later.",
+   "source_id": "src2",
+   "page": "Page 267",
+   "quote": "If something looked like it would work, they built it and designed the details later."
+  },
+  {
+   "id": "c25",
+   "statement": "The crew launched on 25 May with ropes, umbrellas, sails and poles stowed under the seats.",
+   "source_id": "src4",
+   "page": "Page 12-37",
+   "quote": "it was a sea of brown rope under the seats, and under the brown ropes were all these different umbrellas and parasols and sails and rope"
+  },
+  {
+   "id": "c26",
+   "statement": "One astronaut pulled at the stuck wing with a shepherd's crook on a pole while another held his legs.",
+   "source_id": "src4",
+   "page": "Page 12-39",
+   "quote": "Paul Weitz had the shepherd's crook, I had Paul by the legs"
+  },
+  {
+   "id": "c27",
+   "statement": "When he pulled, the two spacecraft came together.",
+   "source_id": "src4",
+   "page": "Page 12-39",
+   "quote": "He'd pull back, and the two spacecraft would come together"
+  },
+  {
+   "id": "c28",
+   "statement": "The commander reported that it could not be done with the tools they had.",
+   "source_id": "src2",
+   "page": "Page 271",
+   "quote": "We ain't going to do it with the tools we got."
+  },
+  {
+   "id": "c29",
+   "statement": "The crew found a dry heat like the desert, and the shade covered only about two-thirds of its intended area.",
+   "source_id": "src2",
+   "page": "Page 271",
+   "quote": "the wrinkled canopy covered only about two-thirds of its intended area"
+  },
+  {
+   "id": "c30",
+   "statement": "The heat inside was like the desert.",
+   "source_id": "src2",
+   "page": "Page 271",
+   "quote": "Weitz reported a dry heat, \"like the desert.\""
+  },
+  {
+   "id": "c31",
+   "statement": "The outside surface cooled by 55 degrees Celsius overnight, and the workshop was heading for about 26 degrees.",
+   "source_id": "src2",
+   "page": "Page 272",
+   "quote": "engineers had concluded that the workshop would stabilize near 26° C"
+  },
+  {
+   "id": "c32",
+   "statement": "The outside surface temperature dropped 55 degrees Celsius overnight.",
+   "source_id": "src2",
+   "page": "Page 272",
+   "quote": "temperature on the external surface dropped 55° C overnight"
+  },
+  {
+   "id": "c33",
+   "statement": "The metal strip across the wing was only about a centimetre wide.",
+   "source_id": "src2",
+   "page": "Page 271",
+   "quote": "the metal strip wrapped across the array beam, though only a centimeter wide, was riveted in place by several bolts"
+  },
+  {
+   "id": "c34",
+   "statement": "On 7 June one astronaut worked for over half an hour to attach the cutter, with his pulse at 150.",
+   "source_id": "src2",
+   "page": "Page 273",
+   "quote": "Kerwin had been hard at work over half an hour, his pulse reaching 150"
+  },
+  {
+   "id": "c35",
+   "statement": "Each time the pole moved, his body moved the other way.",
+   "source_id": "src2",
+   "page": "Page 273",
+   "quote": "Every time you would move it, your body would react and move the other way."
+  },
+  {
+   "id": "c36",
+   "statement": "Tied short to an eyebolt, he was steady, and the job was done two minutes later.",
+   "source_id": "src4",
+   "page": "Page 12-45",
+   "quote": "It was like standing in your garden at home. It was wonderful. Man, two minutes later, the job was done."
+  },
+  {
+   "id": "c37",
+   "statement": "When the wing came free, both astronauts flew off to the ends of their lines, then saw it fully open.",
+   "source_id": "src4",
+   "page": "Page 12-45",
+   "quote": "the prettiest sight I've ever seen in my life was that solar panel cover fully deployed"
+  },
+  {
+   "id": "c38",
+   "statement": "The shield was made of sixteen aluminium panels, 0.025 inches thick.",
+   "source_id": "src1",
+   "page": "Page 188",
+   "quote": "sixteen curved sheets of 2014 T6 aluminum panels, 0.025 inches thick"
+  },
+  {
+   "id": "c39",
+   "statement": "The shield was to be held flush with the skin at launch and raised 13 centimetres in orbit, so that small particles lost most of their energy on it.",
+   "source_id": "src2",
+   "page": "Page 88",
+   "quote": "Small particles striking this shield would lose most of their energy before reaching the tank itself."
+  },
+  {
+   "id": "c40",
+   "statement": "NASA later put the chance of a meteoroid strike at about 1 in 100, and the crew could have patched a small hole.",
+   "source_id": "src2",
+   "page": "Page 255",
+   "quote": "NASA subsequently placed the probability of a strike at about 1 in 100. A puncture would not necessarily end the mission, as the crew could patch holes up to 5 mm"
+  },
+  {
+   "id": "c41",
+   "statement": "The auxiliary tunnel ran the full length of the shield and covered cables, and was intended to be sealed at the bottom end.",
+   "source_id": "src1",
+   "page": "Page 189",
+   "quote": "The tunnel was intended to be sealed at the aft end by a rubber boot assembly"
+  },
+  {
+   "id": "c42",
+   "statement": "The pressure calculation assumed a completely sealed bottom end. It was open because aerodynamics, design and manufacturing people had not communicated.",
+   "source_id": "src1",
+   "page": "Page 197",
+   "quote": "The venting analysis for the tunnel was predicated on a completely sealed aft end. The openings in the aft end of the tunnel thus resulted from a failure to communicate this critical design feature among aerodynamics, structural design, and manufacturing personnel."
+  },
+  {
+   "id": "c43",
+   "statement": "The openings were an imperfect fit, an open seal and open stringers.",
+   "source_id": "src1",
+   "page": "Page 197",
+   "quote": "(1) an imperfect fit of the tunnel with the aft fairing; (2) an open"
+  },
+  {
+   "id": "c44",
+   "statement": "Pressure inside the tunnel most probably pushed the front of the shield out into the supersonic wind, which tore it off.",
+   "source_id": "src1",
+   "page": "Page 197",
+   "quote": "This internal pressurization acted to force the forward end of the tunnel and meteoroid shield away from the orbital workshop and into the supersonic air stream. The resulting forces tore the meteoroid shield from the orbital workshop."
+  },
+  {
+   "id": "c45",
+   "statement": "The hinge unzipped at about 62.74 seconds, and the last of the shield went at about 63.7 seconds.",
+   "source_id": "src1",
+   "page": "Page 192",
+   "quote": "causing the whole hinge to unzip"
+  },
+  {
+   "id": "c46",
+   "statement": "The shield unwound until 63.7 seconds.",
+   "source_id": "src1",
+   "page": "Page 192",
+   "quote": "The meteoroid shield continued to unwind and whip until 63.7 seconds"
+  },
+  {
+   "id": "c47",
+   "statement": "The shield went through many reviews over six years.",
+   "source_id": "src1",
+   "page": "Page 195",
+   "quote": "There was thus no shortage of reviews."
+  },
+  {
+   "id": "c48",
+   "statement": "In six years of reviews, attention went mainly to opening the shield in orbit and containing the explosive that released it.",
+   "source_id": "src1",
+   "page": "Page 195",
+   "quote": "Throughout this six year period of progressive reviews and certifications the principal attention devoted to the meteoroid shield was that of achieving a satisfactory deployment in orbit and containment of the ordnance used to initiate the deployment."
+  },
+  {
+   "id": "c49",
+   "statement": "Whether the shield would stay on during the climb was not considered in any coordinated way.",
+   "source_id": "src1",
+   "page": "Page 195",
+   "quote": "The question of whether the shield would stay there under the dynamics of flight through the atmosphere was simply not considered in any coordinated manner"
+  },
+  {
+   "id": "c50",
+   "statement": "The weaknesses were missed partly because the shield was presumed to be tight to the tank, as the design criteria said.",
+   "source_id": "src1",
+   "page": "Page 197",
+   "quote": "a presumption that the meteoroid shield would be \"tight to the tank\" and \"structurally integral with the S-IVB tank\" as set forth in the design criteria"
+  },
+  {
+   "id": "c51",
+   "statement": "Thirty-two technicians wrestled the shield into place, a job like fastening a corset around a sleeping elephant.",
+   "source_id": "src2",
+   "page": "Page 243",
+   "quote": "In a job somewhat like fastening a corset around a sleeping elephant, 32 technicians wrestled the 545-kilogram shield into place around the workshop."
+  },
+  {
+   "id": "c52",
+   "statement": "The fit left bulges and two-centimetre gaps along the edges.",
+   "source_id": "src2",
+   "page": "Page 243",
+   "quote": "Several bulges remained, and there were two-centimeter gaps along the upper and lower edges of the shield assembly."
+  },
+  {
+   "id": "c53",
+   "statement": "62 percent of the shield's surface was touching. With the workshop pressurised it was 95 percent, and the fit was accepted.",
+   "source_id": "src2",
+   "page": "Page 245",
+   "quote": "The workshop was then pressurized and the contact areas again mapped: 95% of the two surfaces were in contact."
+  },
+  {
+   "id": "c54",
+   "statement": "Scanned as fitted, 62 percent of the surface was touching.",
+   "source_id": "src2",
+   "page": "Page 245",
+   "quote": "62% of the surface was touching the workshop"
+  },
+  {
+   "id": "c55",
+   "statement": "The rigging was accepted because the pressure difference in flight would be higher.",
+   "source_id": "src2",
+   "page": "Page 245",
+   "quote": "Since the pressure differential between the workshop and the shield would be substantially higher during flight, Huntsville accepted the rigging."
+  },
+  {
+   "id": "c56",
+   "statement": "Neither the government nor the contractor had a full-time engineer for the shield.",
+   "source_id": "src1",
+   "page": "Page 195",
+   "quote": "had a full-time subsystem engineer assigned to the meteoroid shield"
+  },
+  {
+   "id": "c57",
+   "statement": "The solar wings did have a full-time project engineer.",
+   "source_id": "src1",
+   "page": "Page 196",
+   "quote": "the solar array system was considered a major subsystem and was placed under the direction of a full-time project engineer"
+  },
+  {
+   "id": "c58",
+   "statement": "The board warned of a natural tendency of engineers to believe that a drawing is the real world.",
+   "source_id": "src1",
+   "page": "Page 196",
+   "quote": "Management must always strive to counteract the natural tendency of engineers to believe that a drawing is the real world."
+  },
+  {
+   "id": "c59",
+   "statement": "Too much emphasis on status and documents can crowd out the question, how does it work.",
+   "source_id": "src1",
+   "page": "Page 197",
+   "quote": "A major emphasis on status, on design details, or on documentation can detract from a productive examination of \"how does it work\" or \"what do you think.\""
+  },
+  {
+   "id": "c60",
+   "statement": "If another Skylab flew, one option was to leave the shield off, coat the workshop and rely on its walls.",
+   "source_id": "src1",
+   "page": "Page 198",
+   "quote": "a possible course of action is to omit the meteoroid shield, suitably coat the orbital workshop for thermal control, and accept the meteoroid protection afforded by the orbital workshop tank walls"
+  },
+  {
+   "id": "c61",
+   "statement": "The third crew stayed 84 days.",
+   "source_id": "src2",
+   "page": "Page 251",
+   "quote": "The third crew eclipsed all existing flight-duration records with an 84-day mission"
+  },
+  {
+   "id": "c62",
+   "statement": "Pieces of Skylab came down southeast of Perth in July 1979 without hurting anyone.",
+   "source_id": "src2",
+   "page": "Page 371",
+   "quote": "the area southeast of Perth, Australia, had indeed been showered with pieces"
+  },
+  {
+   "id": "c63",
+   "statement": "Nobody was hurt.",
+   "source_id": "src2",
+   "page": "Page 371",
+   "quote": "Skylab was finally down and NASA had managed it without hurting anyone."
+  },
+  {
+   "id": "c64",
+   "statement": "A 17-year-old from Esperance found pieces in his back yard, flew to California without a passport and won $10,000.",
+   "source_id": "src2",
+   "page": "Page 371",
+   "quote": "He arrived without passport and with only a shaving kit for luggage"
+  },
+  {
+   "id": "c65",
+   "statement": "The shield's deployment was tested at the launch site before flight.",
+   "source_id": "src2",
+   "page": "Page 243",
+   "quote": "before conducting the test, McDonnell Douglas had to rig the shield in its launch configuration, snug against the workshop wall"
+  },
+  {
+   "id": "c66",
+   "statement": "The shield was also designed to keep the workshop cool.",
+   "source_id": "src2",
+   "page": "Page 255",
+   "quote": "The shield had been designed to keep the workshop on the cool side of the comfort zone"
+  },
+  {
+   "id": "c67",
+   "statement": "A newspaper had offered $10,000 for the first piece brought in.",
+   "source_id": "src2",
+   "page": "Page 371",
+   "quote": "A San Francisco newspaper had offered $10 000 for the first authenticated piece of Skylab brought to its office within 48 hours of reentry"
+  },
+  {
+   "id": "c68",
+   "statement": "Skylab was America's first space station.",
+   "source_id": "src2",
+   "page": "Page 114",
+   "quote": "it was seen as America's first space station"
+  },
+  {
+   "id": "c69",
+   "statement": "Controllers had aimed for the ocean, and miscalculated the drag by 4 percent.",
+   "source_id": "src2",
+   "page": "Page 371",
+   "quote": "it had shifted the impact zone hundreds of kilometers farther east than they had wanted"
+  },
+  {
+   "id": "c70",
+   "statement": "Skylab came down on 11 July 1979.",
+   "source_id": "src2",
+   "page": "Page 370",
+   "quote": "the workshop was coming down on 11 July"
+  },
+  {
+   "id": "c71",
+   "statement": "The shield wrapped around the wing it broke, then ripped apart at the other wing.",
+   "source_id": "src1",
+   "page": "Page 192",
+   "quote": "The meteoroid shield then ripped apart from top to bottom at the longitudinal joint adjacent to SAS-1"
+  }
+ ]
+}
