@@ -164,7 +164,7 @@ class Theatre {
     this.parts = []; this.named = {};
     const add = (update) => update && this.parts.push(update);
     add(set.build(scene, s, d));
-    (d.props || []).forEach((spec, i) => {
+    (d.props || []).map((spec) => (s.tall && spec.tall ? { ...spec, ...spec.tall } : spec)).forEach((spec, i) => {
       if (!MODELS[spec.name]) throw new Error(`scene ${s.id}: no model called ${spec.name}`);
       const group = new T.Group(); scene.add(group); const update = MODELS[spec.name](group, spec, s), from = spec.at !== undefined ? s.time(spec.at) + (spec.after || 0) : -1, until = spec.until !== undefined ? s.time(spec.until) : 1e9;
       if (spec.id) this.named[spec.id] = group;
