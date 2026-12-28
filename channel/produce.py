@@ -1,9 +1,12 @@
 """Build every output for an episode: long video, Shorts, captions, thumbnails and qc.json."""
 import hashlib
+import http.client
 import json
 import re
 import shutil
 import subprocess
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -34,6 +37,20 @@ def _from_pdf(document, xref):
         return pdf.extract_image(xref)["image"]
 
 
+def _download(url, tries=4, sleep=time.sleep):
+    """The content type and bytes at a URL. Tries again if the connection drops or the server is busy."""
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; asset-fetch/1.0)"})
+    for left in reversed(range(tries)):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return response.headers.get_content_type(), response.read()
+        except (OSError, http.client.HTTPException) as error:
+            refused = isinstance(error, urllib.error.HTTPError) and error.code != 429 and error.code < 500
+            if refused or not left:
+                raise
+            sleep(5 * 2 ** (tries - 1 - left))
+
+
 def fetch_assets(episode, folder):
     """Download each listed asset once. A `pdf_image` is a picture inside the PDF at `url`."""
     folder.mkdir(parents=True, exist_ok=True)
@@ -41,12 +58,11 @@ def fetch_assets(episode, folder):
         path = folder / asset["id"]
         if path.is_file():
             continue
-        request = urllib.request.Request(asset["url"], headers={"User-Agent": "Mozilla/5.0 (compatible; asset-fetch/1.0)"})
-        with urllib.request.urlopen(request, timeout=60) as response:
-            kind, wanted = response.headers.get_content_type(), "application/pdf" if "pdf_image" in asset else asset["kind"]
-            if not kind.startswith(wanted):
-                raise RuntimeError(f"{asset['id']}: expected {wanted}, got {kind} from {asset['url']}")
-            path.write_bytes(_from_pdf(response.read(), asset["pdf_image"]) if "pdf_image" in asset else response.read())
+        kind, content = _download(asset["url"])
+        wanted = "application/pdf" if "pdf_image" in asset else asset["kind"]
+        if not kind.startswith(wanted):
+            raise RuntimeError(f"{asset['id']}: expected {wanted}, got {kind} from {asset['url']}")
+        path.write_bytes(_from_pdf(content, asset["pdf_image"]) if "pdf_image" in asset else content)
 
 
 def cut_clips(show, folder):
