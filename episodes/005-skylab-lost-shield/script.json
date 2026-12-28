@@ -18,7 +18,7 @@
   },
   {
    "id": "l3",
-   "text": "The station was called Skylab. It was part of a two and a half billion dollar program. And it had got into space, and started to cook.",
+   "text": "The station was called Skylab. It was part of a 2.5 billion dollar program. And it had got into space, and started to cook.",
    "kind": "fact",
    "claim_ids": [
     "c4",
@@ -328,7 +328,7 @@
   },
   {
    "id": "l41",
-   "text": "It was a sensible idea. Although NASA later worked out the chance of being hit was about one in a hundred. And if it was a small hole, the crew could just patch it.",
+   "text": "It was a sensible idea. Although NASA later worked out the chance of being hit was about 1 in 100. And if it was a small hole, the crew could just patch it.",
    "kind": "fact",
    "claim_ids": [
     "c40"
