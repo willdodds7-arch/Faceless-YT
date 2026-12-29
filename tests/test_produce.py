@@ -1,3 +1,4 @@
+import email.message
 import http.client
 import io
 import urllib.error
@@ -8,7 +9,8 @@ from channel import produce
 
 
 class Reply(io.BytesIO):
-    headers = type("Headers", (), {"get_content_type": lambda self: "image/jpeg"})()
+    headers = email.message.Message()
+    headers["Content-Type"] = "image/jpeg"
 
 
 class CutOff(Reply):
@@ -52,3 +54,19 @@ def test_a_missing_picture_is_not_asked_for_again(monkeypatch):
     with pytest.raises(urllib.error.HTTPError):
         produce._download("https://example.com/a.jpg", sleep=waits.append)
     assert waits == []
+
+
+@pytest.mark.parametrize("content, kind", [(b"\xff\xd8\xff\xe0 picture", "image/jpeg"), (b"<html>", "text/plain")])
+def test_a_reply_with_no_type_is_a_picture_only_if_its_bytes_are(monkeypatch, content, kind):
+    reply = Reply(content)
+    reply.headers = email.message.Message()
+    serve(monkeypatch, reply)
+    assert produce._download("https://example.com/a.jpg") == (kind, content)
+
+
+def test_a_reply_that_names_another_type_is_believed(monkeypatch):
+    reply = Reply(b"\xff\xd8\xff\xe0 picture")
+    reply.headers = email.message.Message()
+    reply.headers["Content-Type"] = "text/html"
+    serve(monkeypatch, reply)
+    assert produce._download("https://example.com/a.jpg")[0] == "text/html"
