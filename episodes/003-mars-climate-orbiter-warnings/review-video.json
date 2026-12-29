@@ -1,32 +1,32 @@
 {
  "stage": "video",
  "attempt": 1,
- "reviewed_at": "2026-12-22T21:20:48+00:00",
- "content_hash": "f54952ca9d143397cc1c147b663722d0f22de5f9c99db05443e9255b07d04a9a",
+ "reviewed_at": "2026-12-29T13:55:48+00:00",
+ "content_hash": "99415c8cb2e01b0e1a3345cb3812800f86d5bfec180a3b597f11bf69081d2d5f",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "The captions match the reviewed script word for word (2,018 words). The heights, dates, quote cards and figures on screen match their claims, and the drawings show the sunlight push, the blind spot and the early loss of signal as the report does. The fourth Short states nothing about the real case."
+   "reason": "The captions of the long video and all four Shorts equal the reviewed script word for word. On screen, the heights, 9 months, 10 to 14 times, 49 seconds and 57 km match their claims, and the quote cards match the quotes in claims.json. The chart runs 226, 150-170, 110 with 80 km marked 'too low for this one'. The drawings show the push on the one-sided panel, the blind spot across the line of sight and the early loss of signal as the report describes them. The example emails are labelled as made up. The fourth Short states nothing about the real case."
   },
   "rights": {
    "pass": true,
-   "reason": "Every photo carries its NASA credit on screen. The workers in the launch photos are covered or turned away, as at the script review. The new thumbnail uses a2, already cleared here. The technicians in it are hooded, masked or turned away. NASA, Lockheed Martin and JPL logos are visible because they are on the real spacecraft, and the description says NASA does not endorse the channel."
+   "reason": "Photo and footage credits are on screen in the long video and the Shorts, and match assets.json. People in the clean-room photos are masked, hooded or turned away. NASA, JPL and Lockheed Martin logos appear only on the real spacecraft, and the description says NASA does not endorse the channel."
   },
   "advertiser_safety": {
    "pass": true,
-   "reason": "Nobody was hurt, nothing is graphic, and the overstretched team is treated fairly at 464 to 471 seconds."
+   "reason": "Nobody was hurt, nothing is graphic, and the overstretched team is treated fairly at 462 to 472 seconds."
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The thumbnail says NOT JUST THE UNITS. The video grants at 36 seconds that the units were the root cause, then gives NASA's own view that the failure to detect the error was the problem. Each Short delivers its title. Renewed for the new thumbnail; only metadata.json changed. It shows the real Mars Climate Orbiter before launch (a2), circled as a whole, with the words NOT JUST THE UNITS. An earlier version circled only the dish, which would have blamed a part the report does not. The videos, captions and qc.json are unchanged. Renewed for the new fourth Short, \"Five hours at the wrong wedding\": it is what the title says and makes sense without the episode. It opens on the wedding and the drive, so nothing from the episode is needed, and ends on the Christmas card."
+   "reason": "The thumbnail shows the real orbiter, circled as a whole, with NOT JUST THE UNITS. The video grants at 36 seconds that the units were the root cause, then gives NASA's view that the failure to detect the error was the problem. Each Short delivers its title."
   },
   "disclosure": {
    "pass": true,
-   "reason": "There are no realistic AI-made scenes. The closing card says Tommy is made up and the orbiter is not, and the description says the voice is computer generated and modelled on a real person with permission. The fourth Short is only Tommy's made-up story, about invented people. Its upload description says that he, his mates and his stories are made up, and that the voice is computer generated."
+   "reason": "There are no realistic AI-made scenes. The description says that the voice is computer generated and modelled on a real person with permission, and that Tommy and his stories are made up."
   },
   "sound_and_picture": {
    "pass": true,
-   "reason": "I looked at a frame every two seconds of the long video and the Shorts, and the pictures match the words. All hashes match qc.json and my own measurements agree: 602.85 seconds, -14.5 LUFS, Shorts -14.3 to -14.5, no clipping, and no overlapping captions. One recogniser heard \"did notice\" at 47 seconds as \"didn't notice\", which would reverse the meaning, but two larger ones heard \"did\" in all six cuts I tried. \"23rd\" is heard correctly both times. The picture area stays empty for about six seconds at 409 seconds and in Short 2, which is dull but not wrong. I checked the sound by measurement and recognition, not by ear. Fourth Short: 49.8 seconds, -14.4 LUFS, no clipping, no overlapping captions, captions equal to the script, a second speech recogniser heard the story correctly apart from names and small slips, and I viewed it every two seconds. The other videos are the files already passed."
+   "reason": "The five videos in final.tar have the fingerprints in qc.json. I measured them again: 602.02, 38.93, 41.55, 38.45 and 49.77 seconds, -14.4 to -14.6 LUFS, peaks at or below -4.1 dBFS, nothing black or frozen, no overlapping captions. I ran the project's recogniser again and got the same matches: 0.9904, 1.0, 0.9922, 1.0 and 0.9824. The misses are spellings, names and small slips such as 'letter' for 'ladder', and none changes a fact. I looked at a frame every two seconds of all five, and the pictures match the words. Text is readable and not covered. Sound was checked by measurement and recogniser, not by ear."
   }
  }
 }
