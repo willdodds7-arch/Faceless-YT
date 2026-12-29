@@ -43,7 +43,11 @@ def _download(url, tries=4, sleep=time.sleep):
     for left in reversed(range(tries)):
         try:
             with urllib.request.urlopen(request, timeout=60) as response:
-                return response.headers.get_content_type(), response.read()
+                content = response.read()
+                # The Library of Congress sometimes sends a picture without saying what it is. Then go by its first bytes.
+                if response.headers["Content-Type"] is None and content.startswith(b"\xff\xd8\xff"):
+                    return "image/jpeg", content
+                return response.headers.get_content_type(), content
         except (OSError, http.client.HTTPException) as error:
             refused = isinstance(error, urllib.error.HTTPError) and error.code != 429 and error.code < 500
             if refused or not left:
