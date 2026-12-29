@@ -71,4 +71,5 @@ This is a standing rule for every episode: a real photograph or piece of footage
 - Label anything that is not the thing itself: "the sister satellite, 2005", "not the actual storage area".
 - Crop out any face that could be recognised. Enlarge the people in full-size frames to check, at the start and the end of the move, because small stills hide them. Never make a joke of the people in an old photograph. Joke about the objects.
 - Watch a clip through at the seconds you use, not just its first frame. A film about one spacecraft may cut to another.
+- Do not leave the stage bare for less than half a second between two pictures, or between a picture and a cut. It looks like a flash. End the picture on the cut, or start the next one on it.
 - Check every picture on a still, in the Shorts as well. A tall frame cuts away most of a wide picture, so give it its own `focus`, `crop` or `kind` under `tall`.
