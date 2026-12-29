@@ -1,11 +1,11 @@
 {
   "long": {
-    "sha256": "a64db34e3aa179fcea27ab0eaf3754ace5bbd37e4bfd19f9e52832d0be6ebe37",
-    "duration_seconds": 626.15,
+    "sha256": "de3e3169ab125aaac9ffa8873fbc798409925956202a069516895d39509bf5fa",
+    "duration_seconds": 625.27,
     "loudness_lufs": -14.5,
     "longest_silence_seconds": 1.24,
     "black_or_frozen_seconds": 0,
-    "transcript_match": 0.9862
+    "transcript_match": 0.9885
   },
   "shorts": [
     {
@@ -17,12 +17,12 @@
       "transcript_match": 0.9925
     },
     {
-      "sha256": "816262b925281875280e90e36e044d55cc8129cc31f86781b87319c870558c22",
-      "duration_seconds": 39.57,
-      "loudness_lufs": -14.5,
+      "sha256": "0f36a2835374c0d5be2cff5d33f080a8ed73ec48dd3ca46d484e4d6b6b65a706",
+      "duration_seconds": 38.7,
+      "loudness_lufs": -14.8,
       "longest_silence_seconds": 0.35,
       "black_or_frozen_seconds": 0,
-      "transcript_match": 0.9612
+      "transcript_match": 0.9921
     },
     {
       "sha256": "5df51cc2a1082bf064cf5892f71793db4c0771f301ebba2fb719df339055715d",
