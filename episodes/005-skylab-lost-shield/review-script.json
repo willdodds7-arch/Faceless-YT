@@ -1,0 +1,36 @@
+{
+ "stage": "script",
+ "attempt": 2,
+ "reviewed_at": "2026-12-29T15:17:55+00:00",
+ "content_hash": "8c152e2562595b0ab56f27e8d36a2aed4e0c66c95fc2cca01fb20db354585b8b",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "Second review. Both failed statements are corrected: the lines, labels, description and claims now say about ten days, which src2 and src4 support, and l35 says 'What was pinning it was a strip of metal' while l38 adds that the hinge had frozen (c73, c74). The labels in sc23, sc26 and sc38 now say what the pictures are. l37's two minutes match the astronaut's account in src4. I found every quote again: src2 to src4 by script, and src1 on the page images, because its text layer is garbled. I found no line that goes beyond its claims."
+  },
+  "original_value": {
+   "pass": true,
+   "reason": "The report says the shield was not considered in a coordinated way. The episode's own points are that 'tight' began as an instruction and turned into a description (l63), and that the umbrella was approved by people who had watched it work while the shield was approved on a word (l67). Both are told as Tommy's opinion, and the contrast still holds with about ten days."
+  },
+  "not_a_template": {
+   "pass": true,
+   "reason": "Compared with 001 to 004. It opens in a hardware shop, tells the rescue before the cause, and has its own middle story (the shed and the tarp). It is the fifth space story in a row and closes on Glenn again, so change at least one of them in the next episode."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "I opened the records of the two pictures added since the first review. a105 (Library of Congress, LC-USF34-054471-E) says no known restrictions. a106 comes from a NASA history whose caption gives NASA photo numbers for the pictures shown; the contractor's photo that the caption also names is on the facing page and is not used. I checked NASA's records for the NASA pictures again and none names a third-party owner. For the other Library of Congress photos, which have not changed, I rely on the first review, which opened each record. The voice rests on the project owner's word, as before."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "Nobody was hurt. The engineers and astronauts are unnamed, and the fault is put on how the work was divided, not on a person."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The first lines give the shears, the fishing rods and the shield that nearly finished the station, and the umbrella arrives as the title and thumbnail promise. The description now says about ten days."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "Scenes are drawings, real photographs and real footage, with stand-ins labelled 'not the actual' and Tommy's opinion marked. There are no realistic AI-made scenes. The description and notice say that the voice is computer generated and that Tommy and his stories are made up."
+  }
+ }
+}
