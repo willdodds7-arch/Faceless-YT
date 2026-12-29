@@ -16,20 +16,20 @@
  "contains_realistic_ai_scenes": false,
  "narration_notice": "The host is a computer generated voice, not a real person speaking live.",
  "thumbnail_photo": {
-  "asset": "a2",
+  "asset": "a7",
   "crop": [
-   0.32,
-   0.3,
-   0.74,
-   0.528
+   0.318,
+   0.507,
+   0.638,
+   0.733
   ],
   "marks": [
    {
-    "kind": "arrow",
-    "x1": 0.88,
-    "y1": 0.2,
-    "x2": 0.53,
-    "y2": 0.42
+    "kind": "circle",
+    "x": 0.505,
+    "y": 0.5,
+    "rx": 0.115,
+    "ry": 0.17
    }
   ]
  }
