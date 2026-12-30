@@ -1,15 +1,15 @@
 {
   "long": {
-    "sha256": "de3e3169ab125aaac9ffa8873fbc798409925956202a069516895d39509bf5fa",
+    "sha256": "fc07ba1557f547ff30e84df13538d9eca44473ac2a467abf9e5cd5f87dba7335",
     "duration_seconds": 625.27,
     "loudness_lufs": -14.5,
     "longest_silence_seconds": 1.24,
     "black_or_frozen_seconds": 0,
-    "transcript_match": 0.9885
+    "transcript_match": 0.989
   },
   "shorts": [
     {
-      "sha256": "b86415fbaa480e570839105ec1d5040ef139463f050a028a70a79e8624e798c8",
+      "sha256": "4e5bc9cb6608ccb0727890b455dc3891cfe8d17661fd8f3eaf8cef1e99428cf6",
       "duration_seconds": 38.67,
       "loudness_lufs": -14.4,
       "longest_silence_seconds": 0.35,
@@ -17,7 +17,7 @@
       "transcript_match": 0.9925
     },
     {
-      "sha256": "0f36a2835374c0d5be2cff5d33f080a8ed73ec48dd3ca46d484e4d6b6b65a706",
+      "sha256": "8e669551d9c242daed299fe63d8fffc3ed2c5cad74e1d5f8014186d94fb61b71",
       "duration_seconds": 38.7,
       "loudness_lufs": -14.8,
       "longest_silence_seconds": 0.35,
@@ -33,7 +33,7 @@
       "transcript_match": 1.0
     },
     {
-      "sha256": "967974248ad8258acf0a2975c738620a05e9798ff43d2a6527954d3f8f9ce618",
+      "sha256": "881dc8df1e5c41c0f6c41d7482ab1fb6b121c2a337c7ed8010650113aa77095d",
       "duration_seconds": 43.66,
       "loudness_lufs": -14.4,
       "longest_silence_seconds": 0.35,
