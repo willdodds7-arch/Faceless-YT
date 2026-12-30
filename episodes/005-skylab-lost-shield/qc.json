@@ -1,11 +1,11 @@
 {
   "long": {
-    "sha256": "fc07ba1557f547ff30e84df13538d9eca44473ac2a467abf9e5cd5f87dba7335",
+    "sha256": "1d9b2f61c8d511464ad2e76429a2358dc75c3ab5edbe95da4297e7cdabaef6e6",
     "duration_seconds": 625.27,
     "loudness_lufs": -14.5,
     "longest_silence_seconds": 1.24,
     "black_or_frozen_seconds": 0,
-    "transcript_match": 0.989
+    "transcript_match": 0.9871
   },
   "shorts": [
     {
@@ -17,7 +17,7 @@
       "transcript_match": 0.9925
     },
     {
-      "sha256": "8e669551d9c242daed299fe63d8fffc3ed2c5cad74e1d5f8014186d94fb61b71",
+      "sha256": "b73348e6b50bbbfc284a0c24fc4a730dffb9e4dc0b0430bb595664dc22a7146e",
       "duration_seconds": 38.7,
       "loudness_lufs": -14.8,
       "longest_silence_seconds": 0.35,
