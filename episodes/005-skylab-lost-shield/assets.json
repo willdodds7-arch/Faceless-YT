@@ -674,6 +674,53 @@
    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
    "credit": "NASA",
    "third_party_rights_checked": true
+  },
+  {
+   "id": "a109",
+   "kind": "image",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d41000/8d41700/8d41733v.jpg",
+   "licence": "public-domain",
+   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a110",
+   "kind": "image",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b07000/8b07800/8b07880v.jpg",
+   "licence": "public-domain",
+   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a111",
+   "kind": "image",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a05000/8a05400/8a05488v.jpg",
+   "licence": "public-domain",
+   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a112",
+   "pdf_image": 105,
+   "kind": "image",
+   "url": "https://ntrs.nasa.gov/api/citations/19930015503/downloads/19930015503.pdf",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA (Skylab accident report)",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a113",
+   "pdf_image": 119,
+   "kind": "image",
+   "url": "https://ntrs.nasa.gov/api/citations/19930015503/downloads/19930015503.pdf",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA (Skylab accident report)",
+   "third_party_rights_checked": true
   }
  ]
 }
