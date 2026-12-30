@@ -656,6 +656,24 @@
    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
    "credit": "NASA",
    "third_party_rights_checked": true
+  },
+  {
+   "id": "a107",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/GRC-1959-C-52091/GRC-1959-C-52091~orig.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a108",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/iss015e10854/iss015e10854~orig.jpg",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "credit": "NASA",
+   "third_party_rights_checked": true
   }
  ]
 }
