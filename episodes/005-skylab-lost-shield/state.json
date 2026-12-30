@@ -1,6 +1,6 @@
 {
   "episode": "005-skylab-lost-shield",
-  "status": "script_passed",
+  "status": "rendered",
   "history": [
     {
       "status": "drafted",
@@ -9,6 +9,10 @@
     {
       "status": "script_passed",
       "at": "2026-12-29T15:17:55+00:00"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-30T13:47:29+00:00"
     }
   ]
 }

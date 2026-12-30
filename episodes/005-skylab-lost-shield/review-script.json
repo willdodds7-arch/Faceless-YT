@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 2,
- "reviewed_at": "2026-12-29T15:17:55+00:00",
- "content_hash": "8c152e2562595b0ab56f27e8d36a2aed4e0c66c95fc2cca01fb20db354585b8b",
+ "reviewed_at": "2026-12-30T13:47:28+00:00",
+ "content_hash": "264b02f9f1ce7cd9a0484ae4c05d1d2ef3c3fe298748c5e52a8f15d7ce58a072",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "Second review. Both failed statements are corrected: the lines, labels, description and claims now say about ten days, which src2 and src4 support, and l35 says 'What was pinning it was a strip of metal' while l38 adds that the hinge had frozen (c73, c74). The labels in sc23, sc26 and sc38 now say what the pictures are. l37's two minutes match the astronaut's account in src4. I found every quote again: src2 to src4 by script, and src1 on the page images, because its text layer is garbled. I found no line that goes beyond its claims."
+   "reason": "Renewed because l61 to l63, the pictures and the storyboard changed. I opened all four sources again. Every quote from src2, src3 and src4 was found in them by script. The text layer of src1 is garbled, so I read its quotes on the page images. l61 'wrestled it into place' is the history's own wording, and l62 '95 percent' matches c53. l62 no longer says how wide the gaps were. No line goes beyond its claims."
   },
   "original_value": {
    "pass": true,
@@ -14,11 +14,11 @@
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001 to 004. It opens in a hardware shop, tells the rescue before the cause, and has its own middle story (the shed and the tarp). It is the fifth space story in a row and closes on Glenn again, so change at least one of them in the next episode."
+   "reason": "The opening, the order of sections and the story are as they were at the last review, which compared them with 001 to 004. The next episode should still change the space setting or the ending with Glenn."
   },
   "rights": {
    "pass": true,
-   "reason": "I opened the records of the two pictures added since the first review. a105 (Library of Congress, LC-USF34-054471-E) says no known restrictions. a106 comes from a NASA history whose caption gives NASA photo numbers for the pictures shown; the contractor's photo that the caption also names is on the facing page and is not used. I checked NASA's records for the NASA pictures again and none names a third-party owner. For the other Library of Congress photos, which have not changed, I rely on the first review, which opened each record. The voice rests on the project owner's word, as before."
+   "reason": "I opened the records of the pictures added since the last review. a107 (GRC-1959-C-52091) and a108 (ISS015-E-10854) are NASA records that name no outside owner. a109 (LC-USW3-040421-D) and a111 (LC-USF33-T01-001701-M2) say no known restrictions. The older record of a110 (LC-USE6-D-008260) leaves its rights field empty, but its loc.gov page says the collection is in the public domain. a112 and a113 are pages of the accident report in src1. For unchanged pictures I rely on the earlier reviews. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
@@ -26,7 +26,7 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The first lines give the shears, the fishing rods and the shield that nearly finished the station, and the umbrella arrives as the title and thumbnail promise. The description now says about ten days."
+   "reason": "The first lines give the shears, the fishing rods and the shield that nearly finished the station. The new thumbnail photo, a7, is NASA's own picture of Skylab with the sunshade in place, and the ring is on the sunshade."
   },
   "disclosure": {
    "pass": true,

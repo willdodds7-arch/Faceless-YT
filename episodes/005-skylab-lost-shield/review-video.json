@@ -1,0 +1,35 @@
+{
+ "stage": "video",
+ "attempt": 1,
+ "reviewed_at": "2026-12-30T13:47:29+00:00",
+ "content_hash": "21938c708a688f8c6ffe3ef8d112e8d116b5e2ec8ccd96649883eaa3cc15d709",
+ "gates": {
+  "facts": {
+   "pass": false,
+   "reason": "sc58, 7:07 to 7:14, draws the wrong part. The line is about whether the shield would open in space, but the shield never moves. Both solar wings swing out instead, under OPENS IN SPACE?, and stay out under TESTED. The board's point (c48) and the test at the launch site (c65) are about the shield. l65 then says that the wings and the shield were looked after differently, so this mixes up the two parts the argument depends on. To fix it, show the shield lifting 13 cm off the wall, as sc40 does, with the wings folded, and keep the wings folded under STAYS ON, ON THE WAY UP?. Fix in the same render: sc62 puts 2 CM on a bulge around the side, but the history (page 243) gives two centimetres for the gaps along the shield's upper and lower edges. The line no longer says a width, so remove the label. It flashes for under half a second in Short 2.",
+   "failing_quotes": [
+    "But mostly, they looked at whether it would open properly once it got to space. They tested that."
+   ]
+  },
+  "rights": {
+   "pass": true,
+   "reason": "Photos and clips carry a credit on screen in the frames I looked at, in the long video and the Shorts. The new pictures show no recognisable face."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "Nobody was hurt, nothing is graphic and nobody is blamed by name."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The thumbnail shows the real sunshade on the real station, and the video reaches the failed shield within half a minute. Each Short delivers its title."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "There are no realistic AI-made scenes. Stand-in photos are labelled, and the description says that the voice is computer generated and that Tommy's stories are made up."
+  },
+  "sound_and_picture": {
+   "pass": true,
+   "reason": "The files in final.tar match the fingerprints in qc.json. My own measurements agree: -14.5 LUFS long, and -14.4, -14.8, -14.7 and -14.4 for the Shorts, with nothing black or frozen. I looked at every video at one frame a second. The tarp now shows in every shot that needs it. I did not run the speech recogniser again or listen by ear, so the speech match is the figure in qc.json. The next review should repeat it on the new files."
+  }
+ }
+}
