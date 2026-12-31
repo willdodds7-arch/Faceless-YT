@@ -26,6 +26,8 @@ Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The 
 
 From episode 3, in `sets-2.js`: `deep` (open space, stars all round), `mars` (low over the planet), `nav` (the navigators' room), `tent` (a wedding) and `carseat` (three across the front of a car, seen through the windscreen, with `sea` left or right). To cut to a sheet or a screen on its own, put it where the set does not reach, such as `y` 22 in `deep` and `mars`, or `y` 5.2 in `nav`, and point a shot at it.
 
+From episode 6, in `sets-3.js`: `sky` (in the air off an island; `island` is its x, or false; `rough` puts white caps on the sea), `runway` (`speed`) and `hall` (a stage with a curtain; `sign` is left out of Shorts, where the title sits). `nav` also takes `chart: "island"`, which swaps the wall map of planets for an island. New `card` drawings: `windmap` and `camview`. `models-6.js` holds the plane `helios` (`bend` 0.25 is calm, 0.75 is the nine metre line; `flaps`, `twist`, `peel`), `sandwich`, `breeze`, `dial`, `chopper` and a few props; each says what it takes in a comment. A cue such as `l34:time` means the first "time" in the line, so check that a later one is not meant.
+
 From episode 5, in `sets-3.js`: `workshop` (a big hall with yellow lines on the floor, `beam: false` leaves out the crane).
 
 From episode 4, in `sets-3.js`: `lab` (a dim test room, `lamp: false` for no pool of light), `kitchen` (Tommy's, at night unless `day: true`, or `night_until` a cue) and `bath` (a hotel bathroom). A sheet can be shown alone at `y` 6.4 in `lab`.
