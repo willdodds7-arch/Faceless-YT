@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 2,
- "reviewed_at": "2026-12-30T13:47:28+00:00",
- "content_hash": "264b02f9f1ce7cd9a0484ae4c05d1d2ef3c3fe298748c5e52a8f15d7ce58a072",
+ "reviewed_at": "2026-12-31T13:50:11+00:00",
+ "content_hash": "6838736bf7badede12f23c0a39025241941c6f2ea1a98f5e40fd3c48fa0268b0",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "Renewed because l61 to l63, the pictures and the storyboard changed. I opened all four sources again. Every quote from src2, src3 and src4 was found in them by script. The text layer of src1 is garbled, so I read its quotes on the page images. l61 'wrestled it into place' is the history's own wording, and l62 '95 percent' matches c53. l62 no longer says how wide the gaps were. No line goes beyond its claims."
+   "reason": "Renewed because sc58 and sc62 changed; the words and claims did not. I matched every quote from src3 and src4 against NASA's PDFs, and every quote from src2 against NASA's own web edition of the history. All were found. c40 needed reading by eye, because the web edition misreads '1 in 100' as 'I in 100'. ntrs.nasa.gov refused my connection, so I could not open the PDF of src1. I questioned a stored copy of that same PDF through a fetch service instead, on the main facts (panels, times, wings, openings, reviews, engineers, the drawing and the options), and they agree. The other src1 quotes match the text the maker saved, except c5 and c6, whose key words the stored copy confirmed. No line goes beyond its claims."
   },
   "original_value": {
    "pass": true,
@@ -18,7 +18,7 @@
   },
   "rights": {
    "pass": true,
-   "reason": "I opened the records of the pictures added since the last review. a107 (GRC-1959-C-52091) and a108 (ISS015-E-10854) are NASA records that name no outside owner. a109 (LC-USW3-040421-D) and a111 (LC-USF33-T01-001701-M2) say no known restrictions. The older record of a110 (LC-USE6-D-008260) leaves its rights field empty, but its loc.gov page says the collection is in the public domain. a112 and a113 are pages of the accident report in src1. For unchanged pictures I rely on the earlier reviews. The voice rests on the project owner's word, as before."
+   "reason": "I opened the NASA library record of every NASA photo and clip in assets.json. None names a copyright holder or says 'courtesy'. The report and history pages are NASA works, and the history's record says 'Work of the US Gov. Public Use Permitted'. The Library of Congress pictures have not changed since the last review, so I rely on its check of their pages. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
