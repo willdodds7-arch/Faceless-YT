@@ -348,7 +348,7 @@
   },
   {
    "id": "l45",
-   "text": "And nobody noticed. One crew was handing the controls over to another crew, right at that moment. Neither of them knew it had happened.",
+   "text": "And neither crew knew the wing had bent. One crew was handing the controls over to the other crew, right at that moment.",
    "kind": "fact",
    "claim_ids": [
     "c43"
@@ -356,12 +356,33 @@
   },
   {
    "id": "l46",
-   "text": "So it had gone right up to the one line they were worried about. Twice. And then it had tidied up after itself, and said nothing.",
+   "text": "So it had gone right up to the one line they were worried about. Twice.",
    "kind": "analysis",
    "claim_ids": [
     "c31",
-    "c41",
-    "c43"
+    "c41"
+   ]
+  },
+  {
+   "id": "l72",
+   "text": "But there was a clue. One of the engineers was watching the strain on the wing. And in the same minute as that first big bend, it went well past the highest they'd ever seen. The report says the pilot wasn't told, until he asked. And that was about ten minutes later. It's the chat we started with.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c69",
+    "c72",
+    "c40",
+    "c42",
+    "c70",
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "l73",
+   "text": "And I don't blame the engineer. The board said people's jobs hadn't been clearly defined, for spotting this sort of trouble. And when nobody's settled whose job it is, everybody thinks somebody else has said it.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c71"
    ]
   },
   {
@@ -438,7 +459,7 @@
   },
   {
    "id": "l55",
-   "text": "But somebody could see it. There was an engineer, who knew that plane very well, up in a helicopter taking photos. With a good view. And no radio link to the people who were flying it.",
+   "text": "But somebody could see it. There was an engineer, who knew that plane very well, up in a helicopter taking photos. And there was no radio link to the people who were flying it.",
    "kind": "fact",
    "claim_ids": [
     "c55"
@@ -520,7 +541,7 @@
   },
   {
    "id": "l64",
-   "text": "But have a look at what that last one did. This bit is me, not the report. It made the problem invisible. On a calm day, the wing sat there, nice and flat, and it looked fixed. But it was really two problems, leaning on each other.",
+   "text": "But have a look at what that last one did. Now, this is my opinion, not the board's. It made the problem invisible. On a calm day, the wing sat there, nice and flat, and it looked fixed. But it was really two problems, leaning on each other.",
    "kind": "analysis",
    "claim_ids": [
     "c22",
@@ -544,12 +565,16 @@
   },
   {
    "id": "l67",
-   "text": "And if there's a line you must never cross, put a dial on it. Because Helios got to that line twice, before anyone was looking. And the only one who knew was the plane.",
+   "text": "And if there's a line you must never cross, put a dial on it. And then settle whose job it is, to say the number out loud. Because Helios got to that line twice. And a very good clue took about ten minutes to reach the pilot.",
    "kind": "analysis",
    "claim_ids": [
     "c31",
-    "c43",
-    "c44"
+    "c44",
+    "c41",
+    "c69",
+    "c70",
+    "c71",
+    "c1"
    ]
   },
   {

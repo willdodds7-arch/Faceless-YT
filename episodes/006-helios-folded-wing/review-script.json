@@ -1,0 +1,42 @@
+{
+ "stage": "script",
+ "attempt": 1,
+ "reviewed_at": "2026-12-31T13:56:33+00:00",
+ "content_hash": "894ce6a92ec592a09d29c0d5e70a2c75d7377a19c48b447f90103ccf5211955d",
+ "gates": {
+  "facts": {
+   "pass": false,
+   "reason": "I opened the report and found every quote on the page the claim gives. Most lines hold up. l46 and l67 do not, and l45 goes too far. They say that the plane 'said nothing' and that 'the only one who knew was the plane'. Page 83 lists the wing strains that the dynamics engineer observed: 80% at 10:07:29, already the highest ever, 85% at 10:20:22, and 103% at 10:22:59, during the first big bend. Page 82 says the engineer did not report them to the pilot until asked, and page 84 says there was 'no evidence of discussion by the flight crew'. So the plane did say something, and one person had the reading. That is also the engineer whose words open the episode (l2). What neither crew knew about was the bend and the rocking (c43). To fix it: add a claim for the 103% reading and for its not being passed on, say in l45 that neither crew knew the wing had bent, and rewrite the ends of l46 and l67. Change NOBODY SAW IT in sc45 and the '...' in sc46 to match. l45 is also in Short 3. Smaller fix, l55: 'With a good view' is in no claim, so cut it or cite a page. The three lines the maker asked about are sound: l47 follows from c44, c45 and page 86, which makes 30 feet the edge of what the control system could handle; 'about nine metres' matches the report on both sides in l46; and l1 and l2 give the right words to the right person (page 83).",
+   "failing_quotes": [
+    "And nobody noticed.",
+    "And then it had tidied up after itself, and said nothing.",
+    "And the only one who knew was the plane.",
+    "With a good view."
+   ]
+  },
+  "original_value": {
+   "pass": true,
+   "reason": "The report says the tanks were put outboard to stop the middle making the tips bend up. The episode's own point is that this hid the problem on a calm day, so that it 'was really two problems, leaning on each other' (l64), and it is marked as Tommy's view. The sandwich shows the same mechanism."
+  },
+  "not_a_template": {
+   "pass": true,
+   "reason": "Compared with 001 to 005. It is the first that is not about a spacecraft, it opens on a real exchange between two people, and it ends without Glenn. The middle story and the lesson near the end sit where they usually do, and l64 ('This bit is me, not the report') repeats a line from 005. The next episode should move the story."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "I opened the record of every picture that came from a library. The 30 NASA photos name NASA photographers and no outside owner. The 28 Library of Congress pictures all say 'No known restrictions'. a59 adds that images copied from other sources may be restricted, but its record gives no sign that it is a copy. The other eight are figures from NASA's report. The crop of a34 leaves out the named pilot's face."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "Nobody was hurt. The pilot and engineers are unnamed, and l57 says at once that the wrong procedure did not cause the crash. When l45, l46 and l67 are rewritten, keep the engineer unnamed and put the fault on how the warning was passed on."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The first minute gives the fold, the empty plane and the fact that nothing had broken first. The thumbnail is the report's photo of the real flight. Its arrow points at a propeller, and would do more pointing at the fold."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "There are no realistic AI-made scenes. Stand-in photos are labelled, and the description says that the voice is computer generated, that Tommy's stories are made up, and that the wing is drawn bending more than it did."
+  }
+ }
+}

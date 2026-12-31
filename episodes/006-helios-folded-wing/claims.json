@@ -468,6 +468,34 @@
    "source_id": "src1",
    "page": "Page 70",
    "quote": "As the dihedral increases, the center of aerodynamic force moves further above the center of gravity"
+  },
+  {
+   "id": "c69",
+   "statement": "At 10:22:59, in the same minute as the first big bend, the strain read 103%, when 80% had equalled the highest ever seen. The dynamics engineer was watching the readings.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "10:22:59am: 103%"
+  },
+  {
+   "id": "c70",
+   "statement": "The dynamics engineer did not tell the pilot about the high strain readings until asked.",
+   "source_id": "src1",
+   "page": "Page 82",
+   "quote": "also did not report the strain gauge exceedances to the SP until asked about them"
+  },
+  {
+   "id": "c71",
+   "statement": "The board said unclear roles in the crew, over who should recognise that the plane was going unstable, made the problem worse.",
+   "source_id": "src1",
+   "page": "Page 84",
+   "quote": "ill-defined crew roles and responsibilities concerning instability recognition compounded the problem"
+  },
+  {
+   "id": "c72",
+   "statement": "The dynamics engineer was the one who observed the strain readings during the climb.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "During climbout the following wing strain measurements were observed by the DE"
   }
  ]
 }
