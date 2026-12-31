@@ -1,0 +1,14 @@
+{
+ "title": "Helios: the solar plane that folded itself up",
+ "question": "How did a plane with nothing broken bend itself into a U and shake itself apart?",
+ "summary": "In June 2003 NASA's solar-powered Helios wing broke up over the Pacific near Kauai, 30 minutes into a flight with nobody aboard. A light wing that carried its weight evenly had been given three heavy lumps so that one plane could do the job of two. In calm air it flew flawlessly. In rough air the tips bent up and stayed there, and the plane swung like a pendulum until it broke.",
+ "event_date": "2003-06-26",
+ "sources": [
+  {
+   "id": "src1",
+   "title": "Investigation of the Helios Prototype Aircraft Mishap, Volume I: Mishap Report",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/pdf/64317main_helios.pdf"
+  }
+ ]
+}

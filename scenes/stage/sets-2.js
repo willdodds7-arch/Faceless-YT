@@ -34,8 +34,9 @@ Object.assign(SETS, {
         for (const x of [330, 1960]) { panel(c, x, 180, 420, 270, "#F4EFE2", 8); c.fillStyle = d.night ? "#1D2750" : "#9CCBE0"; c.fillRect(x + 18, 198, 384, 234); for (let y = 206; y < 430; y += 22) { c.fillStyle = "rgba(250,246,232,0.8)"; c.fillRect(x + 18, y, 384, 9); } }
         for (let x = 0; x < 2600; x += 520) stroke2(c, [[x, 0], [x, 610]], "rgba(120,100,70,0.25)", 4);
       }));
-      const chart = wall(scene, 4.6, 2.1, d.board_x ?? 0, 2.55, -3.13, paint2d(`chart-nav-${d.board || ""}`, 1100, 502, (c) => { // The long curve from one planet to another.
+      const chart = wall(scene, 4.6, 2.1, d.board_x ?? 0, 2.55, -3.13, paint2d(`chart-nav-${d.board || ""}${d.chart || ""}`, 1100, 502, (c) => { // The long curve from one planet to another.
         panel(c, 5, 5, 1090, 492, "#23365C", 9, 8); c.strokeStyle = "rgba(255,255,255,0.1)"; c.lineWidth = 2; for (let x = 50; x < 1090; x += 50) { c.beginPath(); c.moveTo(x, 12); c.lineTo(x, 490); c.stroke(); } for (let y = 50; y < 490; y += 50) { c.beginPath(); c.moveTo(12, y); c.lineTo(1088, y); c.stroke(); }
+        if (d.chart === "island") { shapePath(c, [[640, 190], [720, 120], [850, 110], [960, 170], [990, 280], [920, 380], [780, 400], [670, 340]]); inked(c, "#7FA864", 7); c.setLineDash([16, 14]); curve(c, [[655, 250], [480, 235], [300, 180], [150, 215]], "#FFFDF4", 7); c.setLineDash([]); blob(c, 150, 215, 16, 16, "#E8672C", 5); c.fillStyle = "#FFFDF4"; c.font = "34px Bungee"; c.fillText(d.board || "TODAY", 36, 466); return; }
         blob(c, 510, 262, 34, 34, "#F6C042", 5); c.setLineDash([12, 12]); c.lineWidth = 4; for (const [r, k] of [[120, "#8FC1E0"], [205, "#E58A5E"]]) { c.beginPath(); c.ellipse(510, 262, r * 1.75, r, 0, 0, 7); c.strokeStyle = k; c.stroke(); } c.setLineDash([]);
         curve(c, [[300, 262], [330, 110], [560, 40], [800, 120], [868, 262]], "#FFFDF4", 7); blob(c, 300, 262, 20, 20, "#4C9AD0", 5); blob(c, 868, 262, 17, 17, "#CB6A3C", 5); c.fillStyle = "#FFFDF4"; c.font = "34px Bungee"; c.fillText(d.board || "TO MARS", 36, 466);
       })); chart.receiveShadow = true;

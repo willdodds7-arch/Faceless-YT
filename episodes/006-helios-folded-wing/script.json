@@ -1,0 +1,625 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "text": "It's 10:33 in the morning, in Hawaii. A pilot on the ground is flying a very big, very strange aeroplane, out over the sea. And he says to one of the engineers, the strains on the wing have been pretty negligible up to now.",
+   "kind": "fact",
+   "claim_ids": [
+    "c1",
+    "c66",
+    "c8"
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "And the engineer says, negative. Seeing the biggest ever seen.",
+   "kind": "fact",
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Three minutes later, the plane was coming apart.",
+   "kind": "fact",
+   "claim_ids": [
+    "c3"
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "There was nobody on it, and nobody was hurt. But this is the strange part. Nothing had broken first. The wing hadn't cracked. The motors hadn't stopped. The computer did exactly what it was built to do.",
+   "kind": "fact",
+   "claim_ids": [
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "So how does a healthy aeroplane fold itself up, and shake itself to bits?",
+   "kind": "narration",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l6",
+   "text": "I'm Tommy. I've lost a fight with a deckchair. So I came to this with some sympathy.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l7",
+   "text": "The plane was called Helios. And it was just a wing. That's all it was. 75 metres from tip to tip, and about two and a half metres from front to back. It's a ruler, with propellers on.",
+   "kind": "fact",
+   "claim_ids": [
+    "c8",
+    "c9",
+    "c10"
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "The front edge was styrofoam. The skin was clear plastic. And it had a row of little electric motors, about two horsepower each.",
+   "kind": "fact",
+   "claim_ids": [
+    "c11",
+    "c12"
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "I've had a stronger lunchbox.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l10",
+   "text": "And it was magnificent. In August 2001, covered in solar cells, it flew up to 96,863 feet. That's more than 29 kilometres. Nothing with wings had ever held level flight that high.",
+   "kind": "fact",
+   "claim_ids": [
+    "c13"
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "Now, how do you get away with a wing that long, and that flimsy? You spread everything out. The motors, the batteries, the wheels. So each bit of the wing only has to lift its own little bit of weight.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c14",
+    "c11"
+   ]
+  },
+  {
+   "id": "l12",
+   "text": "It's like a row of people, carrying a very long carpet. If everybody just lifts their own bit, it's easy. You could carry it all day.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c14"
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "But NASA wanted two things. Fly very high. And stay up all night. And the plan was to build two planes, one for each.",
+   "kind": "fact",
+   "claim_ids": [
+    "c15",
+    "c17"
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "Then the budget shrank. So it was going to be one plane, doing both.",
+   "kind": "fact",
+   "claim_ids": [
+    "c16"
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "I've got a torch that's also a tin opener. It's not very good at either. And you only find out which end you've got in the dark.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l16",
+   "text": "Now, solar panels are no use at night. So it needed a fuel cell. The first design was two pods, each about a third of the way out along the wing. But they couldn't get that one ready in time. So they switched to another kind, based on parts from the car industry.",
+   "kind": "fact",
+   "claim_ids": [
+    "c18",
+    "c19",
+    "c20"
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "And that one came in three lumps. 236 kilos, right in the middle. And a tank of hydrogen, 75 kilos, a long way out on each side.",
+   "kind": "fact",
+   "claim_ids": [
+    "c21"
+   ]
+  },
+  {
+   "id": "l18",
+   "text": "And the tanks were out there for a reason. If you hang a big weight in the middle of a bendy wing, the ends curl up. So you hang a bit of weight on the ends, to hold them down.",
+   "kind": "fact",
+   "claim_ids": [
+    "c22"
+   ]
+  },
+  {
+   "id": "l19",
+   "text": "Those three lumps weighed nearly half as much as the entire plane had, when it broke the record. And the report says the wing hadn't been made any stiffer.",
+   "kind": "fact",
+   "claim_ids": [
+    "c23",
+    "c14"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l20",
+   "text": "I'd like to explain this next part with a sandwich.",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l21",
+   "text": "Our town went for two records once. The longest sandwich, and the heaviest sandwich. It was meant to be two sandwiches. But we only had the money for one.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l22",
+   "text": "Now, the long one was easy. Thirty metres of bread, on a long bendy board, and forty people in a row, all holding their own bit. It came out of that kitchen like a swan.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l23",
+   "text": "But it had to be heavy, as well. So Wombat put a roast pork in the middle. All of it. And the middle went down, and the ends came up, and the lettuce started to move.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l24",
+   "text": "So I got two pumpkins, and I put one on each end. And the ends went down again. It wasn't happy, but it was flat.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l25",
+   "text": "And we tested it. In the hall, with the doors shut, and everybody breathing through their nose. And I wrote it down in my book. Sandwich, perfect.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l26",
+   "text": "So, the big day. We walk it outside. There's a little breeze. And the ends came up, and then they went back down. So I didn't mention it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l27",
+   "text": "Then they came up again. And they kept coming. I watched a pumpkin go over the top of my head, quite slowly. And it shut. Thirty metres of sandwich, folded in half, with Wombat in it.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l28",
+   "text": "The judge walked all the way around it. She said, well, it's not the longest any more. And from inside, Wombat said, it's really good, though.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l29",
+   "text": "Sharelle got him out. She'd brought her own gloves. She said she packed them when she heard about the pumpkins.",
+   "kind": "story",
+   "claim_ids": [],
+   "beat": true
+  },
+  {
+   "id": "l30",
+   "text": "So, back to Helios. And they did test it. First, a little hop, along the runway. Two feet off the ground, for about ten seconds.",
+   "kind": "fact",
+   "claim_ids": [
+    "c24"
+   ]
+  },
+  {
+   "id": "l31",
+   "text": "Then, on the 7th of June, 2003, a proper flight. The report says it flew flawlessly. It was up there for about 15 hours, until they brought it back because of a leak.",
+   "kind": "fact",
+   "claim_ids": [
+    "c25",
+    "c26"
+   ]
+  },
+  {
+   "id": "l32",
+   "text": "But that day, the air was unusually smooth. It was one of the calmest days they'd ever had out there. And the report says that may have given them false confidence.",
+   "kind": "fact",
+   "claim_ids": [
+    "c25",
+    "c27"
+   ]
+  },
+  {
+   "id": "l33",
+   "text": "Because if you test something on a calm day, and it's steady, you haven't really found out about the thing. You've found out about the day.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c27"
+   ]
+  },
+  {
+   "id": "l34",
+   "text": "Now, an independent adviser had said, why not add the weight a bit at a time, and see how the plane copes? The board called that an excellent precaution. But there wasn't the time, or the money.",
+   "kind": "fact",
+   "claim_ids": [
+    "c28",
+    "c29",
+    "c30"
+   ]
+  },
+  {
+   "id": "l35",
+   "text": "The sums had given them one clear warning about Helios. If the wingtips ever bent up more than about nine metres, the plane would start to go unstable.",
+   "kind": "fact",
+   "claim_ids": [
+    "c31"
+   ]
+  },
+  {
+   "id": "l36",
+   "text": "And they knew that. But it had never stayed bent that far before. So they accepted it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c32"
+   ]
+  },
+  {
+   "id": "l37",
+   "text": "I've got the same arrangement with my ladder.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l38",
+   "text": "So, the 26th of June. The weather forecaster says it's a go. But the exact words were, a very marginal go.",
+   "kind": "fact",
+   "claim_ids": [
+    "c33"
+   ]
+  },
+  {
+   "id": "l39",
+   "text": "Because behind the island, there's a patch of sheltered air. And there's rough air to the north of it, and to the south of it, and on top. So the plane's got to climb out through the gap.",
+   "kind": "fact",
+   "claim_ids": [
+    "c34"
+   ]
+  },
+  {
+   "id": "l40",
+   "text": "I've done that with a mattress, in a stairwell.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l41",
+   "text": "And there were other little signs. It was the latest in the day they'd ever taken off. The reading for rough air was the highest they'd ever had for a takeoff. And there were white caps out on the water.",
+   "kind": "fact",
+   "claim_ids": [
+    "c35",
+    "c36",
+    "c37"
+   ]
+  },
+  {
+   "id": "l42",
+   "text": "And the reading was still inside the limit. But the board said, if anybody had put all of those signs side by side, they should have been on their toes.",
+   "kind": "fact",
+   "claim_ids": [
+    "c36",
+    "c38"
+   ]
+  },
+  {
+   "id": "l43",
+   "text": "It takes off at six minutes past ten. And about a minute and a half later, the strain on the wing has already matched the highest they've ever seen.",
+   "kind": "fact",
+   "claim_ids": [
+    "c39",
+    "c40"
+   ]
+  },
+  {
+   "id": "l44",
+   "text": "Then, at 10:22, it hits some rough air. And the wingtips curl up, about nine metres. And the nose starts to rock. And then it all settles down, by itself. And two minutes later, it does the whole thing again.",
+   "kind": "fact",
+   "claim_ids": [
+    "c41",
+    "c42"
+   ]
+  },
+  {
+   "id": "l45",
+   "text": "And nobody noticed. One crew was handing the controls over to another crew, right at that moment. Neither of them knew it had happened.",
+   "kind": "fact",
+   "claim_ids": [
+    "c43"
+   ]
+  },
+  {
+   "id": "l46",
+   "text": "So it had gone right up to the one line they were worried about. Twice. And then it had tidied up after itself, and said nothing.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c31",
+    "c41",
+    "c43"
+   ]
+  },
+  {
+   "id": "l47",
+   "text": "And here's the thing I can't stop thinking about. There was a number they must not go past. And there wasn't a dial for it. There was a camera on the end of the wing, and you had a look at the picture, and you judged it by eye.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c31",
+    "c44",
+    "c45"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l48",
+   "text": "10:35. The wingtips go up again. And this time, they stay up. Now, that camera normally looks along the wing. And the pilot looks at his screen, and it's pointing down, at the top of the middle of his own plane.",
+   "kind": "fact",
+   "claim_ids": [
+    "c45",
+    "c46",
+    "c47"
+   ]
+  },
+  {
+   "id": "l49",
+   "text": "So why didn't it just flop back down, like the last two times?",
+   "kind": "narration",
+   "claim_ids": []
+  },
+  {
+   "id": "l50",
+   "text": "Well, the plane was helping. When the tips went up, the autopilot moved the flaps along the back of the wing. But out towards the tips, the flaps were fixed. So the middle of the wing lost more lift than the ends did.",
+   "kind": "fact",
+   "claim_ids": [
+    "c48"
+   ]
+  },
+  {
+   "id": "l51",
+   "text": "And as the ends bent up, they twisted, as well. And that made them lift even harder.",
+   "kind": "fact",
+   "claim_ids": [
+    "c49"
+   ]
+  },
+  {
+   "id": "l52",
+   "text": "So the middle's sinking, and the ends are climbing. The rough air only had to start it. After that, the wing was holding itself up there.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c50",
+    "c48",
+    "c49"
+   ]
+  },
+  {
+   "id": "l53",
+   "text": "And once a wing is bent into a big U shape, it doesn't fly like a ruler any more. It swings, like a pendulum. Nose down, and it speeds up. Nose up, and it slows down. And every swing was about twice as big as the one before.",
+   "kind": "fact",
+   "claim_ids": [
+    "c51",
+    "c52",
+    "c68"
+   ]
+  },
+  {
+   "id": "l54",
+   "text": "And the crew couldn't see it. The wing was bent so far that the camera had lost the horizon. And the pilot didn't have an instrument to tell him which way the nose was pointing.",
+   "kind": "fact",
+   "claim_ids": [
+    "c53",
+    "c54"
+   ]
+  },
+  {
+   "id": "l55",
+   "text": "But somebody could see it. There was an engineer, who knew that plane very well, up in a helicopter taking photos. With a good view. And no radio link to the people who were flying it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c55"
+   ]
+  },
+  {
+   "id": "l56",
+   "text": "I backed a caravan over my own letterbox once. And my neighbour was watching the whole time. I said, why didn't you yell out? He said, you looked so confident.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l57",
+   "text": "In the end, the pilot worked it out. He said it was a big one. And then he picked an emergency procedure, and it was the wrong one. But the board was very clear about that. It didn't cause the crash. By then, nothing he did could have saved it.",
+   "kind": "fact",
+   "claim_ids": [
+    "c56",
+    "c57",
+    "c58"
+   ]
+  },
+  {
+   "id": "l58",
+   "text": "It went into a dive. It got to about two and a half times the fastest speed it was designed for. And the foam broke, and the solar cells and the skin ripped off the top of the wing. From the first attempt to fix it, to the plane coming apart, was 91 seconds.",
+   "kind": "fact",
+   "claim_ids": [
+    "c59",
+    "c60",
+    "c3",
+    "c61"
+   ]
+  },
+  {
+   "id": "l59",
+   "text": "And it came down in the Pacific, about 16 kilometres out. And nobody was hurt.",
+   "kind": "fact",
+   "claim_ids": [
+    "c62",
+    "c4"
+   ],
+   "beat": true
+  },
+  {
+   "id": "l60",
+   "text": "So nothing was broken, until the very end. All the parts did their jobs. The thing that went wrong was the shape.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c5",
+    "c6",
+    "c7"
+   ]
+  },
+  {
+   "id": "l61",
+   "text": "And the board's first lesson is a very plain one. Don't hang big lumps on this kind of plane, unless you redesign the wing to carry them.",
+   "kind": "fact",
+   "claim_ids": [
+    "c63"
+   ]
+  },
+  {
+   "id": "l62",
+   "text": "And I want to be fair to these people. The same report says they'd created most of the world's knowledge about planes like this. And that with the tools they had, deciding to fly it was reasonable.",
+   "kind": "fact",
+   "claim_ids": [
+    "c65",
+    "c64"
+   ]
+  },
+  {
+   "id": "l63",
+   "text": "One plane instead of two. That's sensible. Use the fuel cell you can actually get. Sensible. And if there's a weight in the middle, put some weight on the ends. Also sensible.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c16",
+    "c20",
+    "c22"
+   ]
+  },
+  {
+   "id": "l64",
+   "text": "But have a look at what that last one did. This bit is me, not the report. It made the problem invisible. On a calm day, the wing sat there, nice and flat, and it looked fixed. But it was really two problems, leaning on each other.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c22",
+    "c27"
+   ]
+  },
+  {
+   "id": "l65",
+   "text": "I've lived in a share house like that.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l66",
+   "text": "So if something only sits flat because you've put a weight on each end, it isn't fixed. It's being held down. And that's fine, until something gives it a nudge.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c22",
+    "c50"
+   ]
+  },
+  {
+   "id": "l67",
+   "text": "And if there's a line you must never cross, put a dial on it. Because Helios got to that line twice, before anyone was looking. And the only one who knew was the plane.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c31",
+    "c43",
+    "c44"
+   ]
+  },
+  {
+   "id": "l68",
+   "text": "They've asked us back this year, for the sandwich. I said, how many? And they said, two, Tommy. And everybody clapped.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l69",
+   "text": "Wombat's doing the heavy one. It's round. And I'm on the long one. I've got my own bit. It's about this wide, and it's mostly cucumber, and I've never been happier.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l70",
+   "text": "And we practise in the car park now, on the windy side. My neighbour brings a fan.",
+   "kind": "story",
+   "claim_ids": []
+  },
+  {
+   "id": "l71",
+   "text": "I'm Tommy, and this is Load Path. Thanks for coming along. If you've got something that works perfectly, wait for a bit of weather, and try it again.",
+   "kind": "narration",
+   "claim_ids": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The plane that folded itself up",
+   "line_ids": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Three lumps on a very bendy wing",
+   "line_ids": [
+    "l11",
+    "l12",
+    "l17",
+    "l18"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The number with no dial",
+   "line_ids": [
+    "l35",
+    "l44",
+    "l45",
+    "l47"
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "The longest, heaviest sandwich",
+   "line_ids": [
+    "l21",
+    "l22",
+    "l23",
+    "l24",
+    "l26",
+    "l27",
+    "l28"
+   ]
+  }
+ ]
+}
