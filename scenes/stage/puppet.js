@@ -38,6 +38,7 @@ const ACTS = {
   wipe: { hands: [[-92, -196], [150, -236]], grip: ["relax", "open"], look: [0.8, 0.6], turn: 0.5, nod: 0.35, lean: 0.12, scrub: 1 },
   stamp: { hands: [[-92, -186], [120, -232]], grip: ["relax", "fist"], look: [0.6, 0.6], turn: 0.35, nod: 0.3 },
   push: { hands: [[150, -300], [178, -262]], grip: ["open", "open"], turn: 0.8, lean: 0.17, brow: -0.4, look: [0.9, 0] },
+  pushL: { hands: [[-178, -262], [-150, -300]], grip: ["open", "open"], turn: -0.8, lean: -0.17, brow: -0.4, look: [-0.9, 0] },
   sad: { hands: [[-86, -168], [86, -168]], brow: 0.2, browIn: 1, smile: -0.7, look: [0, 0.6], nod: 0.45, lid: 0.35 },
   listen: { brow: 0.35, look: [0.8, 0], turn: 0.45, tilt: 0.05 },
   listenL: { brow: 0.35, look: [-0.8, 0], turn: -0.45, tilt: -0.05 },

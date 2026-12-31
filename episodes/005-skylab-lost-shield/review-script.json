@@ -1,12 +1,12 @@
 {
  "stage": "script",
  "attempt": 2,
- "reviewed_at": "2026-12-29T15:17:55+00:00",
- "content_hash": "8c152e2562595b0ab56f27e8d36a2aed4e0c66c95fc2cca01fb20db354585b8b",
+ "reviewed_at": "2026-12-31T13:50:11+00:00",
+ "content_hash": "6838736bf7badede12f23c0a39025241941c6f2ea1a98f5e40fd3c48fa0268b0",
  "gates": {
   "facts": {
    "pass": true,
-   "reason": "Second review. Both failed statements are corrected: the lines, labels, description and claims now say about ten days, which src2 and src4 support, and l35 says 'What was pinning it was a strip of metal' while l38 adds that the hinge had frozen (c73, c74). The labels in sc23, sc26 and sc38 now say what the pictures are. l37's two minutes match the astronaut's account in src4. I found every quote again: src2 to src4 by script, and src1 on the page images, because its text layer is garbled. I found no line that goes beyond its claims."
+   "reason": "Renewed because sc58 and sc62 changed; the words and claims did not. I matched every quote from src3 and src4 against NASA's PDFs, and every quote from src2 against NASA's own web edition of the history. All were found. c40 needed reading by eye, because the web edition misreads '1 in 100' as 'I in 100'. ntrs.nasa.gov refused my connection, so I could not open the PDF of src1. I questioned a stored copy of that same PDF through a fetch service instead, on the main facts (panels, times, wings, openings, reviews, engineers, the drawing and the options), and they agree. The other src1 quotes match the text the maker saved, except c5 and c6, whose key words the stored copy confirmed. No line goes beyond its claims."
   },
   "original_value": {
    "pass": true,
@@ -14,11 +14,11 @@
   },
   "not_a_template": {
    "pass": true,
-   "reason": "Compared with 001 to 004. It opens in a hardware shop, tells the rescue before the cause, and has its own middle story (the shed and the tarp). It is the fifth space story in a row and closes on Glenn again, so change at least one of them in the next episode."
+   "reason": "The opening, the order of sections and the story are as they were at the last review, which compared them with 001 to 004. The next episode should still change the space setting or the ending with Glenn."
   },
   "rights": {
    "pass": true,
-   "reason": "I opened the records of the two pictures added since the first review. a105 (Library of Congress, LC-USF34-054471-E) says no known restrictions. a106 comes from a NASA history whose caption gives NASA photo numbers for the pictures shown; the contractor's photo that the caption also names is on the facing page and is not used. I checked NASA's records for the NASA pictures again and none names a third-party owner. For the other Library of Congress photos, which have not changed, I rely on the first review, which opened each record. The voice rests on the project owner's word, as before."
+   "reason": "I opened the NASA library record of every NASA photo and clip in assets.json. None names a copyright holder or says 'courtesy'. The report and history pages are NASA works, and the history's record says 'Work of the US Gov. Public Use Permitted'. The Library of Congress pictures have not changed since the last review, so I rely on its check of their pages. The voice rests on the project owner's word, as before."
   },
   "advertiser_safety": {
    "pass": true,
@@ -26,7 +26,7 @@
   },
   "honest_packaging": {
    "pass": true,
-   "reason": "The first lines give the shears, the fishing rods and the shield that nearly finished the station, and the umbrella arrives as the title and thumbnail promise. The description now says about ten days."
+   "reason": "The first lines give the shears, the fishing rods and the shield that nearly finished the station. The new thumbnail photo, a7, is NASA's own picture of Skylab with the sunshade in place, and the ring is on the sunshade."
   },
   "disclosure": {
    "pass": true,

@@ -1,0 +1,32 @@
+{
+ "stage": "video",
+ "attempt": 2,
+ "reviewed_at": "2026-12-31T13:50:11+00:00",
+ "content_hash": "6164154244b5b06a38eac38ec6e0ca91620f8c2741805392d95041cb4e18eca9",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "Both faults from the first review are fixed. In sc58 the shield springs off the wall under OPENS IN SPACE? and TESTED, with the wall and the shield labelled, and the climbing rocket keeps its wings folded under STAYS ON, ON THE WAY UP? (c48, c49, c65). The 2 CM label is gone from sc62, in the long video and in Short 2. I looked at both scenes at two frames a second, at Short 2 at one a second, and at the other videos at one frame every two seconds. I found no other drawing that shows the wrong part."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "Photos and clips carry a credit on screen in the frames I looked at, in the long video and the Shorts, and stand-ins are labelled."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "Nobody was hurt, nothing is graphic and nobody is blamed by name."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The thumbnail shows the real sunshade on the real station, and the video reaches the failed shield within half a minute. Each Short delivers its title."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "There are no realistic AI-made scenes. Stand-in photos are labelled, and the description says that the voice is computer generated and that Tommy's stories are made up."
+  },
+  "sound_and_picture": {
+   "pass": true,
+   "reason": "The five videos in final.tar match the fingerprints in qc.json. I measured all five again, with the speech recogniser this time, and every figure equals qc.json: -14.5 LUFS long, -14.4 to -14.8 for the Shorts, nothing black or frozen, longest pause 1.24 s, and 98.7% to 100% of the words recognised. I can't listen by ear, so tone and delivery are not judged."
+  }
+ }
+}
