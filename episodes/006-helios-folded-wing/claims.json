@@ -503,6 +503,27 @@
    "source_id": "src1",
    "page": "Page 10",
    "quote": "Lack of adequate analysis methods led to an inaccurate risk assessment of the effects of configuration changes leading to an inappropriate decision to fly an aircraft configuration highly sensitive to disturbances"
+  },
+  {
+   "id": "c74",
+   "statement": "The board suggested an instrument to show the pilot which way the plane is tilted.",
+   "source_id": "src1",
+   "page": "Page 90",
+   "quote": "Consider adding attitude indicator to improve pilot’s situational awareness"
+  },
+  {
+   "id": "c75",
+   "statement": "About three quarters of the plane by weight was recovered. The fuel cell sank.",
+   "source_id": "src1",
+   "page": "Page 38",
+   "quote": "recovered most of the largest pieces (75 percent of the aircraft by weight) of the vehicle with the exception of the heavier fuel cell system, which sank into the ocean"
+  },
+  {
+   "id": "c76",
+   "statement": "The broken main tube of the wing was inspected and showed no failure that had been growing before the accident.",
+   "source_id": "src1",
+   "page": "Page 62",
+   "quote": "did not reveal any failure modes in the spar structure that suggested a progressive failure had occurred prior to the mishap"
   }
  ]
 }

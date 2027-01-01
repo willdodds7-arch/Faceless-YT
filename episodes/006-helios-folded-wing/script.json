@@ -449,6 +449,15 @@
    ]
   },
   {
+   "id": "l74",
+   "text": "Because now the tips are up high, the lift is acting from up high as well. And the weight's hanging down underneath. And that's not a wing. That's a swing.",
+   "kind": "analysis",
+   "claim_ids": [
+    "c68",
+    "c51"
+   ]
+  },
+  {
    "id": "l54",
    "text": "And the crew couldn't see it. The wing was bent so far that the camera had lost the horizon. And the pilot didn't have an instrument to tell him which way the nose was pointing.",
    "kind": "fact",
@@ -503,6 +512,16 @@
    "beat": true
   },
   {
+   "id": "l75",
+   "text": "They got about three quarters of it back, out of the sea. Not the fuel cell. That sank. And when they looked at the main tube from inside the wing, there was no sign that it had failed first.",
+   "kind": "fact",
+   "claim_ids": [
+    "c75",
+    "c76",
+    "c5"
+   ]
+  },
+  {
    "id": "l60",
    "text": "So nothing was broken, until the very end. All the parts did their jobs. The thing that went wrong was the shape.",
    "kind": "analysis",
@@ -518,6 +537,15 @@
    "kind": "fact",
    "claim_ids": [
     "c63"
+   ]
+  },
+  {
+   "id": "l76",
+   "text": "And the board asked for a way to measure the bend, while you're flying, and a display to show it. And to think about an instrument for the pilot, to show which way the nose is pointing. So, two dials.",
+   "kind": "fact",
+   "claim_ids": [
+    "c44",
+    "c74"
    ]
   },
   {
@@ -642,7 +670,6 @@
     "l22",
     "l23",
     "l24",
-    "l26",
     "l27",
     "l28"
    ]
