@@ -522,11 +522,12 @@
   },
   {
    "id": "l62",
-   "text": "And I want to be fair to these people. The same report says they'd created most of the world's knowledge about planes like this. And that with the tools they had, deciding to fly it was reasonable.",
+   "text": "And I want to be fair to these people. The same report says they'd created most of the world's knowledge about planes like this. And that with the tools they had, deciding to fly it was reasonable. It was the tools that weren't good enough.",
    "kind": "fact",
    "claim_ids": [
     "c65",
-    "c64"
+    "c64",
+    "c73"
    ]
   },
   {

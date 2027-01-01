@@ -496,6 +496,13 @@
    "source_id": "src1",
    "page": "Page 83",
    "quote": "During climbout the following wing strain measurements were observed by the DE"
+  },
+  {
+   "id": "c73",
+   "statement": "A root cause was that the ways of analysing the plane were not good enough, which led to the wrong decision to fly it.",
+   "source_id": "src1",
+   "page": "Page 10",
+   "quote": "Lack of adequate analysis methods led to an inaccurate risk assessment of the effects of configuration changes leading to an inappropriate decision to fly an aircraft configuration highly sensitive to disturbances"
   }
  ]
 }
