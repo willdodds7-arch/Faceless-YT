@@ -1,0 +1,36 @@
+{
+ "stage": "script",
+ "attempt": 2,
+ "reviewed_at": "2027-01-01T13:44:46+00:00",
+ "content_hash": "fbc9863df148f468741110b4154d543896b8c67fe10e5f6669021152780ea1c3",
+ "gates": {
+  "facts": {
+   "pass": true,
+   "reason": "I downloaded the report again and found every claim's quote on the page it gives, then read the pages around them. The faults from the first review are fixed. l45 now says only that neither crew knew the wing had bent (page 33), and l46, l67 and l55 no longer say more than the report. The new lines hold up. l72: the dynamics engineer observed 80% at 10:07:29 ('equals highest ever seen') and 103% at 10:22:59, the minute of the first big bend, and 'did not report the strain gauge exceedances to the SP until asked about them' (pages 82, 83). The pilot's remark came at 10:33:34, which is 10 minutes 35 seconds later, so 'about ten minutes' is a fair sum. l73: 'ill-defined crew roles and responsibilities concerning instability recognition' is the board's (page 84), and its last sentence is plainly Tommy's general remark. Two lines I tried hardest to break: l55, because a helicopter did pass advice to the crew (pages 33, 34), but page 92 says the expert in the photo helicopter was 'not linked to a command and control frequency' and recommends direct voice contact with the pilot, so 'no radio link' stands; and l62, because page 10 gives 'an inappropriate decision to fly' as part of a root cause, brought about by inadequate analysis methods. l62 says 'with the tools they had', which is page 74's own condition, so it is accurate, but the other half is not told."
+  },
+  "original_value": {
+   "pass": true,
+   "reason": "The report says the tanks were put outboard to limit the bend. The episode's own point is that this hid the problem on a calm day, 'two problems, leaning on each other' (l64), marked as Tommy's opinion. l67 adds a second one: a limit needs a dial, and somebody whose job it is to say the number."
+  },
+  "not_a_template": {
+   "pass": true,
+   "reason": "Compared with 001 to 005. It opens on a real exchange between two people, it is the first that is not about a spacecraft, and the line that repeated episode 5 is gone. The middle story still sits in the usual place, in one block, as in 004 and 005. The next episode should move it."
+  },
+  "rights": {
+   "pass": true,
+   "reason": "No picture was added since the first review. I looked up all 30 NASA photos again: each record names NASA photographers and no outside owner. All 28 Library of Congress pictures matched a record in its catalogue. I relied on the first review for their 'No known restrictions' wording. The other eight are figures from NASA's report."
+  },
+  "advertiser_safety": {
+   "pass": true,
+   "reason": "Nobody was hurt and nobody is named. The new lines put the fault on unclear roles and say outright that the engineer is not to blame (l73). l57 says that the pilot's wrong procedure did not cause the crash."
+  },
+  "honest_packaging": {
+   "pass": true,
+   "reason": "The first minute gives the fold, the empty plane and the fact that nothing had broken first, which is what the title promises and page 62 supports. The thumbnail is the report's photo of the real flight, bent into a U."
+  },
+  "disclosure": {
+   "pass": true,
+   "reason": "There are no realistic AI-made scenes. The description says that the voice is computer generated, that Tommy's stories are made up, and that the wing is drawn bending more than it did. Stand-in photos are labelled on screen."
+  }
+ }
+}

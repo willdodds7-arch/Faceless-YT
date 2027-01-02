@@ -26,6 +26,8 @@ Metres. `x` is right, `y` up, `z` towards the camera. People are 1.72 tall. The 
 
 From episode 3, in `sets-2.js`: `deep` (open space, stars all round), `mars` (low over the planet), `nav` (the navigators' room), `tent` (a wedding) and `carseat` (three across the front of a car, seen through the windscreen, with `sea` left or right). To cut to a sheet or a screen on its own, put it where the set does not reach, such as `y` 22 in `deep` and `mars`, or `y` 5.2 in `nav`, and point a shot at it.
 
+From episode 6, in `sets-3.js`: `sky` (in the air off an island; `island` is its x, or false; `rough` puts white caps on the sea), `runway` (`speed`) and `hall` (a stage with a curtain; `sign` is left out of Shorts, where the title sits). `nav` also takes `chart: "island"`, which swaps the wall map of planets for an island. New `card` drawings: `windmap` and `camview`. `models-6.js` holds the plane `helios` (`bend` 0.25 is calm, 0.75 is the nine metre line; `flaps`, `twist`, `peel`), `sandwich`, `breeze`, `dial`, `chopper` and a few props; each says what it takes in a comment. A cue such as `l34:time` means the first "time" in the line, so check that a later one is not meant.
+
 From episode 5, in `sets-3.js`: `workshop` (a big hall with yellow lines on the floor, `beam: false` leaves out the crane).
 
 From episode 4, in `sets-3.js`: `lab` (a dim test room, `lamp: false` for no pool of light), `kitchen` (Tommy's, at night unless `day: true`, or `night_until` a cue) and `bath` (a hotel bathroom). A sheet can be shown alone at `y` 6.4 in `lab`.
@@ -71,4 +73,6 @@ This is a standing rule for every episode: a real photograph or piece of footage
 - Label anything that is not the thing itself: "the sister satellite, 2005", "not the actual storage area".
 - Crop out any face that could be recognised. Enlarge the people in full-size frames to check, at the start and the end of the move, because small stills hide them. Never make a joke of the people in an old photograph. Joke about the objects.
 - Watch a clip through at the seconds you use, not just its first frame. A film about one spacecraft may cut to another.
+- Do not leave the stage bare for less than half a second between two pictures, or between a picture and a cut. It looks like a flash. End the picture on the cut, or start the next one on it.
+- Look at a still from the middle of every line, not only its first second, and ask whether the thing being talked about is in the picture. Episode 5 first went to review with a tarp nobody could see, because the only clue was a story about a tarp.
 - Check every picture on a still, in the Shorts as well. A tall frame cuts away most of a wide picture, so give it its own `focus`, `crop` or `kind` under `tall`.

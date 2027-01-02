@@ -1,0 +1,529 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "statement": "At 10:33 the pilot said the strains on the spars had been small.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "Strains on the spars have been pretty negligible up to now"
+  },
+  {
+   "id": "c2",
+   "statement": "An engineer answered that they were the biggest ever seen.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "Seeing the biggest ever seen"
+  },
+  {
+   "id": "c3",
+   "statement": "At 10:36:28 the wing's front edge broke and the skin began to rip off.",
+   "source_id": "src1",
+   "page": "Page 36",
+   "quote": "At 10:36:28am at these extreme conditions, the aerodynamic loads broke the leading edge foam sections of the right wing"
+  },
+  {
+   "id": "c4",
+   "statement": "Nobody was hurt and nothing on the ground was damaged.",
+   "source_id": "src1",
+   "page": "Page 38",
+   "quote": "there was no property damage on the ground or injuries to personnel as a result of the mishap"
+  },
+  {
+   "id": "c5",
+   "statement": "There was no sign that the main structure had failed first.",
+   "source_id": "src1",
+   "page": "Page 62",
+   "quote": "there was no evidence that suggests that failure of primary structural prior to the mishap contributed to the vehicle developing the higher-than-normal dihedral deflections"
+  },
+  {
+   "id": "c6",
+   "statement": "The control system did what it was designed to do.",
+   "source_id": "src1",
+   "page": "Page 61",
+   "quote": "the control system did what it was designed to do"
+  },
+  {
+   "id": "c7",
+   "statement": "The motors were operating normally at the time.",
+   "source_id": "src1",
+   "page": "Page 44",
+   "quote": "This infers that the motors were operating normally at the time of the mishap"
+  },
+  {
+   "id": "c8",
+   "statement": "Helios was a remotely piloted, propeller-driven flying wing, flown from the ground.",
+   "source_id": "src1",
+   "page": "Page 9",
+   "quote": "This vehicle was a proof-of- concept, propeller-driven, flying wing built and operated by AeroVironment, Inc."
+  },
+  {
+   "id": "c9",
+   "statement": "The wing was about 247 feet (75 metres) long, 8 feet (2.4 metres) from front to back.",
+   "source_id": "src1",
+   "page": "Page 24",
+   "quote": "The wing had no taper or sweep, an 8-foot wing chord"
+  },
+  {
+   "id": "c10",
+   "statement": "The wing spanned about 247 feet (75 metres).",
+   "source_id": "src1",
+   "page": "Page 24",
+   "quote": "the aircraft consisted of 6 panels for a total wingspan of about 247 feet"
+  },
+  {
+   "id": "c11",
+   "statement": "The front edge was styrofoam and the skin was clear plastic.",
+   "source_id": "src1",
+   "page": "Page 24",
+   "quote": "The wing leading edge consisted of aerodynamically shaped styrofoam, and the entire wing was wrapped with a thin, transparent plastic skin"
+  },
+  {
+   "id": "c12",
+   "statement": "In 2003 it had ten electric motors of about 2 horsepower each.",
+   "source_id": "src1",
+   "page": "Page 25",
+   "quote": "The aircraft was powered by 10 brushless direct-current electric motors rated at 2 hp or 1.5 kW each"
+  },
+  {
+   "id": "c13",
+   "statement": "It had 62,000 solar cells, and on 13 August 2001 it reached 96,863 feet (29.5 km), a world record for sustained level flight by a winged aircraft.",
+   "source_id": "src1",
+   "page": "Page 21",
+   "quote": "a new SunPower solar array (62,000 solar cells), and on 13 August 2001 flying out of the PMRF, the aircraft (Figure 6.4) reached an altitude of 96,863 feet, a world record for sustained horizontal flight by a winged aircraft"
+  },
+  {
+   "id": "c14",
+   "statement": "The original design was a spanloader: nearly the same all the way along. It became three heavy masses on a wing that was no stiffer.",
+   "source_id": "src1",
+   "page": "Page 73",
+   "quote": "these decisions resulted in a spanloader configuration (properties nearly constant from wing tip to wing tip) being changed to a highly flexible aircraft with three quite heavy masses with large pitch inertias distributed along the aircraft without any increase in wing stiffness"
+  },
+  {
+   "id": "c15",
+   "statement": "The original plan was two planes: one to fly high, one to stay up for a long time.",
+   "source_id": "src1",
+   "page": "Page 73",
+   "quote": "The original ERAST plan was to build two independent airframes: one optimized to satisfy the high-altitude mission using solar cells and one for demonstrating the long-endurance mission"
+  },
+  {
+   "id": "c16",
+   "statement": "A smaller budget meant one plane had to do both.",
+   "source_id": "src1",
+   "page": "Page 73",
+   "quote": "in early 1999 under the constraint of a reduced budget, NASA and AV agreed that using a single airframe to demonstrate both missions was necessary"
+  },
+  {
+   "id": "c17",
+   "statement": "The goal in 2003 was to stay up overnight on a fuel cell.",
+   "source_id": "src1",
+   "page": "Page 22",
+   "quote": "The primary objective of the 2003 flight test program was to use a hydrogen-air fuel cell to sustain flight overnight at 50,000 feet"
+  },
+  {
+   "id": "c18",
+   "statement": "The first design needed only two pods, each about a third of the way out.",
+   "source_id": "src1",
+   "page": "Page 22",
+   "quote": "would have required only two regenerative fuel cell pods located at about 1/3 the distance from the vehicle centerline to the wing tip"
+  },
+  {
+   "id": "c19",
+   "statement": "The first fuel cells could not be finished with the time and money left.",
+   "source_id": "src1",
+   "page": "Page 21",
+   "quote": "would not be possible with the time and budget remaining to the program"
+  },
+  {
+   "id": "c20",
+   "statement": "The replacement was based on fuel cell parts from the car industry.",
+   "source_id": "src1",
+   "page": "Page 22",
+   "quote": "derived from existing fuel cell components in the automotive industry, could be designed, built, and tested within the current schedule and budget constraints"
+  },
+  {
+   "id": "c21",
+   "statement": "A 520 pound (236 kg) pod went in the middle, and a 165 pound (75 kg) hydrogen tank on each outer panel.",
+   "source_id": "src1",
+   "page": "Page 22",
+   "quote": "The heavy primary hydrogen-air fuel cell pod (520 lbs) was located at the centerline of the aircraft and the 2 high-pressure hydrogen fuel tanks (165 lbs each) were located at the center of each wing tip panel"
+  },
+  {
+   "id": "c22",
+   "statement": "The tanks were put far out to stop the heavy middle making the tips bend up too far.",
+   "source_id": "src1",
+   "page": "Page 67",
+   "quote": "The large center mass required that the 165 lb hydrogen fuel tanks be placed outboard on the wing to prevent excessive wing dihedral"
+  },
+  {
+   "id": "c23",
+   "statement": "The three masses weighed nearly half as much as the whole plane had in 2001.",
+   "source_id": "src1",
+   "page": "Page 74",
+   "quote": "These three masses weighed nearly 50 percent of the weight of the HP01 flown in 2001"
+  },
+  {
+   "id": "c24",
+   "statement": "The first test was about ten seconds, two feet above the runway.",
+   "source_id": "src1",
+   "page": "Page 25",
+   "quote": "The aircraft was flown at an altitude of 2 feet above the runway for about 10 seconds"
+  },
+  {
+   "id": "c25",
+   "statement": "On 7 June 2003 it flew flawlessly in smooth air.",
+   "source_id": "src1",
+   "page": "Page 26",
+   "quote": "The aircraft flew flawlessly thus validating the handling and aeroelastic stability of the aircraft in smooth air"
+  },
+  {
+   "id": "c26",
+   "statement": "That flight was ended about 15 hours after takeoff, because of leaks.",
+   "source_id": "src1",
+   "page": "Page 26",
+   "quote": "the flight was aborted about 15 hours after takeoff because of some leakage"
+  },
+  {
+   "id": "c27",
+   "statement": "The calm of that first flight may have given false confidence.",
+   "source_id": "src1",
+   "page": "Page 39",
+   "quote": "This may have been false confidence in that flight HP03-1 was flown in one of the most benign turbulence conditions encountered during solar- aircraft flights from PMRF"
+  },
+  {
+   "id": "c28",
+   "statement": "An independent adviser suggested adding the weight in steps to see how the plane coped.",
+   "source_id": "src1",
+   "page": "Page 79",
+   "quote": "a recommendation was offered to the team by an independent technical advisor to perform a buildup in weight to assess the rate of stability and control margin degradation"
+  },
+  {
+   "id": "c29",
+   "statement": "The board called that an excellent precaution, but time and money ruled it out.",
+   "source_id": "src1",
+   "page": "Page 79",
+   "quote": "But because of fiscal and schedule constraints, the team had to declined the extra effort"
+  },
+  {
+   "id": "c30",
+   "statement": "The board called the step by step test an excellent mitigation.",
+   "source_id": "src1",
+   "page": "Page 79",
+   "quote": "This represented an excellent mitigation to the vehicle’s susceptibility"
+  },
+  {
+   "id": "c31",
+   "statement": "Calculations had predicted that the plane would be unstable if the tips bent up more than about 30 feet (9 metres).",
+   "source_id": "src1",
+   "page": "Page 38",
+   "quote": "These analyses also predicted that the aircraft would be unstable for a wing dihedral greater than about 30 feet"
+  },
+  {
+   "id": "c32",
+   "statement": "That was accepted, because the wing had never been known to stay bent that far.",
+   "source_id": "src1",
+   "page": "Page 39",
+   "quote": "The predicted pitch instability was considered acceptable, because there was no history (or prediction) of large, sustained dihedral deflections"
+  },
+  {
+   "id": "c33",
+   "statement": "The weather forecaster called it a very marginal go.",
+   "source_id": "src1",
+   "page": "Page 32",
+   "quote": "the weather forecaster indicated a ‘‘very marginal GO’’"
+  },
+  {
+   "id": "c34",
+   "statement": "Behind the island was a sheltered area with rough air to the north, the south and above.",
+   "source_id": "src1",
+   "page": "Page 9",
+   "quote": "consisted of a wind shadow over and offshore from PMRF, bounded to the north, south, and above by zones of wind shear and turbulence"
+  },
+  {
+   "id": "c35",
+   "statement": "It was the latest takeoff since flights began in 1997.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "Take off would be the latest since flights began in 1997"
+  },
+  {
+   "id": "c36",
+   "statement": "The reading for rough air was the highest ever for a takeoff, though still inside the limit.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "as high as 0.8 m/s, the highest ever for take off. The flight constraint was 1.0 m/sec"
+  },
+  {
+   "id": "c37",
+   "statement": "White caps were already visible offshore, a sign that the rough air was very close.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "the tower reported that whitecaps were already visible offshore, indicative of the very close proximity of the southern shear line"
+  },
+  {
+   "id": "c38",
+   "statement": "The board said the warnings, taken together, should have put the team on alert.",
+   "source_id": "src1",
+   "page": "Page 82",
+   "quote": "Numerous cautionary factors were known before the flight. If assessed together they should have"
+  },
+  {
+   "id": "c39",
+   "statement": "It took off at 10:06.",
+   "source_id": "src1",
+   "page": "Page 32",
+   "quote": "At 10:06am, about 1 1/2 hours later than planned"
+  },
+  {
+   "id": "c40",
+   "statement": "By 10:07:29 the strain on the wing had equalled the highest ever seen.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "10:07:29am: 80%, equals highest ever seen"
+  },
+  {
+   "id": "c41",
+   "statement": "The second and third bumps bent the wing to about 30 feet, the nose began to rock, and it recovered by itself.",
+   "source_id": "src1",
+   "page": "Page 38",
+   "quote": "The aircraft developed high dihedral deflections of about 30 feet, began to oscillate in pitch (as the analyses had predicted), and recovered on its own without pilot interaction"
+  },
+  {
+   "id": "c42",
+   "statement": "Those two bends came at 10:22 and 10:24.",
+   "source_id": "src1",
+   "page": "Page 33",
+   "quote": "At 10:22am and again at 10:24am, the aircraft’s wing dihedral became larger than normal"
+  },
+  {
+   "id": "c43",
+   "statement": "Both crews were busy handing over control, and neither knew that it had happened.",
+   "source_id": "src1",
+   "page": "Page 33",
+   "quote": "These events both occurred during the six minutes when both crews were focused on the handoff procedure. Neither crew was aware of the high wing dihedral or the pitch oscillations"
+  },
+  {
+   "id": "c44",
+   "statement": "The board asked for a way to measure the bend during flight and show it to the crew.",
+   "source_id": "src1",
+   "page": "Page 90",
+   "quote": "Develop a method to measure wing dihedral in real-time with a visual display available to the test crew"
+  },
+  {
+   "id": "c45",
+   "statement": "The pilot judged the bend from a camera on the wing tip.",
+   "source_id": "src1",
+   "page": "Page 35",
+   "quote": "The SP had selected the wing-tip video camera to observe the aircraft because he believed it would give the best indication of wing dihedral"
+  },
+  {
+   "id": "c46",
+   "statement": "The wing-tip camera was looking at the top of the middle of the plane.",
+   "source_id": "src1",
+   "page": "Page 35",
+   "quote": "the camera view essentially pointed at the top of the center of the aircraft rather than the more usual view looking across the wingspan"
+  },
+  {
+   "id": "c47",
+   "statement": "The third time, the tips bent up to about 40 feet (12 metres).",
+   "source_id": "src1",
+   "page": "Page 38",
+   "quote": "On the third occasion, the dihedral increased to an even higher magnitude of about 40 feet, and the pitch oscillation diverged rapidly"
+  },
+  {
+   "id": "c48",
+   "statement": "The autopilot raised the flaps, but the flaps on the outer 40 feet of each wing were fixed, so the middle lost more lift than the tips.",
+   "source_id": "src1",
+   "page": "Page 64",
+   "quote": "The elevators on the outer 40 feet of each wing are fixed. For any control law command requiring an elevator trailing edge up response, more lift is lost in the center of the aircraft than at the wing tips"
+  },
+  {
+   "id": "c49",
+   "statement": "As the tips bent up they also twisted front edge up, which added to the effect.",
+   "source_id": "src1",
+   "page": "Page 64",
+   "quote": "is reinforced by the wing tips twisting leading edge up as dihedral increases"
+  },
+  {
+   "id": "c50",
+   "statement": "Rough air started the bend but was not needed to keep it there.",
+   "source_id": "src1",
+   "page": "Page 62",
+   "quote": "turbulence was determined to have initiated the high wing dihedral, but was not necessary to maintain it"
+  },
+  {
+   "id": "c51",
+   "statement": "Bent that far, the plane behaved like an unstable pendulum.",
+   "source_id": "src1",
+   "page": "Page 72",
+   "quote": "is probably more accurately characterized as a dynamically unstable pendulum mode"
+  },
+  {
+   "id": "c52",
+   "statement": "Each swing was about twice as big as the last.",
+   "source_id": "src1",
+   "page": "Page 35",
+   "quote": "In fact the amplitude of the unstable pitching mode about doubled every cycle"
+  },
+  {
+   "id": "c53",
+   "statement": "The crew could not see the rocking in the camera picture, because the horizon was out of view.",
+   "source_id": "src1",
+   "page": "Page 82",
+   "quote": "The crew could not see pitch oscillations in the wing camera view due to the high dihedral, which moved the horizon outside the viewing area"
+  },
+  {
+   "id": "c54",
+   "statement": "The pilot had no instrument showing which way the plane was tilted.",
+   "source_id": "src1",
+   "page": "Page 85",
+   "quote": "As a result the pilot was not provided an attitude reference"
+  },
+  {
+   "id": "c55",
+   "statement": "An engineer who knew the plane well watched from a photo helicopter, with no link to the people in control.",
+   "source_id": "src1",
+   "page": "Page 84",
+   "quote": "a photo helicopter witnessed the event and was manned by an aerospace engineer who was very familiar with the vehicle, but was not linked to a command and control frequency"
+  },
+  {
+   "id": "c56",
+   "statement": "The pilot recognised it as a big pitch oscillation.",
+   "source_id": "src1",
+   "page": "Page 82",
+   "quote": "“in a phugoid of sorts, a big one”"
+  },
+  {
+   "id": "c57",
+   "statement": "The pilot then chose the wrong emergency procedure, which did not cause the crash.",
+   "source_id": "src1",
+   "page": "Page 92",
+   "quote": "Pilot selected the wrong emergency procedure to apply, however this did not cause the mishap"
+  },
+  {
+   "id": "c58",
+   "statement": "Nothing the pilot did after the rocking took hold could have saved it.",
+   "source_id": "src1",
+   "page": "Page 81",
+   "quote": "any pilot actions taken after the aircraft entered into the divergent pitch oscillations at high dihedral could not have prevented the final dive"
+  },
+  {
+   "id": "c59",
+   "statement": "It reached about two and a half times its maximum design speed.",
+   "source_id": "src1",
+   "page": "Page 36",
+   "quote": "accelerating to an airspeed approximately two-and-a-half times the maximum design airspeed"
+  },
+  {
+   "id": "c60",
+   "statement": "The skin and solar cells ripped off the top of the wing.",
+   "source_id": "src1",
+   "page": "Page 36",
+   "quote": "then began ripping the solar cells and skin off the upper surface of the wing"
+  },
+  {
+   "id": "c61",
+   "statement": "From the first attempt to correct it to the start of the break-up was 91 seconds.",
+   "source_id": "src1",
+   "page": "Page 36",
+   "quote": "The elapsed time from the first effort to diagnose and correct the high wing dihedral condition to the point at which the airplane began to break up in the air was 91 seconds"
+  },
+  {
+   "id": "c62",
+   "statement": "It hit the ocean 10 miles (16 km) off Kauai.",
+   "source_id": "src1",
+   "page": "Page 36",
+   "quote": "the aircraft impacted the ocean in mile-deep water 10 miles off the coast of Kauai"
+  },
+  {
+   "id": "c63",
+   "statement": "The first lesson: do not add large lumps of weight to this kind of plane without redesigning its main structure.",
+   "source_id": "src1",
+   "page": "Page 95",
+   "quote": "Including large point masses on this type of airframe should not be attempted without optimizing the design of the primary load carry structure"
+  },
+  {
+   "id": "c64",
+   "statement": "With the tools and predictions they had, the decisions to fly were reasonable.",
+   "source_id": "src1",
+   "page": "Page 74",
+   "quote": "Based on the modeling tools available and the predictions on aircraft behavior the decisions to fly the HP03 in the summer of 2003 were reasonable"
+  },
+  {
+   "id": "c65",
+   "statement": "The team had created most of the world's knowledge about this kind of plane.",
+   "source_id": "src1",
+   "page": "Page 10",
+   "quote": "had created most of the world’s knowledge in the area of High Altitude-Long Endurance (HALE) aircraft design, development, and test"
+  },
+  {
+   "id": "c66",
+   "statement": "The mishap flight was guided by controllers on the ground.",
+   "source_id": "src1",
+   "page": "Page 9",
+   "quote": "The aircraft was under the guidance of AeroVironment, Inc. (AV) ground-based mission controllers"
+  },
+  {
+   "id": "c68",
+   "statement": "The upward force acts higher above the weight as the tips rise.",
+   "source_id": "src1",
+   "page": "Page 70",
+   "quote": "As the dihedral increases, the center of aerodynamic force moves further above the center of gravity"
+  },
+  {
+   "id": "c69",
+   "statement": "At 10:22:59, in the same minute as the first big bend, the strain read 103%, when 80% had equalled the highest ever seen. The dynamics engineer was watching the readings.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "10:22:59am: 103%"
+  },
+  {
+   "id": "c70",
+   "statement": "The dynamics engineer did not tell the pilot about the high strain readings until asked.",
+   "source_id": "src1",
+   "page": "Page 82",
+   "quote": "also did not report the strain gauge exceedances to the SP until asked about them"
+  },
+  {
+   "id": "c71",
+   "statement": "The board said unclear roles in the crew, over who should recognise that the plane was going unstable, made the problem worse.",
+   "source_id": "src1",
+   "page": "Page 84",
+   "quote": "ill-defined crew roles and responsibilities concerning instability recognition compounded the problem"
+  },
+  {
+   "id": "c72",
+   "statement": "The dynamics engineer was the one who observed the strain readings during the climb.",
+   "source_id": "src1",
+   "page": "Page 83",
+   "quote": "During climbout the following wing strain measurements were observed by the DE"
+  },
+  {
+   "id": "c73",
+   "statement": "A root cause was that the ways of analysing the plane were not good enough, which led to the wrong decision to fly it.",
+   "source_id": "src1",
+   "page": "Page 10",
+   "quote": "Lack of adequate analysis methods led to an inaccurate risk assessment of the effects of configuration changes leading to an inappropriate decision to fly an aircraft configuration highly sensitive to disturbances"
+  },
+  {
+   "id": "c74",
+   "statement": "The board suggested an instrument to show the pilot which way the plane is tilted.",
+   "source_id": "src1",
+   "page": "Page 90",
+   "quote": "Consider adding attitude indicator to improve pilot’s situational awareness"
+  },
+  {
+   "id": "c75",
+   "statement": "About three quarters of the plane by weight was recovered. The fuel cell sank.",
+   "source_id": "src1",
+   "page": "Page 38",
+   "quote": "recovered most of the largest pieces (75 percent of the aircraft by weight) of the vehicle with the exception of the heavier fuel cell system, which sank into the ocean"
+  },
+  {
+   "id": "c76",
+   "statement": "The broken main tube of the wing was inspected and showed no failure that had been growing before the accident.",
+   "source_id": "src1",
+   "page": "Page 62",
+   "quote": "did not reveal any failure modes in the spar structure that suggested a progressive failure had occurred prior to the mishap"
+  }
+ ]
+}

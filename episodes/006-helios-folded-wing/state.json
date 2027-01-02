@@ -1,0 +1,14 @@
+{
+  "episode": "006-helios-folded-wing",
+  "status": "script_passed",
+  "history": [
+    {
+      "status": "drafted",
+      "at": "2026-12-31T10:48:23+00:00"
+    },
+    {
+      "status": "script_passed",
+      "at": "2027-01-01T13:44:46+00:00"
+    }
+  ]
+}

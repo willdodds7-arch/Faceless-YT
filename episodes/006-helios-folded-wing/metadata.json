@@ -1,0 +1,36 @@
+{
+ "title": "Nothing Broke. So Why Did This NASA Plane Fold Itself Up?",
+ "description": "In June 2003, NASA's solar-powered Helios was flying near Hawaii with nobody on board. It was one enormous, bendy wing, and it was working perfectly. Then the tips curled up, stayed up, and the whole plane shook itself to pieces. Nothing had broken first.\n\nThis episode follows the official investigation report to one question: how does a healthy aeroplane fold itself up?\n\nTommy, his mates and his stories are made up. Everything about the aeroplane is real.\n\nSOURCES\nInvestigation of the Helios Prototype Aircraft Mishap, Volume I: Mishap Report (NASA): https://www.nasa.gov/pdf/64317main_helios.pdf\n\nPICTURES\nHelios, its sister plane Pathfinder-Plus and the accident flight: NASA\nDrawings and the graph of the flight: NASA, from the accident report above\nOld black and white photographs: Library of Congress, Farm Security Administration/Office of War Information Collection\nNASA and the Library of Congress do not endorse this channel. Drawings are simplified and not to scale, and the wing is drawn bending more than it really did.\n\nVOICE\nThe host is a computer generated voice, not a real person speaking live. It is modelled on a real person's voice, with their permission, using Qwen3-TTS (Apache 2.0).",
+ "tags": [
+  "engineering failure",
+  "Helios",
+  "NASA Helios prototype",
+  "solar plane",
+  "flying wing",
+  "aircraft accident report",
+  "aeroelasticity",
+  "engineering explained"
+ ],
+ "thumbnail_text": "IT FOLDED ITSELF UP",
+ "thumbnail_scene": "sc52",
+ "contains_realistic_ai_scenes": false,
+ "narration_notice": "The host is a computer generated voice, not a real person speaking live.",
+ "thumbnail_photo": {
+  "asset": "a38",
+  "crop": [
+   0.3,
+   0.02,
+   0.92,
+   0.95
+  ],
+  "marks": [
+   {
+    "kind": "arrow",
+    "x1": 0.05,
+    "y1": 0.6,
+    "x2": 0.2,
+    "y2": 0.73
+   }
+  ]
+ }
+}
