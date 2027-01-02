@@ -423,15 +423,6 @@
    "third_party_rights_checked": true
   },
   {
-   "id": "a56",
-   "kind": "image",
-   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b32000/8b32700/8b32772v.jpg",
-   "licence": "public-domain",
-   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
-   "credit": "Library of Congress",
-   "third_party_rights_checked": true
-  },
-  {
    "id": "a57",
    "kind": "image",
    "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a27000/8a27200/8a27275v.jpg",
@@ -588,6 +579,33 @@
    "id": "a79",
    "kind": "image",
    "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c19000/8c19900/8c19939v.jpg",
+   "licence": "public-domain",
+   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a180",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/ED03-0152-2/ED03-0152-2~large.jpg",
+   "credit": "NASA",
+   "licence": "nasa-media",
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a181",
+   "kind": "image",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c17000/8c17000/8c17040v.jpg",
+   "licence": "public-domain",
+   "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Library of Congress",
+   "third_party_rights_checked": true
+  },
+  {
+   "id": "a182",
+   "kind": "image",
+   "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a08000/8a08400/8a08496v.jpg",
    "licence": "public-domain",
    "licence_url": "https://www.loc.gov/rr/print/res/071_fsab.html",
    "credit": "Library of Congress",
